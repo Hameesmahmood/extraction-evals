@@ -1,0 +1,55 @@
+{
+  "document": "0048",
+  "invoice": {
+    "invoice_number": "2026/62013",
+    "invoice_date": "2026-02-13",
+    "due_date": "2026-04-14",
+    "vendor_name": "Meridian Labs Limited",
+    "customer_name": "Silverline Engineering Ltd",
+    "currency": "GBP",
+    "subtotal": "2495.36",
+    "tax": "499.07",
+    "total": "2994.43",
+    "line_items": [
+      {
+        "description": "Server rack rental, monthly",
+        "quantity": "11",
+        "unit_price": "183.33",
+        "amount": "2016.63"
+      },
+      {
+        "description": "Laptop stand, aluminium",
+        "quantity": "11",
+        "unit_price": "31.09",
+        "amount": "341.99"
+      },
+      {
+        "description": "Whiteboard markers, pack of 12",
+        "quantity": "9",
+        "unit_price": "10.74",
+        "amount": "96.66"
+      },
+      {
+        "description": "Cat6 network cable, 3 m",
+        "quantity": "6",
+        "unit_price": "6.68",
+        "amount": "40.08"
+      }
+    ]
+  },
+  "tags": {
+    "layout": "letter",
+    "locale": "uk",
+    "scanned": true,
+    "multipage": false,
+    "currency_style": "symbol",
+    "no_due_date": false,
+    "tax_exempt": false,
+    "po_number": false,
+    "order_date": false,
+    "previous_invoice": false,
+    "ambiguous_date": false,
+    "invoice_number_label": "Reference",
+    "total_label": "Total"
+  }
+}

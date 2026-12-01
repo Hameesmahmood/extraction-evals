@@ -1,0 +1,37 @@
+{
+  "document": "0046",
+  "invoice": {
+    "invoice_number": "31319",
+    "invoice_date": "2026-02-07",
+    "due_date": "2026-04-08",
+    "vendor_name": "Redwood Software Limited",
+    "customer_name": "Foxglove Supplies Limited",
+    "currency": "GBP",
+    "subtotal": "888.50",
+    "tax": "177.70",
+    "total": "1066.20",
+    "line_items": [
+      {
+        "description": "Training session, half day",
+        "quantity": "2",
+        "unit_price": "444.25",
+        "amount": "888.50"
+      }
+    ]
+  },
+  "tags": {
+    "layout": "two_column",
+    "locale": "uk",
+    "scanned": false,
+    "multipage": false,
+    "currency_style": "code",
+    "no_due_date": false,
+    "tax_exempt": false,
+    "po_number": true,
+    "order_date": false,
+    "previous_invoice": false,
+    "ambiguous_date": false,
+    "invoice_number_label": "Reference",
+    "total_label": "Amount due"
+  }
+}

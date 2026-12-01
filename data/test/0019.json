@@ -1,0 +1,61 @@
+{
+  "document": "0019",
+  "invoice": {
+    "invoice_number": "INV-2026-54900",
+    "invoice_date": "2026-03-13",
+    "due_date": "2026-04-12",
+    "vendor_name": "Silverline Software GmbH",
+    "customer_name": "Bluebird Analytics GmbH",
+    "currency": "EUR",
+    "subtotal": "1709.42",
+    "tax": "324.79",
+    "total": "2034.21",
+    "line_items": [
+      {
+        "description": "Cat6 network cable, 3 m",
+        "quantity": "12",
+        "unit_price": "6.24",
+        "amount": "74.88"
+      },
+      {
+        "description": "Laptop stand, aluminium",
+        "quantity": "4",
+        "unit_price": "59.52",
+        "amount": "238.08"
+      },
+      {
+        "description": "Wireless keyboard and mouse",
+        "quantity": "5",
+        "unit_price": "78.82",
+        "amount": "394.10"
+      },
+      {
+        "description": "Software licence, annual seat",
+        "quantity": "4",
+        "unit_price": "228.26",
+        "amount": "913.04"
+      },
+      {
+        "description": "Delivery and handling",
+        "quantity": "2",
+        "unit_price": "44.66",
+        "amount": "89.32"
+      }
+    ]
+  },
+  "tags": {
+    "layout": "label_value",
+    "locale": "de",
+    "scanned": false,
+    "multipage": false,
+    "currency_style": "code",
+    "no_due_date": false,
+    "tax_exempt": false,
+    "po_number": false,
+    "order_date": false,
+    "previous_invoice": false,
+    "ambiguous_date": false,
+    "invoice_number_label": "Inv #",
+    "total_label": "Total due"
+  }
+}

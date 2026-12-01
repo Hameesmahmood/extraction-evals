@@ -1,0 +1,49 @@
+{
+  "document": "0104",
+  "invoice": {
+    "invoice_number": "2026/65241",
+    "invoice_date": "2026-02-01",
+    "due_date": "2026-03-18",
+    "vendor_name": "Summit Studio Limited",
+    "customer_name": "Silverline Analytics Ltd",
+    "currency": "GBP",
+    "subtotal": "1812.19",
+    "tax": "362.44",
+    "total": "2174.63",
+    "line_items": [
+      {
+        "description": "Wireless keyboard and mouse",
+        "quantity": "7",
+        "unit_price": "75.05",
+        "amount": "525.35"
+      },
+      {
+        "description": "Server rack rental, monthly",
+        "quantity": "3",
+        "unit_price": "395.28",
+        "amount": "1185.84"
+      },
+      {
+        "description": "Website hosting, monthly",
+        "quantity": "2",
+        "unit_price": "50.50",
+        "amount": "101.00"
+      }
+    ]
+  },
+  "tags": {
+    "layout": "letter",
+    "locale": "uk",
+    "scanned": false,
+    "multipage": false,
+    "currency_style": "code",
+    "no_due_date": false,
+    "tax_exempt": false,
+    "po_number": false,
+    "order_date": false,
+    "previous_invoice": true,
+    "ambiguous_date": false,
+    "invoice_number_label": "Invoice No.",
+    "total_label": "Balance due"
+  }
+}

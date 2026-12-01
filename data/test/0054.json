@@ -1,0 +1,61 @@
+{
+  "document": "0054",
+  "invoice": {
+    "invoice_number": "INV-2026-13378",
+    "invoice_date": "2026-03-10",
+    "due_date": "2026-04-09",
+    "vendor_name": "Tidewater Analytics Ltd",
+    "customer_name": "Brightwater Systems Ltd",
+    "currency": "GBP",
+    "subtotal": "9760.39",
+    "tax": "1952.08",
+    "total": "11712.47",
+    "line_items": [
+      {
+        "description": "Data migration (hours)",
+        "quantity": "12",
+        "unit_price": "89.70",
+        "amount": "1076.40"
+      },
+      {
+        "description": "Design review workshop",
+        "quantity": "6",
+        "unit_price": "594.95",
+        "amount": "3569.70"
+      },
+      {
+        "description": "Whiteboard markers, pack of 12",
+        "quantity": "9",
+        "unit_price": "8.14",
+        "amount": "73.26"
+      },
+      {
+        "description": "Software licence, annual seat",
+        "quantity": "11",
+        "unit_price": "441.89",
+        "amount": "4860.79"
+      },
+      {
+        "description": "A4 copy paper, box of 5 reams",
+        "quantity": "6",
+        "unit_price": "30.04",
+        "amount": "180.24"
+      }
+    ]
+  },
+  "tags": {
+    "layout": "two_column",
+    "locale": "uk",
+    "scanned": true,
+    "multipage": false,
+    "currency_style": "code",
+    "no_due_date": false,
+    "tax_exempt": false,
+    "po_number": false,
+    "order_date": false,
+    "previous_invoice": false,
+    "ambiguous_date": false,
+    "invoice_number_label": "Inv #",
+    "total_label": "Total"
+  }
+}

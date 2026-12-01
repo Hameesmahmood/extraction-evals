@@ -1,0 +1,43 @@
+{
+  "document": "0029",
+  "invoice": {
+    "invoice_number": "INV-2026-16455",
+    "invoice_date": "2026-09-14",
+    "due_date": null,
+    "vendor_name": "Copperline Outfitters Limited",
+    "customer_name": "Pinecrest Trading Limited",
+    "currency": "GBP",
+    "subtotal": "819.45",
+    "tax": "163.89",
+    "total": "983.34",
+    "line_items": [
+      {
+        "description": "Project management (hours)",
+        "quantity": "7.5",
+        "unit_price": "95.68",
+        "amount": "717.60"
+      },
+      {
+        "description": "Whiteboard markers, pack of 12",
+        "quantity": "7",
+        "unit_price": "14.55",
+        "amount": "101.85"
+      }
+    ]
+  },
+  "tags": {
+    "layout": "table",
+    "locale": "uk",
+    "scanned": false,
+    "multipage": false,
+    "currency_style": "code",
+    "no_due_date": true,
+    "tax_exempt": false,
+    "po_number": false,
+    "order_date": false,
+    "previous_invoice": false,
+    "ambiguous_date": false,
+    "invoice_number_label": "Reference",
+    "total_label": "Balance due"
+  }
+}

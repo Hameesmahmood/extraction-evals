@@ -1,0 +1,55 @@
+{
+  "document": "0082",
+  "invoice": {
+    "invoice_number": "INV-2026-28295",
+    "invoice_date": "2026-05-14",
+    "due_date": "2026-07-13",
+    "vendor_name": "Bluebird Engineering Ltd.",
+    "customer_name": "Tidewater Logistics Inc.",
+    "currency": "CAD",
+    "subtotal": "5530.31",
+    "tax": "718.94",
+    "total": "6249.25",
+    "line_items": [
+      {
+        "description": "Design review workshop",
+        "quantity": "7",
+        "unit_price": "645.78",
+        "amount": "4520.46"
+      },
+      {
+        "description": "Delivery and handling",
+        "quantity": "2",
+        "unit_price": "36.96",
+        "amount": "73.92"
+      },
+      {
+        "description": "Website hosting, monthly",
+        "quantity": "7",
+        "unit_price": "45.14",
+        "amount": "315.98"
+      },
+      {
+        "description": "Project management (hours)",
+        "quantity": "7.5",
+        "unit_price": "82.66",
+        "amount": "619.95"
+      }
+    ]
+  },
+  "tags": {
+    "layout": "two_column",
+    "locale": "ca",
+    "scanned": false,
+    "multipage": false,
+    "currency_style": "symbol",
+    "no_due_date": false,
+    "tax_exempt": false,
+    "po_number": false,
+    "order_date": false,
+    "previous_invoice": false,
+    "ambiguous_date": false,
+    "invoice_number_label": "Invoice No.",
+    "total_label": "Balance due"
+  }
+}

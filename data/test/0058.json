@@ -1,0 +1,61 @@
+{
+  "document": "0058",
+  "invoice": {
+    "invoice_number": "49719",
+    "invoice_date": "2026-05-31",
+    "due_date": "2026-07-30",
+    "vendor_name": "Oakridge Consulting Inc.",
+    "customer_name": "Granite Labs Inc.",
+    "currency": "USD",
+    "subtotal": "6237.03",
+    "tax": null,
+    "total": "6237.03",
+    "line_items": [
+      {
+        "description": "Wireless keyboard and mouse",
+        "quantity": "6",
+        "unit_price": "60.49",
+        "amount": "362.94"
+      },
+      {
+        "description": "Data migration (hours)",
+        "quantity": "12",
+        "unit_price": "134.20",
+        "amount": "1610.40"
+      },
+      {
+        "description": "Server rack rental, monthly",
+        "quantity": "7",
+        "unit_price": "361.93",
+        "amount": "2533.51"
+      },
+      {
+        "description": "USB-C docking station",
+        "quantity": "12",
+        "unit_price": "116.92",
+        "amount": "1403.04"
+      },
+      {
+        "description": "Laptop stand, aluminium",
+        "quantity": "11",
+        "unit_price": "29.74",
+        "amount": "327.14"
+      }
+    ]
+  },
+  "tags": {
+    "layout": "two_column",
+    "locale": "us",
+    "scanned": false,
+    "multipage": false,
+    "currency_style": "symbol",
+    "no_due_date": false,
+    "tax_exempt": true,
+    "po_number": true,
+    "order_date": false,
+    "previous_invoice": false,
+    "ambiguous_date": false,
+    "invoice_number_label": "Invoice #",
+    "total_label": "Total due"
+  }
+}

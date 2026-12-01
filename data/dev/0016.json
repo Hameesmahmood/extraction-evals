@@ -1,0 +1,37 @@
+{
+  "document": "0016",
+  "invoice": {
+    "invoice_number": "2026/48503",
+    "invoice_date": "2026-09-03",
+    "due_date": "2026-10-03",
+    "vendor_name": "Oakridge Labs Limited",
+    "customer_name": "Willow Logistics Ltd",
+    "currency": "GBP",
+    "subtotal": "3784.44",
+    "tax": "756.89",
+    "total": "4541.33",
+    "line_items": [
+      {
+        "description": "Training session, half day",
+        "quantity": "6",
+        "unit_price": "630.74",
+        "amount": "3784.44"
+      }
+    ]
+  },
+  "tags": {
+    "layout": "letter",
+    "locale": "uk",
+    "scanned": true,
+    "multipage": false,
+    "currency_style": "code",
+    "no_due_date": false,
+    "tax_exempt": false,
+    "po_number": true,
+    "order_date": false,
+    "previous_invoice": false,
+    "ambiguous_date": false,
+    "invoice_number_label": "Invoice number",
+    "total_label": "Total"
+  }
+}

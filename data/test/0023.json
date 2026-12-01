@@ -1,0 +1,67 @@
+{
+  "document": "0023",
+  "invoice": {
+    "invoice_number": "63818",
+    "invoice_date": "2026-05-18",
+    "due_date": "2026-07-17",
+    "vendor_name": "Summit Outfitters Limited",
+    "customer_name": "Harbor Engineering Ltd",
+    "currency": "GBP",
+    "subtotal": "3326.50",
+    "tax": "665.30",
+    "total": "3991.80",
+    "line_items": [
+      {
+        "description": "Toner cartridge, black",
+        "quantity": "4",
+        "unit_price": "58.58",
+        "amount": "234.32"
+      },
+      {
+        "description": "Wireless keyboard and mouse",
+        "quantity": "4",
+        "unit_price": "63.00",
+        "amount": "252.00"
+      },
+      {
+        "description": "Office chair, ergonomic",
+        "quantity": "2",
+        "unit_price": "325.68",
+        "amount": "651.36"
+      },
+      {
+        "description": "Delivery and handling",
+        "quantity": "6",
+        "unit_price": "19.37",
+        "amount": "116.22"
+      },
+      {
+        "description": "Data migration (hours)",
+        "quantity": "12",
+        "unit_price": "112.51",
+        "amount": "1350.12"
+      },
+      {
+        "description": "Consulting, senior engineer (hours)",
+        "quantity": "7.5",
+        "unit_price": "96.33",
+        "amount": "722.48"
+      }
+    ]
+  },
+  "tags": {
+    "layout": "label_value",
+    "locale": "uk",
+    "scanned": false,
+    "multipage": false,
+    "currency_style": "code",
+    "no_due_date": false,
+    "tax_exempt": false,
+    "po_number": false,
+    "order_date": false,
+    "previous_invoice": false,
+    "ambiguous_date": false,
+    "invoice_number_label": "Invoice #",
+    "total_label": "Total due"
+  }
+}

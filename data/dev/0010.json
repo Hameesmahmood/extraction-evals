@@ -1,0 +1,55 @@
+{
+  "document": "0010",
+  "invoice": {
+    "invoice_number": "63073",
+    "invoice_date": "2026-10-04",
+    "due_date": "2026-11-03",
+    "vendor_name": "Silverline Labs Inc.",
+    "customer_name": "Tidewater Engineering Inc.",
+    "currency": "CAD",
+    "subtotal": "3819.68",
+    "tax": "496.56",
+    "total": "4316.24",
+    "line_items": [
+      {
+        "description": "Whiteboard markers, pack of 12",
+        "quantity": "10",
+        "unit_price": "10.56",
+        "amount": "105.60"
+      },
+      {
+        "description": "Office chair, ergonomic",
+        "quantity": "11",
+        "unit_price": "195.76",
+        "amount": "2153.36"
+      },
+      {
+        "description": "Laptop stand, aluminium",
+        "quantity": "12",
+        "unit_price": "50.66",
+        "amount": "607.92"
+      },
+      {
+        "description": "27-inch monitor",
+        "quantity": "3",
+        "unit_price": "317.60",
+        "amount": "952.80"
+      }
+    ]
+  },
+  "tags": {
+    "layout": "two_column",
+    "locale": "ca",
+    "scanned": false,
+    "multipage": false,
+    "currency_style": "symbol",
+    "no_due_date": false,
+    "tax_exempt": false,
+    "po_number": false,
+    "order_date": true,
+    "previous_invoice": false,
+    "ambiguous_date": false,
+    "invoice_number_label": "Inv #",
+    "total_label": "Amount due"
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "document": "0011",
+  "invoice": {
+    "invoice_number": "2026/78600",
+    "invoice_date": "2026-08-19",
+    "due_date": "2026-10-03",
+    "vendor_name": "Summit Software LLC",
+    "customer_name": "Brightwater Supplies LLC",
+    "currency": "USD",
+    "subtotal": "1333.87",
+    "tax": "110.04",
+    "total": "1443.91",
+    "line_items": [
+      {
+        "description": "Project management (hours)",
+        "quantity": "4",
+        "unit_price": "75.64",
+        "amount": "302.56"
+      },
+      {
+        "description": "Delivery and handling",
+        "quantity": "10",
+        "unit_price": "32.39",
+        "amount": "323.90"
+      },
+      {
+        "description": "A4 copy paper, box of 5 reams",
+        "quantity": "7",
+        "unit_price": "33.17",
+        "amount": "232.19"
+      },
+      {
+        "description": "Laptop stand, aluminium",
+        "quantity": "2",
+        "unit_price": "49.65",
+        "amount": "99.30"
+      },
+      {
+        "description": "Toner cartridge, black",
+        "quantity": "8",
+        "unit_price": "46.99",
+        "amount": "375.92"
+      }
+    ]
+  },
+  "tags": {
+    "layout": "label_value",
+    "locale": "us",
+    "scanned": true,
+    "multipage": false,
+    "currency_style": "code",
+    "no_due_date": false,
+    "tax_exempt": false,
+    "po_number": false,
+    "order_date": false,
+    "previous_invoice": false,
+    "ambiguous_date": false,
+    "invoice_number_label": "Invoice #",
+    "total_label": "Balance due"
+  }
+}

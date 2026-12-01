@@ -1,0 +1,55 @@
+{
+  "document": "0016",
+  "invoice": {
+    "invoice_number": "INV-2026-40428",
+    "invoice_date": "2026-03-27",
+    "due_date": "2026-05-11",
+    "vendor_name": "Copperline Software Inc.",
+    "customer_name": "Bluebird Software Ltd.",
+    "currency": "CAD",
+    "subtotal": "2005.19",
+    "tax": "260.67",
+    "total": "2265.86",
+    "line_items": [
+      {
+        "description": "USB-C docking station",
+        "quantity": "1",
+        "unit_price": "102.92",
+        "amount": "102.92"
+      },
+      {
+        "description": "Data migration (hours)",
+        "quantity": "7.5",
+        "unit_price": "132.28",
+        "amount": "992.10"
+      },
+      {
+        "description": "Translation, per 1,000 words",
+        "quantity": "7",
+        "unit_price": "108.04",
+        "amount": "756.28"
+      },
+      {
+        "description": "Whiteboard markers, pack of 12",
+        "quantity": "11",
+        "unit_price": "13.99",
+        "amount": "153.89"
+      }
+    ]
+  },
+  "tags": {
+    "layout": "letter",
+    "locale": "ca",
+    "scanned": true,
+    "multipage": false,
+    "currency_style": "code",
+    "no_due_date": false,
+    "tax_exempt": false,
+    "po_number": false,
+    "order_date": false,
+    "previous_invoice": false,
+    "ambiguous_date": false,
+    "invoice_number_label": "Invoice number",
+    "total_label": "Balance due"
+  }
+}

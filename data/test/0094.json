@@ -1,0 +1,37 @@
+{
+  "document": "0094",
+  "invoice": {
+    "invoice_number": "45302",
+    "invoice_date": "2026-09-09",
+    "due_date": "2026-11-08",
+    "vendor_name": "Juniper Analytics GmbH",
+    "customer_name": "Pinecrest Analytics GmbH",
+    "currency": "EUR",
+    "subtotal": "78.08",
+    "tax": "14.84",
+    "total": "92.92",
+    "line_items": [
+      {
+        "description": "Shipping cartons, bundle of 25",
+        "quantity": "2",
+        "unit_price": "39.04",
+        "amount": "78.08"
+      }
+    ]
+  },
+  "tags": {
+    "layout": "two_column",
+    "locale": "de",
+    "scanned": false,
+    "multipage": false,
+    "currency_style": "symbol",
+    "no_due_date": false,
+    "tax_exempt": false,
+    "po_number": false,
+    "order_date": false,
+    "previous_invoice": true,
+    "ambiguous_date": false,
+    "invoice_number_label": "Reference",
+    "total_label": "Total"
+  }
+}

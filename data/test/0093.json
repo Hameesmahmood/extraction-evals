@@ -1,0 +1,49 @@
+{
+  "document": "0093",
+  "invoice": {
+    "invoice_number": "K034103",
+    "invoice_date": "2026-07-12",
+    "due_date": "2026-09-10",
+    "vendor_name": "Juniper Analytics Inc.",
+    "customer_name": "Foxglove Print Works Inc.",
+    "currency": "CAD",
+    "subtotal": "2598.95",
+    "tax": "337.86",
+    "total": "2936.81",
+    "line_items": [
+      {
+        "description": "Consulting, senior engineer (hours)",
+        "quantity": "7.5",
+        "unit_price": "102.70",
+        "amount": "770.25"
+      },
+      {
+        "description": "Server rack rental, monthly",
+        "quantity": "1",
+        "unit_price": "371.69",
+        "amount": "371.69"
+      },
+      {
+        "description": "USB-C docking station",
+        "quantity": "9",
+        "unit_price": "161.89",
+        "amount": "1457.01"
+      }
+    ]
+  },
+  "tags": {
+    "layout": "table",
+    "locale": "ca",
+    "scanned": false,
+    "multipage": false,
+    "currency_style": "code",
+    "no_due_date": false,
+    "tax_exempt": false,
+    "po_number": false,
+    "order_date": false,
+    "previous_invoice": true,
+    "ambiguous_date": false,
+    "invoice_number_label": "Reference",
+    "total_label": "Total"
+  }
+}

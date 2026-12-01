@@ -1,0 +1,37 @@
+{
+  "document": "0069",
+  "invoice": {
+    "invoice_number": "99352",
+    "invoice_date": "2026-04-22",
+    "due_date": "2026-05-22",
+    "vendor_name": "Copperline Outfitters Ltd",
+    "customer_name": "Meridian Consulting Limited",
+    "currency": "GBP",
+    "subtotal": "1317.12",
+    "tax": "263.42",
+    "total": "1580.54",
+    "line_items": [
+      {
+        "description": "Data migration (hours)",
+        "quantity": "12",
+        "unit_price": "109.76",
+        "amount": "1317.12"
+      }
+    ]
+  },
+  "tags": {
+    "layout": "table",
+    "locale": "uk",
+    "scanned": false,
+    "multipage": false,
+    "currency_style": "symbol",
+    "no_due_date": false,
+    "tax_exempt": false,
+    "po_number": true,
+    "order_date": false,
+    "previous_invoice": false,
+    "ambiguous_date": false,
+    "invoice_number_label": "Inv #",
+    "total_label": "Total"
+  }
+}

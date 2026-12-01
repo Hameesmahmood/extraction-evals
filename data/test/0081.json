@@ -1,0 +1,55 @@
+{
+  "document": "0081",
+  "invoice": {
+    "invoice_number": "INV-2026-95020",
+    "invoice_date": "2026-03-07",
+    "due_date": null,
+    "vendor_name": "Silverline Logistics Inc.",
+    "customer_name": "Northwind Consulting LLC",
+    "currency": "USD",
+    "subtotal": "10084.13",
+    "tax": "831.94",
+    "total": "10916.07",
+    "line_items": [
+      {
+        "description": "Design review workshop",
+        "quantity": "10",
+        "unit_price": "712.57",
+        "amount": "7125.70"
+      },
+      {
+        "description": "Translation, per 1,000 words",
+        "quantity": "11",
+        "unit_price": "80.21",
+        "amount": "882.31"
+      },
+      {
+        "description": "27-inch monitor",
+        "quantity": "4",
+        "unit_price": "269.22",
+        "amount": "1076.88"
+      },
+      {
+        "description": "Server rack rental, monthly",
+        "quantity": "3",
+        "unit_price": "333.08",
+        "amount": "999.24"
+      }
+    ]
+  },
+  "tags": {
+    "layout": "table",
+    "locale": "us",
+    "scanned": true,
+    "multipage": false,
+    "currency_style": "code",
+    "no_due_date": true,
+    "tax_exempt": false,
+    "po_number": false,
+    "order_date": false,
+    "previous_invoice": false,
+    "ambiguous_date": false,
+    "invoice_number_label": "Invoice No.",
+    "total_label": "Total due"
+  }
+}

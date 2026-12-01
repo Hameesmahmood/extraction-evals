@@ -1,0 +1,49 @@
+{
+  "document": "0080",
+  "invoice": {
+    "invoice_number": "47146",
+    "invoice_date": "2026-02-01",
+    "due_date": "2026-04-02",
+    "vendor_name": "Northwind Print Works SAS",
+    "customer_name": "Redwood Labs SARL",
+    "currency": "EUR",
+    "subtotal": "1818.51",
+    "tax": "363.70",
+    "total": "2182.21",
+    "line_items": [
+      {
+        "description": "Laptop stand, aluminium",
+        "quantity": "9",
+        "unit_price": "69.54",
+        "amount": "625.86"
+      },
+      {
+        "description": "Cat6 network cable, 3 m",
+        "quantity": "9",
+        "unit_price": "4.01",
+        "amount": "36.09"
+      },
+      {
+        "description": "USB-C docking station",
+        "quantity": "12",
+        "unit_price": "96.38",
+        "amount": "1156.56"
+      }
+    ]
+  },
+  "tags": {
+    "layout": "letter",
+    "locale": "fr",
+    "scanned": true,
+    "multipage": false,
+    "currency_style": "code",
+    "no_due_date": false,
+    "tax_exempt": false,
+    "po_number": false,
+    "order_date": false,
+    "previous_invoice": false,
+    "ambiguous_date": true,
+    "invoice_number_label": "Invoice #",
+    "total_label": "Total due"
+  }
+}

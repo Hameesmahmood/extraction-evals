@@ -1,0 +1,61 @@
+{
+  "document": "0068",
+  "invoice": {
+    "invoice_number": "23805",
+    "invoice_date": "2026-01-26",
+    "due_date": "2026-02-09",
+    "vendor_name": "Tidewater Systems LLC",
+    "customer_name": "Granite Software Inc.",
+    "currency": "USD",
+    "subtotal": "4386.28",
+    "tax": "361.87",
+    "total": "4748.15",
+    "line_items": [
+      {
+        "description": "Wireless keyboard and mouse",
+        "quantity": "3",
+        "unit_price": "84.10",
+        "amount": "252.30"
+      },
+      {
+        "description": "Project management (hours)",
+        "quantity": "16",
+        "unit_price": "112.83",
+        "amount": "1805.28"
+      },
+      {
+        "description": "Office chair, ergonomic",
+        "quantity": "7",
+        "unit_price": "226.52",
+        "amount": "1585.64"
+      },
+      {
+        "description": "Data migration (hours)",
+        "quantity": "4",
+        "unit_price": "139.71",
+        "amount": "558.84"
+      },
+      {
+        "description": "USB-C docking station",
+        "quantity": "1",
+        "unit_price": "184.22",
+        "amount": "184.22"
+      }
+    ]
+  },
+  "tags": {
+    "layout": "letter",
+    "locale": "us",
+    "scanned": false,
+    "multipage": false,
+    "currency_style": "symbol",
+    "no_due_date": false,
+    "tax_exempt": false,
+    "po_number": false,
+    "order_date": true,
+    "previous_invoice": false,
+    "ambiguous_date": false,
+    "invoice_number_label": "Reference",
+    "total_label": "Amount due"
+  }
+}

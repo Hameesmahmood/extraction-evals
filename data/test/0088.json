@@ -1,0 +1,49 @@
+{
+  "document": "0088",
+  "invoice": {
+    "invoice_number": "INV-2026-56604",
+    "invoice_date": "2026-10-12",
+    "due_date": "2026-11-11",
+    "vendor_name": "Bluebird Consulting Limited",
+    "customer_name": "Pinecrest Print Works Limited",
+    "currency": "GBP",
+    "subtotal": "3946.79",
+    "tax": "789.36",
+    "total": "4736.15",
+    "line_items": [
+      {
+        "description": "USB-C docking station",
+        "quantity": "6",
+        "unit_price": "175.56",
+        "amount": "1053.36"
+      },
+      {
+        "description": "Server rack rental, monthly",
+        "quantity": "4",
+        "unit_price": "334.77",
+        "amount": "1339.08"
+      },
+      {
+        "description": "Office chair, ergonomic",
+        "quantity": "5",
+        "unit_price": "310.87",
+        "amount": "1554.35"
+      }
+    ]
+  },
+  "tags": {
+    "layout": "letter",
+    "locale": "uk",
+    "scanned": false,
+    "multipage": false,
+    "currency_style": "code",
+    "no_due_date": false,
+    "tax_exempt": false,
+    "po_number": true,
+    "order_date": true,
+    "previous_invoice": false,
+    "ambiguous_date": false,
+    "invoice_number_label": "Invoice No.",
+    "total_label": "Total"
+  }
+}

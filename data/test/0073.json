@@ -1,0 +1,67 @@
+{
+  "document": "0073",
+  "invoice": {
+    "invoice_number": "INV-2026-57070",
+    "invoice_date": "2026-04-14",
+    "due_date": "2026-05-29",
+    "vendor_name": "Tidewater Labs Limited",
+    "customer_name": "Juniper Logistics Ltd",
+    "currency": "GBP",
+    "subtotal": "2264.89",
+    "tax": "452.98",
+    "total": "2717.87",
+    "line_items": [
+      {
+        "description": "A4 copy paper, box of 5 reams",
+        "quantity": "11",
+        "unit_price": "32.49",
+        "amount": "357.39"
+      },
+      {
+        "description": "Server rack rental, monthly",
+        "quantity": "2",
+        "unit_price": "336.22",
+        "amount": "672.44"
+      },
+      {
+        "description": "Website hosting, monthly",
+        "quantity": "7",
+        "unit_price": "45.27",
+        "amount": "316.89"
+      },
+      {
+        "description": "Laptop stand, aluminium",
+        "quantity": "8",
+        "unit_price": "64.26",
+        "amount": "514.08"
+      },
+      {
+        "description": "Toner cartridge, black",
+        "quantity": "7",
+        "unit_price": "54.05",
+        "amount": "378.35"
+      },
+      {
+        "description": "Whiteboard markers, pack of 12",
+        "quantity": "2",
+        "unit_price": "12.87",
+        "amount": "25.74"
+      }
+    ]
+  },
+  "tags": {
+    "layout": "table",
+    "locale": "uk",
+    "scanned": false,
+    "multipage": false,
+    "currency_style": "code",
+    "no_due_date": false,
+    "tax_exempt": false,
+    "po_number": false,
+    "order_date": false,
+    "previous_invoice": true,
+    "ambiguous_date": false,
+    "invoice_number_label": "Inv #",
+    "total_label": "Total"
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "document": "0017",
+  "invoice": {
+    "invoice_number": "M017842",
+    "invoice_date": "2026-09-14",
+    "due_date": "2026-10-14",
+    "vendor_name": "Bluebird Systems SAS",
+    "customer_name": "Willow Engineering SARL",
+    "currency": "EUR",
+    "subtotal": "4065.58",
+    "tax": null,
+    "total": "4065.58",
+    "line_items": [
+      {
+        "description": "Office chair, ergonomic",
+        "quantity": "7",
+        "unit_price": "244.10",
+        "amount": "1708.70"
+      },
+      {
+        "description": "Server rack rental, monthly",
+        "quantity": "6",
+        "unit_price": "387.50",
+        "amount": "2325.00"
+      },
+      {
+        "description": "A4 copy paper, box of 5 reams",
+        "quantity": "1",
+        "unit_price": "31.88",
+        "amount": "31.88"
+      }
+    ]
+  },
+  "tags": {
+    "layout": "table",
+    "locale": "fr",
+    "scanned": true,
+    "multipage": false,
+    "currency_style": "code",
+    "no_due_date": false,
+    "tax_exempt": true,
+    "po_number": true,
+    "order_date": false,
+    "previous_invoice": true,
+    "ambiguous_date": false,
+    "invoice_number_label": "Inv #",
+    "total_label": "Total"
+  }
+}

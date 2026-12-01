@@ -1,0 +1,43 @@
+{
+  "document": "0018",
+  "invoice": {
+    "invoice_number": "56302",
+    "invoice_date": "2026-01-22",
+    "due_date": "2026-02-21",
+    "vendor_name": "Kestrel Analytics Inc.",
+    "customer_name": "Granite Consulting Inc.",
+    "currency": "USD",
+    "subtotal": "658.34",
+    "tax": "54.31",
+    "total": "712.65",
+    "line_items": [
+      {
+        "description": "Toner cartridge, black",
+        "quantity": "10",
+        "unit_price": "51.02",
+        "amount": "510.20"
+      },
+      {
+        "description": "A4 copy paper, box of 5 reams",
+        "quantity": "6",
+        "unit_price": "24.69",
+        "amount": "148.14"
+      }
+    ]
+  },
+  "tags": {
+    "layout": "two_column",
+    "locale": "us",
+    "scanned": false,
+    "multipage": false,
+    "currency_style": "code",
+    "no_due_date": false,
+    "tax_exempt": false,
+    "po_number": true,
+    "order_date": false,
+    "previous_invoice": false,
+    "ambiguous_date": false,
+    "invoice_number_label": "Invoice number",
+    "total_label": "Balance due"
+  }
+}

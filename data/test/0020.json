@@ -1,0 +1,61 @@
+{
+  "document": "0020",
+  "invoice": {
+    "invoice_number": "INV-2026-88105",
+    "invoice_date": "2026-09-23",
+    "due_date": "2026-11-22",
+    "vendor_name": "Meridian Outfitters Inc.",
+    "customer_name": "Oakridge Systems Inc.",
+    "currency": "USD",
+    "subtotal": "2136.37",
+    "tax": "176.25",
+    "total": "2312.62",
+    "line_items": [
+      {
+        "description": "Delivery and handling",
+        "quantity": "11",
+        "unit_price": "44.22",
+        "amount": "486.42"
+      },
+      {
+        "description": "Website hosting, monthly",
+        "quantity": "9",
+        "unit_price": "33.17",
+        "amount": "298.53"
+      },
+      {
+        "description": "Cat6 network cable, 3 m",
+        "quantity": "2",
+        "unit_price": "8.65",
+        "amount": "17.30"
+      },
+      {
+        "description": "Laptop stand, aluminium",
+        "quantity": "8",
+        "unit_price": "45.37",
+        "amount": "362.96"
+      },
+      {
+        "description": "Toner cartridge, black",
+        "quantity": "12",
+        "unit_price": "80.93",
+        "amount": "971.16"
+      }
+    ]
+  },
+  "tags": {
+    "layout": "letter",
+    "locale": "us",
+    "scanned": false,
+    "multipage": false,
+    "currency_style": "code",
+    "no_due_date": false,
+    "tax_exempt": false,
+    "po_number": false,
+    "order_date": false,
+    "previous_invoice": false,
+    "ambiguous_date": false,
+    "invoice_number_label": "Invoice number",
+    "total_label": "Balance due"
+  }
+}

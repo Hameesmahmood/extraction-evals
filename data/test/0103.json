@@ -1,0 +1,67 @@
+{
+  "document": "0103",
+  "invoice": {
+    "invoice_number": "59115",
+    "invoice_date": "2026-06-16",
+    "due_date": "2026-08-15",
+    "vendor_name": "Brightwater Systems LLC",
+    "customer_name": "Meridian Consulting Inc.",
+    "currency": "USD",
+    "subtotal": "9089.39",
+    "tax": "749.87",
+    "total": "9839.26",
+    "line_items": [
+      {
+        "description": "Training session, half day",
+        "quantity": "10",
+        "unit_price": "576.01",
+        "amount": "5760.10"
+      },
+      {
+        "description": "USB-C docking station",
+        "quantity": "6",
+        "unit_price": "155.23",
+        "amount": "931.38"
+      },
+      {
+        "description": "Translation, per 1,000 words",
+        "quantity": "11",
+        "unit_price": "91.63",
+        "amount": "1007.93"
+      },
+      {
+        "description": "Project management (hours)",
+        "quantity": "4",
+        "unit_price": "77.30",
+        "amount": "309.20"
+      },
+      {
+        "description": "Software licence, annual seat",
+        "quantity": "2",
+        "unit_price": "399.59",
+        "amount": "799.18"
+      },
+      {
+        "description": "Data migration (hours)",
+        "quantity": "2.5",
+        "unit_price": "112.64",
+        "amount": "281.60"
+      }
+    ]
+  },
+  "tags": {
+    "layout": "label_value",
+    "locale": "us",
+    "scanned": false,
+    "multipage": false,
+    "currency_style": "code",
+    "no_due_date": false,
+    "tax_exempt": false,
+    "po_number": true,
+    "order_date": true,
+    "previous_invoice": false,
+    "ambiguous_date": false,
+    "invoice_number_label": "Reference",
+    "total_label": "Total due"
+  }
+}

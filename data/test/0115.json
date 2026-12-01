@@ -1,0 +1,55 @@
+{
+  "document": "0115",
+  "invoice": {
+    "invoice_number": "B096182",
+    "invoice_date": "2026-05-28",
+    "due_date": null,
+    "vendor_name": "Oakridge Print Works GmbH",
+    "customer_name": "Tidewater Consulting GmbH",
+    "currency": "EUR",
+    "subtotal": "1870.48",
+    "tax": "355.39",
+    "total": "2225.87",
+    "line_items": [
+      {
+        "description": "Delivery and handling",
+        "quantity": "3",
+        "unit_price": "20.23",
+        "amount": "60.69"
+      },
+      {
+        "description": "Website hosting, monthly",
+        "quantity": "10",
+        "unit_price": "59.72",
+        "amount": "597.20"
+      },
+      {
+        "description": "Training session, half day",
+        "quantity": "2",
+        "unit_price": "466.73",
+        "amount": "933.46"
+      },
+      {
+        "description": "Software licence, annual seat",
+        "quantity": "1",
+        "unit_price": "279.13",
+        "amount": "279.13"
+      }
+    ]
+  },
+  "tags": {
+    "layout": "label_value",
+    "locale": "de",
+    "scanned": false,
+    "multipage": false,
+    "currency_style": "code",
+    "no_due_date": true,
+    "tax_exempt": false,
+    "po_number": true,
+    "order_date": true,
+    "previous_invoice": false,
+    "ambiguous_date": false,
+    "invoice_number_label": "Reference",
+    "total_label": "Amount due"
+  }
+}

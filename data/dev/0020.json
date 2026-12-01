@@ -1,0 +1,43 @@
+{
+  "document": "0020",
+  "invoice": {
+    "invoice_number": "2026/35426",
+    "invoice_date": "2026-02-01",
+    "due_date": "2026-03-18",
+    "vendor_name": "Juniper Systems SAS",
+    "customer_name": "Harbor Software SAS",
+    "currency": "EUR",
+    "subtotal": "568.65",
+    "tax": "113.73",
+    "total": "682.38",
+    "line_items": [
+      {
+        "description": "Consulting, senior engineer (hours)",
+        "quantity": "2.5",
+        "unit_price": "139.06",
+        "amount": "347.65"
+      },
+      {
+        "description": "Website hosting, monthly",
+        "quantity": "10",
+        "unit_price": "22.10",
+        "amount": "221.00"
+      }
+    ]
+  },
+  "tags": {
+    "layout": "letter",
+    "locale": "fr",
+    "scanned": false,
+    "multipage": false,
+    "currency_style": "symbol",
+    "no_due_date": false,
+    "tax_exempt": false,
+    "po_number": true,
+    "order_date": true,
+    "previous_invoice": false,
+    "ambiguous_date": true,
+    "invoice_number_label": "Reference",
+    "total_label": "Balance due"
+  }
+}

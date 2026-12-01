@@ -1,0 +1,61 @@
+{
+  "document": "0003",
+  "invoice": {
+    "invoice_number": "48629",
+    "invoice_date": "2026-05-23",
+    "due_date": null,
+    "vendor_name": "Kestrel Analytics Ltd",
+    "customer_name": "Willow Systems Ltd",
+    "currency": "GBP",
+    "subtotal": "4818.89",
+    "tax": "963.78",
+    "total": "5782.67",
+    "line_items": [
+      {
+        "description": "Software licence, annual seat",
+        "quantity": "1",
+        "unit_price": "127.53",
+        "amount": "127.53"
+      },
+      {
+        "description": "A4 copy paper, box of 5 reams",
+        "quantity": "7",
+        "unit_price": "29.39",
+        "amount": "205.73"
+      },
+      {
+        "description": "USB-C docking station",
+        "quantity": "6",
+        "unit_price": "109.85",
+        "amount": "659.10"
+      },
+      {
+        "description": "27-inch monitor",
+        "quantity": "1",
+        "unit_price": "354.18",
+        "amount": "354.18"
+      },
+      {
+        "description": "Training session, half day",
+        "quantity": "5",
+        "unit_price": "694.47",
+        "amount": "3472.35"
+      }
+    ]
+  },
+  "tags": {
+    "layout": "label_value",
+    "locale": "uk",
+    "scanned": false,
+    "multipage": false,
+    "currency_style": "symbol",
+    "no_due_date": true,
+    "tax_exempt": false,
+    "po_number": true,
+    "order_date": false,
+    "previous_invoice": false,
+    "ambiguous_date": false,
+    "invoice_number_label": "Reference",
+    "total_label": "Total"
+  }
+}

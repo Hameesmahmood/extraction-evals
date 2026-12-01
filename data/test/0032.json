@@ -1,0 +1,67 @@
+{
+  "document": "0032",
+  "invoice": {
+    "invoice_number": "51022",
+    "invoice_date": "2026-01-21",
+    "due_date": "2026-02-04",
+    "vendor_name": "Summit Trading Ltd",
+    "customer_name": "Juniper Supplies Ltd",
+    "currency": "GBP",
+    "subtotal": "4294.86",
+    "tax": "858.97",
+    "total": "5153.83",
+    "line_items": [
+      {
+        "description": "Office chair, ergonomic",
+        "quantity": "5",
+        "unit_price": "308.54",
+        "amount": "1542.70"
+      },
+      {
+        "description": "Shipping cartons, bundle of 25",
+        "quantity": "11",
+        "unit_price": "36.55",
+        "amount": "402.05"
+      },
+      {
+        "description": "Wireless keyboard and mouse",
+        "quantity": "2",
+        "unit_price": "44.74",
+        "amount": "89.48"
+      },
+      {
+        "description": "USB-C docking station",
+        "quantity": "11",
+        "unit_price": "197.17",
+        "amount": "2168.87"
+      },
+      {
+        "description": "Cat6 network cable, 3 m",
+        "quantity": "11",
+        "unit_price": "4.18",
+        "amount": "45.98"
+      },
+      {
+        "description": "Delivery and handling",
+        "quantity": "2",
+        "unit_price": "22.89",
+        "amount": "45.78"
+      }
+    ]
+  },
+  "tags": {
+    "layout": "letter",
+    "locale": "uk",
+    "scanned": true,
+    "multipage": false,
+    "currency_style": "symbol",
+    "no_due_date": false,
+    "tax_exempt": false,
+    "po_number": false,
+    "order_date": false,
+    "previous_invoice": true,
+    "ambiguous_date": false,
+    "invoice_number_label": "Invoice No.",
+    "total_label": "Total"
+  }
+}

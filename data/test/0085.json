@@ -1,0 +1,55 @@
+{
+  "document": "0085",
+  "invoice": {
+    "invoice_number": "B096181",
+    "invoice_date": "2026-03-18",
+    "due_date": "2026-05-17",
+    "vendor_name": "Willow Print Works Ltd",
+    "customer_name": "Brightwater Logistics Ltd",
+    "currency": "GBP",
+    "subtotal": "3486.60",
+    "tax": null,
+    "total": "3486.60",
+    "line_items": [
+      {
+        "description": "A4 copy paper, box of 5 reams",
+        "quantity": "4",
+        "unit_price": "29.40",
+        "amount": "117.60"
+      },
+      {
+        "description": "Software licence, annual seat",
+        "quantity": "11",
+        "unit_price": "194.91",
+        "amount": "2144.01"
+      },
+      {
+        "description": "Toner cartridge, black",
+        "quantity": "9",
+        "unit_price": "79.81",
+        "amount": "718.29"
+      },
+      {
+        "description": "Laptop stand, aluminium",
+        "quantity": "10",
+        "unit_price": "50.67",
+        "amount": "506.70"
+      }
+    ]
+  },
+  "tags": {
+    "layout": "table",
+    "locale": "uk",
+    "scanned": false,
+    "multipage": false,
+    "currency_style": "symbol",
+    "no_due_date": false,
+    "tax_exempt": true,
+    "po_number": false,
+    "order_date": false,
+    "previous_invoice": false,
+    "ambiguous_date": false,
+    "invoice_number_label": "Invoice No.",
+    "total_label": "Total"
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "document": "0092",
+  "invoice": {
+    "invoice_number": "2026/43602",
+    "invoice_date": "2026-08-20",
+    "due_date": "2026-10-04",
+    "vendor_name": "Bluebird Supplies Inc.",
+    "customer_name": "Northwind Outfitters LLC",
+    "currency": "USD",
+    "subtotal": "1855.64",
+    "tax": "153.09",
+    "total": "2008.73",
+    "line_items": [
+      {
+        "description": "Cat6 network cable, 3 m",
+        "quantity": "6",
+        "unit_price": "4.09",
+        "amount": "24.54"
+      },
+      {
+        "description": "Translation, per 1,000 words",
+        "quantity": "12",
+        "unit_price": "92.46",
+        "amount": "1109.52"
+      },
+      {
+        "description": "Project management (hours)",
+        "quantity": "7.5",
+        "unit_price": "96.21",
+        "amount": "721.58"
+      }
+    ]
+  },
+  "tags": {
+    "layout": "letter",
+    "locale": "us",
+    "scanned": false,
+    "multipage": false,
+    "currency_style": "code",
+    "no_due_date": false,
+    "tax_exempt": false,
+    "po_number": false,
+    "order_date": false,
+    "previous_invoice": true,
+    "ambiguous_date": false,
+    "invoice_number_label": "Invoice No.",
+    "total_label": "Balance due"
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "document": "0095",
+  "invoice": {
+    "invoice_number": "62220",
+    "invoice_date": "2026-04-05",
+    "due_date": "2026-06-04",
+    "vendor_name": "Bluebird Engineering Limited",
+    "customer_name": "Foxglove Supplies Ltd",
+    "currency": "GBP",
+    "subtotal": "5544.35",
+    "tax": "1108.87",
+    "total": "6653.22",
+    "line_items": [
+      {
+        "description": "Toner cartridge, black",
+        "quantity": "5",
+        "unit_price": "79.81",
+        "amount": "399.05"
+      },
+      {
+        "description": "Software licence, annual seat",
+        "quantity": "9",
+        "unit_price": "395.74",
+        "amount": "3561.66"
+      },
+      {
+        "description": "Website hosting, monthly",
+        "quantity": "3",
+        "unit_price": "56.18",
+        "amount": "168.54"
+      },
+      {
+        "description": "Wireless keyboard and mouse",
+        "quantity": "9",
+        "unit_price": "52.47",
+        "amount": "472.23"
+      },
+      {
+        "description": "Whiteboard markers, pack of 12",
+        "quantity": "12",
+        "unit_price": "14.98",
+        "amount": "179.76"
+      },
+      {
+        "description": "27-inch monitor",
+        "quantity": "3",
+        "unit_price": "254.37",
+        "amount": "763.11"
+      }
+    ]
+  },
+  "tags": {
+    "layout": "label_value",
+    "locale": "uk",
+    "scanned": false,
+    "multipage": false,
+    "currency_style": "symbol",
+    "no_due_date": false,
+    "tax_exempt": false,
+    "po_number": false,
+    "order_date": false,
+    "previous_invoice": false,
+    "ambiguous_date": false,
+    "invoice_number_label": "Invoice #",
+    "total_label": "Amount due"
+  }
+}

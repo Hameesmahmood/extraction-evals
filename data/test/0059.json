@@ -1,0 +1,61 @@
+{
+  "document": "0059",
+  "invoice": {
+    "invoice_number": "73431",
+    "invoice_date": "2026-09-25",
+    "due_date": "2026-11-24",
+    "vendor_name": "Pinecrest Supplies SAS",
+    "customer_name": "Oakridge Outfitters SAS",
+    "currency": "EUR",
+    "subtotal": "2603.56",
+    "tax": null,
+    "total": "2603.56",
+    "line_items": [
+      {
+        "description": "Cat6 network cable, 3 m",
+        "quantity": "3",
+        "unit_price": "5.07",
+        "amount": "15.21"
+      },
+      {
+        "description": "A4 copy paper, box of 5 reams",
+        "quantity": "2",
+        "unit_price": "26.54",
+        "amount": "53.08"
+      },
+      {
+        "description": "Server rack rental, monthly",
+        "quantity": "6",
+        "unit_price": "319.83",
+        "amount": "1918.98"
+      },
+      {
+        "description": "Laptop stand, aluminium",
+        "quantity": "4",
+        "unit_price": "52.98",
+        "amount": "211.92"
+      },
+      {
+        "description": "Software licence, annual seat",
+        "quantity": "1",
+        "unit_price": "404.37",
+        "amount": "404.37"
+      }
+    ]
+  },
+  "tags": {
+    "layout": "label_value",
+    "locale": "fr",
+    "scanned": true,
+    "multipage": false,
+    "currency_style": "symbol",
+    "no_due_date": false,
+    "tax_exempt": true,
+    "po_number": true,
+    "order_date": true,
+    "previous_invoice": false,
+    "ambiguous_date": false,
+    "invoice_number_label": "Reference",
+    "total_label": "Balance due"
+  }
+}

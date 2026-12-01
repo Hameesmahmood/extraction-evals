@@ -1,0 +1,49 @@
+{
+  "document": "0038",
+  "invoice": {
+    "invoice_number": "K072893",
+    "invoice_date": "2026-01-15",
+    "due_date": "2026-02-14",
+    "vendor_name": "Copperline Supplies Ltd.",
+    "customer_name": "Oakridge Systems Ltd.",
+    "currency": "CAD",
+    "subtotal": "7474.36",
+    "tax": "971.67",
+    "total": "8446.03",
+    "line_items": [
+      {
+        "description": "USB-C docking station",
+        "quantity": "8",
+        "unit_price": "124.80",
+        "amount": "998.40"
+      },
+      {
+        "description": "Training session, half day",
+        "quantity": "10",
+        "unit_price": "642.71",
+        "amount": "6427.10"
+      },
+      {
+        "description": "Shipping cartons, bundle of 25",
+        "quantity": "2",
+        "unit_price": "24.43",
+        "amount": "48.86"
+      }
+    ]
+  },
+  "tags": {
+    "layout": "two_column",
+    "locale": "ca",
+    "scanned": true,
+    "multipage": false,
+    "currency_style": "code",
+    "no_due_date": false,
+    "tax_exempt": false,
+    "po_number": true,
+    "order_date": true,
+    "previous_invoice": false,
+    "ambiguous_date": false,
+    "invoice_number_label": "Invoice No.",
+    "total_label": "Total due"
+  }
+}

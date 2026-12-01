@@ -1,0 +1,43 @@
+{
+  "document": "0116",
+  "invoice": {
+    "invoice_number": "K083625",
+    "invoice_date": "2026-07-23",
+    "due_date": "2026-09-06",
+    "vendor_name": "Willow Software LLC",
+    "customer_name": "Oakridge Labs Inc.",
+    "currency": "USD",
+    "subtotal": "159.64",
+    "tax": "13.17",
+    "total": "172.81",
+    "line_items": [
+      {
+        "description": "Whiteboard markers, pack of 12",
+        "quantity": "8",
+        "unit_price": "14.65",
+        "amount": "117.20"
+      },
+      {
+        "description": "Shipping cartons, bundle of 25",
+        "quantity": "2",
+        "unit_price": "21.22",
+        "amount": "42.44"
+      }
+    ]
+  },
+  "tags": {
+    "layout": "letter",
+    "locale": "us",
+    "scanned": false,
+    "multipage": false,
+    "currency_style": "symbol",
+    "no_due_date": false,
+    "tax_exempt": false,
+    "po_number": true,
+    "order_date": true,
+    "previous_invoice": false,
+    "ambiguous_date": false,
+    "invoice_number_label": "Reference",
+    "total_label": "Amount due"
+  }
+}

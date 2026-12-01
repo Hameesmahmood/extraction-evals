@@ -1,0 +1,67 @@
+{
+  "document": "0009",
+  "invoice": {
+    "invoice_number": "2026/87787",
+    "invoice_date": "2026-06-22",
+    "due_date": null,
+    "vendor_name": "Summit Software GmbH",
+    "customer_name": "Granite Print Works GmbH",
+    "currency": "EUR",
+    "subtotal": "4483.47",
+    "tax": "851.86",
+    "total": "5335.33",
+    "line_items": [
+      {
+        "description": "Server rack rental, monthly",
+        "quantity": "3",
+        "unit_price": "300.70",
+        "amount": "902.10"
+      },
+      {
+        "description": "Toner cartridge, black",
+        "quantity": "10",
+        "unit_price": "47.12",
+        "amount": "471.20"
+      },
+      {
+        "description": "Data migration (hours)",
+        "quantity": "7.5",
+        "unit_price": "106.63",
+        "amount": "799.73"
+      },
+      {
+        "description": "Consulting, senior engineer (hours)",
+        "quantity": "1.5",
+        "unit_price": "131.05",
+        "amount": "196.58"
+      },
+      {
+        "description": "Project management (hours)",
+        "quantity": "12",
+        "unit_price": "93.38",
+        "amount": "1120.56"
+      },
+      {
+        "description": "Office chair, ergonomic",
+        "quantity": "3",
+        "unit_price": "331.10",
+        "amount": "993.30"
+      }
+    ]
+  },
+  "tags": {
+    "layout": "table",
+    "locale": "de",
+    "scanned": false,
+    "multipage": false,
+    "currency_style": "code",
+    "no_due_date": true,
+    "tax_exempt": false,
+    "po_number": true,
+    "order_date": true,
+    "previous_invoice": false,
+    "ambiguous_date": false,
+    "invoice_number_label": "Inv #",
+    "total_label": "Total"
+  }
+}

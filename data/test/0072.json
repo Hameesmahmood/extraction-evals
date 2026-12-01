@@ -1,0 +1,55 @@
+{
+  "document": "0072",
+  "invoice": {
+    "invoice_number": "K053370",
+    "invoice_date": "2026-02-16",
+    "due_date": "2026-04-17",
+    "vendor_name": "Bluebird Logistics Limited",
+    "customer_name": "Juniper Print Works Ltd",
+    "currency": "GBP",
+    "subtotal": "4594.25",
+    "tax": "918.85",
+    "total": "5513.10",
+    "line_items": [
+      {
+        "description": "Software licence, annual seat",
+        "quantity": "5",
+        "unit_price": "348.47",
+        "amount": "1742.35"
+      },
+      {
+        "description": "Toner cartridge, black",
+        "quantity": "2",
+        "unit_price": "45.06",
+        "amount": "90.12"
+      },
+      {
+        "description": "27-inch monitor",
+        "quantity": "10",
+        "unit_price": "227.71",
+        "amount": "2277.10"
+      },
+      {
+        "description": "Consulting, senior engineer (hours)",
+        "quantity": "4",
+        "unit_price": "121.17",
+        "amount": "484.68"
+      }
+    ]
+  },
+  "tags": {
+    "layout": "letter",
+    "locale": "uk",
+    "scanned": false,
+    "multipage": false,
+    "currency_style": "symbol",
+    "no_due_date": false,
+    "tax_exempt": false,
+    "po_number": false,
+    "order_date": true,
+    "previous_invoice": false,
+    "ambiguous_date": false,
+    "invoice_number_label": "Inv #",
+    "total_label": "Amount due"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "document": "0066",
+  "invoice": {
+    "invoice_number": "50350",
+    "invoice_date": "2026-10-27",
+    "due_date": "2026-11-10",
+    "vendor_name": "Copperline Software Ltd",
+    "customer_name": "Northwind Engineering Ltd",
+    "currency": "GBP",
+    "subtotal": "2909.61",
+    "tax": "581.92",
+    "total": "3491.53",
+    "line_items": [
+      {
+        "description": "Training session, half day",
+        "quantity": "3",
+        "unit_price": "367.11",
+        "amount": "1101.33"
+      },
+      {
+        "description": "USB-C docking station",
+        "quantity": "12",
+        "unit_price": "150.69",
+        "amount": "1808.28"
+      }
+    ]
+  },
+  "tags": {
+    "layout": "two_column",
+    "locale": "uk",
+    "scanned": false,
+    "multipage": false,
+    "currency_style": "symbol",
+    "no_due_date": false,
+    "tax_exempt": false,
+    "po_number": true,
+    "order_date": true,
+    "previous_invoice": false,
+    "ambiguous_date": false,
+    "invoice_number_label": "Reference",
+    "total_label": "Amount due"
+  }
+}

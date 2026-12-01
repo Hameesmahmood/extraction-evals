@@ -1,0 +1,61 @@
+{
+  "document": "0003",
+  "invoice": {
+    "invoice_number": "24222",
+    "invoice_date": "2026-04-07",
+    "due_date": null,
+    "vendor_name": "Brightwater Consulting SAS",
+    "customer_name": "Meridian Systems SARL",
+    "currency": "EUR",
+    "subtotal": "1327.34",
+    "tax": "265.47",
+    "total": "1592.81",
+    "line_items": [
+      {
+        "description": "A4 copy paper, box of 5 reams",
+        "quantity": "10",
+        "unit_price": "22.39",
+        "amount": "223.90"
+      },
+      {
+        "description": "Data migration (hours)",
+        "quantity": "1.5",
+        "unit_price": "82.36",
+        "amount": "123.54"
+      },
+      {
+        "description": "27-inch monitor",
+        "quantity": "2",
+        "unit_price": "328.35",
+        "amount": "656.70"
+      },
+      {
+        "description": "Consulting, senior engineer (hours)",
+        "quantity": "1.5",
+        "unit_price": "117.36",
+        "amount": "176.04"
+      },
+      {
+        "description": "Toner cartridge, black",
+        "quantity": "2",
+        "unit_price": "73.58",
+        "amount": "147.16"
+      }
+    ]
+  },
+  "tags": {
+    "layout": "label_value",
+    "locale": "fr",
+    "scanned": false,
+    "multipage": false,
+    "currency_style": "symbol",
+    "no_due_date": true,
+    "tax_exempt": false,
+    "po_number": true,
+    "order_date": false,
+    "previous_invoice": false,
+    "ambiguous_date": true,
+    "invoice_number_label": "Invoice No.",
+    "total_label": "Total due"
+  }
+}

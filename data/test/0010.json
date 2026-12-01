@@ -1,0 +1,55 @@
+{
+  "document": "0010",
+  "invoice": {
+    "invoice_number": "INV-2026-78705",
+    "invoice_date": "2026-09-19",
+    "due_date": "2026-10-19",
+    "vendor_name": "Northwind Engineering Ltd.",
+    "customer_name": "Harbor Supplies Inc.",
+    "currency": "CAD",
+    "subtotal": "8468.24",
+    "tax": "1100.87",
+    "total": "9569.11",
+    "line_items": [
+      {
+        "description": "Design review workshop",
+        "quantity": "10",
+        "unit_price": "726.41",
+        "amount": "7264.10"
+      },
+      {
+        "description": "Data migration (hours)",
+        "quantity": "12",
+        "unit_price": "82.59",
+        "amount": "991.08"
+      },
+      {
+        "description": "A4 copy paper, box of 5 reams",
+        "quantity": "5",
+        "unit_price": "22.66",
+        "amount": "113.30"
+      },
+      {
+        "description": "Whiteboard markers, pack of 12",
+        "quantity": "8",
+        "unit_price": "12.47",
+        "amount": "99.76"
+      }
+    ]
+  },
+  "tags": {
+    "layout": "two_column",
+    "locale": "ca",
+    "scanned": false,
+    "multipage": false,
+    "currency_style": "symbol",
+    "no_due_date": false,
+    "tax_exempt": false,
+    "po_number": true,
+    "order_date": true,
+    "previous_invoice": false,
+    "ambiguous_date": false,
+    "invoice_number_label": "Invoice No.",
+    "total_label": "Amount due"
+  }
+}

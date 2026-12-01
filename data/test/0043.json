@@ -1,0 +1,67 @@
+{
+  "document": "0043",
+  "invoice": {
+    "invoice_number": "52664",
+    "invoice_date": "2026-10-09",
+    "due_date": "2026-11-08",
+    "vendor_name": "Oakridge Outfitters SARL",
+    "customer_name": "Foxglove Labs SAS",
+    "currency": "EUR",
+    "subtotal": "2880.06",
+    "tax": "576.01",
+    "total": "3456.07",
+    "line_items": [
+      {
+        "description": "Toner cartridge, black",
+        "quantity": "12",
+        "unit_price": "54.40",
+        "amount": "652.80"
+      },
+      {
+        "description": "USB-C docking station",
+        "quantity": "12",
+        "unit_price": "121.51",
+        "amount": "1458.12"
+      },
+      {
+        "description": "Translation, per 1,000 words",
+        "quantity": "3",
+        "unit_price": "123.36",
+        "amount": "370.08"
+      },
+      {
+        "description": "Website hosting, monthly",
+        "quantity": "3",
+        "unit_price": "48.50",
+        "amount": "145.50"
+      },
+      {
+        "description": "Whiteboard markers, pack of 12",
+        "quantity": "12",
+        "unit_price": "9.35",
+        "amount": "112.20"
+      },
+      {
+        "description": "Shipping cartons, bundle of 25",
+        "quantity": "4",
+        "unit_price": "35.34",
+        "amount": "141.36"
+      }
+    ]
+  },
+  "tags": {
+    "layout": "label_value",
+    "locale": "fr",
+    "scanned": true,
+    "multipage": false,
+    "currency_style": "code",
+    "no_due_date": false,
+    "tax_exempt": false,
+    "po_number": true,
+    "order_date": false,
+    "previous_invoice": true,
+    "ambiguous_date": true,
+    "invoice_number_label": "Inv #",
+    "total_label": "Total"
+  }
+}

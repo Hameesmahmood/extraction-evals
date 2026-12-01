@@ -1,0 +1,61 @@
+{
+  "document": "0079",
+  "invoice": {
+    "invoice_number": "INV-2026-27981",
+    "invoice_date": "2026-04-09",
+    "due_date": null,
+    "vendor_name": "Meridian Studio SAS",
+    "customer_name": "Granite Systems SAS",
+    "currency": "EUR",
+    "subtotal": "7548.32",
+    "tax": null,
+    "total": "7548.32",
+    "line_items": [
+      {
+        "description": "27-inch monitor",
+        "quantity": "7",
+        "unit_price": "211.35",
+        "amount": "1479.45"
+      },
+      {
+        "description": "Office chair, ergonomic",
+        "quantity": "11",
+        "unit_price": "307.51",
+        "amount": "3382.61"
+      },
+      {
+        "description": "Consulting, senior engineer (hours)",
+        "quantity": "2.5",
+        "unit_price": "128.58",
+        "amount": "321.45"
+      },
+      {
+        "description": "Data migration (hours)",
+        "quantity": "16",
+        "unit_price": "131.88",
+        "amount": "2110.08"
+      },
+      {
+        "description": "Project management (hours)",
+        "quantity": "2.5",
+        "unit_price": "101.89",
+        "amount": "254.73"
+      }
+    ]
+  },
+  "tags": {
+    "layout": "label_value",
+    "locale": "fr",
+    "scanned": false,
+    "multipage": false,
+    "currency_style": "code",
+    "no_due_date": true,
+    "tax_exempt": true,
+    "po_number": true,
+    "order_date": false,
+    "previous_invoice": false,
+    "ambiguous_date": true,
+    "invoice_number_label": "Inv #",
+    "total_label": "Total due"
+  }
+}

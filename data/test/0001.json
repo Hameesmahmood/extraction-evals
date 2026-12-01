@@ -1,0 +1,49 @@
+{
+  "document": "0001",
+  "invoice": {
+    "invoice_number": "02101",
+    "invoice_date": "2026-10-16",
+    "due_date": null,
+    "vendor_name": "Tidewater Supplies LLC",
+    "customer_name": "Bluebird Analytics Inc.",
+    "currency": "USD",
+    "subtotal": "2323.57",
+    "tax": "191.69",
+    "total": "2515.26",
+    "line_items": [
+      {
+        "description": "27-inch monitor",
+        "quantity": "5",
+        "unit_price": "377.95",
+        "amount": "1889.75"
+      },
+      {
+        "description": "Consulting, senior engineer (hours)",
+        "quantity": "4",
+        "unit_price": "101.21",
+        "amount": "404.84"
+      },
+      {
+        "description": "A4 copy paper, box of 5 reams",
+        "quantity": "1",
+        "unit_price": "28.98",
+        "amount": "28.98"
+      }
+    ]
+  },
+  "tags": {
+    "layout": "table",
+    "locale": "us",
+    "scanned": true,
+    "multipage": false,
+    "currency_style": "code",
+    "no_due_date": true,
+    "tax_exempt": false,
+    "po_number": false,
+    "order_date": false,
+    "previous_invoice": false,
+    "ambiguous_date": false,
+    "invoice_number_label": "Inv #",
+    "total_label": "Balance due"
+  }
+}

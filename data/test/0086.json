@@ -1,0 +1,43 @@
+{
+  "document": "0086",
+  "invoice": {
+    "invoice_number": "11970",
+    "invoice_date": "2026-05-15",
+    "due_date": "2026-06-29",
+    "vendor_name": "Willow Software Inc.",
+    "customer_name": "Brightwater Consulting Ltd.",
+    "currency": "CAD",
+    "subtotal": "1737.67",
+    "tax": "225.90",
+    "total": "1963.57",
+    "line_items": [
+      {
+        "description": "Wireless keyboard and mouse",
+        "quantity": "7",
+        "unit_price": "52.97",
+        "amount": "370.79"
+      },
+      {
+        "description": "Project management (hours)",
+        "quantity": "16",
+        "unit_price": "85.43",
+        "amount": "1366.88"
+      }
+    ]
+  },
+  "tags": {
+    "layout": "two_column",
+    "locale": "ca",
+    "scanned": true,
+    "multipage": false,
+    "currency_style": "symbol",
+    "no_due_date": false,
+    "tax_exempt": false,
+    "po_number": false,
+    "order_date": true,
+    "previous_invoice": true,
+    "ambiguous_date": false,
+    "invoice_number_label": "Reference",
+    "total_label": "Total"
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "document": "0002",
+  "invoice": {
+    "invoice_number": "10805",
+    "invoice_date": "2026-09-17",
+    "due_date": "2026-10-17",
+    "vendor_name": "Summit Studio GmbH",
+    "customer_name": "Northwind Studio GmbH",
+    "currency": "EUR",
+    "subtotal": "1764.94",
+    "tax": "335.34",
+    "total": "2100.28",
+    "line_items": [
+      {
+        "description": "Office chair, ergonomic",
+        "quantity": "5",
+        "unit_price": "251.16",
+        "amount": "1255.80"
+      },
+      {
+        "description": "Data migration (hours)",
+        "quantity": "1.5",
+        "unit_price": "111.99",
+        "amount": "167.99"
+      },
+      {
+        "description": "Wireless keyboard and mouse",
+        "quantity": "5",
+        "unit_price": "68.23",
+        "amount": "341.15"
+      }
+    ]
+  },
+  "tags": {
+    "layout": "two_column",
+    "locale": "de",
+    "scanned": false,
+    "multipage": false,
+    "currency_style": "code",
+    "no_due_date": false,
+    "tax_exempt": false,
+    "po_number": true,
+    "order_date": false,
+    "previous_invoice": true,
+    "ambiguous_date": false,
+    "invoice_number_label": "Invoice number",
+    "total_label": "Balance due"
+  }
+}

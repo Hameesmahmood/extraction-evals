@@ -1,0 +1,43 @@
+{
+  "document": "0099",
+  "invoice": {
+    "invoice_number": "INV-2026-48009",
+    "invoice_date": "2026-06-23",
+    "due_date": "2026-08-22",
+    "vendor_name": "Bluebird Studio SARL",
+    "customer_name": "Lakeside Software SARL",
+    "currency": "EUR",
+    "subtotal": "334.83",
+    "tax": "66.97",
+    "total": "401.80",
+    "line_items": [
+      {
+        "description": "Whiteboard markers, pack of 12",
+        "quantity": "8",
+        "unit_price": "14.14",
+        "amount": "113.12"
+      },
+      {
+        "description": "Server rack rental, monthly",
+        "quantity": "1",
+        "unit_price": "221.71",
+        "amount": "221.71"
+      }
+    ]
+  },
+  "tags": {
+    "layout": "label_value",
+    "locale": "fr",
+    "scanned": false,
+    "multipage": false,
+    "currency_style": "code",
+    "no_due_date": false,
+    "tax_exempt": false,
+    "po_number": false,
+    "order_date": false,
+    "previous_invoice": true,
+    "ambiguous_date": false,
+    "invoice_number_label": "Inv #",
+    "total_label": "Total"
+  }
+}

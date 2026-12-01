@@ -1,0 +1,61 @@
+{
+  "document": "0102",
+  "invoice": {
+    "invoice_number": "2026/56115",
+    "invoice_date": "2026-03-17",
+    "due_date": "2026-04-16",
+    "vendor_name": "Juniper Outfitters SAS",
+    "customer_name": "Granite Studio SARL",
+    "currency": "EUR",
+    "subtotal": "2058.28",
+    "tax": "411.66",
+    "total": "2469.94",
+    "line_items": [
+      {
+        "description": "Software licence, annual seat",
+        "quantity": "4",
+        "unit_price": "395.86",
+        "amount": "1583.44"
+      },
+      {
+        "description": "Cat6 network cable, 3 m",
+        "quantity": "8",
+        "unit_price": "6.30",
+        "amount": "50.40"
+      },
+      {
+        "description": "Project management (hours)",
+        "quantity": "1.5",
+        "unit_price": "81.08",
+        "amount": "121.62"
+      },
+      {
+        "description": "Consulting, senior engineer (hours)",
+        "quantity": "1.5",
+        "unit_price": "100.89",
+        "amount": "151.34"
+      },
+      {
+        "description": "Website hosting, monthly",
+        "quantity": "4",
+        "unit_price": "37.87",
+        "amount": "151.48"
+      }
+    ]
+  },
+  "tags": {
+    "layout": "two_column",
+    "locale": "fr",
+    "scanned": true,
+    "multipage": false,
+    "currency_style": "code",
+    "no_due_date": false,
+    "tax_exempt": false,
+    "po_number": false,
+    "order_date": false,
+    "previous_invoice": true,
+    "ambiguous_date": false,
+    "invoice_number_label": "Invoice #",
+    "total_label": "Amount due"
+  }
+}

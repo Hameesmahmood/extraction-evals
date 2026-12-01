@@ -1,0 +1,49 @@
+{
+  "document": "0097",
+  "invoice": {
+    "invoice_number": "2026/56844",
+    "invoice_date": "2026-09-01",
+    "due_date": null,
+    "vendor_name": "Summit Studio Ltd.",
+    "customer_name": "Tidewater Print Works Ltd.",
+    "currency": "CAD",
+    "subtotal": "1662.16",
+    "tax": "216.08",
+    "total": "1878.24",
+    "line_items": [
+      {
+        "description": "Office chair, ergonomic",
+        "quantity": "6",
+        "unit_price": "211.09",
+        "amount": "1266.54"
+      },
+      {
+        "description": "Toner cartridge, black",
+        "quantity": "3",
+        "unit_price": "50.09",
+        "amount": "150.27"
+      },
+      {
+        "description": "Wireless keyboard and mouse",
+        "quantity": "5",
+        "unit_price": "49.07",
+        "amount": "245.35"
+      }
+    ]
+  },
+  "tags": {
+    "layout": "table",
+    "locale": "ca",
+    "scanned": true,
+    "multipage": false,
+    "currency_style": "code",
+    "no_due_date": true,
+    "tax_exempt": false,
+    "po_number": false,
+    "order_date": false,
+    "previous_invoice": false,
+    "ambiguous_date": false,
+    "invoice_number_label": "Reference",
+    "total_label": "Total"
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "document": "0096",
+  "invoice": {
+    "invoice_number": "B030283",
+    "invoice_date": "2026-02-07",
+    "due_date": null,
+    "vendor_name": "Foxglove Supplies GmbH",
+    "customer_name": "Tidewater Systems GmbH",
+    "currency": "EUR",
+    "subtotal": "866.73",
+    "tax": "164.68",
+    "total": "1031.41",
+    "line_items": [
+      {
+        "description": "Laptop stand, aluminium",
+        "quantity": "8",
+        "unit_price": "39.06",
+        "amount": "312.48"
+      },
+      {
+        "description": "Whiteboard markers, pack of 12",
+        "quantity": "7",
+        "unit_price": "10.55",
+        "amount": "73.85"
+      },
+      {
+        "description": "Website hosting, monthly",
+        "quantity": "10",
+        "unit_price": "48.04",
+        "amount": "480.40"
+      }
+    ]
+  },
+  "tags": {
+    "layout": "letter",
+    "locale": "de",
+    "scanned": true,
+    "multipage": false,
+    "currency_style": "code",
+    "no_due_date": true,
+    "tax_exempt": false,
+    "po_number": true,
+    "order_date": false,
+    "previous_invoice": false,
+    "ambiguous_date": true,
+    "invoice_number_label": "Inv #",
+    "total_label": "Amount due"
+  }
+}

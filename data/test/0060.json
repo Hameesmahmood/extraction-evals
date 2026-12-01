@@ -1,0 +1,61 @@
+{
+  "document": "0060",
+  "invoice": {
+    "invoice_number": "91864",
+    "invoice_date": "2026-01-29",
+    "due_date": "2026-02-12",
+    "vendor_name": "Lakeside Supplies Inc.",
+    "customer_name": "Bluebird Trading LLC",
+    "currency": "USD",
+    "subtotal": "6071.43",
+    "tax": null,
+    "total": "6071.43",
+    "line_items": [
+      {
+        "description": "Server rack rental, monthly",
+        "quantity": "4",
+        "unit_price": "172.92",
+        "amount": "691.68"
+      },
+      {
+        "description": "Design review workshop",
+        "quantity": "2",
+        "unit_price": "820.74",
+        "amount": "1641.48"
+      },
+      {
+        "description": "Cat6 network cable, 3 m",
+        "quantity": "5",
+        "unit_price": "5.55",
+        "amount": "27.75"
+      },
+      {
+        "description": "Office chair, ergonomic",
+        "quantity": "11",
+        "unit_price": "322.58",
+        "amount": "3548.38"
+      },
+      {
+        "description": "Whiteboard markers, pack of 12",
+        "quantity": "11",
+        "unit_price": "14.74",
+        "amount": "162.14"
+      }
+    ]
+  },
+  "tags": {
+    "layout": "letter",
+    "locale": "us",
+    "scanned": false,
+    "multipage": false,
+    "currency_style": "code",
+    "no_due_date": false,
+    "tax_exempt": true,
+    "po_number": true,
+    "order_date": true,
+    "previous_invoice": false,
+    "ambiguous_date": false,
+    "invoice_number_label": "Invoice #",
+    "total_label": "Total"
+  }
+}

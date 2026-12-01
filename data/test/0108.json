@@ -1,0 +1,55 @@
+{
+  "document": "0108",
+  "invoice": {
+    "invoice_number": "INV-2026-69258",
+    "invoice_date": "2026-04-22",
+    "due_date": "2026-05-06",
+    "vendor_name": "Tidewater Labs Inc.",
+    "customer_name": "Harbor Systems Ltd.",
+    "currency": "CAD",
+    "subtotal": "1094.01",
+    "tax": "142.22",
+    "total": "1236.23",
+    "line_items": [
+      {
+        "description": "Shipping cartons, bundle of 25",
+        "quantity": "1",
+        "unit_price": "32.55",
+        "amount": "32.55"
+      },
+      {
+        "description": "Laptop stand, aluminium",
+        "quantity": "3",
+        "unit_price": "64.94",
+        "amount": "194.82"
+      },
+      {
+        "description": "Delivery and handling",
+        "quantity": "4",
+        "unit_price": "41.70",
+        "amount": "166.80"
+      },
+      {
+        "description": "USB-C docking station",
+        "quantity": "4",
+        "unit_price": "174.96",
+        "amount": "699.84"
+      }
+    ]
+  },
+  "tags": {
+    "layout": "letter",
+    "locale": "ca",
+    "scanned": false,
+    "multipage": false,
+    "currency_style": "symbol",
+    "no_due_date": false,
+    "tax_exempt": false,
+    "po_number": false,
+    "order_date": false,
+    "previous_invoice": true,
+    "ambiguous_date": false,
+    "invoice_number_label": "Invoice number",
+    "total_label": "Balance due"
+  }
+}

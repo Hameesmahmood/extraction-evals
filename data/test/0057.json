@@ -1,0 +1,43 @@
+{
+  "document": "0057",
+  "invoice": {
+    "invoice_number": "2026/47405",
+    "invoice_date": "2026-08-25",
+    "due_date": "2026-09-08",
+    "vendor_name": "Foxglove Supplies Inc.",
+    "customer_name": "Willow Outfitters Inc.",
+    "currency": "CAD",
+    "subtotal": "4475.34",
+    "tax": null,
+    "total": "4475.34",
+    "line_items": [
+      {
+        "description": "Toner cartridge, black",
+        "quantity": "2",
+        "unit_price": "45.63",
+        "amount": "91.26"
+      },
+      {
+        "description": "27-inch monitor",
+        "quantity": "12",
+        "unit_price": "365.34",
+        "amount": "4384.08"
+      }
+    ]
+  },
+  "tags": {
+    "layout": "table",
+    "locale": "ca",
+    "scanned": false,
+    "multipage": false,
+    "currency_style": "code",
+    "no_due_date": false,
+    "tax_exempt": true,
+    "po_number": true,
+    "order_date": false,
+    "previous_invoice": false,
+    "ambiguous_date": false,
+    "invoice_number_label": "Invoice number",
+    "total_label": "Total"
+  }
+}

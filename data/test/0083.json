@@ -1,0 +1,43 @@
+{
+  "document": "0083",
+  "invoice": {
+    "invoice_number": "2026/36060",
+    "invoice_date": "2026-09-05",
+    "due_date": "2026-09-19",
+    "vendor_name": "Meridian Labs Ltd.",
+    "customer_name": "Oakridge Outfitters Inc.",
+    "currency": "CAD",
+    "subtotal": "5236.13",
+    "tax": "680.70",
+    "total": "5916.83",
+    "line_items": [
+      {
+        "description": "Software licence, annual seat",
+        "quantity": "6",
+        "unit_price": "453.05",
+        "amount": "2718.30"
+      },
+      {
+        "description": "Office chair, ergonomic",
+        "quantity": "7",
+        "unit_price": "359.69",
+        "amount": "2517.83"
+      }
+    ]
+  },
+  "tags": {
+    "layout": "label_value",
+    "locale": "ca",
+    "scanned": false,
+    "multipage": false,
+    "currency_style": "code",
+    "no_due_date": false,
+    "tax_exempt": false,
+    "po_number": true,
+    "order_date": false,
+    "previous_invoice": false,
+    "ambiguous_date": false,
+    "invoice_number_label": "Invoice number",
+    "total_label": "Balance due"
+  }
+}

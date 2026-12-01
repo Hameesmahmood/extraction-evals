@@ -1,0 +1,37 @@
+{
+  "document": "0107",
+  "invoice": {
+    "invoice_number": "2026/41459",
+    "invoice_date": "2026-04-28",
+    "due_date": "2026-06-27",
+    "vendor_name": "Redwood Supplies Inc.",
+    "customer_name": "Granite Studio Inc.",
+    "currency": "USD",
+    "subtotal": "2989.21",
+    "tax": "246.61",
+    "total": "3235.82",
+    "line_items": [
+      {
+        "description": "Design review workshop",
+        "quantity": "7",
+        "unit_price": "427.03",
+        "amount": "2989.21"
+      }
+    ]
+  },
+  "tags": {
+    "layout": "label_value",
+    "locale": "us",
+    "scanned": true,
+    "multipage": false,
+    "currency_style": "code",
+    "no_due_date": false,
+    "tax_exempt": false,
+    "po_number": false,
+    "order_date": true,
+    "previous_invoice": false,
+    "ambiguous_date": false,
+    "invoice_number_label": "Invoice No.",
+    "total_label": "Total"
+  }
+}

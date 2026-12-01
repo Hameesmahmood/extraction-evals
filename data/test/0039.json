@@ -1,0 +1,61 @@
+{
+  "document": "0039",
+  "invoice": {
+    "invoice_number": "B010612",
+    "invoice_date": "2026-05-13",
+    "due_date": "2026-06-27",
+    "vendor_name": "Silverline Engineering Ltd.",
+    "customer_name": "Meridian Logistics Inc.",
+    "currency": "CAD",
+    "subtotal": "8309.46",
+    "tax": "1080.23",
+    "total": "9389.69",
+    "line_items": [
+      {
+        "description": "Software licence, annual seat",
+        "quantity": "8",
+        "unit_price": "390.05",
+        "amount": "3120.40"
+      },
+      {
+        "description": "Training session, half day",
+        "quantity": "3",
+        "unit_price": "590.42",
+        "amount": "1771.26"
+      },
+      {
+        "description": "Server rack rental, monthly",
+        "quantity": "10",
+        "unit_price": "284.31",
+        "amount": "2843.10"
+      },
+      {
+        "description": "27-inch monitor",
+        "quantity": "2",
+        "unit_price": "269.43",
+        "amount": "538.86"
+      },
+      {
+        "description": "Cat6 network cable, 3 m",
+        "quantity": "4",
+        "unit_price": "8.96",
+        "amount": "35.84"
+      }
+    ]
+  },
+  "tags": {
+    "layout": "label_value",
+    "locale": "ca",
+    "scanned": false,
+    "multipage": false,
+    "currency_style": "symbol",
+    "no_due_date": false,
+    "tax_exempt": false,
+    "po_number": false,
+    "order_date": false,
+    "previous_invoice": false,
+    "ambiguous_date": false,
+    "invoice_number_label": "Reference",
+    "total_label": "Balance due"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "document": "0022",
+  "invoice": {
+    "invoice_number": "INV-2026-16221",
+    "invoice_date": "2026-08-10",
+    "due_date": null,
+    "vendor_name": "Harbor Outfitters LLC",
+    "customer_name": "Northwind Engineering Inc.",
+    "currency": "USD",
+    "subtotal": "2581.68",
+    "tax": null,
+    "total": "2581.68",
+    "line_items": [
+      {
+        "description": "Server rack rental, monthly",
+        "quantity": "8",
+        "unit_price": "322.71",
+        "amount": "2581.68"
+      }
+    ]
+  },
+  "tags": {
+    "layout": "two_column",
+    "locale": "us",
+    "scanned": true,
+    "multipage": false,
+    "currency_style": "code",
+    "no_due_date": true,
+    "tax_exempt": true,
+    "po_number": true,
+    "order_date": false,
+    "previous_invoice": false,
+    "ambiguous_date": false,
+    "invoice_number_label": "Invoice No.",
+    "total_label": "Amount due"
+  }
+}

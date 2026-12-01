@@ -1,0 +1,43 @@
+{
+  "document": "0118",
+  "invoice": {
+    "invoice_number": "INV-2026-75239",
+    "invoice_date": "2026-03-02",
+    "due_date": "2026-03-16",
+    "vendor_name": "Lakeside Outfitters Inc.",
+    "customer_name": "Harbor Print Works LLC",
+    "currency": "USD",
+    "subtotal": "3985.75",
+    "tax": "328.82",
+    "total": "4314.57",
+    "line_items": [
+      {
+        "description": "Training session, half day",
+        "quantity": "10",
+        "unit_price": "375.71",
+        "amount": "3757.10"
+      },
+      {
+        "description": "Toner cartridge, black",
+        "quantity": "5",
+        "unit_price": "45.73",
+        "amount": "228.65"
+      }
+    ]
+  },
+  "tags": {
+    "layout": "two_column",
+    "locale": "us",
+    "scanned": true,
+    "multipage": false,
+    "currency_style": "code",
+    "no_due_date": false,
+    "tax_exempt": false,
+    "po_number": false,
+    "order_date": true,
+    "previous_invoice": false,
+    "ambiguous_date": false,
+    "invoice_number_label": "Inv #",
+    "total_label": "Amount due"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "document": "0008",
+  "invoice": {
+    "invoice_number": "2026/34005",
+    "invoice_date": "2026-03-07",
+    "due_date": "2026-04-21",
+    "vendor_name": "Copperline Consulting LLC",
+    "customer_name": "Willow Logistics Inc.",
+    "currency": "USD",
+    "subtotal": "125.58",
+    "tax": "10.36",
+    "total": "135.94",
+    "line_items": [
+      {
+        "description": "Wireless keyboard and mouse",
+        "quantity": "3",
+        "unit_price": "41.86",
+        "amount": "125.58"
+      }
+    ]
+  },
+  "tags": {
+    "layout": "letter",
+    "locale": "us",
+    "scanned": false,
+    "multipage": false,
+    "currency_style": "symbol",
+    "no_due_date": false,
+    "tax_exempt": false,
+    "po_number": true,
+    "order_date": false,
+    "previous_invoice": false,
+    "ambiguous_date": false,
+    "invoice_number_label": "Inv #",
+    "total_label": "Balance due"
+  }
+}

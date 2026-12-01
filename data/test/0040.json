@@ -1,0 +1,49 @@
+{
+  "document": "0040",
+  "invoice": {
+    "invoice_number": "INV-2026-69925",
+    "invoice_date": "2026-07-17",
+    "due_date": "2026-09-15",
+    "vendor_name": "Silverline Software Ltd",
+    "customer_name": "Tidewater Engineering Limited",
+    "currency": "GBP",
+    "subtotal": "3840.71",
+    "tax": "768.14",
+    "total": "4608.85",
+    "line_items": [
+      {
+        "description": "Translation, per 1,000 words",
+        "quantity": "1",
+        "unit_price": "89.45",
+        "amount": "89.45"
+      },
+      {
+        "description": "A4 copy paper, box of 5 reams",
+        "quantity": "8",
+        "unit_price": "29.87",
+        "amount": "238.96"
+      },
+      {
+        "description": "Software licence, annual seat",
+        "quantity": "10",
+        "unit_price": "351.23",
+        "amount": "3512.30"
+      }
+    ]
+  },
+  "tags": {
+    "layout": "letter",
+    "locale": "uk",
+    "scanned": false,
+    "multipage": false,
+    "currency_style": "symbol",
+    "no_due_date": false,
+    "tax_exempt": false,
+    "po_number": true,
+    "order_date": false,
+    "previous_invoice": false,
+    "ambiguous_date": false,
+    "invoice_number_label": "Inv #",
+    "total_label": "Balance due"
+  }
+}

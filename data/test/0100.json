@@ -1,0 +1,37 @@
+{
+  "document": "0100",
+  "invoice": {
+    "invoice_number": "40711",
+    "invoice_date": "2026-01-18",
+    "due_date": "2026-03-19",
+    "vendor_name": "Willow Supplies Limited",
+    "customer_name": "Harbor Analytics Ltd",
+    "currency": "GBP",
+    "subtotal": "142.65",
+    "tax": "28.53",
+    "total": "171.18",
+    "line_items": [
+      {
+        "description": "Project management (hours)",
+        "quantity": "1.5",
+        "unit_price": "95.10",
+        "amount": "142.65"
+      }
+    ]
+  },
+  "tags": {
+    "layout": "letter",
+    "locale": "uk",
+    "scanned": false,
+    "multipage": false,
+    "currency_style": "symbol",
+    "no_due_date": false,
+    "tax_exempt": false,
+    "po_number": true,
+    "order_date": false,
+    "previous_invoice": false,
+    "ambiguous_date": false,
+    "invoice_number_label": "Invoice #",
+    "total_label": "Total due"
+  }
+}

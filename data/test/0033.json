@@ -1,0 +1,55 @@
+{
+  "document": "0033",
+  "invoice": {
+    "invoice_number": "45897",
+    "invoice_date": "2026-06-06",
+    "due_date": "2026-07-06",
+    "vendor_name": "Oakridge Logistics Limited",
+    "customer_name": "Redwood Software Limited",
+    "currency": "GBP",
+    "subtotal": "4949.18",
+    "tax": "989.84",
+    "total": "5939.02",
+    "line_items": [
+      {
+        "description": "Translation, per 1,000 words",
+        "quantity": "5",
+        "unit_price": "71.47",
+        "amount": "357.35"
+      },
+      {
+        "description": "Laptop stand, aluminium",
+        "quantity": "2",
+        "unit_price": "64.80",
+        "amount": "129.60"
+      },
+      {
+        "description": "27-inch monitor",
+        "quantity": "5",
+        "unit_price": "275.06",
+        "amount": "1375.30"
+      },
+      {
+        "description": "Office chair, ergonomic",
+        "quantity": "11",
+        "unit_price": "280.63",
+        "amount": "3086.93"
+      }
+    ]
+  },
+  "tags": {
+    "layout": "table",
+    "locale": "uk",
+    "scanned": true,
+    "multipage": false,
+    "currency_style": "code",
+    "no_due_date": false,
+    "tax_exempt": false,
+    "po_number": true,
+    "order_date": false,
+    "previous_invoice": true,
+    "ambiguous_date": false,
+    "invoice_number_label": "Invoice number",
+    "total_label": "Balance due"
+  }
+}

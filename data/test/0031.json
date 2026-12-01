@@ -1,0 +1,37 @@
+{
+  "document": "0031",
+  "invoice": {
+    "invoice_number": "2026/5428",
+    "invoice_date": "2026-06-30",
+    "due_date": "2026-08-29",
+    "vendor_name": "Summit Logistics Limited",
+    "customer_name": "Granite Software Ltd",
+    "currency": "GBP",
+    "subtotal": "159.03",
+    "tax": "31.81",
+    "total": "190.84",
+    "line_items": [
+      {
+        "description": "Project management (hours)",
+        "quantity": "1.5",
+        "unit_price": "106.02",
+        "amount": "159.03"
+      }
+    ]
+  },
+  "tags": {
+    "layout": "label_value",
+    "locale": "uk",
+    "scanned": false,
+    "multipage": false,
+    "currency_style": "symbol",
+    "no_due_date": false,
+    "tax_exempt": false,
+    "po_number": true,
+    "order_date": false,
+    "previous_invoice": false,
+    "ambiguous_date": false,
+    "invoice_number_label": "Inv #",
+    "total_label": "Amount due"
+  }
+}

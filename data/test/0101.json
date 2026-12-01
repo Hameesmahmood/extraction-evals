@@ -1,0 +1,49 @@
+{
+  "document": "0101",
+  "invoice": {
+    "invoice_number": "2026/96640",
+    "invoice_date": "2026-03-16",
+    "due_date": "2026-03-30",
+    "vendor_name": "Redwood Engineering SAS",
+    "customer_name": "Lakeside Engineering SARL",
+    "currency": "EUR",
+    "subtotal": "1804.56",
+    "tax": null,
+    "total": "1804.56",
+    "line_items": [
+      {
+        "description": "Shipping cartons, bundle of 25",
+        "quantity": "4",
+        "unit_price": "36.06",
+        "amount": "144.24"
+      },
+      {
+        "description": "Consulting, senior engineer (hours)",
+        "quantity": "12",
+        "unit_price": "132.94",
+        "amount": "1595.28"
+      },
+      {
+        "description": "Cat6 network cable, 3 m",
+        "quantity": "8",
+        "unit_price": "8.13",
+        "amount": "65.04"
+      }
+    ]
+  },
+  "tags": {
+    "layout": "table",
+    "locale": "fr",
+    "scanned": false,
+    "multipage": false,
+    "currency_style": "code",
+    "no_due_date": false,
+    "tax_exempt": true,
+    "po_number": true,
+    "order_date": true,
+    "previous_invoice": true,
+    "ambiguous_date": false,
+    "invoice_number_label": "Invoice #",
+    "total_label": "Amount due"
+  }
+}

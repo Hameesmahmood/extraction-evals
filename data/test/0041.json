@@ -1,0 +1,37 @@
+{
+  "document": "0041",
+  "invoice": {
+    "invoice_number": "M023856",
+    "invoice_date": "2026-09-18",
+    "due_date": "2026-11-02",
+    "vendor_name": "Meridian Trading Ltd.",
+    "customer_name": "Silverline Trading Ltd.",
+    "currency": "CAD",
+    "subtotal": "150.48",
+    "tax": "19.56",
+    "total": "170.04",
+    "line_items": [
+      {
+        "description": "A4 copy paper, box of 5 reams",
+        "quantity": "6",
+        "unit_price": "25.08",
+        "amount": "150.48"
+      }
+    ]
+  },
+  "tags": {
+    "layout": "table",
+    "locale": "ca",
+    "scanned": false,
+    "multipage": false,
+    "currency_style": "code",
+    "no_due_date": false,
+    "tax_exempt": false,
+    "po_number": true,
+    "order_date": false,
+    "previous_invoice": false,
+    "ambiguous_date": false,
+    "invoice_number_label": "Invoice No.",
+    "total_label": "Balance due"
+  }
+}

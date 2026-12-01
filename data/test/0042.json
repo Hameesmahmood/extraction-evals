@@ -1,0 +1,67 @@
+{
+  "document": "0042",
+  "invoice": {
+    "invoice_number": "B001283",
+    "invoice_date": "2026-03-31",
+    "due_date": "2026-04-14",
+    "vendor_name": "Lakeside Logistics Ltd.",
+    "customer_name": "Brightwater Trading Ltd.",
+    "currency": "CAD",
+    "subtotal": "1993.82",
+    "tax": "259.20",
+    "total": "2253.02",
+    "line_items": [
+      {
+        "description": "27-inch monitor",
+        "quantity": "2",
+        "unit_price": "371.85",
+        "amount": "743.70"
+      },
+      {
+        "description": "Wireless keyboard and mouse",
+        "quantity": "4",
+        "unit_price": "60.60",
+        "amount": "242.40"
+      },
+      {
+        "description": "Laptop stand, aluminium",
+        "quantity": "5",
+        "unit_price": "37.80",
+        "amount": "189.00"
+      },
+      {
+        "description": "Software licence, annual seat",
+        "quantity": "2",
+        "unit_price": "166.82",
+        "amount": "333.64"
+      },
+      {
+        "description": "Server rack rental, monthly",
+        "quantity": "1",
+        "unit_price": "197.48",
+        "amount": "197.48"
+      },
+      {
+        "description": "Shipping cartons, bundle of 25",
+        "quantity": "8",
+        "unit_price": "35.95",
+        "amount": "287.60"
+      }
+    ]
+  },
+  "tags": {
+    "layout": "two_column",
+    "locale": "ca",
+    "scanned": false,
+    "multipage": false,
+    "currency_style": "symbol",
+    "no_due_date": false,
+    "tax_exempt": false,
+    "po_number": true,
+    "order_date": false,
+    "previous_invoice": false,
+    "ambiguous_date": false,
+    "invoice_number_label": "Reference",
+    "total_label": "Total"
+  }
+}

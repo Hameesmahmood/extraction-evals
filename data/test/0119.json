@@ -1,0 +1,37 @@
+{
+  "document": "0119",
+  "invoice": {
+    "invoice_number": "45113",
+    "invoice_date": "2026-04-07",
+    "due_date": "2026-04-21",
+    "vendor_name": "Redwood Systems Ltd.",
+    "customer_name": "Silverline Supplies Inc.",
+    "currency": "CAD",
+    "subtotal": "350.24",
+    "tax": null,
+    "total": "350.24",
+    "line_items": [
+      {
+        "description": "Delivery and handling",
+        "quantity": "11",
+        "unit_price": "31.84",
+        "amount": "350.24"
+      }
+    ]
+  },
+  "tags": {
+    "layout": "label_value",
+    "locale": "ca",
+    "scanned": false,
+    "multipage": false,
+    "currency_style": "code",
+    "no_due_date": false,
+    "tax_exempt": true,
+    "po_number": false,
+    "order_date": false,
+    "previous_invoice": false,
+    "ambiguous_date": false,
+    "invoice_number_label": "Invoice No.",
+    "total_label": "Balance due"
+  }
+}

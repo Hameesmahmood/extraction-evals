@@ -1,0 +1,67 @@
+{
+  "document": "0005",
+  "invoice": {
+    "invoice_number": "M020959",
+    "invoice_date": "2026-10-22",
+    "due_date": "2026-11-05",
+    "vendor_name": "Willow Outfitters Ltd.",
+    "customer_name": "Kestrel Labs Inc.",
+    "currency": "CAD",
+    "subtotal": "5436.67",
+    "tax": "706.77",
+    "total": "6143.44",
+    "line_items": [
+      {
+        "description": "Software licence, annual seat",
+        "quantity": "1",
+        "unit_price": "292.99",
+        "amount": "292.99"
+      },
+      {
+        "description": "Data migration (hours)",
+        "quantity": "7.5",
+        "unit_price": "88.86",
+        "amount": "666.45"
+      },
+      {
+        "description": "Cat6 network cable, 3 m",
+        "quantity": "4",
+        "unit_price": "6.53",
+        "amount": "26.12"
+      },
+      {
+        "description": "Wireless keyboard and mouse",
+        "quantity": "8",
+        "unit_price": "54.65",
+        "amount": "437.20"
+      },
+      {
+        "description": "USB-C docking station",
+        "quantity": "11",
+        "unit_price": "152.31",
+        "amount": "1675.41"
+      },
+      {
+        "description": "Office chair, ergonomic",
+        "quantity": "6",
+        "unit_price": "389.75",
+        "amount": "2338.50"
+      }
+    ]
+  },
+  "tags": {
+    "layout": "table",
+    "locale": "ca",
+    "scanned": false,
+    "multipage": false,
+    "currency_style": "code",
+    "no_due_date": false,
+    "tax_exempt": false,
+    "po_number": true,
+    "order_date": false,
+    "previous_invoice": false,
+    "ambiguous_date": false,
+    "invoice_number_label": "Invoice #",
+    "total_label": "Total due"
+  }
+}

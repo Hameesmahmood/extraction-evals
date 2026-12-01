@@ -1,0 +1,49 @@
+{
+  "document": "0025",
+  "invoice": {
+    "invoice_number": "2026/14967",
+    "invoice_date": "2026-06-05",
+    "due_date": null,
+    "vendor_name": "Silverline Print Works Inc.",
+    "customer_name": "Kestrel Consulting Inc.",
+    "currency": "CAD",
+    "subtotal": "2296.77",
+    "tax": "298.58",
+    "total": "2595.35",
+    "line_items": [
+      {
+        "description": "27-inch monitor",
+        "quantity": "1",
+        "unit_price": "338.29",
+        "amount": "338.29"
+      },
+      {
+        "description": "A4 copy paper, box of 5 reams",
+        "quantity": "8",
+        "unit_price": "29.83",
+        "amount": "238.64"
+      },
+      {
+        "description": "Office chair, ergonomic",
+        "quantity": "6",
+        "unit_price": "286.64",
+        "amount": "1719.84"
+      }
+    ]
+  },
+  "tags": {
+    "layout": "table",
+    "locale": "ca",
+    "scanned": false,
+    "multipage": false,
+    "currency_style": "code",
+    "no_due_date": true,
+    "tax_exempt": false,
+    "po_number": false,
+    "order_date": false,
+    "previous_invoice": true,
+    "ambiguous_date": false,
+    "invoice_number_label": "Invoice #",
+    "total_label": "Amount due"
+  }
+}

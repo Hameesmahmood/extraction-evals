@@ -1,0 +1,61 @@
+{
+  "document": "0026",
+  "invoice": {
+    "invoice_number": "M013675",
+    "invoice_date": "2026-07-15",
+    "due_date": null,
+    "vendor_name": "Kestrel Outfitters Ltd",
+    "customer_name": "Willow Studio Limited",
+    "currency": "GBP",
+    "subtotal": "6492.26",
+    "tax": "1298.45",
+    "total": "7790.71",
+    "line_items": [
+      {
+        "description": "Cat6 network cable, 3 m",
+        "quantity": "1",
+        "unit_price": "5.21",
+        "amount": "5.21"
+      },
+      {
+        "description": "USB-C docking station",
+        "quantity": "5",
+        "unit_price": "168.92",
+        "amount": "844.60"
+      },
+      {
+        "description": "Training session, half day",
+        "quantity": "8",
+        "unit_price": "553.88",
+        "amount": "4431.04"
+      },
+      {
+        "description": "Toner cartridge, black",
+        "quantity": "10",
+        "unit_price": "89.41",
+        "amount": "894.10"
+      },
+      {
+        "description": "Translation, per 1,000 words",
+        "quantity": "3",
+        "unit_price": "105.77",
+        "amount": "317.31"
+      }
+    ]
+  },
+  "tags": {
+    "layout": "two_column",
+    "locale": "uk",
+    "scanned": false,
+    "multipage": false,
+    "currency_style": "code",
+    "no_due_date": true,
+    "tax_exempt": false,
+    "po_number": true,
+    "order_date": false,
+    "previous_invoice": true,
+    "ambiguous_date": false,
+    "invoice_number_label": "Inv #",
+    "total_label": "Total due"
+  }
+}

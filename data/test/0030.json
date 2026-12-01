@@ -1,0 +1,61 @@
+{
+  "document": "0030",
+  "invoice": {
+    "invoice_number": "A070317",
+    "invoice_date": "2026-01-25",
+    "due_date": "2026-02-08",
+    "vendor_name": "Northwind Labs GmbH",
+    "customer_name": "Foxglove Analytics GmbH",
+    "currency": "EUR",
+    "subtotal": "5405.68",
+    "tax": "1027.08",
+    "total": "6432.76",
+    "line_items": [
+      {
+        "description": "A4 copy paper, box of 5 reams",
+        "quantity": "4",
+        "unit_price": "22.68",
+        "amount": "90.72"
+      },
+      {
+        "description": "USB-C docking station",
+        "quantity": "12",
+        "unit_price": "95.00",
+        "amount": "1140.00"
+      },
+      {
+        "description": "Consulting, senior engineer (hours)",
+        "quantity": "7.5",
+        "unit_price": "149.81",
+        "amount": "1123.58"
+      },
+      {
+        "description": "Office chair, ergonomic",
+        "quantity": "4",
+        "unit_price": "417.85",
+        "amount": "1671.40"
+      },
+      {
+        "description": "Design review workshop",
+        "quantity": "2",
+        "unit_price": "689.99",
+        "amount": "1379.98"
+      }
+    ]
+  },
+  "tags": {
+    "layout": "two_column",
+    "locale": "de",
+    "scanned": false,
+    "multipage": false,
+    "currency_style": "code",
+    "no_due_date": false,
+    "tax_exempt": false,
+    "po_number": false,
+    "order_date": true,
+    "previous_invoice": true,
+    "ambiguous_date": false,
+    "invoice_number_label": "Invoice No.",
+    "total_label": "Amount due"
+  }
+}

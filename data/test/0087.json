@@ -1,0 +1,37 @@
+{
+  "document": "0087",
+  "invoice": {
+    "invoice_number": "18419",
+    "invoice_date": "2026-05-17",
+    "due_date": "2026-06-16",
+    "vendor_name": "Kestrel Consulting LLC",
+    "customer_name": "Brightwater Consulting Inc.",
+    "currency": "USD",
+    "subtotal": "2154.32",
+    "tax": null,
+    "total": "2154.32",
+    "line_items": [
+      {
+        "description": "27-inch monitor",
+        "quantity": "8",
+        "unit_price": "269.29",
+        "amount": "2154.32"
+      }
+    ]
+  },
+  "tags": {
+    "layout": "label_value",
+    "locale": "us",
+    "scanned": false,
+    "multipage": false,
+    "currency_style": "code",
+    "no_due_date": false,
+    "tax_exempt": true,
+    "po_number": true,
+    "order_date": false,
+    "previous_invoice": true,
+    "ambiguous_date": false,
+    "invoice_number_label": "Reference",
+    "total_label": "Balance due"
+  }
+}

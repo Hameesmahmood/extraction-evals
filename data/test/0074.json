@@ -1,0 +1,43 @@
+{
+  "document": "0074",
+  "invoice": {
+    "invoice_number": "2026/27620",
+    "invoice_date": "2026-07-05",
+    "due_date": "2026-09-03",
+    "vendor_name": "Copperline Outfitters Ltd",
+    "customer_name": "Meridian Systems Ltd",
+    "currency": "GBP",
+    "subtotal": "1593.96",
+    "tax": "318.79",
+    "total": "1912.75",
+    "line_items": [
+      {
+        "description": "Project management (hours)",
+        "quantity": "12",
+        "unit_price": "110.17",
+        "amount": "1322.04"
+      },
+      {
+        "description": "Wireless keyboard and mouse",
+        "quantity": "4",
+        "unit_price": "67.98",
+        "amount": "271.92"
+      }
+    ]
+  },
+  "tags": {
+    "layout": "two_column",
+    "locale": "uk",
+    "scanned": false,
+    "multipage": false,
+    "currency_style": "code",
+    "no_due_date": false,
+    "tax_exempt": false,
+    "po_number": false,
+    "order_date": false,
+    "previous_invoice": false,
+    "ambiguous_date": false,
+    "invoice_number_label": "Invoice No.",
+    "total_label": "Amount due"
+  }
+}

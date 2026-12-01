@@ -1,0 +1,61 @@
+{
+  "document": "0023",
+  "invoice": {
+    "invoice_number": "A077900",
+    "invoice_date": "2026-09-20",
+    "due_date": "2026-11-19",
+    "vendor_name": "Granite Supplies SARL",
+    "customer_name": "Redwood Consulting SAS",
+    "currency": "EUR",
+    "subtotal": "1346.89",
+    "tax": "269.38",
+    "total": "1616.27",
+    "line_items": [
+      {
+        "description": "Training session, half day",
+        "quantity": "1",
+        "unit_price": "619.85",
+        "amount": "619.85"
+      },
+      {
+        "description": "Delivery and handling",
+        "quantity": "3",
+        "unit_price": "44.06",
+        "amount": "132.18"
+      },
+      {
+        "description": "Website hosting, monthly",
+        "quantity": "1",
+        "unit_price": "37.32",
+        "amount": "37.32"
+      },
+      {
+        "description": "Wireless keyboard and mouse",
+        "quantity": "3",
+        "unit_price": "77.88",
+        "amount": "233.64"
+      },
+      {
+        "description": "Laptop stand, aluminium",
+        "quantity": "5",
+        "unit_price": "64.78",
+        "amount": "323.90"
+      }
+    ]
+  },
+  "tags": {
+    "layout": "label_value",
+    "locale": "fr",
+    "scanned": false,
+    "multipage": false,
+    "currency_style": "code",
+    "no_due_date": false,
+    "tax_exempt": false,
+    "po_number": false,
+    "order_date": false,
+    "previous_invoice": false,
+    "ambiguous_date": false,
+    "invoice_number_label": "Reference",
+    "total_label": "Balance due"
+  }
+}

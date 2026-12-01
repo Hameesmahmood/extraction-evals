@@ -1,0 +1,49 @@
+{
+  "document": "0018",
+  "invoice": {
+    "invoice_number": "04589",
+    "invoice_date": "2026-06-16",
+    "due_date": "2026-06-30",
+    "vendor_name": "Redwood Trading Ltd",
+    "customer_name": "Copperline Software Ltd",
+    "currency": "GBP",
+    "subtotal": "6541.43",
+    "tax": "1308.29",
+    "total": "7849.72",
+    "line_items": [
+      {
+        "description": "Training session, half day",
+        "quantity": "12",
+        "unit_price": "480.74",
+        "amount": "5768.88"
+      },
+      {
+        "description": "USB-C docking station",
+        "quantity": "4",
+        "unit_price": "185.30",
+        "amount": "741.20"
+      },
+      {
+        "description": "Laptop stand, aluminium",
+        "quantity": "1",
+        "unit_price": "31.35",
+        "amount": "31.35"
+      }
+    ]
+  },
+  "tags": {
+    "layout": "two_column",
+    "locale": "uk",
+    "scanned": false,
+    "multipage": false,
+    "currency_style": "code",
+    "no_due_date": false,
+    "tax_exempt": false,
+    "po_number": true,
+    "order_date": false,
+    "previous_invoice": false,
+    "ambiguous_date": false,
+    "invoice_number_label": "Invoice No.",
+    "total_label": "Total due"
+  }
+}

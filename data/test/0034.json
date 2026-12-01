@@ -1,0 +1,55 @@
+{
+  "document": "0034",
+  "invoice": {
+    "invoice_number": "29882",
+    "invoice_date": "2026-04-01",
+    "due_date": "2026-04-15",
+    "vendor_name": "Meridian Consulting Inc.",
+    "customer_name": "Summit Engineering LLC",
+    "currency": "USD",
+    "subtotal": "1658.76",
+    "tax": null,
+    "total": "1658.76",
+    "line_items": [
+      {
+        "description": "Data migration (hours)",
+        "quantity": "4",
+        "unit_price": "98.79",
+        "amount": "395.16"
+      },
+      {
+        "description": "Wireless keyboard and mouse",
+        "quantity": "7",
+        "unit_price": "43.69",
+        "amount": "305.83"
+      },
+      {
+        "description": "Design review workshop",
+        "quantity": "1",
+        "unit_price": "601.26",
+        "amount": "601.26"
+      },
+      {
+        "description": "Toner cartridge, black",
+        "quantity": "7",
+        "unit_price": "50.93",
+        "amount": "356.51"
+      }
+    ]
+  },
+  "tags": {
+    "layout": "two_column",
+    "locale": "us",
+    "scanned": false,
+    "multipage": false,
+    "currency_style": "code",
+    "no_due_date": false,
+    "tax_exempt": true,
+    "po_number": false,
+    "order_date": false,
+    "previous_invoice": false,
+    "ambiguous_date": false,
+    "invoice_number_label": "Reference",
+    "total_label": "Total due"
+  }
+}

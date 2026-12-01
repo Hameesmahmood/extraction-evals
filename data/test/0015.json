@@ -1,0 +1,55 @@
+{
+  "document": "0015",
+  "invoice": {
+    "invoice_number": "2026/29757",
+    "invoice_date": "2026-02-11",
+    "due_date": "2026-04-12",
+    "vendor_name": "Redwood Trading LLC",
+    "customer_name": "Tidewater Logistics Inc.",
+    "currency": "USD",
+    "subtotal": "5781.27",
+    "tax": "476.95",
+    "total": "6258.22",
+    "line_items": [
+      {
+        "description": "27-inch monitor",
+        "quantity": "7",
+        "unit_price": "232.72",
+        "amount": "1629.04"
+      },
+      {
+        "description": "Consulting, senior engineer (hours)",
+        "quantity": "7.5",
+        "unit_price": "158.70",
+        "amount": "1190.25"
+      },
+      {
+        "description": "Office chair, ergonomic",
+        "quantity": "7",
+        "unit_price": "198.46",
+        "amount": "1389.22"
+      },
+      {
+        "description": "Training session, half day",
+        "quantity": "4",
+        "unit_price": "393.19",
+        "amount": "1572.76"
+      }
+    ]
+  },
+  "tags": {
+    "layout": "label_value",
+    "locale": "us",
+    "scanned": false,
+    "multipage": false,
+    "currency_style": "symbol",
+    "no_due_date": false,
+    "tax_exempt": false,
+    "po_number": false,
+    "order_date": true,
+    "previous_invoice": false,
+    "ambiguous_date": false,
+    "invoice_number_label": "Reference",
+    "total_label": "Balance due"
+  }
+}

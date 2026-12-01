@@ -1,0 +1,55 @@
+{
+  "document": "0008",
+  "invoice": {
+    "invoice_number": "INV-2026-42745",
+    "invoice_date": "2026-03-15",
+    "due_date": "2026-05-14",
+    "vendor_name": "Bluebird Trading Ltd.",
+    "customer_name": "Willow Analytics Ltd.",
+    "currency": "CAD",
+    "subtotal": "3660.78",
+    "tax": "475.90",
+    "total": "4136.68",
+    "line_items": [
+      {
+        "description": "Wireless keyboard and mouse",
+        "quantity": "1",
+        "unit_price": "80.26",
+        "amount": "80.26"
+      },
+      {
+        "description": "Server rack rental, monthly",
+        "quantity": "5",
+        "unit_price": "274.64",
+        "amount": "1373.20"
+      },
+      {
+        "description": "Data migration (hours)",
+        "quantity": "4",
+        "unit_price": "102.16",
+        "amount": "408.64"
+      },
+      {
+        "description": "Design review workshop",
+        "quantity": "4",
+        "unit_price": "449.67",
+        "amount": "1798.68"
+      }
+    ]
+  },
+  "tags": {
+    "layout": "letter",
+    "locale": "ca",
+    "scanned": false,
+    "multipage": false,
+    "currency_style": "code",
+    "no_due_date": false,
+    "tax_exempt": false,
+    "po_number": false,
+    "order_date": false,
+    "previous_invoice": false,
+    "ambiguous_date": false,
+    "invoice_number_label": "Invoice No.",
+    "total_label": "Balance due"
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "document": "0021",
+  "invoice": {
+    "invoice_number": "2026/28735",
+    "invoice_date": "2026-04-09",
+    "due_date": "2026-05-24",
+    "vendor_name": "Juniper Consulting Limited",
+    "customer_name": "Redwood Logistics Limited",
+    "currency": "GBP",
+    "subtotal": "2303.79",
+    "tax": "460.76",
+    "total": "2764.55",
+    "line_items": [
+      {
+        "description": "27-inch monitor",
+        "quantity": "3",
+        "unit_price": "372.33",
+        "amount": "1116.99"
+      },
+      {
+        "description": "Translation, per 1,000 words",
+        "quantity": "10",
+        "unit_price": "90.61",
+        "amount": "906.10"
+      },
+      {
+        "description": "Laptop stand, aluminium",
+        "quantity": "5",
+        "unit_price": "56.14",
+        "amount": "280.70"
+      }
+    ]
+  },
+  "tags": {
+    "layout": "table",
+    "locale": "uk",
+    "scanned": false,
+    "multipage": false,
+    "currency_style": "code",
+    "no_due_date": false,
+    "tax_exempt": false,
+    "po_number": false,
+    "order_date": true,
+    "previous_invoice": false,
+    "ambiguous_date": false,
+    "invoice_number_label": "Inv #",
+    "total_label": "Total due"
+  }
+}

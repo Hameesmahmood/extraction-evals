@@ -1,0 +1,37 @@
+{
+  "document": "0070",
+  "invoice": {
+    "invoice_number": "B098542",
+    "invoice_date": "2026-08-11",
+    "due_date": "2026-09-25",
+    "vendor_name": "Lakeside Print Works LLC",
+    "customer_name": "Bluebird Systems LLC",
+    "currency": "USD",
+    "subtotal": "4235.49",
+    "tax": "349.43",
+    "total": "4584.92",
+    "line_items": [
+      {
+        "description": "Training session, half day",
+        "quantity": "9",
+        "unit_price": "470.61",
+        "amount": "4235.49"
+      }
+    ]
+  },
+  "tags": {
+    "layout": "two_column",
+    "locale": "us",
+    "scanned": true,
+    "multipage": false,
+    "currency_style": "symbol",
+    "no_due_date": false,
+    "tax_exempt": false,
+    "po_number": false,
+    "order_date": false,
+    "previous_invoice": false,
+    "ambiguous_date": false,
+    "invoice_number_label": "Invoice #",
+    "total_label": "Amount due"
+  }
+}

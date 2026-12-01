@@ -1,0 +1,67 @@
+{
+  "document": "0002",
+  "invoice": {
+    "invoice_number": "A077599",
+    "invoice_date": "2026-06-26",
+    "due_date": null,
+    "vendor_name": "Pinecrest Logistics Limited",
+    "customer_name": "Kestrel Software Ltd",
+    "currency": "GBP",
+    "subtotal": "1283.15",
+    "tax": null,
+    "total": "1283.15",
+    "line_items": [
+      {
+        "description": "Data migration (hours)",
+        "quantity": "2.5",
+        "unit_price": "84.46",
+        "amount": "211.15"
+      },
+      {
+        "description": "Delivery and handling",
+        "quantity": "2",
+        "unit_price": "38.26",
+        "amount": "76.52"
+      },
+      {
+        "description": "Toner cartridge, black",
+        "quantity": "4",
+        "unit_price": "79.09",
+        "amount": "316.36"
+      },
+      {
+        "description": "Website hosting, monthly",
+        "quantity": "7",
+        "unit_price": "21.67",
+        "amount": "151.69"
+      },
+      {
+        "description": "A4 copy paper, box of 5 reams",
+        "quantity": "11",
+        "unit_price": "33.96",
+        "amount": "373.56"
+      },
+      {
+        "description": "Consulting, senior engineer (hours)",
+        "quantity": "1.5",
+        "unit_price": "102.58",
+        "amount": "153.87"
+      }
+    ]
+  },
+  "tags": {
+    "layout": "two_column",
+    "locale": "uk",
+    "scanned": false,
+    "multipage": false,
+    "currency_style": "symbol",
+    "no_due_date": true,
+    "tax_exempt": true,
+    "po_number": false,
+    "order_date": false,
+    "previous_invoice": true,
+    "ambiguous_date": false,
+    "invoice_number_label": "Reference",
+    "total_label": "Amount due"
+  }
+}

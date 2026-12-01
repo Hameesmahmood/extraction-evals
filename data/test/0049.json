@@ -1,0 +1,55 @@
+{
+  "document": "0049",
+  "invoice": {
+    "invoice_number": "M064558",
+    "invoice_date": "2026-04-05",
+    "due_date": "2026-05-20",
+    "vendor_name": "Willow Engineering SAS",
+    "customer_name": "Oakridge Studio SARL",
+    "currency": "EUR",
+    "subtotal": "3030.46",
+    "tax": "606.09",
+    "total": "3636.55",
+    "line_items": [
+      {
+        "description": "Toner cartridge, black",
+        "quantity": "11",
+        "unit_price": "80.09",
+        "amount": "880.99"
+      },
+      {
+        "description": "Cat6 network cable, 3 m",
+        "quantity": "2",
+        "unit_price": "4.20",
+        "amount": "8.40"
+      },
+      {
+        "description": "USB-C docking station",
+        "quantity": "3",
+        "unit_price": "140.39",
+        "amount": "421.17"
+      },
+      {
+        "description": "Office chair, ergonomic",
+        "quantity": "9",
+        "unit_price": "191.10",
+        "amount": "1719.90"
+      }
+    ]
+  },
+  "tags": {
+    "layout": "table",
+    "locale": "fr",
+    "scanned": true,
+    "multipage": false,
+    "currency_style": "symbol",
+    "no_due_date": false,
+    "tax_exempt": false,
+    "po_number": false,
+    "order_date": true,
+    "previous_invoice": false,
+    "ambiguous_date": true,
+    "invoice_number_label": "Invoice #",
+    "total_label": "Total due"
+  }
+}

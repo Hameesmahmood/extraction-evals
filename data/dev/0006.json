@@ -1,0 +1,61 @@
+{
+  "document": "0006",
+  "invoice": {
+    "invoice_number": "88051",
+    "invoice_date": "2026-04-21",
+    "due_date": "2026-06-20",
+    "vendor_name": "Northwind Outfitters Inc.",
+    "customer_name": "Silverline Analytics Inc.",
+    "currency": "USD",
+    "subtotal": "5710.76",
+    "tax": "471.14",
+    "total": "6181.90",
+    "line_items": [
+      {
+        "description": "Translation, per 1,000 words",
+        "quantity": "10",
+        "unit_price": "118.30",
+        "amount": "1183.00"
+      },
+      {
+        "description": "Server rack rental, monthly",
+        "quantity": "12",
+        "unit_price": "190.35",
+        "amount": "2284.20"
+      },
+      {
+        "description": "A4 copy paper, box of 5 reams",
+        "quantity": "2",
+        "unit_price": "27.35",
+        "amount": "54.70"
+      },
+      {
+        "description": "Data migration (hours)",
+        "quantity": "16",
+        "unit_price": "101.56",
+        "amount": "1624.96"
+      },
+      {
+        "description": "Wireless keyboard and mouse",
+        "quantity": "10",
+        "unit_price": "56.39",
+        "amount": "563.90"
+      }
+    ]
+  },
+  "tags": {
+    "layout": "two_column",
+    "locale": "us",
+    "scanned": true,
+    "multipage": false,
+    "currency_style": "symbol",
+    "no_due_date": false,
+    "tax_exempt": false,
+    "po_number": false,
+    "order_date": true,
+    "previous_invoice": true,
+    "ambiguous_date": false,
+    "invoice_number_label": "Reference",
+    "total_label": "Balance due"
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "document": "0120",
+  "invoice": {
+    "invoice_number": "63935",
+    "invoice_date": "2026-07-29",
+    "due_date": "2026-09-12",
+    "vendor_name": "Redwood Software Ltd.",
+    "customer_name": "Kestrel Software Inc.",
+    "currency": "CAD",
+    "subtotal": "3045.91",
+    "tax": "395.97",
+    "total": "3441.88",
+    "line_items": [
+      {
+        "description": "Toner cartridge, black",
+        "quantity": "6",
+        "unit_price": "55.08",
+        "amount": "330.48"
+      },
+      {
+        "description": "USB-C docking station",
+        "quantity": "11",
+        "unit_price": "176.19",
+        "amount": "1938.09"
+      },
+      {
+        "description": "A4 copy paper, box of 5 reams",
+        "quantity": "7",
+        "unit_price": "30.60",
+        "amount": "214.20"
+      },
+      {
+        "description": "Project management (hours)",
+        "quantity": "1.5",
+        "unit_price": "83.49",
+        "amount": "125.24"
+      },
+      {
+        "description": "Software licence, annual seat",
+        "quantity": "1",
+        "unit_price": "437.90",
+        "amount": "437.90"
+      }
+    ]
+  },
+  "tags": {
+    "layout": "letter",
+    "locale": "ca",
+    "scanned": false,
+    "multipage": false,
+    "currency_style": "symbol",
+    "no_due_date": false,
+    "tax_exempt": false,
+    "po_number": false,
+    "order_date": false,
+    "previous_invoice": false,
+    "ambiguous_date": false,
+    "invoice_number_label": "Invoice #",
+    "total_label": "Total due"
+  }
+}

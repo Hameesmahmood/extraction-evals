@@ -1,0 +1,55 @@
+{
+  "document": "0007",
+  "invoice": {
+    "invoice_number": "INV-2026-78967",
+    "invoice_date": "2026-08-19",
+    "due_date": "2026-09-18",
+    "vendor_name": "Kestrel Analytics Ltd",
+    "customer_name": "Northwind Consulting Limited",
+    "currency": "GBP",
+    "subtotal": "6357.43",
+    "tax": "1271.49",
+    "total": "7628.92",
+    "line_items": [
+      {
+        "description": "Training session, half day",
+        "quantity": "7",
+        "unit_price": "458.09",
+        "amount": "3206.63"
+      },
+      {
+        "description": "Wireless keyboard and mouse",
+        "quantity": "11",
+        "unit_price": "36.66",
+        "amount": "403.26"
+      },
+      {
+        "description": "27-inch monitor",
+        "quantity": "7",
+        "unit_price": "353.62",
+        "amount": "2475.34"
+      },
+      {
+        "description": "Translation, per 1,000 words",
+        "quantity": "4",
+        "unit_price": "68.05",
+        "amount": "272.20"
+      }
+    ]
+  },
+  "tags": {
+    "layout": "label_value",
+    "locale": "uk",
+    "scanned": false,
+    "multipage": false,
+    "currency_style": "symbol",
+    "no_due_date": false,
+    "tax_exempt": false,
+    "po_number": false,
+    "order_date": false,
+    "previous_invoice": false,
+    "ambiguous_date": false,
+    "invoice_number_label": "Invoice number",
+    "total_label": "Amount due"
+  }
+}

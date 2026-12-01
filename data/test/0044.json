@@ -1,0 +1,61 @@
+{
+  "document": "0044",
+  "invoice": {
+    "invoice_number": "INV-2026-27216",
+    "invoice_date": "2026-01-30",
+    "due_date": "2026-03-16",
+    "vendor_name": "Harbor Analytics Ltd",
+    "customer_name": "Summit Supplies Ltd",
+    "currency": "GBP",
+    "subtotal": "12449.47",
+    "tax": "2489.89",
+    "total": "14939.36",
+    "line_items": [
+      {
+        "description": "Toner cartridge, black",
+        "quantity": "10",
+        "unit_price": "65.98",
+        "amount": "659.80"
+      },
+      {
+        "description": "Design review workshop",
+        "quantity": "8",
+        "unit_price": "686.75",
+        "amount": "5494.00"
+      },
+      {
+        "description": "Training session, half day",
+        "quantity": "12",
+        "unit_price": "471.22",
+        "amount": "5654.64"
+      },
+      {
+        "description": "Wireless keyboard and mouse",
+        "quantity": "9",
+        "unit_price": "49.19",
+        "amount": "442.71"
+      },
+      {
+        "description": "Consulting, senior engineer (hours)",
+        "quantity": "1.5",
+        "unit_price": "132.21",
+        "amount": "198.32"
+      }
+    ]
+  },
+  "tags": {
+    "layout": "letter",
+    "locale": "uk",
+    "scanned": false,
+    "multipage": false,
+    "currency_style": "symbol",
+    "no_due_date": false,
+    "tax_exempt": false,
+    "po_number": false,
+    "order_date": false,
+    "previous_invoice": true,
+    "ambiguous_date": false,
+    "invoice_number_label": "Invoice #",
+    "total_label": "Amount due"
+  }
+}

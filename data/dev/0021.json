@@ -1,0 +1,43 @@
+{
+  "document": "0021",
+  "invoice": {
+    "invoice_number": "86959",
+    "invoice_date": "2026-08-19",
+    "due_date": "2026-09-02",
+    "vendor_name": "Bluebird Systems SARL",
+    "customer_name": "Tidewater Studio SAS",
+    "currency": "EUR",
+    "subtotal": "2691.76",
+    "tax": "538.35",
+    "total": "3230.11",
+    "line_items": [
+      {
+        "description": "Design review workshop",
+        "quantity": "5",
+        "unit_price": "528.45",
+        "amount": "2642.25"
+      },
+      {
+        "description": "Toner cartridge, black",
+        "quantity": "1",
+        "unit_price": "49.51",
+        "amount": "49.51"
+      }
+    ]
+  },
+  "tags": {
+    "layout": "table",
+    "locale": "fr",
+    "scanned": false,
+    "multipage": false,
+    "currency_style": "code",
+    "no_due_date": false,
+    "tax_exempt": false,
+    "po_number": true,
+    "order_date": false,
+    "previous_invoice": false,
+    "ambiguous_date": false,
+    "invoice_number_label": "Invoice number",
+    "total_label": "Total"
+  }
+}

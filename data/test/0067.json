@@ -1,0 +1,37 @@
+{
+  "document": "0067",
+  "invoice": {
+    "invoice_number": "17939",
+    "invoice_date": "2026-02-18",
+    "due_date": "2026-04-19",
+    "vendor_name": "Bluebird Consulting Ltd.",
+    "customer_name": "Juniper Studio Ltd.",
+    "currency": "CAD",
+    "subtotal": "187.32",
+    "tax": "24.35",
+    "total": "211.67",
+    "line_items": [
+      {
+        "description": "Delivery and handling",
+        "quantity": "12",
+        "unit_price": "15.61",
+        "amount": "187.32"
+      }
+    ]
+  },
+  "tags": {
+    "layout": "label_value",
+    "locale": "ca",
+    "scanned": false,
+    "multipage": false,
+    "currency_style": "code",
+    "no_due_date": false,
+    "tax_exempt": false,
+    "po_number": false,
+    "order_date": false,
+    "previous_invoice": false,
+    "ambiguous_date": false,
+    "invoice_number_label": "Invoice No.",
+    "total_label": "Balance due"
+  }
+}

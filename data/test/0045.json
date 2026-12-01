@@ -1,0 +1,55 @@
+{
+  "document": "0045",
+  "invoice": {
+    "invoice_number": "2026/59839",
+    "invoice_date": "2026-01-27",
+    "due_date": "2026-02-10",
+    "vendor_name": "Oakridge Consulting Inc.",
+    "customer_name": "Harbor Consulting Inc.",
+    "currency": "USD",
+    "subtotal": "14156.63",
+    "tax": null,
+    "total": "14156.63",
+    "line_items": [
+      {
+        "description": "27-inch monitor",
+        "quantity": "12",
+        "unit_price": "266.20",
+        "amount": "3194.40"
+      },
+      {
+        "description": "Design review workshop",
+        "quantity": "9",
+        "unit_price": "801.52",
+        "amount": "7213.68"
+      },
+      {
+        "description": "Consulting, senior engineer (hours)",
+        "quantity": "7.5",
+        "unit_price": "120.96",
+        "amount": "907.20"
+      },
+      {
+        "description": "Training session, half day",
+        "quantity": "5",
+        "unit_price": "568.27",
+        "amount": "2841.35"
+      }
+    ]
+  },
+  "tags": {
+    "layout": "table",
+    "locale": "us",
+    "scanned": false,
+    "multipage": false,
+    "currency_style": "code",
+    "no_due_date": false,
+    "tax_exempt": true,
+    "po_number": false,
+    "order_date": false,
+    "previous_invoice": false,
+    "ambiguous_date": false,
+    "invoice_number_label": "Invoice #",
+    "total_label": "Total"
+  }
+}

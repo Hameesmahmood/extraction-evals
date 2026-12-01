@@ -1,0 +1,43 @@
+{
+  "document": "0076",
+  "invoice": {
+    "invoice_number": "INV-2026-00761",
+    "invoice_date": "2026-10-09",
+    "due_date": "2026-11-08",
+    "vendor_name": "Granite Labs Inc.",
+    "customer_name": "Summit Software Ltd.",
+    "currency": "CAD",
+    "subtotal": "238.80",
+    "tax": "31.04",
+    "total": "269.84",
+    "line_items": [
+      {
+        "description": "Delivery and handling",
+        "quantity": "8",
+        "unit_price": "26.82",
+        "amount": "214.56"
+      },
+      {
+        "description": "Cat6 network cable, 3 m",
+        "quantity": "4",
+        "unit_price": "6.06",
+        "amount": "24.24"
+      }
+    ]
+  },
+  "tags": {
+    "layout": "letter",
+    "locale": "ca",
+    "scanned": false,
+    "multipage": false,
+    "currency_style": "symbol",
+    "no_due_date": false,
+    "tax_exempt": false,
+    "po_number": false,
+    "order_date": true,
+    "previous_invoice": false,
+    "ambiguous_date": false,
+    "invoice_number_label": "Reference",
+    "total_label": "Amount due"
+  }
+}

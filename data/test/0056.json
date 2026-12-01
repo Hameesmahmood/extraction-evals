@@ -1,0 +1,49 @@
+{
+  "document": "0056",
+  "invoice": {
+    "invoice_number": "INV-2026-76161",
+    "invoice_date": "2026-02-23",
+    "due_date": "2026-03-25",
+    "vendor_name": "Summit Logistics Inc.",
+    "customer_name": "Redwood Outfitters LLC",
+    "currency": "USD",
+    "subtotal": "2688.16",
+    "tax": "221.77",
+    "total": "2909.93",
+    "line_items": [
+      {
+        "description": "Design review workshop",
+        "quantity": "5",
+        "unit_price": "455.99",
+        "amount": "2279.95"
+      },
+      {
+        "description": "A4 copy paper, box of 5 reams",
+        "quantity": "2",
+        "unit_price": "27.18",
+        "amount": "54.36"
+      },
+      {
+        "description": "Toner cartridge, black",
+        "quantity": "5",
+        "unit_price": "70.77",
+        "amount": "353.85"
+      }
+    ]
+  },
+  "tags": {
+    "layout": "letter",
+    "locale": "us",
+    "scanned": false,
+    "multipage": false,
+    "currency_style": "code",
+    "no_due_date": false,
+    "tax_exempt": false,
+    "po_number": true,
+    "order_date": true,
+    "previous_invoice": false,
+    "ambiguous_date": false,
+    "invoice_number_label": "Invoice No.",
+    "total_label": "Total"
+  }
+}
