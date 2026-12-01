@@ -82,8 +82,8 @@ replaces that with a measured figure, and if it's too high, Opus runs on the fin
 - **Line items:** matched to the true items one to one; an item is right if all four values match.
   Reported as precision, recall and F1.
 - **Headline numbers:** header-field accuracy, line-item F1, the share of documents with everything
-  right, the share of responses that failed (errors, refusals, schema failures; counted separately,
-  never scored as wrong answers), cost per 1,000 documents, and latency p50 and p95.
+  right, the share of responses that came back unusable (refusals, schema failures; scored as wrong
+  on every field and also reported on their own), cost per 1,000 documents, and latency p50 and p95.
 - **Breakdowns** by field, by layout and by messiness tag.
 - **Error bars:** a 95% bootstrap confidence interval over documents on every accuracy figure, and a
   paired bootstrap on the difference between two prompts or models on the same documents.
@@ -118,6 +118,29 @@ breaks.
 | Response cache | An offline rerun reproduces the table exactly, for $0 | Two live runs of the same configuration disagree on some fields and cost twice |
 | Rate limiter and backoff | Against a fake provider that returns 429 past N requests a minute, no call fails | Without them, a share of calls fails with 429 |
 | Baseline | Every model is compared with the rules | |
+
+## Decisions made while building
+
+- **An unusable response counts as wrong on every field.** The plan first said failures would be
+  counted separately and never scored. That flatters a model that often refuses or returns
+  unparseable output, so the split is now: infrastructure failures (429s, timeouts, network) are
+  retried until the run is complete and never reach the scores; a response that comes back but can't
+  be used (a refusal, invalid JSON) scores zero on every field, and its rate is reported too.
+- **Ambiguous dates can't score as right.** The scorer reads ISO dates and dates with the month
+  spelled out. "04/03/2026" is 4 March to a French vendor and 3 April to an American reader, so a
+  model that answers in that form is marked wrong, whichever it meant. The schema asks for ISO.
+- **The multi-page tag comes from the rendered PDF.** The first version planned long invoices by
+  item count, and one with 30 items fitted on a single page in a compact layout. Long invoices now
+  have 40 to 50 items, and the tag is set from the page count.
+- **One invoice in four is scanned, exactly:** in every run of 16, each layout is scanned once.
+- **The baseline's rules were written against the development set only**, and scored on the test
+  set once. On development documents with a text layer it gets every field right, and on scans
+  nothing, since it has no OCR. That's the honest shape of a rules extractor on regular templates,
+  and it makes the scanned documents, the line items and the cost the interesting comparisons.
+- **pypdfium2 (for rendering scans) has no prebuilt wheel for macOS 12 on Intel**, so pip builds it,
+  which downloads PDFium from GitHub. With python.org's Python that download fails certificate
+  checks unless pointed at a CA bundle: `SSL_CERT_FILE=$(python -c "import pip._vendor.certifi as c;
+  print(c.where())") pip install -e ".[dev]"`. Linux and newer macOS get a wheel.
 
 ## Code structure
 

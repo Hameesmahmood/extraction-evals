@@ -22,3 +22,10 @@ jobs:
         run: ruff check . && ruff format --check .
       - name: Tests (offline; no API keys)
         run: pytest
+      - name: The committed documents are exactly what the generator writes
+        run: |
+          python -m extraction_evals generate
+          git status --porcelain data
+          git diff --quiet --exit-code data
+      - name: Baseline on the test set
+        run: python -m extraction_evals baseline --set test
