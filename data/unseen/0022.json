@@ -1,0 +1,38 @@
+{
+  "document": "0022",
+  "invoice": {
+    "invoice_number": "64672",
+    "invoice_date": "2026-05-23",
+    "due_date": "2026-07-07",
+    "vendor_name": "Granite Studio LLP",
+    "customer_name": "Kestrel Analytics Pvt. Ltd.",
+    "currency": "INR",
+    "subtotal": "5496.24",
+    "tax": "989.32",
+    "total": "6485.56",
+    "line_items": [
+      {
+        "description": "Training session, half day",
+        "quantity": "8",
+        "unit_price": "687.03",
+        "amount": "5496.24"
+      }
+    ]
+  },
+  "tags": {
+    "layout": "boxed",
+    "locale": "in",
+    "scanned": false,
+    "multipage": false,
+    "currency_style": "code",
+    "no_due_date": false,
+    "tax_exempt": false,
+    "po_number": false,
+    "order_date": false,
+    "previous_invoice": true,
+    "ambiguous_date": false,
+    "invoice_number_label": "Bill No.",
+    "total_label": "Amount payable",
+    "new_locale": true
+  }
+}

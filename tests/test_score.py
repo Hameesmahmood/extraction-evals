@@ -163,3 +163,9 @@ def test_a_paired_difference_finds_a_real_gain_and_not_a_tiny_one():
 def test_a_paired_difference_needs_the_same_documents():
     with pytest.raises(ValueError):
         paired_difference(documents([9, 9]), documents([9, 9], prefix="x"))
+
+
+def test_swiss_and_indian_amounts_and_abbreviated_dates_are_read():
+    assert norm_money("CHF 1'234.50") == Decimal("1234.50")
+    assert norm_money("Rs. 1,23,456.50") == Decimal("123456.50")
+    assert norm_date("04-Mar-2026") == date(2026, 3, 4)

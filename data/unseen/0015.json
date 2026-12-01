@@ -1,0 +1,44 @@
+{
+  "document": "0015",
+  "invoice": {
+    "invoice_number": "K060772",
+    "invoice_date": "2026-10-22",
+    "due_date": "2026-12-21",
+    "vendor_name": "Summit Print Works GmbH",
+    "customer_name": "Brightwater Logistics GmbH",
+    "currency": "EUR",
+    "subtotal": "1407.05",
+    "tax": null,
+    "total": "1407.05",
+    "line_items": [
+      {
+        "description": "Server rack rental, monthly",
+        "quantity": "5",
+        "unit_price": "262.93",
+        "amount": "1314.65"
+      },
+      {
+        "description": "Cat6 network cable, 3 m",
+        "quantity": "12",
+        "unit_price": "7.70",
+        "amount": "92.40"
+      }
+    ]
+  },
+  "tags": {
+    "layout": "receipt",
+    "locale": "de",
+    "scanned": false,
+    "multipage": false,
+    "currency_style": "symbol",
+    "no_due_date": false,
+    "tax_exempt": true,
+    "po_number": false,
+    "order_date": true,
+    "previous_invoice": false,
+    "ambiguous_date": false,
+    "invoice_number_label": "Document number",
+    "total_label": "Amount payable",
+    "new_locale": false
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "document": "0012",
+  "invoice": {
+    "invoice_number": "INV-2026-96814",
+    "invoice_date": "2026-10-21",
+    "due_date": null,
+    "vendor_name": "Bluebird Consulting Limited",
+    "customer_name": "Tidewater Analytics Limited",
+    "currency": "GBP",
+    "subtotal": "2731.49",
+    "tax": "546.30",
+    "total": "3277.79",
+    "line_items": [
+      {
+        "description": "Consulting, senior engineer (hours)",
+        "quantity": "7.5",
+        "unit_price": "102.32",
+        "amount": "767.40"
+      },
+      {
+        "description": "Translation, per 1,000 words",
+        "quantity": "5",
+        "unit_price": "65.18",
+        "amount": "325.90"
+      },
+      {
+        "description": "Laptop stand, aluminium",
+        "quantity": "4",
+        "unit_price": "34.17",
+        "amount": "136.68"
+      },
+      {
+        "description": "Delivery and handling",
+        "quantity": "3",
+        "unit_price": "25.67",
+        "amount": "77.01"
+      },
+      {
+        "description": "Whiteboard markers, pack of 12",
+        "quantity": "6",
+        "unit_price": "14.03",
+        "amount": "84.18"
+      },
+      {
+        "description": "27-inch monitor",
+        "quantity": "4",
+        "unit_price": "335.08",
+        "amount": "1340.32"
+      }
+    ]
+  },
+  "tags": {
+    "layout": "boxed",
+    "locale": "uk",
+    "scanned": false,
+    "multipage": false,
+    "currency_style": "code",
+    "no_due_date": true,
+    "tax_exempt": false,
+    "po_number": true,
+    "order_date": false,
+    "previous_invoice": false,
+    "ambiguous_date": false,
+    "invoice_number_label": "Document number",
+    "total_label": "Grand total",
+    "new_locale": false
+  }
+}

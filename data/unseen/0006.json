@@ -1,0 +1,62 @@
+{
+  "document": "0006",
+  "invoice": {
+    "invoice_number": "74663",
+    "invoice_date": "2026-02-07",
+    "due_date": "2026-02-21",
+    "vendor_name": "Willow Labs GmbH",
+    "customer_name": "Oakridge Systems GmbH",
+    "currency": "EUR",
+    "subtotal": "6628.68",
+    "tax": "1259.45",
+    "total": "7888.13",
+    "line_items": [
+      {
+        "description": "Office chair, ergonomic",
+        "quantity": "8",
+        "unit_price": "364.14",
+        "amount": "2913.12"
+      },
+      {
+        "description": "27-inch monitor",
+        "quantity": "8",
+        "unit_price": "333.93",
+        "amount": "2671.44"
+      },
+      {
+        "description": "Shipping cartons, bundle of 25",
+        "quantity": "2",
+        "unit_price": "37.53",
+        "amount": "75.06"
+      },
+      {
+        "description": "Delivery and handling",
+        "quantity": "11",
+        "unit_price": "35.11",
+        "amount": "386.21"
+      },
+      {
+        "description": "Translation, per 1,000 words",
+        "quantity": "5",
+        "unit_price": "116.57",
+        "amount": "582.85"
+      }
+    ]
+  },
+  "tags": {
+    "layout": "boxed",
+    "locale": "de",
+    "scanned": false,
+    "multipage": false,
+    "currency_style": "code",
+    "no_due_date": false,
+    "tax_exempt": false,
+    "po_number": false,
+    "order_date": true,
+    "previous_invoice": true,
+    "ambiguous_date": true,
+    "invoice_number_label": "Document number",
+    "total_label": "Amount payable",
+    "new_locale": false
+  }
+}

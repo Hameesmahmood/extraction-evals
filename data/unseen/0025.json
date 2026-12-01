@@ -1,0 +1,68 @@
+{
+  "document": "0025",
+  "invoice": {
+    "invoice_number": "M002892",
+    "invoice_date": "2026-02-23",
+    "due_date": "2026-03-25",
+    "vendor_name": "Northwind Logistics GmbH",
+    "customer_name": "Tidewater Software GmbH",
+    "currency": "EUR",
+    "subtotal": "7282.95",
+    "tax": null,
+    "total": "7282.95",
+    "line_items": [
+      {
+        "description": "Toner cartridge, black",
+        "quantity": "11",
+        "unit_price": "73.01",
+        "amount": "803.11"
+      },
+      {
+        "description": "Office chair, ergonomic",
+        "quantity": "5",
+        "unit_price": "418.29",
+        "amount": "2091.45"
+      },
+      {
+        "description": "Website hosting, monthly",
+        "quantity": "12",
+        "unit_price": "20.76",
+        "amount": "249.12"
+      },
+      {
+        "description": "Consulting, senior engineer (hours)",
+        "quantity": "16",
+        "unit_price": "145.01",
+        "amount": "2320.16"
+      },
+      {
+        "description": "Laptop stand, aluminium",
+        "quantity": "11",
+        "unit_price": "49.41",
+        "amount": "543.51"
+      },
+      {
+        "description": "Data migration (hours)",
+        "quantity": "12",
+        "unit_price": "106.30",
+        "amount": "1275.60"
+      }
+    ]
+  },
+  "tags": {
+    "layout": "receipt",
+    "locale": "de",
+    "scanned": false,
+    "multipage": false,
+    "currency_style": "code",
+    "no_due_date": false,
+    "tax_exempt": true,
+    "po_number": false,
+    "order_date": false,
+    "previous_invoice": false,
+    "ambiguous_date": false,
+    "invoice_number_label": "Invoice ID",
+    "total_label": "Total payable",
+    "new_locale": false
+  }
+}

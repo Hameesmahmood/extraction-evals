@@ -1,0 +1,44 @@
+{
+  "document": "0026",
+  "invoice": {
+    "invoice_number": "2026/5811",
+    "invoice_date": "2026-04-08",
+    "due_date": "2026-06-07",
+    "vendor_name": "Willow Systems LLC",
+    "customer_name": "Northwind Supplies Inc.",
+    "currency": "USD",
+    "subtotal": "518.96",
+    "tax": "42.81",
+    "total": "561.77",
+    "line_items": [
+      {
+        "description": "Wireless keyboard and mouse",
+        "quantity": "8",
+        "unit_price": "36.34",
+        "amount": "290.72"
+      },
+      {
+        "description": "A4 copy paper, box of 5 reams",
+        "quantity": "8",
+        "unit_price": "28.53",
+        "amount": "228.24"
+      }
+    ]
+  },
+  "tags": {
+    "layout": "boxed",
+    "locale": "us",
+    "scanned": false,
+    "multipage": false,
+    "currency_style": "symbol",
+    "no_due_date": false,
+    "tax_exempt": false,
+    "po_number": true,
+    "order_date": false,
+    "previous_invoice": false,
+    "ambiguous_date": false,
+    "invoice_number_label": "Document number",
+    "total_label": "Grand total",
+    "new_locale": false
+  }
+}

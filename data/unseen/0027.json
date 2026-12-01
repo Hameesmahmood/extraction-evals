@@ -1,0 +1,50 @@
+{
+  "document": "0027",
+  "invoice": {
+    "invoice_number": "15722",
+    "invoice_date": "2026-01-30",
+    "due_date": null,
+    "vendor_name": "Kestrel Studio SARL",
+    "customer_name": "Willow Outfitters SARL",
+    "currency": "EUR",
+    "subtotal": "4040.30",
+    "tax": "808.06",
+    "total": "4848.36",
+    "line_items": [
+      {
+        "description": "27-inch monitor",
+        "quantity": "10",
+        "unit_price": "359.53",
+        "amount": "3595.30"
+      },
+      {
+        "description": "Wireless keyboard and mouse",
+        "quantity": "5",
+        "unit_price": "60.93",
+        "amount": "304.65"
+      },
+      {
+        "description": "Shipping cartons, bundle of 25",
+        "quantity": "5",
+        "unit_price": "28.07",
+        "amount": "140.35"
+      }
+    ]
+  },
+  "tags": {
+    "layout": "receipt",
+    "locale": "fr",
+    "scanned": false,
+    "multipage": false,
+    "currency_style": "code",
+    "no_due_date": true,
+    "tax_exempt": false,
+    "po_number": true,
+    "order_date": false,
+    "previous_invoice": false,
+    "ambiguous_date": false,
+    "invoice_number_label": "Document number",
+    "total_label": "Grand total",
+    "new_locale": false
+  }
+}

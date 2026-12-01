@@ -43,7 +43,7 @@ def norm_currency(value) -> str | None:
     return _SYMBOLS.get(text, text.upper()) or None
 
 
-_DATE_FORMATS = ("%Y-%m-%d", "%d %B %Y", "%B %d, %Y", "%d %b %Y", "%b %d, %Y")
+_DATE_FORMATS = ("%Y-%m-%d", "%d %B %Y", "%B %d, %Y", "%d %b %Y", "%b %d, %Y", "%d-%b-%Y")
 
 
 def norm_date(value):

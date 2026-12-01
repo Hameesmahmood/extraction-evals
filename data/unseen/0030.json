@@ -1,0 +1,44 @@
+{
+  "document": "0030",
+  "invoice": {
+    "invoice_number": "47837",
+    "invoice_date": "2026-10-02",
+    "due_date": "2026-11-01",
+    "vendor_name": "Granite Engineering LLP",
+    "customer_name": "Lakeside Logistics Pvt. Ltd.",
+    "currency": "INR",
+    "subtotal": "784.78",
+    "tax": "141.26",
+    "total": "926.04",
+    "line_items": [
+      {
+        "description": "Toner cartridge, black",
+        "quantity": "6",
+        "unit_price": "87.73",
+        "amount": "526.38"
+      },
+      {
+        "description": "Laptop stand, aluminium",
+        "quantity": "8",
+        "unit_price": "32.30",
+        "amount": "258.40"
+      }
+    ]
+  },
+  "tags": {
+    "layout": "boxed",
+    "locale": "in",
+    "scanned": false,
+    "multipage": false,
+    "currency_style": "symbol",
+    "no_due_date": false,
+    "tax_exempt": false,
+    "po_number": true,
+    "order_date": true,
+    "previous_invoice": false,
+    "ambiguous_date": false,
+    "invoice_number_label": "Invoice ID",
+    "total_label": "Total payable",
+    "new_locale": true
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "document": "0023",
+  "invoice": {
+    "invoice_number": "B066192",
+    "invoice_date": "2026-07-14",
+    "due_date": "2026-08-13",
+    "vendor_name": "Juniper Engineering GmbH",
+    "customer_name": "Oakridge Outfitters GmbH",
+    "currency": "EUR",
+    "subtotal": "7591.51",
+    "tax": "1442.39",
+    "total": "9033.90",
+    "line_items": [
+      {
+        "description": "Data migration (hours)",
+        "quantity": "12",
+        "unit_price": "109.67",
+        "amount": "1316.04"
+      },
+      {
+        "description": "A4 copy paper, box of 5 reams",
+        "quantity": "11",
+        "unit_price": "25.94",
+        "amount": "285.34"
+      },
+      {
+        "description": "USB-C docking station",
+        "quantity": "3",
+        "unit_price": "108.16",
+        "amount": "324.48"
+      },
+      {
+        "description": "Office chair, ergonomic",
+        "quantity": "10",
+        "unit_price": "244.17",
+        "amount": "2441.70"
+      },
+      {
+        "description": "Delivery and handling",
+        "quantity": "9",
+        "unit_price": "43.65",
+        "amount": "392.85"
+      },
+      {
+        "description": "Server rack rental, monthly",
+        "quantity": "10",
+        "unit_price": "283.11",
+        "amount": "2831.10"
+      }
+    ]
+  },
+  "tags": {
+    "layout": "receipt",
+    "locale": "de",
+    "scanned": false,
+    "multipage": false,
+    "currency_style": "code",
+    "no_due_date": false,
+    "tax_exempt": false,
+    "po_number": false,
+    "order_date": true,
+    "previous_invoice": true,
+    "ambiguous_date": false,
+    "invoice_number_label": "Invoice ID",
+    "total_label": "Amount payable",
+    "new_locale": false
+  }
+}

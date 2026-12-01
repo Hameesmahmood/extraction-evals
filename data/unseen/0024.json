@@ -1,0 +1,44 @@
+{
+  "document": "0024",
+  "invoice": {
+    "invoice_number": "M028127",
+    "invoice_date": "2026-04-25",
+    "due_date": "2026-05-09",
+    "vendor_name": "Oakridge Labs GmbH",
+    "customer_name": "Juniper Systems GmbH",
+    "currency": "EUR",
+    "subtotal": "3444.93",
+    "tax": "654.54",
+    "total": "4099.47",
+    "line_items": [
+      {
+        "description": "Project management (hours)",
+        "quantity": "12",
+        "unit_price": "107.32",
+        "amount": "1287.84"
+      },
+      {
+        "description": "Design review workshop",
+        "quantity": "3",
+        "unit_price": "719.03",
+        "amount": "2157.09"
+      }
+    ]
+  },
+  "tags": {
+    "layout": "boxed",
+    "locale": "de",
+    "scanned": false,
+    "multipage": false,
+    "currency_style": "code",
+    "no_due_date": false,
+    "tax_exempt": false,
+    "po_number": true,
+    "order_date": false,
+    "previous_invoice": false,
+    "ambiguous_date": false,
+    "invoice_number_label": "Document number",
+    "total_label": "Amount payable",
+    "new_locale": false
+  }
+}

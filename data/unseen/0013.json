@@ -1,0 +1,50 @@
+{
+  "document": "0013",
+  "invoice": {
+    "invoice_number": "B096602",
+    "invoice_date": "2026-06-01",
+    "due_date": null,
+    "vendor_name": "Meridian Consulting Inc.",
+    "customer_name": "Foxglove Supplies Inc.",
+    "currency": "USD",
+    "subtotal": "413.62",
+    "tax": "34.12",
+    "total": "447.74",
+    "line_items": [
+      {
+        "description": "Website hosting, monthly",
+        "quantity": "10",
+        "unit_price": "33.38",
+        "amount": "333.80"
+      },
+      {
+        "description": "Whiteboard markers, pack of 12",
+        "quantity": "1",
+        "unit_price": "14.84",
+        "amount": "14.84"
+      },
+      {
+        "description": "Delivery and handling",
+        "quantity": "3",
+        "unit_price": "21.66",
+        "amount": "64.98"
+      }
+    ]
+  },
+  "tags": {
+    "layout": "receipt",
+    "locale": "us",
+    "scanned": false,
+    "multipage": false,
+    "currency_style": "code",
+    "no_due_date": true,
+    "tax_exempt": false,
+    "po_number": false,
+    "order_date": true,
+    "previous_invoice": false,
+    "ambiguous_date": false,
+    "invoice_number_label": "Bill No.",
+    "total_label": "Total payable",
+    "new_locale": false
+  }
+}

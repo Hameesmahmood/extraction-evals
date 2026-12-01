@@ -1,0 +1,44 @@
+{
+  "document": "0007",
+  "invoice": {
+    "invoice_number": "11269",
+    "invoice_date": "2026-02-08",
+    "due_date": null,
+    "vendor_name": "Bluebird Outfitters Inc.",
+    "customer_name": "Juniper Trading Inc.",
+    "currency": "USD",
+    "subtotal": "2569.44",
+    "tax": null,
+    "total": "2569.44",
+    "line_items": [
+      {
+        "description": "USB-C docking station",
+        "quantity": "10",
+        "unit_price": "216.22",
+        "amount": "2162.20"
+      },
+      {
+        "description": "Data migration (hours)",
+        "quantity": "4",
+        "unit_price": "101.81",
+        "amount": "407.24"
+      }
+    ]
+  },
+  "tags": {
+    "layout": "receipt",
+    "locale": "us",
+    "scanned": false,
+    "multipage": false,
+    "currency_style": "code",
+    "no_due_date": true,
+    "tax_exempt": true,
+    "po_number": false,
+    "order_date": true,
+    "previous_invoice": false,
+    "ambiguous_date": false,
+    "invoice_number_label": "Invoice ID",
+    "total_label": "Total payable",
+    "new_locale": false
+  }
+}

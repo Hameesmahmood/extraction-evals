@@ -1,0 +1,68 @@
+{
+  "document": "0001",
+  "invoice": {
+    "invoice_number": "INV-2026-83050",
+    "invoice_date": "2026-05-08",
+    "due_date": "2026-05-22",
+    "vendor_name": "Northwind Labs Ltd.",
+    "customer_name": "Oakridge Analytics Ltd.",
+    "currency": "CAD",
+    "subtotal": "2586.76",
+    "tax": "336.28",
+    "total": "2923.04",
+    "line_items": [
+      {
+        "description": "Project management (hours)",
+        "quantity": "16",
+        "unit_price": "113.61",
+        "amount": "1817.76"
+      },
+      {
+        "description": "Delivery and handling",
+        "quantity": "3",
+        "unit_price": "12.39",
+        "amount": "37.17"
+      },
+      {
+        "description": "Shipping cartons, bundle of 25",
+        "quantity": "2",
+        "unit_price": "23.48",
+        "amount": "46.96"
+      },
+      {
+        "description": "Wireless keyboard and mouse",
+        "quantity": "1",
+        "unit_price": "38.77",
+        "amount": "38.77"
+      },
+      {
+        "description": "Server rack rental, monthly",
+        "quantity": "1",
+        "unit_price": "267.26",
+        "amount": "267.26"
+      },
+      {
+        "description": "A4 copy paper, box of 5 reams",
+        "quantity": "12",
+        "unit_price": "31.57",
+        "amount": "378.84"
+      }
+    ]
+  },
+  "tags": {
+    "layout": "receipt",
+    "locale": "ca",
+    "scanned": false,
+    "multipage": false,
+    "currency_style": "symbol",
+    "no_due_date": false,
+    "tax_exempt": false,
+    "po_number": false,
+    "order_date": true,
+    "previous_invoice": false,
+    "ambiguous_date": false,
+    "invoice_number_label": "Bill No.",
+    "total_label": "Grand total",
+    "new_locale": false
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "document": "0031",
+  "invoice": {
+    "invoice_number": "64355",
+    "invoice_date": "2026-07-15",
+    "due_date": "2026-07-29",
+    "vendor_name": "Bluebird Systems GmbH",
+    "customer_name": "Juniper Supplies GmbH",
+    "currency": "EUR",
+    "subtotal": "1342.24",
+    "tax": null,
+    "total": "1342.24",
+    "line_items": [
+      {
+        "description": "Project management (hours)",
+        "quantity": "16",
+        "unit_price": "83.89",
+        "amount": "1342.24"
+      }
+    ]
+  },
+  "tags": {
+    "layout": "receipt",
+    "locale": "de",
+    "scanned": false,
+    "multipage": false,
+    "currency_style": "symbol",
+    "no_due_date": false,
+    "tax_exempt": true,
+    "po_number": true,
+    "order_date": false,
+    "previous_invoice": false,
+    "ambiguous_date": false,
+    "invoice_number_label": "Invoice ID",
+    "total_label": "Amount payable",
+    "new_locale": false
+  }
+}

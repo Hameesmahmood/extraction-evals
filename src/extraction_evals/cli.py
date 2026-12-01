@@ -26,7 +26,7 @@ def parser() -> argparse.ArgumentParser:
     commands = root.add_subparsers(dest="command", required=True)
     commands.add_parser("generate", help="Write the synthetic invoices and their true values from fixed seeds.")
     baseline = commands.add_parser("baseline", help="Score the non-LLM rules extractor on a document set.")
-    baseline.add_argument("--set", choices=("dev", "test"), default="dev", dest="document_set")
+    baseline.add_argument("--set", choices=("dev", "test", "unseen"), default="dev", dest="document_set")
     for name, (help_text, _) in PENDING.items():
         command = commands.add_parser(name, help=help_text, description=help_text)
         command.add_argument("--offline", action="store_true", help="cached responses only; fail on a miss")
@@ -36,8 +36,8 @@ def parser() -> argparse.ArgumentParser:
 def generate() -> int:
     from extraction_evals.generate import SETS, generate_set
 
-    for name, (seed, count) in SETS.items():
-        truths = generate_set(DATA / name, seed, count)
+    for name, (seed, count, unseen) in SETS.items():
+        truths = generate_set(DATA / name, seed, count, unseen)
         scanned = sum(t.tags["scanned"] for t in truths)
         pages = sum(t.tags["multipage"] for t in truths)
         print(f"{name}: {count} invoices in {DATA / name} ({scanned} scanned, {pages} multi-page)")

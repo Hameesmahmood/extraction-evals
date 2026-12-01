@@ -1,0 +1,50 @@
+{
+  "document": "0005",
+  "invoice": {
+    "invoice_number": "28369",
+    "invoice_date": "2026-10-07",
+    "due_date": null,
+    "vendor_name": "Lakeside Trading Inc.",
+    "customer_name": "Tidewater Labs Inc.",
+    "currency": "USD",
+    "subtotal": "5470.14",
+    "tax": "451.29",
+    "total": "5921.43",
+    "line_items": [
+      {
+        "description": "Office chair, ergonomic",
+        "quantity": "3",
+        "unit_price": "301.75",
+        "amount": "905.25"
+      },
+      {
+        "description": "Training session, half day",
+        "quantity": "11",
+        "unit_price": "388.73",
+        "amount": "4276.03"
+      },
+      {
+        "description": "Laptop stand, aluminium",
+        "quantity": "11",
+        "unit_price": "26.26",
+        "amount": "288.86"
+      }
+    ]
+  },
+  "tags": {
+    "layout": "receipt",
+    "locale": "us",
+    "scanned": false,
+    "multipage": false,
+    "currency_style": "symbol",
+    "no_due_date": true,
+    "tax_exempt": false,
+    "po_number": false,
+    "order_date": false,
+    "previous_invoice": false,
+    "ambiguous_date": false,
+    "invoice_number_label": "Bill No.",
+    "total_label": "Amount payable",
+    "new_locale": false
+  }
+}

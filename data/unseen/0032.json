@@ -1,0 +1,38 @@
+{
+  "document": "0032",
+  "invoice": {
+    "invoice_number": "B038302",
+    "invoice_date": "2026-08-05",
+    "due_date": "2026-09-04",
+    "vendor_name": "Granite Supplies SAS",
+    "customer_name": "Silverline Systems SAS",
+    "currency": "EUR",
+    "subtotal": "478.60",
+    "tax": "95.72",
+    "total": "574.32",
+    "line_items": [
+      {
+        "description": "Wireless keyboard and mouse",
+        "quantity": "10",
+        "unit_price": "47.86",
+        "amount": "478.60"
+      }
+    ]
+  },
+  "tags": {
+    "layout": "boxed",
+    "locale": "fr",
+    "scanned": false,
+    "multipage": false,
+    "currency_style": "symbol",
+    "no_due_date": false,
+    "tax_exempt": false,
+    "po_number": false,
+    "order_date": true,
+    "previous_invoice": false,
+    "ambiguous_date": true,
+    "invoice_number_label": "Bill No.",
+    "total_label": "Total payable",
+    "new_locale": false
+  }
+}

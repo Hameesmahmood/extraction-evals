@@ -274,11 +274,110 @@ def _letter(p: Page, spec: Spec):
     p.para(inv.vendor_name)
 
 
+def _receipt(p: Page, spec: Spec):
+    """Unseen set only: a narrow centred column, each item over two lines."""
+    inv, num = spec.invoice, spec.locale.number
+    left, right, middle = 160, WIDTH - 160, WIDTH / 2
+
+    def dashes():
+        p.text(middle, "-" * 52, 9, align="center", grey=True)
+        p.down(14)
+
+    p.text(middle, inv.vendor_name, 13, bold=True, align="center")
+    p.down(14)
+    p.text(middle, ", ".join(spec.vendor_address), 9, align="center", grey=True)
+    p.down(24)
+    p.text(middle, "TAX INVOICE", 11, bold=True, align="center")
+    p.down(20)
+    for label, value in _meta(spec):
+        p.text(left, label, 9.5)
+        p.text(right, value, 9.5, align="right")
+        p.down(14)
+    p.text(left, f"{spec.labels['bill_to']}: {inv.customer_name}", 9.5)
+    p.down(13)
+    p.text(left, ", ".join(spec.customer_address), 9, grey=True)
+    p.down(16)
+    dashes()
+    for item in inv.line_items:
+        p.room(30)
+        p.text(left, item.description, 9.5)
+        p.down(12)
+        p.text(left + 12, f"{item.quantity:g} @ {num(item.unit_price)}", 9.5, grey=True)
+        p.text(right, num(item.amount), 9.5, align="right")
+        p.down(16)
+    dashes()
+    for label, value, bold in _totals(spec):
+        p.room(16)
+        p.text(left, label, 10, bold=bold)
+        p.text(right, value, 10, bold=bold, align="right")
+        p.down(15)
+    p.down(10)
+    for note in _notes(spec):
+        p.para(note, 8.5, width=right - left, x=left)
+
+
+def _boxed(p: Page, spec: Spec):
+    """Unseen set only: details in a grid of labelled boxes, and item columns in a different order."""
+    inv, num = spec.invoice, spec.locale.number
+    p.text(LEFT, "INVOICE", 24, bold=True)
+    top = p.y
+    for line in [inv.vendor_name, *spec.vendor_address]:
+        p.text(RIGHT, line, 9.5, align="right")
+        p.down(13)
+    p.y = min(p.y, top - 24) - 20
+    gap, height = 10, 38
+    width = (RIGHT - LEFT - 2 * gap) / 3
+
+    def box(x: float, w: float, label: str, value: str):
+        row = p.y
+        p.c.setStrokeGray(0.6)
+        p.c.rect(x, row - height + 12, w, height)
+        p.text(x + 7, label, 7.5, grey=True)
+        p.y = row - 15
+        p.text(x + 7, value, 10.5)
+        p.y = row
+
+    meta = _meta(spec)
+    for start in range(0, len(meta), 3):
+        for col, (label, value) in enumerate(meta[start : start + 3]):
+            box(LEFT + col * (width + gap), width, label, value)
+        p.down(height + gap)
+    client = f"{inv.customer_name}, {', '.join(spec.customer_address)}"
+    box(LEFT, RIGHT - LEFT, spec.labels["bill_to"], client)
+    p.down(height + 22)
+
+    cols = {"#": LEFT, "Qty": LEFT + 62, "Description": LEFT + 78, "Unit price": 460, "Amount": RIGHT}
+    p.text(cols["#"], "#", 9, bold=True)
+    p.text(cols["Qty"], "Qty", 9, bold=True, align="right")
+    p.text(cols["Description"], "Description", 9, bold=True)
+    p.text(cols["Unit price"], "Unit price", 9, bold=True, align="right")
+    p.text(cols["Amount"], "Amount", 9, bold=True, align="right")
+    p.down(6)
+    p.rule()
+    p.down(12)
+    for i, item in enumerate(inv.line_items, 1):
+        p.room(16)
+        p.text(cols["#"], str(i), 9.5, grey=True)
+        p.text(cols["Qty"], f"{item.quantity:g}", 9.5, align="right")
+        p.text(cols["Description"], item.description, 9.5)
+        p.text(cols["Unit price"], num(item.unit_price), 9.5, align="right")
+        p.text(cols["Amount"], num(item.amount), 9.5, align="right")
+        p.down(15)
+    p.rule()
+    p.down(12)
+    _totals_block(p, spec, 360)
+    p.down(14)
+    for note in _notes(spec):
+        p.para(note, 9)
+
+
 LAYOUT_FUNCTIONS = {
     "table": _table,
     "two_column": _two_column,
     "label_value": _label_value,
     "letter": _letter,
+    "receipt": _receipt,
+    "boxed": _boxed,
 }
 
 

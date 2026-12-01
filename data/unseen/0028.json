@@ -1,0 +1,38 @@
+{
+  "document": "0028",
+  "invoice": {
+    "invoice_number": "2026/94582",
+    "invoice_date": "2026-09-26",
+    "due_date": "2026-10-26",
+    "vendor_name": "Tidewater Software Inc.",
+    "customer_name": "Lakeside Trading Inc.",
+    "currency": "CAD",
+    "subtotal": "1006.74",
+    "tax": "130.88",
+    "total": "1137.62",
+    "line_items": [
+      {
+        "description": "Translation, per 1,000 words",
+        "quantity": "9",
+        "unit_price": "111.86",
+        "amount": "1006.74"
+      }
+    ]
+  },
+  "tags": {
+    "layout": "boxed",
+    "locale": "ca",
+    "scanned": false,
+    "multipage": false,
+    "currency_style": "symbol",
+    "no_due_date": false,
+    "tax_exempt": false,
+    "po_number": false,
+    "order_date": true,
+    "previous_invoice": true,
+    "ambiguous_date": false,
+    "invoice_number_label": "Invoice ID",
+    "total_label": "Amount payable",
+    "new_locale": false
+  }
+}

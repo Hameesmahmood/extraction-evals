@@ -1,0 +1,50 @@
+{
+  "document": "0010",
+  "invoice": {
+    "invoice_number": "INV-2026-29609",
+    "invoice_date": "2026-07-26",
+    "due_date": "2026-09-09",
+    "vendor_name": "Redwood Analytics SAS",
+    "customer_name": "Bluebird Consulting SARL",
+    "currency": "EUR",
+    "subtotal": "5724.72",
+    "tax": "1144.94",
+    "total": "6869.66",
+    "line_items": [
+      {
+        "description": "Consulting, senior engineer (hours)",
+        "quantity": "7.5",
+        "unit_price": "100.14",
+        "amount": "751.05"
+      },
+      {
+        "description": "Laptop stand, aluminium",
+        "quantity": "3",
+        "unit_price": "56.29",
+        "amount": "168.87"
+      },
+      {
+        "description": "Office chair, ergonomic",
+        "quantity": "12",
+        "unit_price": "400.40",
+        "amount": "4804.80"
+      }
+    ]
+  },
+  "tags": {
+    "layout": "boxed",
+    "locale": "fr",
+    "scanned": false,
+    "multipage": false,
+    "currency_style": "code",
+    "no_due_date": false,
+    "tax_exempt": false,
+    "po_number": false,
+    "order_date": true,
+    "previous_invoice": false,
+    "ambiguous_date": false,
+    "invoice_number_label": "Document number",
+    "total_label": "Grand total",
+    "new_locale": false
+  }
+}

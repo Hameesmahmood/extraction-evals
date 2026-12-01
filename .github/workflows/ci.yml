@@ -37,5 +37,7 @@ jobs:
           cp -r data "$RUNNER_TEMP/first"
           python -m extraction_evals generate
           diff -r "$RUNNER_TEMP/first" data
-      - name: Baseline on the test set
-        run: python -m extraction_evals baseline --set test
+      - name: Baseline on the test and unseen sets
+        run: |
+          python -m extraction_evals baseline --set test
+          python -m extraction_evals baseline --set unseen

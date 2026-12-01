@@ -1,0 +1,44 @@
+{
+  "document": "0029",
+  "invoice": {
+    "invoice_number": "K009098",
+    "invoice_date": "2026-06-13",
+    "due_date": "2026-06-27",
+    "vendor_name": "Oakridge Labs Inc.",
+    "customer_name": "Kestrel Engineering Inc.",
+    "currency": "USD",
+    "subtotal": "1310.68",
+    "tax": "108.13",
+    "total": "1418.81",
+    "line_items": [
+      {
+        "description": "27-inch monitor",
+        "quantity": "3",
+        "unit_price": "365.18",
+        "amount": "1095.54"
+      },
+      {
+        "description": "Office chair, ergonomic",
+        "quantity": "1",
+        "unit_price": "215.14",
+        "amount": "215.14"
+      }
+    ]
+  },
+  "tags": {
+    "layout": "receipt",
+    "locale": "us",
+    "scanned": false,
+    "multipage": false,
+    "currency_style": "code",
+    "no_due_date": false,
+    "tax_exempt": false,
+    "po_number": false,
+    "order_date": false,
+    "previous_invoice": false,
+    "ambiguous_date": false,
+    "invoice_number_label": "Document number",
+    "total_label": "Amount payable",
+    "new_locale": false
+  }
+}

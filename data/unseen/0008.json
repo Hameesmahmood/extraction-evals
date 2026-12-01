@@ -1,0 +1,50 @@
+{
+  "document": "0008",
+  "invoice": {
+    "invoice_number": "INV-2026-71862",
+    "invoice_date": "2026-10-12",
+    "due_date": null,
+    "vendor_name": "Kestrel Consulting LLC",
+    "customer_name": "Brightwater Consulting Inc.",
+    "currency": "USD",
+    "subtotal": "1775.34",
+    "tax": null,
+    "total": "1775.34",
+    "line_items": [
+      {
+        "description": "Server rack rental, monthly",
+        "quantity": "5",
+        "unit_price": "255.86",
+        "amount": "1279.30"
+      },
+      {
+        "description": "USB-C docking station",
+        "quantity": "3",
+        "unit_price": "123.76",
+        "amount": "371.28"
+      },
+      {
+        "description": "Data migration (hours)",
+        "quantity": "1.5",
+        "unit_price": "83.17",
+        "amount": "124.76"
+      }
+    ]
+  },
+  "tags": {
+    "layout": "boxed",
+    "locale": "us",
+    "scanned": false,
+    "multipage": false,
+    "currency_style": "symbol",
+    "no_due_date": true,
+    "tax_exempt": true,
+    "po_number": false,
+    "order_date": false,
+    "previous_invoice": false,
+    "ambiguous_date": false,
+    "invoice_number_label": "Bill No.",
+    "total_label": "Total payable",
+    "new_locale": false
+  }
+}

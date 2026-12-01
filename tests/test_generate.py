@@ -82,3 +82,27 @@ def test_locales_write_dates_and_amounts_their_own_way():
     assert by_code["fr"].amount(amount, "code") == "1 234,50 EUR"
     assert by_code["us"].amount(amount, "symbol") == "$1,234.50"
     assert by_code["ca"].amount(amount, "code") == "CAD 1,234.50"
+
+
+def test_the_unseen_set_uses_only_layouts_labels_and_locales_the_others_never_do(tmp_path):
+    from extraction_evals.generate.content import LABELS, UNSEEN_LABELS, UNSEEN_LAYOUTS, UNSEEN_LOCALES
+
+    truths = generate_set(tmp_path, seed=5, count=16, unseen=True)
+    assert {t.tags["layout"] for t in truths} == set(UNSEEN_LAYOUTS)
+    assert not any(t.tags["scanned"] for t in truths)
+    assert all(t.tags["invoice_number_label"] in UNSEEN_LABELS["invoice_number"] for t in truths)
+    assert not set(UNSEEN_LABELS["invoice_number"]) & set(LABELS["invoice_number"])
+    assert {t.tags["locale"] for t in truths if t.tags["new_locale"]} <= {loc.code for loc in UNSEEN_LOCALES}
+    for t in truths:
+        assert t.invoice.invoice_number in text_layer((tmp_path / f"{t.document}.pdf").read_bytes())
+
+
+def test_swiss_and_indian_formats():
+    from extraction_evals.generate.content import UNSEEN_LOCALES
+
+    ch, india = UNSEEN_LOCALES
+    assert ch.amount(Decimal("1234.50"), "code") == "CHF 1'234.50"
+    assert india.amount(Decimal("123456.50"), "symbol") == "Rs. 1,23,456.50"
+    assert india.number(Decimal("12345678.00")) == "1,23,45,678.00"
+    assert india.number(Decimal("999.00")) == "999.00"
+    assert (ch.date(date(2026, 3, 4)), india.date(date(2026, 3, 4))) == ("4.3.2026", "04-Mar-2026")

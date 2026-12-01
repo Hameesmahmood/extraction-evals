@@ -1,0 +1,38 @@
+{
+  "document": "0004",
+  "invoice": {
+    "invoice_number": "2026/45017",
+    "invoice_date": "2026-01-14",
+    "due_date": "2026-01-28",
+    "vendor_name": "Redwood Studio Limited",
+    "customer_name": "Foxglove Analytics Ltd",
+    "currency": "GBP",
+    "subtotal": "227.04",
+    "tax": "45.41",
+    "total": "272.45",
+    "line_items": [
+      {
+        "description": "Shipping cartons, bundle of 25",
+        "quantity": "11",
+        "unit_price": "20.64",
+        "amount": "227.04"
+      }
+    ]
+  },
+  "tags": {
+    "layout": "boxed",
+    "locale": "uk",
+    "scanned": false,
+    "multipage": false,
+    "currency_style": "symbol",
+    "no_due_date": false,
+    "tax_exempt": false,
+    "po_number": true,
+    "order_date": true,
+    "previous_invoice": false,
+    "ambiguous_date": false,
+    "invoice_number_label": "Invoice ID",
+    "total_label": "Total payable",
+    "new_locale": false
+  }
+}

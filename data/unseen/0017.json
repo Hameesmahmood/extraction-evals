@@ -1,0 +1,50 @@
+{
+  "document": "0017",
+  "invoice": {
+    "invoice_number": "INV-2026-15851",
+    "invoice_date": "2026-08-14",
+    "due_date": null,
+    "vendor_name": "Summit Consulting Pvt. Ltd.",
+    "customer_name": "Redwood Trading LLP",
+    "currency": "INR",
+    "subtotal": "5941.54",
+    "tax": "1069.48",
+    "total": "7011.02",
+    "line_items": [
+      {
+        "description": "Training session, half day",
+        "quantity": "12",
+        "unit_price": "434.75",
+        "amount": "5217.00"
+      },
+      {
+        "description": "Wireless keyboard and mouse",
+        "quantity": "7",
+        "unit_price": "53.86",
+        "amount": "377.02"
+      },
+      {
+        "description": "Laptop stand, aluminium",
+        "quantity": "12",
+        "unit_price": "28.96",
+        "amount": "347.52"
+      }
+    ]
+  },
+  "tags": {
+    "layout": "receipt",
+    "locale": "in",
+    "scanned": false,
+    "multipage": false,
+    "currency_style": "code",
+    "no_due_date": true,
+    "tax_exempt": false,
+    "po_number": false,
+    "order_date": false,
+    "previous_invoice": false,
+    "ambiguous_date": false,
+    "invoice_number_label": "Invoice ID",
+    "total_label": "Total payable",
+    "new_locale": true
+  }
+}

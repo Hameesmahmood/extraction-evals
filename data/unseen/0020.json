@@ -1,0 +1,38 @@
+{
+  "document": "0020",
+  "invoice": {
+    "invoice_number": "K077411",
+    "invoice_date": "2026-01-12",
+    "due_date": "2026-01-26",
+    "vendor_name": "Silverline Consulting AG",
+    "customer_name": "Granite Labs SA",
+    "currency": "CHF",
+    "subtotal": "301.02",
+    "tax": "24.38",
+    "total": "325.40",
+    "line_items": [
+      {
+        "description": "USB-C docking station",
+        "quantity": "3",
+        "unit_price": "100.34",
+        "amount": "301.02"
+      }
+    ]
+  },
+  "tags": {
+    "layout": "boxed",
+    "locale": "ch",
+    "scanned": false,
+    "multipage": false,
+    "currency_style": "code",
+    "no_due_date": false,
+    "tax_exempt": false,
+    "po_number": false,
+    "order_date": false,
+    "previous_invoice": false,
+    "ambiguous_date": true,
+    "invoice_number_label": "Document number",
+    "total_label": "Total payable",
+    "new_locale": true
+  }
+}

@@ -13,6 +13,8 @@ from decimal import ROUND_HALF_UP, Decimal
 from extraction_evals.schema import Invoice, LineItem
 
 LAYOUTS = ("table", "two_column", "label_value", "letter")
+# Only in the unseen set: layouts, labels and locales that neither the dev nor the test set contains.
+UNSEEN_LAYOUTS = ("receipt", "boxed")
 CENTS = Decimal("0.01")
 MONTHS = (
     "January",
@@ -32,6 +34,17 @@ MONTHS = (
 
 def money(value: Decimal) -> Decimal:
     return value.quantize(CENTS, rounding=ROUND_HALF_UP)
+
+
+def _lakh(value: Decimal) -> str:
+    """Indian grouping: the last three digits, then pairs, so 123456.5 is "1,23,456.50"."""
+    whole, cents = f"{value:.2f}".split(".")
+    head, tail = whole[:-3], whole[-3:]
+    groups = []
+    while len(head) > 2:
+        groups.insert(0, head[-2:])
+        head = head[:-2]
+    return ",".join(([head] if head else []) + groups + [tail]) + "." + cents
 
 
 @dataclass(frozen=True)
@@ -55,6 +68,8 @@ class Locale:
             "de": f"{d.day:02d}.{d.month:02d}.{d.year}",
             "fr": f"{d.day:02d}/{d.month:02d}/{d.year}",  # day first: 04/03/2026 is 4 March
             "ca": d.isoformat(),
+            "ch": f"{d.day}.{d.month}.{d.year}",
+            "in": f"{d.day:02d}-{month[:3]}-{d.year}",
         }[self.code]
 
     def number(self, value: Decimal) -> str:
@@ -63,6 +78,10 @@ class Locale:
             return text.replace(",", "_").replace(".", ",").replace("_", ".")
         if self.code == "fr":
             return text.replace(",", " ").replace(".", ",")
+        if self.code == "ch":
+            return text.replace(",", "'")
+        if self.code == "in":
+            return _lakh(value)
         return text
 
     def amount(self, value: Decimal, style: str) -> str:
@@ -101,6 +120,22 @@ LABELS = {
     "bill_to": ("Bill to", "Customer", "Billed to", "Invoice to"),
     "subtotal": ("Subtotal", "Net amount", "Total before tax"),
     "total": ("Total", "Amount due", "Total due", "Balance due"),
+}
+
+UNSEEN_LOCALES = (
+    Locale("ch", "CHF", "CHF ", False, "VAT", Decimal("0.081"), ("AG", "SA"), ("Basel", "Bern", "Lausanne", "Lucerne")),
+    Locale(
+        "in", "INR", "Rs. ", False, "GST", Decimal("0.18"), ("Pvt. Ltd.", "LLP"), ("Pune", "Jaipur", "Kochi", "Indore")
+    ),
+)
+
+UNSEEN_LABELS = {
+    "invoice_number": ("Bill No.", "Document number", "Invoice ID"),
+    "invoice_date": ("Billing date", "Dated", "Date issued"),
+    "due_date": ("Payment deadline", "Settle by", "Payable before"),
+    "bill_to": ("Sold to", "Client", "Recipient"),
+    "subtotal": ("Net total", "Sum of items", "Goods value"),
+    "total": ("Grand total", "Total payable", "Amount payable"),
 }
 
 FIRST = (
@@ -227,12 +262,17 @@ def _line_items(rng: random.Random, count: int) -> list[LineItem]:
     return items
 
 
-def make_spec(rng: random.Random, index: int, document: str) -> Spec:
+def make_spec(rng: random.Random, index: int, document: str, unseen: bool = False) -> Spec:
+    """One invoice. `unseen` draws from layouts, labels and locales the dev and test sets never use, and
+    has no scans, so a drop in accuracy there comes from the variation alone."""
     # Layout and scanning are spread evenly: one invoice in four is scanned, and in every run of 16 each
     # layout is scanned once. Everything else is random.
-    layout = LAYOUTS[index % len(LAYOUTS)]
-    scanned = index % 16 in (0, 5, 10, 15)
-    locale = rng.choice(LOCALES)
+    if unseen:
+        layout, scanned = UNSEEN_LAYOUTS[index % len(UNSEEN_LAYOUTS)], False
+        locale = rng.choice(LOCALES + UNSEEN_LOCALES)
+    else:
+        layout, scanned = LAYOUTS[index % len(LAYOUTS)], index % 16 in (0, 5, 10, 15)
+        locale = rng.choice(LOCALES)
     multipage = rng.random() < 0.15
 
     issued = date(2026, 1, 1) + timedelta(days=rng.randint(0, 300))
@@ -263,7 +303,7 @@ def make_spec(rng: random.Random, index: int, document: str) -> Spec:
         scanned=scanned,
         multipage=multipage,
         currency_style=rng.choice(("symbol", "code")),
-        labels={name: rng.choice(options) for name, options in LABELS.items()},
+        labels={name: rng.choice(options) for name, options in (UNSEEN_LABELS if unseen else LABELS).items()},
         vendor_address=_address(rng, locale),
         customer_address=_address(rng, locale),
     )
@@ -292,8 +332,10 @@ def make_spec(rng: random.Random, index: int, document: str) -> Spec:
         "order_date": spec.order_date is not None,
         "previous_invoice": spec.previous_invoice is not None,
         # 04/03/2026 reads as 3 April to anyone assuming month first.
-        "ambiguous_date": locale.code in ("de", "fr") and issued.day <= 12 and issued.day != issued.month,
+        "ambiguous_date": locale.code in ("de", "fr", "ch") and issued.day <= 12 and issued.day != issued.month,
         "invoice_number_label": spec.labels["invoice_number"],
         "total_label": spec.labels["total"],
     }
+    if unseen:
+        spec.tags["new_locale"] = locale in UNSEEN_LOCALES
     return spec

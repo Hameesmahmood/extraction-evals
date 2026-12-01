@@ -12,10 +12,12 @@ from extraction_evals.generate.render import render, scan
 from extraction_evals.schema import Truth
 
 # The development set is for writing prompts and the baseline's rules; the test set is only for scoring.
-SETS = {"dev": (1001, 24), "test": (2002, 120)}
+# The unseen set is scored too, but its layouts, labels and locales appear in neither of the others: it
+# measures how each method copes with documents it wasn't built for. Name: (seed, count, unseen).
+SETS = {"dev": (1001, 24, False), "test": (2002, 120, False), "unseen": (3003, 32, True)}
 
 
-def generate_set(directory: Path, seed: int, count: int) -> list[Truth]:
+def generate_set(directory: Path, seed: int, count: int, unseen: bool = False) -> list[Truth]:
     directory.mkdir(parents=True, exist_ok=True)
     # Remove only what this function writes, so a smaller set leaves no stale documents behind.
     for old in [*directory.glob("*.pdf"), *directory.glob("*.json")]:
@@ -24,7 +26,7 @@ def generate_set(directory: Path, seed: int, count: int) -> list[Truth]:
     truths = []
     for index in range(count):
         name = f"{index + 1:04d}"
-        spec = make_spec(rng, index, name)
+        spec = make_spec(rng, index, name, unseen)
         pdf = render(spec)
         # Tagged from the rendered document, not the plan: a long invoice in a compact layout can still fit.
         spec.tags["multipage"] = len(PdfReader(io.BytesIO(pdf)).pages) > 1

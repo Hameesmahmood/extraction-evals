@@ -1,0 +1,62 @@
+{
+  "document": "0019",
+  "invoice": {
+    "invoice_number": "K052412",
+    "invoice_date": "2026-09-17",
+    "due_date": "2026-11-01",
+    "vendor_name": "Summit Studio AG",
+    "customer_name": "Tidewater Systems AG",
+    "currency": "CHF",
+    "subtotal": "9182.79",
+    "tax": "743.81",
+    "total": "9926.60",
+    "line_items": [
+      {
+        "description": "Software licence, annual seat",
+        "quantity": "10",
+        "unit_price": "403.33",
+        "amount": "4033.30"
+      },
+      {
+        "description": "Data migration (hours)",
+        "quantity": "16",
+        "unit_price": "136.66",
+        "amount": "2186.56"
+      },
+      {
+        "description": "A4 copy paper, box of 5 reams",
+        "quantity": "8",
+        "unit_price": "22.36",
+        "amount": "178.88"
+      },
+      {
+        "description": "Office chair, ergonomic",
+        "quantity": "6",
+        "unit_price": "298.90",
+        "amount": "1793.40"
+      },
+      {
+        "description": "USB-C docking station",
+        "quantity": "5",
+        "unit_price": "198.13",
+        "amount": "990.65"
+      }
+    ]
+  },
+  "tags": {
+    "layout": "receipt",
+    "locale": "ch",
+    "scanned": false,
+    "multipage": false,
+    "currency_style": "symbol",
+    "no_due_date": false,
+    "tax_exempt": false,
+    "po_number": true,
+    "order_date": true,
+    "previous_invoice": true,
+    "ambiguous_date": false,
+    "invoice_number_label": "Invoice ID",
+    "total_label": "Total payable",
+    "new_locale": true
+  }
+}

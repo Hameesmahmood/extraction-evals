@@ -1,0 +1,56 @@
+{
+  "document": "0018",
+  "invoice": {
+    "invoice_number": "INV-2026-75900",
+    "invoice_date": "2026-09-26",
+    "due_date": "2026-11-25",
+    "vendor_name": "Granite Labs SARL",
+    "customer_name": "Juniper Trading SARL",
+    "currency": "EUR",
+    "subtotal": "4447.38",
+    "tax": "889.48",
+    "total": "5336.86",
+    "line_items": [
+      {
+        "description": "Toner cartridge, black",
+        "quantity": "8",
+        "unit_price": "78.41",
+        "amount": "627.28"
+      },
+      {
+        "description": "Software licence, annual seat",
+        "quantity": "8",
+        "unit_price": "366.38",
+        "amount": "2931.04"
+      },
+      {
+        "description": "Data migration (hours)",
+        "quantity": "7.5",
+        "unit_price": "117.29",
+        "amount": "879.68"
+      },
+      {
+        "description": "Whiteboard markers, pack of 12",
+        "quantity": "1",
+        "unit_price": "9.38",
+        "amount": "9.38"
+      }
+    ]
+  },
+  "tags": {
+    "layout": "boxed",
+    "locale": "fr",
+    "scanned": false,
+    "multipage": false,
+    "currency_style": "symbol",
+    "no_due_date": false,
+    "tax_exempt": false,
+    "po_number": true,
+    "order_date": true,
+    "previous_invoice": true,
+    "ambiguous_date": false,
+    "invoice_number_label": "Document number",
+    "total_label": "Amount payable",
+    "new_locale": false
+  }
+}
