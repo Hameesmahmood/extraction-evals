@@ -22,10 +22,20 @@ jobs:
         run: ruff check . && ruff format --check .
       - name: Tests (offline; no API keys)
         run: pytest
-      - name: The committed documents are exactly what the generator writes
+      - name: The committed documents are what the generator writes
         run: |
           python -m extraction_evals generate
-          git status --porcelain data
-          git diff --quiet --exit-code data
+          # Answers and text PDFs must match the committed files byte for byte. Scans can't: PDFium's
+          # rendering and the JPEG encoding differ between platform builds. So scans are checked for
+          # repeatability instead: a second run on this machine must write the same bytes.
+          python - <<'EOF'
+          import json, pathlib, subprocess, sys
+          answers = sorted(pathlib.Path("data").rglob("*.json"))
+          text_pdfs = [p.with_suffix(".pdf") for p in answers if not json.loads(p.read_text())["tags"]["scanned"]]
+          sys.exit(subprocess.run(["git", "diff", "--exit-code", "--stat", "--", *map(str, answers + text_pdfs)]).returncode)
+          EOF
+          cp -r data "$RUNNER_TEMP/first"
+          python -m extraction_evals generate
+          diff -r "$RUNNER_TEMP/first" data
       - name: Baseline on the test set
         run: python -m extraction_evals baseline --set test

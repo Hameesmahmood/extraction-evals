@@ -133,6 +133,11 @@ breaks.
   item count, and one with 30 items fitted on a single page in a compact layout. Long invoices now
   have 40 to 50 items, and the tag is set from the page count.
 - **One invoice in four is scanned, exactly:** in every run of 16, each layout is scanned once.
+- **Scans aren't byte-identical across platforms.** Text PDFs and answer files regenerate exactly
+  on Linux and macOS, but scans are rendered by PDFium and encoded as JPEG, whose bytes depend on the
+  platform build. The committed documents are the source of truth, and cached responses are keyed to
+  their bytes. CI checks answers and text PDFs against the committed files, and checks that scans
+  regenerate identically on the same machine.
 - **The baseline's rules were written against the development set only**, and scored on the test
   set once. On development documents with a text layer it gets every field right, and on scans
   nothing, since it has no OCR. That's the honest shape of a rules extractor on regular templates,
