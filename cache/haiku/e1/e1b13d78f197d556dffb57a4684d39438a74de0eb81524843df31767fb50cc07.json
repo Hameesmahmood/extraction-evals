@@ -1,0 +1,63 @@
+{
+  "document": "0019",
+  "mode": "pdf",
+  "model": "claude-haiku-5-5",
+  "response": {
+    "data": {
+      "currency": "EUR",
+      "customer_name": "Northwind Logistics GmbH",
+      "due_date": "2026-08-30",
+      "invoice_date": "2026-07-01",
+      "invoice_number": "2026/19547",
+      "line_items": [
+        {
+          "amount": 37.25,
+          "description": "Cat6 network cable, 3 m",
+          "quantity": 5,
+          "unit_price": 7.45
+        },
+        {
+          "amount": 215.34,
+          "description": "Consulting, senior engineer (hours)",
+          "quantity": 1.5,
+          "unit_price": 143.56
+        },
+        {
+          "amount": 47.37,
+          "description": "Delivery and handling",
+          "quantity": 3,
+          "unit_price": 15.79
+        },
+        {
+          "amount": 103.08,
+          "description": "A4 copy paper, box of 5 reams",
+          "quantity": 4,
+          "unit_price": 25.77
+        },
+        {
+          "amount": 468.72,
+          "description": "Data migration (hours)",
+          "quantity": 4,
+          "unit_price": 117.18
+        },
+        {
+          "amount": 83.92,
+          "description": "Whiteboard markers, pack of 12",
+          "quantity": 8,
+          "unit_price": 10.49
+        }
+      ],
+      "subtotal": 955.68,
+      "tax": 181.58,
+      "total": 1137.26,
+      "vendor_name": "Granite Trading GmbH"
+    },
+    "input_tokens": 2724,
+    "latency_s": 2.019,
+    "output_tokens": 373,
+    "problem": "",
+    "raw": "{\"invoice_number\":\"2026/19547\",\"invoice_date\":\"2026-07-01\",\"due_date\":\"2026-08-30\",\"vendor_name\":\"Granite Trading GmbH\",\"customer_name\":\"Northwind Logistics GmbH\",\"currency\":\"EUR\",\"subtotal\":955.68,\"tax\":181.58,\"total\":1137.26,\"line_items\":[{\"description\":\"Cat6 network cable, 3 m\",\"quantity\":5,\"unit_price\":7.45,\"amount\":37.25},{\"description\":\"Consulting, senior engineer (hours)\",\"quantity\":1.5,\"unit_price\":143.56,\"amount\":215.34},{\"description\":\"Delivery and handling\",\"quantity\":3,\"unit_price\":15.79,\"amount\":47.37},{\"description\":\"A4 copy paper, box of 5 reams\",\"quantity\":4,\"unit_price\":25.77,\"amount\":103.08},{\"description\":\"Data migration (hours)\",\"quantity\":4,\"unit_price\":117.18,\"amount\":468.72},{\"description\":\"Whiteboard markers, pack of 12\",\"quantity\":8,\"unit_price\":10.49,\"amount\":83.92}]}",
+    "stop_reason": "end_turn"
+  },
+  "structured": true
+}

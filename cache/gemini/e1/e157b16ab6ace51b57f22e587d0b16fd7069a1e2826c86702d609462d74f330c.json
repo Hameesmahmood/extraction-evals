@@ -1,0 +1,63 @@
+{
+  "document": "0014",
+  "mode": "pdf",
+  "model": "gemini-3.5-flash-lite",
+  "response": {
+    "data": {
+      "currency": "CAD",
+      "customer_name": "Granite Print Works Inc.",
+      "due_date": "2026-04-04",
+      "invoice_date": "2026-02-03",
+      "invoice_number": "INV-2026-05111",
+      "line_items": [
+        {
+          "amount": 286.15,
+          "description": "Consulting, senior engineer (hours)",
+          "quantity": 2.5,
+          "unit_price": 114.46
+        },
+        {
+          "amount": 1125.84,
+          "description": "Project management (hours)",
+          "quantity": 12.0,
+          "unit_price": 93.82
+        },
+        {
+          "amount": 579.53,
+          "description": "Wireless keyboard and mouse",
+          "quantity": 7.0,
+          "unit_price": 82.79
+        },
+        {
+          "amount": 1363.6,
+          "description": "Software licence, annual seat",
+          "quantity": 7.0,
+          "unit_price": 194.8
+        },
+        {
+          "amount": 379.74,
+          "description": "Laptop stand, aluminium",
+          "quantity": 6.0,
+          "unit_price": 63.29
+        },
+        {
+          "amount": 1566.32,
+          "description": "USB-C docking station",
+          "quantity": 8.0,
+          "unit_price": 195.79
+        }
+      ],
+      "subtotal": 5301.18,
+      "tax": 689.15,
+      "total": 5990.33,
+      "vendor_name": "Foxglove Outfitters Inc."
+    },
+    "input_tokens": 584,
+    "latency_s": 1.458,
+    "output_tokens": 374,
+    "problem": "",
+    "raw": "{\"invoice_number\": \"INV-2026-05111\", \"invoice_date\": \"2026-02-03\", \"due_date\": \"2026-04-04\", \"vendor_name\": \"Foxglove Outfitters Inc.\", \"customer_name\": \"Granite Print Works Inc.\", \"currency\": \"CAD\", \"subtotal\": 5301.18, \"tax\": 689.15, \"total\": 5990.33, \"line_items\": [{\"description\": \"Consulting, senior engineer (hours)\", \"quantity\": 2.5, \"unit_price\": 114.46, \"amount\": 286.15}, {\"description\": \"Project management (hours)\", \"quantity\": 12.0, \"unit_price\": 93.82, \"amount\": 1125.84}, {\"description\": \"Wireless keyboard and mouse\", \"quantity\": 7.0, \"unit_price\": 82.79, \"amount\": 579.53}, {\"description\": \"Software licence, annual seat\", \"quantity\": 7.0, \"unit_price\": 194.8, \"amount\": 1363.6}, {\"description\": \"Laptop stand, aluminium\", \"quantity\": 6.0, \"unit_price\": 63.29, \"amount\": 379.74}, {\"description\": \"USB-C docking station\", \"quantity\": 8.0, \"unit_price\": 195.79, \"amount\": 1566.32}]}",
+    "stop_reason": "STOP"
+  },
+  "structured": true
+}

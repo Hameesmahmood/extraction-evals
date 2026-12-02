@@ -1,0 +1,57 @@
+{
+  "document": "0003",
+  "mode": "pdf",
+  "model": "gemini-3.5-flash-lite",
+  "response": {
+    "data": {
+      "currency": "GBP",
+      "customer_name": "Willow Systems Ltd",
+      "due_date": null,
+      "invoice_date": "2026-05-23",
+      "invoice_number": "48629",
+      "line_items": [
+        {
+          "amount": 127.53,
+          "description": "Software licence, annual seat",
+          "quantity": 1,
+          "unit_price": 127.53
+        },
+        {
+          "amount": 205.73,
+          "description": "A4 copy paper, box of 5 reams",
+          "quantity": 7,
+          "unit_price": 29.39
+        },
+        {
+          "amount": 659.1,
+          "description": "USB-C docking station",
+          "quantity": 6,
+          "unit_price": 109.85
+        },
+        {
+          "amount": 354.18,
+          "description": "27-inch monitor",
+          "quantity": 1,
+          "unit_price": 354.18
+        },
+        {
+          "amount": 3472.35,
+          "description": "Training session, half day",
+          "quantity": 5,
+          "unit_price": 694.47
+        }
+      ],
+      "subtotal": 4818.89,
+      "tax": 963.78,
+      "total": 5782.67,
+      "vendor_name": "Kestrel Analytics Ltd"
+    },
+    "input_tokens": 584,
+    "latency_s": 4.782,
+    "output_tokens": 402,
+    "problem": "",
+    "raw": "{\n  \"invoice_number\": \"48629\",\n  \"invoice_date\": \"2026-05-23\",\n  \"due_date\": null,\n  \"vendor_name\": \"Kestrel Analytics Ltd\",\n  \"customer_name\": \"Willow Systems Ltd\",\n  \"currency\": \"GBP\",\n  \"subtotal\": 4818.89,\n  \"tax\": 963.78,\n  \"total\": 5782.67,\n  \"line_items\": [\n    {\n      \"description\": \"Software licence, annual seat\",\n      \"quantity\": 1,\n      \"unit_price\": 127.53,\n      \"amount\": 127.53\n    },\n    {\n      \"description\": \"A4 copy paper, box of 5 reams\",\n      \"quantity\": 7,\n      \"unit_price\": 29.39,\n      \"amount\": 205.73\n    },\n    {\n      \"description\": \"USB-C docking station\",\n      \"quantity\": 6,\n      \"unit_price\": 109.85,\n      \"amount\": 659.10\n    },\n    {\n      \"description\": \"27-inch monitor\",\n      \"quantity\": 1,\n      \"unit_price\": 354.18,\n      \"amount\": 354.18\n    },\n    {\n      \"description\": \"Training session, half day\",\n      \"quantity\": 5,\n      \"unit_price\": 694.47,\n      \"amount\": 3472.35\n    }\n  ]\n}",
+    "stop_reason": "STOP"
+  },
+  "structured": true
+}

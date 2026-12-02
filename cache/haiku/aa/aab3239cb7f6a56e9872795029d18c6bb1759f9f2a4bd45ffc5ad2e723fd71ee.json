@@ -1,0 +1,45 @@
+{
+  "document": "0002",
+  "mode": "pdf",
+  "model": "claude-haiku-5-5",
+  "response": {
+    "data": {
+      "currency": "EUR",
+      "customer_name": "Northwind Studio GmbH",
+      "due_date": "2026-10-17",
+      "invoice_date": "2026-09-17",
+      "invoice_number": "10805",
+      "line_items": [
+        {
+          "amount": 1255.8,
+          "description": "Office chair, ergonomic",
+          "quantity": 5,
+          "unit_price": 251.16
+        },
+        {
+          "amount": 167.99,
+          "description": "Data migration (hours)",
+          "quantity": 1.5,
+          "unit_price": 111.99
+        },
+        {
+          "amount": 341.15,
+          "description": "Wireless keyboard and mouse",
+          "quantity": 5,
+          "unit_price": 68.23
+        }
+      ],
+      "subtotal": 1764.94,
+      "tax": 335.34,
+      "total": 2100.28,
+      "vendor_name": "Summit Studio GmbH"
+    },
+    "input_tokens": 2611,
+    "latency_s": 1.309,
+    "output_tokens": 240,
+    "problem": "",
+    "raw": "{\"invoice_number\":\"10805\",\"invoice_date\":\"2026-09-17\",\"due_date\":\"2026-10-17\",\"vendor_name\":\"Summit Studio GmbH\",\"customer_name\":\"Northwind Studio GmbH\",\"currency\":\"EUR\",\"subtotal\":1764.94,\"tax\":335.34,\"total\":2100.28,\"line_items\":[{\"description\":\"Office chair, ergonomic\",\"quantity\":5,\"unit_price\":251.16,\"amount\":1255.80},{\"description\":\"Data migration (hours)\",\"quantity\":1.5,\"unit_price\":111.99,\"amount\":167.99},{\"description\":\"Wireless keyboard and mouse\",\"quantity\":5,\"unit_price\":68.23,\"amount\":341.15}]}",
+    "stop_reason": "end_turn"
+  },
+  "structured": true
+}

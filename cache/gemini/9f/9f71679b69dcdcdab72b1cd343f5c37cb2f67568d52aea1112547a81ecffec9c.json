@@ -1,0 +1,51 @@
+{
+  "document": "0013",
+  "mode": "pdf",
+  "model": "gemini-3.5-flash-lite",
+  "response": {
+    "data": {
+      "currency": "GBP",
+      "customer_name": "Harbor Software Ltd",
+      "due_date": null,
+      "invoice_date": "2026-06-16",
+      "invoice_number": "INV-2026-02252",
+      "line_items": [
+        {
+          "amount": 1092.0,
+          "description": "Translation, per 1,000 words",
+          "quantity": 12.0,
+          "unit_price": 91.0
+        },
+        {
+          "amount": 1234.44,
+          "description": "Project management (hours)",
+          "quantity": 12.0,
+          "unit_price": 102.87
+        },
+        {
+          "amount": 1377.96,
+          "description": "Data migration (hours)",
+          "quantity": 12.0,
+          "unit_price": 114.83
+        },
+        {
+          "amount": 58.95,
+          "description": "Website hosting, monthly",
+          "quantity": 1.0,
+          "unit_price": 58.95
+        }
+      ],
+      "subtotal": 3763.35,
+      "tax": 752.67,
+      "total": 4516.02,
+      "vendor_name": "Silverline Outfitters Ltd"
+    },
+    "input_tokens": 584,
+    "latency_s": 1.452,
+    "output_tokens": 362,
+    "problem": "",
+    "raw": "{\n  \"invoice_number\": \"INV-2026-02252\",\n  \"invoice_date\": \"2026-06-16\",\n  \"due_date\": null,\n  \"vendor_name\": \"Silverline Outfitters Ltd\",\n  \"customer_name\": \"Harbor Software Ltd\",\n  \"currency\": \"GBP\",\n  \"subtotal\": 3763.35,\n  \"tax\": 752.67,\n  \"total\": 4516.02,\n  \"line_items\": [\n    {\n      \"description\": \"Translation, per 1,000 words\",\n      \"quantity\": 12.0,\n      \"unit_price\": 91.0,\n      \"amount\": 1092.0\n    },\n    {\n      \"description\": \"Project management (hours)\",\n      \"quantity\": 12.0,\n      \"unit_price\": 102.87,\n      \"amount\": 1234.44\n    },\n    {\n      \"description\": \"Data migration (hours)\",\n      \"quantity\": 12.0,\n      \"unit_price\": 114.83,\n      \"amount\": 1377.96\n    },\n    {\n      \"description\": \"Website hosting, monthly\",\n      \"quantity\": 1.0,\n      \"unit_price\": 58.95,\n      \"amount\": 58.95\n    }\n  ]\n}",
+    "stop_reason": "STOP"
+  },
+  "structured": true
+}

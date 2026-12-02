@@ -1,0 +1,57 @@
+{
+  "document": "0024",
+  "mode": "pdf",
+  "model": "gemini-3.5-flash-lite",
+  "response": {
+    "data": {
+      "currency": "USD",
+      "customer_name": "Brightwater Engineering LLC",
+      "due_date": "2026-09-19",
+      "invoice_date": "2026-08-20",
+      "invoice_number": "2026/86089",
+      "line_items": [
+        {
+          "amount": 1359.68,
+          "description": "Software licence, annual seat",
+          "quantity": 4,
+          "unit_price": 339.92
+        },
+        {
+          "amount": 3820.88,
+          "description": "Training session, half day",
+          "quantity": 7,
+          "unit_price": 545.84
+        },
+        {
+          "amount": 297.24,
+          "description": "A4 copy paper, box of 5 reams",
+          "quantity": 12,
+          "unit_price": 24.77
+        },
+        {
+          "amount": 212.49,
+          "description": "Consulting, senior engineer (hours)",
+          "quantity": 1.5,
+          "unit_price": 141.66
+        },
+        {
+          "amount": 3338.4,
+          "description": "27-inch monitor",
+          "quantity": 10,
+          "unit_price": 333.84
+        }
+      ],
+      "subtotal": 9028.69,
+      "tax": 744.87,
+      "total": 9773.56,
+      "vendor_name": "Juniper Software LLC"
+    },
+    "input_tokens": 584,
+    "latency_s": 4.168,
+    "output_tokens": 427,
+    "problem": "",
+    "raw": "{\n  \"invoice_number\": \"2026/86089\",\n  \"invoice_date\": \"2026-08-20\",\n  \"due_date\": \"2026-09-19\",\n  \"vendor_name\": \"Juniper Software LLC\",\n  \"customer_name\": \"Brightwater Engineering LLC\",\n  \"currency\": \"USD\",\n  \"subtotal\": 9028.69,\n  \"tax\": 744.87,\n  \"total\": 9773.56,\n  \"line_items\": [\n    {\n      \"description\": \"Software licence, annual seat\",\n      \"quantity\": 4,\n      \"unit_price\": 339.92,\n      \"amount\": 1359.68\n    },\n    {\n      \"description\": \"Training session, half day\",\n      \"quantity\": 7,\n      \"unit_price\": 545.84,\n      \"amount\": 3820.88\n    },\n    {\n      \"description\": \"A4 copy paper, box of 5 reams\",\n      \"quantity\": 12,\n      \"unit_price\": 24.77,\n      \"amount\": 297.24\n    },\n    {\n      \"description\": \"Consulting, senior engineer (hours)\",\n      \"quantity\": 1.5,\n      \"unit_price\": 141.66,\n      \"amount\": 212.49\n    },\n    {\n      \"description\": \"27-inch monitor\",\n      \"quantity\": 10,\n      \"unit_price\": 333.84,\n      \"amount\": 3338.40\n    }\n  ]\n}",
+    "stop_reason": "STOP"
+  },
+  "structured": true
+}

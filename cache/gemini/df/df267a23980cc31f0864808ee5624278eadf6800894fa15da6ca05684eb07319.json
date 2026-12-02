@@ -1,0 +1,45 @@
+{
+  "document": "0002",
+  "mode": "pdf",
+  "model": "gemini-3.5-flash-lite",
+  "response": {
+    "data": {
+      "currency": "EUR",
+      "customer_name": "Northwind Studio GmbH",
+      "due_date": "2026-10-17",
+      "invoice_date": "2026-09-17",
+      "invoice_number": "10805",
+      "line_items": [
+        {
+          "amount": 1255.8,
+          "description": "Office chair, ergonomic",
+          "quantity": 5.0,
+          "unit_price": 251.16
+        },
+        {
+          "amount": 167.99,
+          "description": "Data migration (hours)",
+          "quantity": 1.5,
+          "unit_price": 111.99
+        },
+        {
+          "amount": 341.15,
+          "description": "Wireless keyboard and mouse",
+          "quantity": 5.0,
+          "unit_price": 68.23
+        }
+      ],
+      "subtotal": 1764.94,
+      "tax": 335.34,
+      "total": 2100.28,
+      "vendor_name": "Summit Studio GmbH"
+    },
+    "input_tokens": 584,
+    "latency_s": 1.817,
+    "output_tokens": 303,
+    "problem": "",
+    "raw": "{\n  \"invoice_number\": \"10805\",\n  \"invoice_date\": \"2026-09-17\",\n  \"due_date\": \"2026-10-17\",\n  \"vendor_name\": \"Summit Studio GmbH\",\n  \"customer_name\": \"Northwind Studio GmbH\",\n  \"currency\": \"EUR\",\n  \"subtotal\": 1764.94,\n  \"tax\": 335.34,\n  \"total\": 2100.28,\n  \"line_items\": [\n    {\n      \"description\": \"Office chair, ergonomic\",\n      \"quantity\": 5.0,\n      \"unit_price\": 251.16,\n      \"amount\": 1255.80\n    },\n    {\n      \"description\": \"Data migration (hours)\",\n      \"quantity\": 1.5,\n      \"unit_price\": 111.99,\n      \"amount\": 167.99\n    },\n    {\n      \"description\": \"Wireless keyboard and mouse\",\n      \"quantity\": 5.0,\n      \"unit_price\": 68.23,\n      \"amount\": 341.15\n    }\n  ]\n}",
+    "stop_reason": "STOP"
+  },
+  "structured": true
+}

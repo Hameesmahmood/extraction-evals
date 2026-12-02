@@ -1,0 +1,45 @@
+{
+  "document": "0004",
+  "mode": "pdf",
+  "model": "gemini-3.5-flash-lite",
+  "response": {
+    "data": {
+      "currency": "EUR",
+      "customer_name": "Bluebird Trading SARL",
+      "due_date": "2026-06-05",
+      "invoice_date": "2026-04-21",
+      "invoice_number": "INV-2026-11268",
+      "line_items": [
+        {
+          "amount": 3883.88,
+          "description": "Office chair, ergonomic",
+          "quantity": 11,
+          "unit_price": 353.08
+        },
+        {
+          "amount": 2602.11,
+          "description": "27-inch monitor",
+          "quantity": 7,
+          "unit_price": 371.73
+        },
+        {
+          "amount": 216.42,
+          "description": "Consulting, senior engineer (hours)",
+          "quantity": 1.5,
+          "unit_price": 144.28
+        }
+      ],
+      "subtotal": 6702.41,
+      "tax": 1340.48,
+      "total": 8042.89,
+      "vendor_name": "Meridian Outfitters SAS"
+    },
+    "input_tokens": 584,
+    "latency_s": 1.887,
+    "output_tokens": 316,
+    "problem": "",
+    "raw": "{\n  \"invoice_number\": \"INV-2026-11268\",\n  \"invoice_date\": \"2026-04-21\",\n  \"due_date\": \"2026-06-05\",\n  \"vendor_name\": \"Meridian Outfitters SAS\",\n  \"customer_name\": \"Bluebird Trading SARL\",\n  \"currency\": \"EUR\",\n  \"subtotal\": 6702.41,\n  \"tax\": 1340.48,\n  \"total\": 8042.89,\n  \"line_items\": [\n    {\n      \"description\": \"Office chair, ergonomic\",\n      \"quantity\": 11,\n      \"unit_price\": 353.08,\n      \"amount\": 3883.88\n    },\n    {\n      \"description\": \"27-inch monitor\",\n      \"quantity\": 7,\n      \"unit_price\": 371.73,\n      \"amount\": 2602.11\n    },\n    {\n      \"description\": \"Consulting, senior engineer (hours)\",\n      \"quantity\": 1.5,\n      \"unit_price\": 144.28,\n      \"amount\": 216.42\n    }\n  ]\n}",
+    "stop_reason": "STOP"
+  },
+  "structured": true
+}

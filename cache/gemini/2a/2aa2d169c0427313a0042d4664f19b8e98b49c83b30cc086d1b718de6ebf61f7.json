@@ -1,0 +1,57 @@
+{
+  "document": "0006",
+  "mode": "pdf",
+  "model": "gemini-3.5-flash-lite",
+  "response": {
+    "data": {
+      "currency": "USD",
+      "customer_name": "Silverline Analytics Inc.",
+      "due_date": "2026-06-20",
+      "invoice_date": "2026-04-21",
+      "invoice_number": "88051",
+      "line_items": [
+        {
+          "amount": 1183.0,
+          "description": "Translation, per 1,000 words",
+          "quantity": 10,
+          "unit_price": 118.3
+        },
+        {
+          "amount": 2284.2,
+          "description": "Server rack rental, monthly",
+          "quantity": 12,
+          "unit_price": 190.35
+        },
+        {
+          "amount": 54.7,
+          "description": "A4 copy paper, box of 5 reams",
+          "quantity": 2,
+          "unit_price": 27.35
+        },
+        {
+          "amount": 1624.96,
+          "description": "Data migration (hours)",
+          "quantity": 16,
+          "unit_price": 101.56
+        },
+        {
+          "amount": 563.9,
+          "description": "Wireless keyboard and mouse",
+          "quantity": 10,
+          "unit_price": 56.39
+        }
+      ],
+      "subtotal": 5710.76,
+      "tax": 471.14,
+      "total": 6181.9,
+      "vendor_name": "Northwind Outfitters Inc."
+    },
+    "input_tokens": 584,
+    "latency_s": 3.772,
+    "output_tokens": 420,
+    "problem": "",
+    "raw": "{\n  \"invoice_number\": \"88051\",\n  \"invoice_date\": \"2026-04-21\",\n  \"due_date\": \"2026-06-20\",\n  \"vendor_name\": \"Northwind Outfitters Inc.\",\n  \"customer_name\": \"Silverline Analytics Inc.\",\n  \"currency\": \"USD\",\n  \"subtotal\": 5710.76,\n  \"tax\": 471.14,\n  \"total\": 6181.90,\n  \"line_items\": [\n    {\n      \"description\": \"Translation, per 1,000 words\",\n      \"quantity\": 10,\n      \"unit_price\": 118.30,\n      \"amount\": 1183.00\n    },\n    {\n      \"description\": \"Server rack rental, monthly\",\n      \"quantity\": 12,\n      \"unit_price\": 190.35,\n      \"amount\": 2284.20\n    },\n    {\n      \"description\": \"A4 copy paper, box of 5 reams\",\n      \"quantity\": 2,\n      \"unit_price\": 27.35,\n      \"amount\": 54.70\n    },\n    {\n      \"description\": \"Data migration (hours)\",\n      \"quantity\": 16,\n      \"unit_price\": 101.56,\n      \"amount\": 1624.96\n    },\n    {\n      \"description\": \"Wireless keyboard and mouse\",\n      \"quantity\": 10,\n      \"unit_price\": 56.39,\n      \"amount\": 563.90\n    }\n  ]\n}",
+    "stop_reason": "STOP"
+  },
+  "structured": true
+}

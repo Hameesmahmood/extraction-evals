@@ -1,0 +1,57 @@
+{
+  "document": "0023",
+  "mode": "pdf",
+  "model": "claude-haiku-5-5",
+  "response": {
+    "data": {
+      "currency": "EUR",
+      "customer_name": "Redwood Consulting SAS",
+      "due_date": "2026-11-19",
+      "invoice_date": "2026-09-20",
+      "invoice_number": "A077900",
+      "line_items": [
+        {
+          "amount": 619.85,
+          "description": "Training session, half day",
+          "quantity": 1,
+          "unit_price": 619.85
+        },
+        {
+          "amount": 132.18,
+          "description": "Delivery and handling",
+          "quantity": 3,
+          "unit_price": 44.06
+        },
+        {
+          "amount": 37.32,
+          "description": "Website hosting, monthly",
+          "quantity": 1,
+          "unit_price": 37.32
+        },
+        {
+          "amount": 233.64,
+          "description": "Wireless keyboard and mouse",
+          "quantity": 3,
+          "unit_price": 77.88
+        },
+        {
+          "amount": 323.9,
+          "description": "Laptop stand, aluminium",
+          "quantity": 5,
+          "unit_price": 64.78
+        }
+      ],
+      "subtotal": 1346.89,
+      "tax": 269.38,
+      "total": 1616.27,
+      "vendor_name": "Granite Supplies SARL"
+    },
+    "input_tokens": 2632,
+    "latency_s": 1.772,
+    "output_tokens": 313,
+    "problem": "",
+    "raw": "{\"invoice_number\":\"A077900\",\"invoice_date\":\"2026-09-20\",\"due_date\":\"2026-11-19\",\"vendor_name\":\"Granite Supplies SARL\",\"customer_name\":\"Redwood Consulting SAS\",\"currency\":\"EUR\",\"subtotal\":1346.89,\"tax\":269.38,\"total\":1616.27,\"line_items\":[{\"description\":\"Training session, half day\",\"quantity\":1,\"unit_price\":619.85,\"amount\":619.85},{\"description\":\"Delivery and handling\",\"quantity\":3,\"unit_price\":44.06,\"amount\":132.18},{\"description\":\"Website hosting, monthly\",\"quantity\":1,\"unit_price\":37.32,\"amount\":37.32},{\"description\":\"Wireless keyboard and mouse\",\"quantity\":3,\"unit_price\":77.88,\"amount\":233.64},{\"description\":\"Laptop stand, aluminium\",\"quantity\":5,\"unit_price\":64.78,\"amount\":323.9}]}",
+    "stop_reason": "end_turn"
+  },
+  "structured": true
+}

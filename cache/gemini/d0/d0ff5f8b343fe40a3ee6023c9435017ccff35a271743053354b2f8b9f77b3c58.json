@@ -1,0 +1,45 @@
+{
+  "document": "0018",
+  "mode": "pdf",
+  "model": "gemini-3.5-flash-lite",
+  "response": {
+    "data": {
+      "currency": "GBP",
+      "customer_name": "Copperline Software Ltd",
+      "due_date": "2026-06-30",
+      "invoice_date": "2026-06-16",
+      "invoice_number": "04589",
+      "line_items": [
+        {
+          "amount": 5768.88,
+          "description": "Training session, half day",
+          "quantity": 12,
+          "unit_price": 480.74
+        },
+        {
+          "amount": 741.2,
+          "description": "USB-C docking station",
+          "quantity": 4,
+          "unit_price": 185.3
+        },
+        {
+          "amount": 31.35,
+          "description": "Laptop stand, aluminium",
+          "quantity": 1,
+          "unit_price": 31.35
+        }
+      ],
+      "subtotal": 6541.43,
+      "tax": 1308.29,
+      "total": 7849.72,
+      "vendor_name": "Redwood Trading Ltd"
+    },
+    "input_tokens": 584,
+    "latency_s": 1.617,
+    "output_tokens": 301,
+    "problem": "",
+    "raw": "{\n  \"invoice_number\": \"04589\",\n  \"invoice_date\": \"2026-06-16\",\n  \"due_date\": \"2026-06-30\",\n  \"vendor_name\": \"Redwood Trading Ltd\",\n  \"customer_name\": \"Copperline Software Ltd\",\n  \"currency\": \"GBP\",\n  \"subtotal\": 6541.43,\n  \"tax\": 1308.29,\n  \"total\": 7849.72,\n  \"line_items\": [\n    {\n      \"description\": \"Training session, half day\",\n      \"quantity\": 12,\n      \"unit_price\": 480.74,\n      \"amount\": 5768.88\n    },\n    {\n      \"description\": \"USB-C docking station\",\n      \"quantity\": 4,\n      \"unit_price\": 185.30,\n      \"amount\": 741.20\n    },\n    {\n      \"description\": \"Laptop stand, aluminium\",\n      \"quantity\": 1,\n      \"unit_price\": 31.35,\n      \"amount\": 31.35\n    }\n  ]\n}",
+    "stop_reason": "STOP"
+  },
+  "structured": true
+}

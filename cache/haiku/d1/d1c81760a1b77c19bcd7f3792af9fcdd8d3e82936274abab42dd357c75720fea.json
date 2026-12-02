@@ -1,0 +1,57 @@
+{
+  "document": "0011",
+  "mode": "pdf",
+  "model": "claude-haiku-5-5",
+  "response": {
+    "data": {
+      "currency": "CAD",
+      "customer_name": "Willow Software Ltd.",
+      "due_date": "2026-09-14",
+      "invoice_date": "2026-08-15",
+      "invoice_number": "26561",
+      "line_items": [
+        {
+          "amount": 1259.76,
+          "description": "Consulting, senior engineer (hours)",
+          "quantity": 12,
+          "unit_price": 104.98
+        },
+        {
+          "amount": 294.8,
+          "description": "Project management (hours)",
+          "quantity": 2.5,
+          "unit_price": 117.92
+        },
+        {
+          "amount": 3352.44,
+          "description": "Software licence, annual seat",
+          "quantity": 7,
+          "unit_price": 478.92
+        },
+        {
+          "amount": 102.8,
+          "description": "Wireless keyboard and mouse",
+          "quantity": 2,
+          "unit_price": 51.4
+        },
+        {
+          "amount": 4106.88,
+          "description": "Training session, half day",
+          "quantity": 8,
+          "unit_price": 513.36
+        }
+      ],
+      "subtotal": 9116.68,
+      "tax": 1185.17,
+      "total": 10301.85,
+      "vendor_name": "Meridian Systems Inc."
+    },
+    "input_tokens": 2340,
+    "latency_s": 2.483,
+    "output_tokens": 354,
+    "problem": "",
+    "raw": "{\"invoice_number\": \"26561\", \"invoice_date\": \"2026-08-15\", \"due_date\": \"2026-09-14\", \"vendor_name\": \"Meridian Systems Inc.\", \"customer_name\": \"Willow Software Ltd.\", \"currency\": \"CAD\", \"subtotal\": 9116.68, \"tax\": 1185.17, \"total\": 10301.85, \"line_items\": [{\"description\": \"Consulting, senior engineer (hours)\", \"quantity\": 12, \"unit_price\": 104.98, \"amount\": 1259.76}, {\"description\": \"Project management (hours)\", \"quantity\": 2.5, \"unit_price\": 117.92, \"amount\": 294.8}, {\"description\": \"Software licence, annual seat\", \"quantity\": 7, \"unit_price\": 478.92, \"amount\": 3352.44}, {\"description\": \"Wireless keyboard and mouse\", \"quantity\": 2, \"unit_price\": 51.4, \"amount\": 102.8}, {\"description\": \"Training session, half day\", \"quantity\": 8, \"unit_price\": 513.36, \"amount\": 4106.88}]}",
+    "stop_reason": "end_turn"
+  },
+  "structured": true
+}

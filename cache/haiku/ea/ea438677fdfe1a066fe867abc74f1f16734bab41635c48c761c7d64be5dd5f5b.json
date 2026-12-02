@@ -1,0 +1,39 @@
+{
+  "document": "0020",
+  "mode": "pdf",
+  "model": "claude-haiku-5-5",
+  "response": {
+    "data": {
+      "currency": "EUR",
+      "customer_name": "Harbor Software SAS",
+      "due_date": "2026-03-18",
+      "invoice_date": "2026-02-01",
+      "invoice_number": "2026/35426",
+      "line_items": [
+        {
+          "amount": 347.65,
+          "description": "Consulting, senior engineer (hours)",
+          "quantity": 2.5,
+          "unit_price": 139.06
+        },
+        {
+          "amount": 221.0,
+          "description": "Website hosting, monthly",
+          "quantity": 10,
+          "unit_price": 22.1
+        }
+      ],
+      "subtotal": 568.65,
+      "tax": 113.73,
+      "total": 682.38,
+      "vendor_name": "Juniper Systems SAS"
+    },
+    "input_tokens": 2591,
+    "latency_s": 1.69,
+    "output_tokens": 201,
+    "problem": "",
+    "raw": "{\"invoice_number\":\"2026/35426\",\"invoice_date\":\"2026-02-01\",\"due_date\":\"2026-03-18\",\"vendor_name\":\"Juniper Systems SAS\",\"customer_name\":\"Harbor Software SAS\",\"currency\":\"EUR\",\"subtotal\":568.65,\"tax\":113.73,\"total\":682.38,\"line_items\":[{\"description\":\"Consulting, senior engineer (hours)\",\"quantity\":2.5,\"unit_price\":139.06,\"amount\":347.65},{\"description\":\"Website hosting, monthly\",\"quantity\":10,\"unit_price\":22.10,\"amount\":221.00}]}",
+    "stop_reason": "end_turn"
+  },
+  "structured": true
+}

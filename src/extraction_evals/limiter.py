@@ -100,8 +100,9 @@ class RetryPolicy:
 NO_RETRIES = RetryPolicy(attempts=1)
 
 
-async def with_retries(call: Callable[[], Awaitable], policy: RetryPolicy, clock=None, rng=None):
-    """Runs `call`, retrying rate limits and transient failures; anything else propagates at once."""
+async def with_retries(call: Callable[[], Awaitable], policy: RetryPolicy, clock=None, rng=None, on_retry=None):
+    """Runs `call`, retrying rate limits and transient failures; anything else propagates at once.
+    `on_retry(kind)` is told about each retry ("rate_limited" or "transient"), for counting."""
     clock = clock or RealClock()
     rng = rng or random.Random()
     for attempt in range(policy.attempts):
@@ -111,9 +112,13 @@ async def with_retries(call: Callable[[], Awaitable], policy: RetryPolicy, clock
             if attempt == policy.attempts - 1:
                 raise
             delay = error.retry_after if error.retry_after is not None else policy.backoff(attempt, rng)
+            kind = "rate_limited"
         except Transient:
             if attempt == policy.attempts - 1:
                 raise
             delay = policy.backoff(attempt, rng)
+            kind = "transient"
+        if on_retry:
+            on_retry(kind)
         await clock.sleep(delay)
     raise AssertionError("unreachable")

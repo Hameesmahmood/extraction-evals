@@ -1,0 +1,57 @@
+{
+  "document": "0001",
+  "mode": "pdf",
+  "model": "claude-haiku-5-5",
+  "response": {
+    "data": {
+      "currency": "USD",
+      "customer_name": "Harbor Print Works LLC",
+      "due_date": "2026-04-26",
+      "invoice_date": "2026-04-12",
+      "invoice_number": "M083500",
+      "line_items": [
+        {
+          "amount": 763.0,
+          "description": "Translation, per 1,000 words",
+          "quantity": 10,
+          "unit_price": 76.3
+        },
+        {
+          "amount": 1532.4,
+          "description": "Software licence, annual seat",
+          "quantity": 10,
+          "unit_price": 153.24
+        },
+        {
+          "amount": 207.05,
+          "description": "Data migration (hours)",
+          "quantity": 1.5,
+          "unit_price": 138.03
+        },
+        {
+          "amount": 386.28,
+          "description": "Delivery and handling",
+          "quantity": 12,
+          "unit_price": 32.19
+        },
+        {
+          "amount": 604.32,
+          "description": "Wireless keyboard and mouse",
+          "quantity": 12,
+          "unit_price": 50.36
+        }
+      ],
+      "subtotal": 3493.05,
+      "tax": 288.18,
+      "total": 3781.23,
+      "vendor_name": "Juniper Supplies Inc."
+    },
+    "input_tokens": 2340,
+    "latency_s": 1.901,
+    "output_tokens": 352,
+    "problem": "",
+    "raw": "{\"invoice_number\": \"M083500\", \"invoice_date\": \"2026-04-12\", \"due_date\": \"2026-04-26\", \"vendor_name\": \"Juniper Supplies Inc.\", \"customer_name\": \"Harbor Print Works LLC\", \"currency\": \"USD\", \"subtotal\": 3493.05, \"tax\": 288.18, \"total\": 3781.23, \"line_items\": [{\"description\": \"Translation, per 1,000 words\", \"quantity\": 10, \"unit_price\": 76.30, \"amount\": 763.00}, {\"description\": \"Software licence, annual seat\", \"quantity\": 10, \"unit_price\": 153.24, \"amount\": 1532.40}, {\"description\": \"Data migration (hours)\", \"quantity\": 1.5, \"unit_price\": 138.03, \"amount\": 207.05}, {\"description\": \"Delivery and handling\", \"quantity\": 12, \"unit_price\": 32.19, \"amount\": 386.28}, {\"description\": \"Wireless keyboard and mouse\", \"quantity\": 12, \"unit_price\": 50.36, \"amount\": 604.32}]}",
+    "stop_reason": "end_turn"
+  },
+  "structured": true
+}

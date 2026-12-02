@@ -1,0 +1,45 @@
+{
+  "document": "0017",
+  "mode": "pdf",
+  "model": "gemini-3.5-flash-lite",
+  "response": {
+    "data": {
+      "currency": "EUR",
+      "customer_name": "Willow Engineering SARL",
+      "due_date": "2026-10-14",
+      "invoice_date": "2026-09-14",
+      "invoice_number": "M017842",
+      "line_items": [
+        {
+          "amount": 1708.7,
+          "description": "Office chair, ergonomic",
+          "quantity": 7,
+          "unit_price": 244.1
+        },
+        {
+          "amount": 2325.0,
+          "description": "Server rack rental, monthly",
+          "quantity": 6,
+          "unit_price": 387.5
+        },
+        {
+          "amount": 31.88,
+          "description": "A4 copy paper, box of 5 reams",
+          "quantity": 1,
+          "unit_price": 31.88
+        }
+      ],
+      "subtotal": 4065.58,
+      "tax": null,
+      "total": 4065.58,
+      "vendor_name": "Bluebird Systems SAS"
+    },
+    "input_tokens": 584,
+    "latency_s": 16.216,
+    "output_tokens": 302,
+    "problem": "",
+    "raw": "{\n  \"invoice_number\": \"M017842\",\n  \"invoice_date\": \"2026-09-14\",\n  \"due_date\": \"2026-10-14\",\n  \"vendor_name\": \"Bluebird Systems SAS\",\n  \"customer_name\": \"Willow Engineering SARL\",\n  \"currency\": \"EUR\",\n  \"subtotal\": 4065.58,\n  \"tax\": null,\n  \"total\": 4065.58,\n  \"line_items\": [\n    {\n      \"description\": \"Office chair, ergonomic\",\n      \"quantity\": 7,\n      \"unit_price\": 244.10,\n      \"amount\": 1708.70\n    },\n    {\n      \"description\": \"Server rack rental, monthly\",\n      \"quantity\": 6,\n      \"unit_price\": 387.50,\n      \"amount\": 2325.00\n    },\n    {\n      \"description\": \"A4 copy paper, box of 5 reams\",\n      \"quantity\": 1,\n      \"unit_price\": 31.88,\n      \"amount\": 31.88\n    }\n  ]\n}",
+    "stop_reason": "STOP"
+  },
+  "structured": true
+}

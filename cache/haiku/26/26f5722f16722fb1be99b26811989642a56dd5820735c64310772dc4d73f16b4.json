@@ -1,0 +1,33 @@
+{
+  "document": "0008",
+  "mode": "pdf",
+  "model": "claude-haiku-5-5",
+  "response": {
+    "data": {
+      "currency": "USD",
+      "customer_name": "Willow Logistics Inc.",
+      "due_date": "2026-04-21",
+      "invoice_date": "2026-03-07",
+      "invoice_number": "2026/34005",
+      "line_items": [
+        {
+          "amount": 125.58,
+          "description": "Wireless keyboard and mouse",
+          "quantity": 3,
+          "unit_price": 41.86
+        }
+      ],
+      "subtotal": 125.58,
+      "tax": 10.36,
+      "total": 135.94,
+      "vendor_name": "Copperline Consulting LLC"
+    },
+    "input_tokens": 2557,
+    "latency_s": 2.202,
+    "output_tokens": 160,
+    "problem": "",
+    "raw": "{\"invoice_number\":\"2026/34005\",\"invoice_date\":\"2026-03-07\",\"due_date\":\"2026-04-21\",\"vendor_name\":\"Copperline Consulting LLC\",\"customer_name\":\"Willow Logistics Inc.\",\"currency\":\"USD\",\"subtotal\":125.58,\"tax\":10.36,\"total\":135.94,\"line_items\":[{\"description\":\"Wireless keyboard and mouse\",\"quantity\":3,\"unit_price\":41.86,\"amount\":125.58}]}",
+    "stop_reason": "end_turn"
+  },
+  "structured": true
+}

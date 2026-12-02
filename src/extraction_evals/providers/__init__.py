@@ -26,8 +26,9 @@ MODELS = {
     "haiku": Model("haiku", "claude", "claude-haiku-5-5", {"thinking": {"type": "disabled"}}),
     "sonnet": Model("sonnet", "claude", "claude-sonnet-5-5", {"thinking": {"type": "between_tools"}}),
     "opus": Model("opus", "claude", "claude-opus-5-5", {"output_config": {"effort": "low"}}),
-    # Chosen once the API key shows what the free tier offers (the 2.5 models retired on 1 December 2026).
-    "gemini": Model("gemini", "gemini", "gemini-3.8-flash", {"thinking_level": "low"}),
+    # On the free tier. Gemini 3.8 and 3.6 Flash answered "503: high demand" on 2 December 2026, and 3.5
+    # Flash-Lite worked first time; as a light model it also pairs naturally with Claude Haiku.
+    "gemini": Model("gemini", "gemini", "gemini-3.5-flash-lite", {"thinking_level": "low"}),
 }
 
 

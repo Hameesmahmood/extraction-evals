@@ -1,0 +1,33 @@
+{
+  "document": "0016",
+  "mode": "pdf",
+  "model": "gemini-3.5-flash-lite",
+  "response": {
+    "data": {
+      "currency": "GBP",
+      "customer_name": "Willow Logistics Ltd",
+      "due_date": "2026-10-03",
+      "invoice_date": "2026-09-03",
+      "invoice_number": "2026/48503",
+      "line_items": [
+        {
+          "amount": 3784.44,
+          "description": "Training session, half day",
+          "quantity": 6,
+          "unit_price": 630.74
+        }
+      ],
+      "subtotal": 3784.44,
+      "tax": 756.89,
+      "total": 4541.33,
+      "vendor_name": "Oakridge Labs Limited"
+    },
+    "input_tokens": 584,
+    "latency_s": 1.907,
+    "output_tokens": 200,
+    "problem": "",
+    "raw": "{\n  \"invoice_number\": \"2026/48503\",\n  \"invoice_date\": \"2026-09-03\",\n  \"due_date\": \"2026-10-03\",\n  \"vendor_name\": \"Oakridge Labs Limited\",\n  \"customer_name\": \"Willow Logistics Ltd\",\n  \"currency\": \"GBP\",\n  \"subtotal\": 3784.44,\n  \"tax\": 756.89,\n  \"total\": 4541.33,\n  \"line_items\": [\n    {\n      \"description\": \"Training session, half day\",\n      \"quantity\": 6,\n      \"unit_price\": 630.74,\n      \"amount\": 3784.44\n    }\n  ]\n}",
+    "stop_reason": "STOP"
+  },
+  "structured": true
+}

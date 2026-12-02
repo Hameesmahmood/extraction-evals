@@ -1,0 +1,57 @@
+{
+  "document": "0011",
+  "mode": "pdf",
+  "model": "gemini-3.5-flash-lite",
+  "response": {
+    "data": {
+      "currency": "CAD",
+      "customer_name": "Willow Software Ltd.",
+      "due_date": "2026-09-14",
+      "invoice_date": "2026-08-15",
+      "invoice_number": "26561",
+      "line_items": [
+        {
+          "amount": 1259.76,
+          "description": "Consulting, senior engineer (hours)",
+          "quantity": 12,
+          "unit_price": 104.98
+        },
+        {
+          "amount": 294.8,
+          "description": "Project management (hours)",
+          "quantity": 2.5,
+          "unit_price": 117.92
+        },
+        {
+          "amount": 3352.44,
+          "description": "Software licence, annual seat",
+          "quantity": 7,
+          "unit_price": 478.92
+        },
+        {
+          "amount": 102.8,
+          "description": "Wireless keyboard and mouse",
+          "quantity": 2,
+          "unit_price": 51.4
+        },
+        {
+          "amount": 4106.88,
+          "description": "Training session, half day",
+          "quantity": 8,
+          "unit_price": 513.36
+        }
+      ],
+      "subtotal": 9116.68,
+      "tax": 1185.17,
+      "total": 10301.85,
+      "vendor_name": "Meridian Systems Inc."
+    },
+    "input_tokens": 584,
+    "latency_s": 2.505,
+    "output_tokens": 413,
+    "problem": "",
+    "raw": "{\n  \"invoice_number\": \"26561\",\n  \"invoice_date\": \"2026-08-15\",\n  \"due_date\": \"2026-09-14\",\n  \"vendor_name\": \"Meridian Systems Inc.\",\n  \"customer_name\": \"Willow Software Ltd.\",\n  \"currency\": \"CAD\",\n  \"subtotal\": 9116.68,\n  \"tax\": 1185.17,\n  \"total\": 10301.85,\n  \"line_items\": [\n    {\n      \"description\": \"Consulting, senior engineer (hours)\",\n      \"quantity\": 12,\n      \"unit_price\": 104.98,\n      \"amount\": 1259.76\n    },\n    {\n      \"description\": \"Project management (hours)\",\n      \"quantity\": 2.5,\n      \"unit_price\": 117.92,\n      \"amount\": 294.80\n    },\n    {\n      \"description\": \"Software licence, annual seat\",\n      \"quantity\": 7,\n      \"unit_price\": 478.92,\n      \"amount\": 3352.44\n    },\n    {\n      \"description\": \"Wireless keyboard and mouse\",\n      \"quantity\": 2,\n      \"unit_price\": 51.40,\n      \"amount\": 102.80\n    },\n    {\n      \"description\": \"Training session, half day\",\n      \"quantity\": 8,\n      \"unit_price\": 513.36,\n      \"amount\": 4106.88\n    }\n  ]\n}",
+    "stop_reason": "STOP"
+  },
+  "structured": true
+}

@@ -1,0 +1,45 @@
+{
+  "document": "0004",
+  "mode": "pdf",
+  "model": "claude-haiku-5-5",
+  "response": {
+    "data": {
+      "currency": "EUR",
+      "customer_name": "Bluebird Trading SARL",
+      "due_date": "2026-06-05",
+      "invoice_date": "2026-04-21",
+      "invoice_number": "INV-2026-11268",
+      "line_items": [
+        {
+          "amount": 3883.88,
+          "description": "Office chair, ergonomic",
+          "quantity": 11,
+          "unit_price": 353.08
+        },
+        {
+          "amount": 2602.11,
+          "description": "27-inch monitor",
+          "quantity": 7,
+          "unit_price": 371.73
+        },
+        {
+          "amount": 216.42,
+          "description": "Consulting, senior engineer (hours)",
+          "quantity": 1.5,
+          "unit_price": 144.28
+        }
+      ],
+      "subtotal": 6702.41,
+      "tax": 1340.48,
+      "total": 8042.89,
+      "vendor_name": "Meridian Outfitters SAS"
+    },
+    "input_tokens": 2666,
+    "latency_s": 2.184,
+    "output_tokens": 251,
+    "problem": "",
+    "raw": "{\"invoice_number\":\"INV-2026-11268\",\"invoice_date\":\"2026-04-21\",\"due_date\":\"2026-06-05\",\"vendor_name\":\"Meridian Outfitters SAS\",\"customer_name\":\"Bluebird Trading SARL\",\"currency\":\"EUR\",\"subtotal\":6702.41,\"tax\":1340.48,\"total\":8042.89,\"line_items\":[{\"description\":\"Office chair, ergonomic\",\"quantity\":11,\"unit_price\":353.08,\"amount\":3883.88},{\"description\":\"27-inch monitor\",\"quantity\":7,\"unit_price\":371.73,\"amount\":2602.11},{\"description\":\"Consulting, senior engineer (hours)\",\"quantity\":1.5,\"unit_price\":144.28,\"amount\":216.42}]}",
+    "stop_reason": "end_turn"
+  },
+  "structured": true
+}

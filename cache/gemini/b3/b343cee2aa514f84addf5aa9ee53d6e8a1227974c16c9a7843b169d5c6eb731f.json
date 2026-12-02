@@ -1,0 +1,51 @@
+{
+  "document": "0010",
+  "mode": "pdf",
+  "model": "gemini-3.5-flash-lite",
+  "response": {
+    "data": {
+      "currency": "CAD",
+      "customer_name": "Tidewater Engineering Inc.",
+      "due_date": "2026-11-03",
+      "invoice_date": "2026-10-04",
+      "invoice_number": "63073",
+      "line_items": [
+        {
+          "amount": 105.6,
+          "description": "Whiteboard markers, pack of 12",
+          "quantity": 10,
+          "unit_price": 10.56
+        },
+        {
+          "amount": 2153.36,
+          "description": "Office chair, ergonomic",
+          "quantity": 11,
+          "unit_price": 195.76
+        },
+        {
+          "amount": 607.92,
+          "description": "Laptop stand, aluminium",
+          "quantity": 12,
+          "unit_price": 50.66
+        },
+        {
+          "amount": 952.8,
+          "description": "27-inch monitor",
+          "quantity": 3,
+          "unit_price": 317.6
+        }
+      ],
+      "subtotal": 3819.68,
+      "tax": 496.56,
+      "total": 4316.24,
+      "vendor_name": "Silverline Labs Inc."
+    },
+    "input_tokens": 584,
+    "latency_s": 2.48,
+    "output_tokens": 359,
+    "problem": "",
+    "raw": "{\n  \"invoice_number\": \"63073\",\n  \"invoice_date\": \"2026-10-04\",\n  \"due_date\": \"2026-11-03\",\n  \"vendor_name\": \"Silverline Labs Inc.\",\n  \"customer_name\": \"Tidewater Engineering Inc.\",\n  \"currency\": \"CAD\",\n  \"subtotal\": 3819.68,\n  \"tax\": 496.56,\n  \"total\": 4316.24,\n  \"line_items\": [\n    {\n      \"description\": \"Whiteboard markers, pack of 12\",\n      \"quantity\": 10,\n      \"unit_price\": 10.56,\n      \"amount\": 105.60\n    },\n    {\n      \"description\": \"Office chair, ergonomic\",\n      \"quantity\": 11,\n      \"unit_price\": 195.76,\n      \"amount\": 2153.36\n    },\n    {\n      \"description\": \"Laptop stand, aluminium\",\n      \"quantity\": 12,\n      \"unit_price\": 50.66,\n      \"amount\": 607.92\n    },\n    {\n      \"description\": \"27-inch monitor\",\n      \"quantity\": 3,\n      \"unit_price\": 317.60,\n      \"amount\": 952.80\n    }\n  ]\n}",
+    "stop_reason": "STOP"
+  },
+  "structured": true
+}

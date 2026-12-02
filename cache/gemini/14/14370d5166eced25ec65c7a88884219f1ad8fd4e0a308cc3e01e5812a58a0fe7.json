@@ -1,0 +1,39 @@
+{
+  "document": "0021",
+  "mode": "pdf",
+  "model": "gemini-3.5-flash-lite",
+  "response": {
+    "data": {
+      "currency": "EUR",
+      "customer_name": "Tidewater Studio SAS",
+      "due_date": "2026-09-02",
+      "invoice_date": "2026-08-19",
+      "invoice_number": "86959",
+      "line_items": [
+        {
+          "amount": 2642.25,
+          "description": "Design review workshop",
+          "quantity": 5,
+          "unit_price": 528.45
+        },
+        {
+          "amount": 49.51,
+          "description": "Toner cartridge, black",
+          "quantity": 1,
+          "unit_price": 49.51
+        }
+      ],
+      "subtotal": 2691.76,
+      "tax": 538.35,
+      "total": 3230.11,
+      "vendor_name": "Bluebird Systems SARL"
+    },
+    "input_tokens": 584,
+    "latency_s": 1.984,
+    "output_tokens": 247,
+    "problem": "",
+    "raw": "{\n  \"invoice_number\": \"86959\",\n  \"invoice_date\": \"2026-08-19\",\n  \"due_date\": \"2026-09-02\",\n  \"vendor_name\": \"Bluebird Systems SARL\",\n  \"customer_name\": \"Tidewater Studio SAS\",\n  \"currency\": \"EUR\",\n  \"subtotal\": 2691.76,\n  \"tax\": 538.35,\n  \"total\": 3230.11,\n  \"line_items\": [\n    {\n      \"description\": \"Design review workshop\",\n      \"quantity\": 5,\n      \"unit_price\": 528.45,\n      \"amount\": 2642.25\n    },\n    {\n      \"description\": \"Toner cartridge, black\",\n      \"quantity\": 1,\n      \"unit_price\": 49.51,\n      \"amount\": 49.51\n    }\n  ]\n}",
+    "stop_reason": "STOP"
+  },
+  "structured": true
+}

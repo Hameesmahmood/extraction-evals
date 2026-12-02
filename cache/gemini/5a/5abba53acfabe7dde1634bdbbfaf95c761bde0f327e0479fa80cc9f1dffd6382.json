@@ -1,0 +1,39 @@
+{
+  "document": "0020",
+  "mode": "pdf",
+  "model": "gemini-3.5-flash-lite",
+  "response": {
+    "data": {
+      "currency": "EUR",
+      "customer_name": "Harbor Software SAS",
+      "due_date": "2026-03-18",
+      "invoice_date": "2026-02-01",
+      "invoice_number": "2026/35426",
+      "line_items": [
+        {
+          "amount": 347.65,
+          "description": "Consulting, senior engineer (hours)",
+          "quantity": 2.5,
+          "unit_price": 139.06
+        },
+        {
+          "amount": 221.0,
+          "description": "Website hosting, monthly",
+          "quantity": 10.0,
+          "unit_price": 22.1
+        }
+      ],
+      "subtotal": 568.65,
+      "tax": 113.73,
+      "total": 682.38,
+      "vendor_name": "Juniper Systems SAS"
+    },
+    "input_tokens": 584,
+    "latency_s": 2.28,
+    "output_tokens": 256,
+    "problem": "",
+    "raw": "{\n  \"invoice_number\": \"2026/35426\",\n  \"invoice_date\": \"2026-02-01\",\n  \"due_date\": \"2026-03-18\",\n  \"vendor_name\": \"Juniper Systems SAS\",\n  \"customer_name\": \"Harbor Software SAS\",\n  \"currency\": \"EUR\",\n  \"subtotal\": 568.65,\n  \"tax\": 113.73,\n  \"total\": 682.38,\n  \"line_items\": [\n    {\n      \"description\": \"Consulting, senior engineer (hours)\",\n      \"quantity\": 2.5,\n      \"unit_price\": 139.06,\n      \"amount\": 347.65\n    },\n    {\n      \"description\": \"Website hosting, monthly\",\n      \"quantity\": 10.0,\n      \"unit_price\": 22.10,\n      \"amount\": 221.00\n    }\n  ]\n}",
+    "stop_reason": "STOP"
+  },
+  "structured": true
+}

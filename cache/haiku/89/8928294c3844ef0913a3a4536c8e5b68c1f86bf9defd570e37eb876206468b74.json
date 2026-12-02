@@ -1,0 +1,33 @@
+{
+  "document": "0016",
+  "mode": "pdf",
+  "model": "claude-haiku-5-5",
+  "response": {
+    "data": {
+      "currency": "GBP",
+      "customer_name": "Willow Logistics Ltd",
+      "due_date": "2026-10-03",
+      "invoice_date": "2026-09-03",
+      "invoice_number": "2026/48503",
+      "line_items": [
+        {
+          "amount": 3784.44,
+          "description": "Training session, half day",
+          "quantity": 6,
+          "unit_price": 630.74
+        }
+      ],
+      "subtotal": 3784.44,
+      "tax": 756.89,
+      "total": 4541.33,
+      "vendor_name": "Oakridge Labs Limited"
+    },
+    "input_tokens": 2340,
+    "latency_s": 2.085,
+    "output_tokens": 158,
+    "problem": "",
+    "raw": "{\"invoice_number\":\"2026/48503\",\"invoice_date\":\"2026-09-03\",\"due_date\":\"2026-10-03\",\"vendor_name\":\"Oakridge Labs Limited\",\"customer_name\":\"Willow Logistics Ltd\",\"currency\":\"GBP\",\"subtotal\":3784.44,\"tax\":756.89,\"total\":4541.33,\"line_items\":[{\"description\":\"Training session, half day\",\"quantity\":6,\"unit_price\":630.74,\"amount\":3784.44}]}",
+    "stop_reason": "end_turn"
+  },
+  "structured": true
+}

@@ -1,0 +1,63 @@
+{
+  "document": "0009",
+  "mode": "pdf",
+  "model": "gemini-3.5-flash-lite",
+  "response": {
+    "data": {
+      "currency": "EUR",
+      "customer_name": "Granite Print Works GmbH",
+      "due_date": null,
+      "invoice_date": "2026-06-22",
+      "invoice_number": "2026/87787",
+      "line_items": [
+        {
+          "amount": 902.1,
+          "description": "Server rack rental, monthly",
+          "quantity": 3,
+          "unit_price": 300.7
+        },
+        {
+          "amount": 471.2,
+          "description": "Toner cartridge, black",
+          "quantity": 10,
+          "unit_price": 47.12
+        },
+        {
+          "amount": 799.73,
+          "description": "Data migration (hours)",
+          "quantity": 7.5,
+          "unit_price": 106.63
+        },
+        {
+          "amount": 196.58,
+          "description": "Consulting, senior engineer (hours)",
+          "quantity": 1.5,
+          "unit_price": 131.05
+        },
+        {
+          "amount": 1120.56,
+          "description": "Project management (hours)",
+          "quantity": 12,
+          "unit_price": 93.38
+        },
+        {
+          "amount": 993.3,
+          "description": "Office chair, ergonomic",
+          "quantity": 3,
+          "unit_price": 331.1
+        }
+      ],
+      "subtotal": 4483.47,
+      "tax": 851.86,
+      "total": 5335.33,
+      "vendor_name": "Summit Software GmbH"
+    },
+    "input_tokens": 584,
+    "latency_s": 2.529,
+    "output_tokens": 454,
+    "problem": "",
+    "raw": "{\n  \"invoice_number\": \"2026/87787\",\n  \"invoice_date\": \"2026-06-22\",\n  \"due_date\": null,\n  \"vendor_name\": \"Summit Software GmbH\",\n  \"customer_name\": \"Granite Print Works GmbH\",\n  \"currency\": \"EUR\",\n  \"subtotal\": 4483.47,\n  \"tax\": 851.86,\n  \"total\": 5335.33,\n  \"line_items\": [\n    {\n      \"description\": \"Server rack rental, monthly\",\n      \"quantity\": 3,\n      \"unit_price\": 300.7,\n      \"amount\": 902.1\n    },\n    {\n      \"description\": \"Toner cartridge, black\",\n      \"quantity\": 10,\n      \"unit_price\": 47.12,\n      \"amount\": 471.2\n    },\n    {\n      \"description\": \"Data migration (hours)\",\n      \"quantity\": 7.5,\n      \"unit_price\": 106.63,\n      \"amount\": 799.73\n    },\n    {\n      \"description\": \"Consulting, senior engineer (hours)\",\n      \"quantity\": 1.5,\n      \"unit_price\": 131.05,\n      \"amount\": 196.58\n    },\n    {\n      \"description\": \"Project management (hours)\",\n      \"quantity\": 12,\n      \"unit_price\": 93.38,\n      \"amount\": 1120.56\n    },\n    {\n      \"description\": \"Office chair, ergonomic\",\n      \"quantity\": 3,\n      \"unit_price\": 331.1,\n      \"amount\": 993.3\n    }\n  ]\n}",
+    "stop_reason": "STOP"
+  },
+  "structured": true
+}

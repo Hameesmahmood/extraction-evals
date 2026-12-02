@@ -122,3 +122,18 @@ def test_a_rounding_shortfall_doesnt_stall_the_clock():
 
     run(asyncio.wait_for(go(), timeout=5))
     assert clock.now() == pytest.approx(39 * 60 / 4.5)
+
+
+def test_each_retry_is_reported_by_kind():
+    clock, kinds, attempts = FakeClock(), [], []
+
+    async def flaky():
+        attempts.append(1)
+        if len(attempts) == 1:
+            raise RateLimited(retry_after=1)
+        if len(attempts) == 2:
+            raise Transient("503")
+        return "ok"
+
+    assert run(with_retries(flaky, RetryPolicy(), clock, random.Random(0), on_retry=kinds.append)) == "ok"
+    assert kinds == ["rate_limited", "transient"]

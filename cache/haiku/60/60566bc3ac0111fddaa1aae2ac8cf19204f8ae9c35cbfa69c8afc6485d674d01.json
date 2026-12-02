@@ -1,0 +1,39 @@
+{
+  "document": "0021",
+  "mode": "pdf",
+  "model": "claude-haiku-5-5",
+  "response": {
+    "data": {
+      "currency": "EUR",
+      "customer_name": "Tidewater Studio SAS",
+      "due_date": "2026-09-02",
+      "invoice_date": "2026-08-19",
+      "invoice_number": "86959",
+      "line_items": [
+        {
+          "amount": 2642.25,
+          "description": "Design review workshop",
+          "quantity": 5,
+          "unit_price": 528.45
+        },
+        {
+          "amount": 49.51,
+          "description": "Toner cartridge, black",
+          "quantity": 1,
+          "unit_price": 49.51
+        }
+      ],
+      "subtotal": 2691.76,
+      "tax": 538.35,
+      "total": 3230.11,
+      "vendor_name": "Bluebird Systems SARL"
+    },
+    "input_tokens": 2543,
+    "latency_s": 1.558,
+    "output_tokens": 194,
+    "problem": "",
+    "raw": "{\"invoice_number\":\"86959\",\"invoice_date\":\"2026-08-19\",\"due_date\":\"2026-09-02\",\"vendor_name\":\"Bluebird Systems SARL\",\"customer_name\":\"Tidewater Studio SAS\",\"currency\":\"EUR\",\"subtotal\":2691.76,\"tax\":538.35,\"total\":3230.11,\"line_items\":[{\"description\":\"Design review workshop\",\"quantity\":5,\"unit_price\":528.45,\"amount\":2642.25},{\"description\":\"Toner cartridge, black\",\"quantity\":1,\"unit_price\":49.51,\"amount\":49.51}]}",
+    "stop_reason": "end_turn"
+  },
+  "structured": true
+}
