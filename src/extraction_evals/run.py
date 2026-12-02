@@ -46,6 +46,7 @@ class CallResult:
     response: Response | None
     cached: bool
     error: str = ""
+    retries: dict | None = None  # retries this call needed, by kind; None when it came from the cache
 
 
 def build_requests(spec: RunSpec, directory: Path) -> list[Request]:
@@ -83,16 +84,22 @@ async def execute(
             return CallResult(request.document, key, hit, cached=True)
         if offline:
             return CallResult(request.document, key, None, cached=False, error="not in the cache")
+        retries: dict[str, int] = {}
+
+        def count(kind: str) -> None:
+            retries[kind] = retries.get(kind, 0) + 1
+
         async with slots:
             await limiter.acquire(estimate_input_tokens(request))
             try:
                 response = await with_retries(
-                    lambda: provider.extract(spec.model, request), policy, clock or limiter.clock
+                    lambda: provider.extract(spec.model, request), policy, clock or limiter.clock, on_retry=count
                 )
             except (RateLimited, Transient) as error:
-                return CallResult(request.document, key, None, cached=False, error=f"gave up after retries: {error}")
+                failure = f"gave up after retries: {error}"
+                return CallResult(request.document, key, None, cached=False, error=failure, retries=retries)
         cache.put(spec.model, key, request, response)
-        return CallResult(request.document, key, response, cached=False)
+        return CallResult(request.document, key, response, cached=False, retries=retries)
 
     return list(await asyncio.gather(*(one(r) for r in requests)))
 

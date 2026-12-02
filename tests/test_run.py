@@ -141,3 +141,18 @@ def test_spend_is_counted_from_the_cache(documents, tmp_path):
 def test_nearest_rank_percentiles():
     values = [float(v) for v in range(1, 101)]
     assert (percentile(values, 0.5), percentile(values, 0.95)) == (50.0, 95.0)
+
+
+def test_a_run_counts_the_retries_each_call_needed(documents, tmp_path):
+    directory, answers = documents
+    clock = FakeClock()
+    provider = FakeProvider(answers, clock, latency_s=2, limit_per_minute=5)
+    _, results = run_once(
+        directory,
+        answers,
+        Cache(tmp_path / "d"),
+        provider,
+        RateLimiter(10_000, clock=clock),
+        policy=RetryPolicy(attempts=12, base_s=5, cap_s=60),
+    )
+    assert sum(r.retries.get("rate_limited", 0) for r in results) == provider.rejected > 0

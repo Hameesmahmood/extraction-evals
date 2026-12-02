@@ -199,7 +199,12 @@ def summarise(spec, results, truths, prices) -> None:
     print(f"  line items F1   {item_f1(scores)[2]:.1%}")
     print(f"  unusable        {sum(r.response.data is None for r in done)}")
     print(f"  cost            ${total:.4f} (${total / len(done) * 1000:.2f} per 1,000 documents)")
-    print(f"  latency         p50 {percentile(latencies, 0.5):.2f} s, p95 {percentile(latencies, 0.95):.2f} s")
+    p50, p95 = percentile(latencies, 0.5), percentile(latencies, 0.95)
+    print(f"  latency         p50 {p50:.2f} s, p95 {p95:.2f} s (successful calls; waits before retries not included)")
+    new_calls = [r for r in results if not r.cached]
+    if new_calls:
+        kinds = {k: sum((r.retries or {}).get(k, 0) for r in new_calls) for k in ("rate_limited", "transient")}
+        print(f"  retries         {kinds['rate_limited']} after a 429, {kinds['transient']} after a 5xx or timeout")
 
 
 def main(argv: list[str] | None = None) -> int:
