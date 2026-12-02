@@ -138,6 +138,17 @@ breaks.
   comparison thin (models could only win on scans and line items), so a third set of 32 invoices
   with unfamiliar layouts, labels and formats was added, all with text layers. The baseline scores
   32.6% there, and no line items. Dev and test stayed byte-identical.
+- **A hard tier comes next, because the first live runs hit the ceiling.** On the 24 practice
+  invoices, Claude Haiku 5.5 and Gemini 3.5 Flash-Lite both scored 100% with the plain prompt, scans
+  included ($0.0128 for Haiku's 24; Gemini free but slow, with its free tier pushing back). With no
+  headroom, bigger models and a better prompt can't show anything. So before any test-set run, the
+  sets get realistic difficulty: degraded scans (fax and phone-photo quality), and discounts and
+  deposits, with each field's meaning defined (for example, whether "total" is before or after a
+  deposit), which gives prompt v2 a real job. The practice runs are redone for cents.
+- **Spend is capped at $5 for the whole project** (Hamees's limit, enforced by `--budget` against
+  everything in the cache). Measured costs on the practice set put the full plan near $3: Haiku runs
+  everything, Sonnet runs the final prompt on the test and unseen sets, Opus the unseen set only, and
+  the prompt comparison uses Haiku and Gemini.
 - **Ambiguous dates can't score as right.** The scorer reads ISO dates and dates with the month
   spelled out. "04/03/2026" is 4 March to a French vendor and 3 April to an American reader, so a
   model that answers in that form is marked wrong, whichever it meant. The schema asks for ISO.
@@ -193,8 +204,9 @@ to make the documents, pypdf to read text layers, pytest, ruff.
   tests, the baseline.
 - **Wednesday:** the providers with structured output, the cache, the limiter with its fake-provider
   tests, the runner with cost and latency, the dry-run estimate; a small live run on the dev set.
-- **Thursday:** prompt v2 written against the dev set; the full test runs (Gemini's spread over days
-  if its daily limit needs it); the switched-off experiments.
+- **Thursday:** the hard tier (degraded scans, discounts and deposits); prompt v2 written against
+  the dev set; the full test runs (Gemini's spread over days if its daily limit needs it); the
+  switched-off experiments.
 - **Friday:** the results table and chart, RESULTS.md, README. Target ship day.
 - **Saturday and Sunday:** buffer.
 
