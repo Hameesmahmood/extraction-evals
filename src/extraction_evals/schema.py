@@ -45,3 +45,44 @@ class Truth(BaseModel):
     document: str
     invoice: Invoice
     tags: dict[str, str | bool]
+
+
+def _nullable(schema: dict) -> dict:
+    return {"anyOf": [schema, {"type": "null"}]}
+
+
+_MONEY = {"type": "number"}
+_DATE = {"type": "string", "format": "date"}
+
+# What the models are asked to return, as a JSON schema both providers accept for structured output.
+# Types and formats only: what each field means is the prompt's job, so prompts can be compared.
+EXTRACTION_SCHEMA = {
+    "type": "object",
+    "properties": {
+        "invoice_number": {"type": "string"},
+        "invoice_date": _DATE,
+        "due_date": _nullable(_DATE),
+        "vendor_name": {"type": "string"},
+        "customer_name": {"type": "string"},
+        "currency": {"type": "string"},
+        "subtotal": _MONEY,
+        "tax": _nullable(_MONEY),
+        "total": _MONEY,
+        "line_items": {
+            "type": "array",
+            "items": {
+                "type": "object",
+                "properties": {
+                    "description": {"type": "string"},
+                    "quantity": _MONEY,
+                    "unit_price": _MONEY,
+                    "amount": _MONEY,
+                },
+                "required": ["description", "quantity", "unit_price", "amount"],
+                "additionalProperties": False,
+            },
+        },
+    },
+    "required": [*HEADER_FIELDS, "line_items"],
+    "additionalProperties": False,
+}

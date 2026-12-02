@@ -1,0 +1,20 @@
+# US dollars per million tokens, keyed by the model names in providers/__init__.py.
+# Claude: Anthropic's first-party API prices as listed on 3 November 2026 (Haiku 5.5's rate is for
+# prompts up to 100K tokens; every prompt here is far smaller). Gemini: the free tier, which costs
+# nothing. Check current prices before quoting these costs anywhere else.
+
+[haiku]
+input = 0.10
+output = 0.50
+
+[sonnet]
+input = 2.00
+output = 10.00
+
+[opus]
+input = 4.00
+output = 20.00
+
+[gemini]
+input = 0.0
+output = 0.0
