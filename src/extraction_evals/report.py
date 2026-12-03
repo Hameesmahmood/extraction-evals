@@ -198,27 +198,35 @@ def experiments(runs: dict, truths: dict, scores: dict) -> dict:
             "accuracy_without": _r(accuracy(scores["test-haiku-v2-pdf-unstructured"])),
             "problems": sorted({r.problem for r in unstructured["responses"].values() if r.problem}),
         }
-    repeats = [runs.get(f"dev-haiku-v2-pdf-repeat{i}") for i in (1, 2)]
-    if all(repeats):
-        a, b = (r["responses"] for r in repeats)
-        fields = [
-            f
-            for f in (
-                "invoice_number",
-                "invoice_date",
-                "due_date",
-                "vendor_name",
-                "customer_name",
-                "currency",
-                "subtotal",
-                "tax",
-                "total",
-                "line_items",
-            )
-        ]
-        differing = sum(1 for d in a for f in fields if (a[d].data or {}).get(f) != (b[d].data or {}).get(f))
-        raw_differing = sum(1 for d in a if a[d].raw != b[d].raw)
-        out["cache_off"] = {"documents": len(a), "replies_differing": raw_differing, "fields_differing": differing}
+    # Cache off: the same configuration called live several times. Every pair is compared.
+    repeats = [runs[name] for name in sorted(runs) if name.startswith("dev-haiku-v2-pdf-repeat")]
+    if len(repeats) >= 2:
+        fields = (
+            "invoice_number",
+            "invoice_date",
+            "due_date",
+            "vendor_name",
+            "customer_name",
+            "currency",
+            "subtotal",
+            "tax",
+            "total",
+            "line_items",
+        )
+        pairs = []
+        for x in range(len(repeats)):
+            for y in range(x + 1, len(repeats)):
+                a, b = repeats[x]["responses"], repeats[y]["responses"]
+                pairs.append(
+                    {
+                        "runs": [x + 1, y + 1],
+                        "replies_differing": sum(1 for d in a if a[d].raw != b[d].raw),
+                        "fields_differing": sum(
+                            1 for d in a for f in fields if (a[d].data or {}).get(f) != (b[d].data or {}).get(f)
+                        ),
+                    }
+                )
+        out["cache_off"] = {"runs": len(repeats), "documents": len(repeats[0]["responses"]), "pairs": pairs}
     return out
 
 

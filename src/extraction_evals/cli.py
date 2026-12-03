@@ -166,6 +166,10 @@ def run(args) -> int:
         print(f"{spec.name}: all {len(requests)} calls are cached; nothing to spend.")
         return 0
 
+    if provider is not None:
+        # A fresh client for the real calls: the estimate ran in its own event loop, and its pooled
+        # connections die with that loop. Reusing them cost one spurious retry per connection.
+        provider = make_provider(model.provider)
     rpm, tpm = LIMITS[model.provider]
     limiter = RateLimiter(args.rpm or rpm, args.tpm or tpm)
     results = asyncio.run(
