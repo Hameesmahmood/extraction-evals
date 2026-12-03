@@ -61,7 +61,8 @@ class Cache:
         path.write_text(json.dumps(record, indent=2, sort_keys=True) + "\n")
 
     def all_usage(self):
-        """(model name, input tokens, output tokens) for every stored call: what has been spent."""
-        for path in self.root.glob("*/*/*.json"):
+        """(model name, input tokens, output tokens) for every stored call, in this cache and any nested
+        under it (the repeat runs): what has been spent."""
+        for path in self.root.rglob("*.json"):
             response = json.loads(path.read_text())["response"]
             yield path.parent.parent.name, response["input_tokens"], response["output_tokens"]

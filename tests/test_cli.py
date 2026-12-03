@@ -1,22 +1,17 @@
 import pytest
 
 from extraction_evals import cli
-from extraction_evals.cli import PENDING, main, parser
+from extraction_evals.cli import main, parser
 
 
 def test_every_command_exists():
-    for name in ("generate", "baseline", *PENDING):
+    for name in ("generate", "baseline", "run", "report"):
         assert parser().parse_args([name]).command == name
 
 
 def test_offline_is_accepted_by_run_and_report():
     assert parser().parse_args(["run", "--offline"]).offline
     assert parser().parse_args(["report", "--offline"]).offline
-
-
-def test_an_unbuilt_command_says_so_and_fails(capsys):
-    assert main(["report"]) == 2
-    assert "Thursday" in capsys.readouterr().out
 
 
 def test_an_unknown_command_is_rejected():

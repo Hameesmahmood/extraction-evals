@@ -75,5 +75,10 @@ class ClaudeProvider:
 
     async def count_input_tokens(self, model: Model, request: Request) -> int | None:
         params = build_params(model, request)
-        counted = await self.client.messages.count_tokens(model=params["model"], messages=params["messages"])
+        try:
+            counted = await self.client.messages.count_tokens(model=params["model"], messages=params["messages"])
+        except anthropic.RateLimitError as error:
+            raise RateLimited(str(error), _retry_after(error)) from error
+        except (anthropic.InternalServerError, anthropic.RequestTimeoutError, anthropic.APIConnectionError) as error:
+            raise Transient(str(error)) from error
         return counted.input_tokens

@@ -67,5 +67,12 @@ class GeminiProvider:
 
     async def count_input_tokens(self, model: Model, request: Request) -> int | None:
         contents, _ = build_request(model, request)
-        counted = await self.client.aio.models.count_tokens(model=model.model_id, contents=contents)
+        try:
+            counted = await self.client.aio.models.count_tokens(model=model.model_id, contents=contents)
+        except errors.APIError as error:
+            if error.code == 429:
+                raise RateLimited(str(error), _retry_after(error)) from error
+            if error.code and error.code >= 500:
+                raise Transient(str(error)) from error
+            raise
         return counted.total_tokens

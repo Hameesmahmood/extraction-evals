@@ -31,12 +31,12 @@ class RunSpec:
     document_set: str
     mode: str = "pdf"
     structured: bool = True
+    tag: str = ""  # tells repeat runs of one configuration apart
 
     @property
     def name(self) -> str:
-        return "-".join(
-            [self.document_set, self.model.name, self.prompt, self.mode] + ([] if self.structured else ["unstructured"])
-        )
+        parts = [self.document_set, self.model.name, self.prompt, self.mode]
+        return "-".join(parts + ([] if self.structured else ["unstructured"]) + ([self.tag] if self.tag else []))
 
 
 @dataclass
@@ -104,7 +104,9 @@ async def execute(
     return list(await asyncio.gather(*(one(r) for r in requests)))
 
 
-def write_manifest(spec: RunSpec, results: list[CallResult], directory: Path = RUNS) -> Path:
+def write_manifest(
+    spec: RunSpec, results: list[CallResult], directory: Path = RUNS, cache_dir: Path | None = None
+) -> Path:
     directory.mkdir(parents=True, exist_ok=True)
     path = directory / f"{spec.name}.json"
     manifest = {
@@ -116,6 +118,8 @@ def write_manifest(spec: RunSpec, results: list[CallResult], directory: Path = R
         "structured": spec.structured,
         "documents": {r.document: r.key for r in sorted(results, key=lambda r: r.document) if r.response is not None},
     }
+    if cache_dir is not None and cache_dir != Path("cache"):
+        manifest["cache_dir"] = str(cache_dir)  # a repeat run kept apart from the main cache
     path.write_text(json.dumps(manifest, indent=2) + "\n")
     return path
 

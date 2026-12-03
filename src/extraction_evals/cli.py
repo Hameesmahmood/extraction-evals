@@ -1,13 +1,12 @@
 """The command line: generate the documents, run the models over them, report the scores.
 
-    python -m extraction_evals generate                       # write data/dev, data/test, data/unseen
-    python -m extraction_evals baseline --set test             # score the rules extractor on a set
-    python -m extraction_evals run --model haiku --set dev --dry-run   # what a run would cost
-    python -m extraction_evals run --model haiku --set dev     # run it (cache first; refuses past the budget)
-    python -m extraction_evals run --model haiku --set dev --offline   # from cached responses only
-    python -m extraction_evals report --offline               # score the runs and write results/
+python -m extraction_evals generate                       # write data/dev, data/test, data/unseen
+python -m extraction_evals baseline --set test             # score the rules extractor on a set
+python -m extraction_evals run --model haiku --set dev --dry-run   # what a run would cost
+python -m extraction_evals run --model haiku --set dev     # run it (cache first; refuses past the budget)
+python -m extraction_evals run --model haiku --set dev --offline   # from cached responses only
+python -m extraction_evals report --offline               # score the runs and write results/
 
-`report` is built on Thursday; until then it says so.
 """
 
 import argparse
@@ -20,7 +19,6 @@ BUDGET = 5.00  # US dollars for the whole project, checked against everything al
 # Requests and input tokens a minute. Conservative until each account's real limits are known.
 LIMITS = {"claude": (40, 40_000), "gemini": (8, 200_000)}
 KEY_NAMES = {"claude": "ANTHROPIC_API_KEY", "gemini": "GEMINI_API_KEY"}
-PENDING = {"report": ("Score the runs against the true values and write the results table.", "Thursday")}
 
 
 def parser() -> argparse.ArgumentParser:
@@ -42,12 +40,14 @@ def parser() -> argparse.ArgumentParser:
     run.add_argument("--dry-run", action="store_true", help="count tokens and estimate the cost, then stop")
     run.add_argument("--budget", type=float, default=BUDGET, help="refuse if total spend would pass this (USD)")
     run.add_argument("--concurrency", type=int, default=4)
+    run.add_argument("--cache-dir", type=Path, default=Path("cache"), help="read and write responses here")
+    run.add_argument("--tag", default="", help="a suffix for the manifest, to tell repeat runs apart")
     run.add_argument("--rpm", type=float, help="override the requests-a-minute limit")
     run.add_argument("--tpm", type=float, help="override the input-tokens-a-minute limit")
 
-    for name, (help_text, _) in PENDING.items():
-        command = commands.add_parser(name, help=help_text, description=help_text)
-        command.add_argument("--offline", action="store_true", help="cached responses only; fail on a miss")
+    report = commands.add_parser("report", help="Score every finished run from the cache and write results/.")
+    report.add_argument("--offline", action="store_true", help="accepted for symmetry: the report never calls an API")
+    report.add_argument("--check", action="store_true", help="fail if results/ differs from what the cache rebuilds")
     return root
 
 
@@ -100,11 +100,14 @@ def make_provider(name: str):
 
 async def estimate(spec, requests, provider, cache, truths, concurrency: int = 4) -> tuple[int, int]:
     """Input tokens counted by the provider (free); output guessed from earlier calls, or from line items."""
+    from extraction_evals.limiter import RetryPolicy, with_retries
+
     slots = asyncio.Semaphore(concurrency)
 
     async def count(request):
+        # Counting is free but goes through the same API, so it gets the same retries as a real call.
         async with slots:
-            return await provider.count_input_tokens(spec.model, request) or 0
+            return await with_retries(lambda: provider.count_input_tokens(spec.model, request), RetryPolicy()) or 0
 
     input_tokens = sum(await asyncio.gather(*(count(r) for r in requests)))
     earlier = [o for name, _, o in cache.all_usage() if name == spec.model.name]
@@ -128,14 +131,15 @@ def run(args) -> int:
 
     load_env()
     model = MODELS[args.model]
-    spec = RunSpec(model, args.prompt, args.document_set, args.mode, structured=not args.unstructured)
+    spec = RunSpec(model, args.prompt, args.document_set, args.mode, structured=not args.unstructured, tag=args.tag)
     directory = DATA / args.document_set
     requests = build_requests(spec, directory)
     truths = load_set(directory)
     if not requests:
         print(f"No documents in {directory}: run `python -m extraction_evals generate` first.")
         return 1
-    cache, prices = Cache(), load_prices()
+    # Responses go to --cache-dir; spend is always counted over the whole cache tree, repeats included.
+    cache, ledger, prices = Cache(args.cache_dir), Cache(), load_prices()
     missing = [r for r in requests if cache.get(model, cache_key(model, r)) is None]
     provider = None
     if missing and not args.offline:
@@ -145,7 +149,7 @@ def run(args) -> int:
             return 1
         provider = make_provider(model.provider)
         input_tokens, output_tokens = asyncio.run(estimate(spec, missing, provider, cache, truths))
-        expected, so_far = cost(prices, model.name, input_tokens, output_tokens), spent(cache, prices)
+        expected, so_far = cost(prices, model.name, input_tokens, output_tokens), spent(ledger, prices)
         print(
             f"{spec.name}: {len(missing)} of {len(requests)} calls to make, about {input_tokens:,} input and "
             f"{output_tokens:,} output tokens: ${expected:.2f}. Spent so far: ${so_far:.2f} of ${args.budget:.2f}."
@@ -177,7 +181,7 @@ def run(args) -> int:
         # A manifest describes a finished run; rerunning picks up where this one stopped, from the cache.
         print(f"  no manifest written: {len(failed)} documents not done")
         return 1
-    print(f"  manifest        {write_manifest(spec, results)}")
+    print(f"  manifest        {write_manifest(spec, results, cache_dir=args.cache_dir)}")
     return 0
 
 
@@ -215,6 +219,6 @@ def main(argv: list[str] | None = None) -> int:
         return baseline(args.document_set)
     if args.command == "run":
         return run(args)
-    _, day = PENDING[args.command]
-    print(f"'{args.command}' isn't built yet; it lands on {day} (see docs/IMPLEMENTATION_PLAN.md).")
-    return 2
+    from extraction_evals.report import write
+
+    return write(check=args.check)
