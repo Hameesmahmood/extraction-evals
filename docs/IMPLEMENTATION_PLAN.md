@@ -156,6 +156,11 @@ breaks.
   everything in the cache). Measured costs on the practice set put the full plan near $3: Haiku runs
   everything, Sonnet runs the final prompt on the test and unseen sets, Opus the unseen set only, and
   the prompt comparison uses Haiku and Gemini.
+- **Every early Claude run reported 4 retries that weren't the server's fault.** The run command
+  counted tokens in one event loop and made the real calls in another with the same client; the 4
+  connections pooled during counting died with the first loop, and each failed once before a retry
+  opened a fresh one. The calls themselves, their scores and costs were unaffected. A fresh client for
+  the real calls fixed it (verified: 0 retries on the next run).
 - **Ambiguous dates can't score as right.** The scorer reads ISO dates and dates with the month
   spelled out. "04/03/2026" is 4 March to a French vendor and 3 April to an American reader, so a
   model that answers in that form is marked wrong, whichever it meant. The schema asks for ISO.
