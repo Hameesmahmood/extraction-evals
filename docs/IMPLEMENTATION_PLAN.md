@@ -44,6 +44,13 @@ field values and its messiness tags, so scores can be broken down by what made a
   right answer is null, and an invented value is an error.
 - **Multi-page:** some invoices' line items run onto a second page.
 - **Scanned:** a quarter are rendered as slightly rotated, noisy images with no text layer.
+- **The hard tier** (added after the first live runs scored 100%): half the scans are degraded to fax
+  quality (low resolution, black and white, speckled) or phone-photo quality (tilted, unevenly lit,
+  blurred); about 30% of invoices have a discount, 25% a deposit already paid, and 30% a ship-to
+  company that isn't the customer. These come with definitions, which prompt v2 states and v1
+  doesn't: the subtotal is the line items' sum before any discount; tax is charged after the
+  discount; the total includes tax, after the discount and before any deposit is taken off (so it is
+  not the balance due); the customer is the billed company, not the ship-to.
 - **The unseen set** uses only layouts, labels and formats that appear in neither of the other sets:
   a narrow receipt with two-line items, a grid of labelled boxes with the item columns reordered,
   labels like "Bill No." and "Grand total", and Swiss (`1'234.50`) and Indian (`1,23,456.50`)
