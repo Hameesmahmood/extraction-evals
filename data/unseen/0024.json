@@ -1,27 +1,21 @@
 {
   "document": "0024",
   "invoice": {
-    "invoice_number": "M028127",
-    "invoice_date": "2026-04-25",
-    "due_date": "2026-05-09",
-    "vendor_name": "Oakridge Labs GmbH",
-    "customer_name": "Juniper Systems GmbH",
+    "invoice_number": "58724",
+    "invoice_date": "2026-03-11",
+    "due_date": "2026-05-10",
+    "vendor_name": "Harbor Consulting GmbH",
+    "customer_name": "Redwood Analytics GmbH",
     "currency": "EUR",
-    "subtotal": "3444.93",
-    "tax": "654.54",
-    "total": "4099.47",
+    "subtotal": "61.86",
+    "tax": "11.75",
+    "total": "73.61",
     "line_items": [
       {
-        "description": "Project management (hours)",
-        "quantity": "12",
-        "unit_price": "107.32",
-        "amount": "1287.84"
-      },
-      {
-        "description": "Design review workshop",
-        "quantity": "3",
-        "unit_price": "719.03",
-        "amount": "2157.09"
+        "description": "A4 copy paper, box of 5 reams",
+        "quantity": "2",
+        "unit_price": "30.93",
+        "amount": "61.86"
       }
     ]
   },
@@ -33,12 +27,16 @@
     "currency_style": "code",
     "no_due_date": false,
     "tax_exempt": false,
-    "po_number": true,
+    "po_number": false,
     "order_date": false,
-    "previous_invoice": false,
-    "ambiguous_date": false,
-    "invoice_number_label": "Document number",
-    "total_label": "Amount payable",
+    "previous_invoice": true,
+    "ambiguous_date": true,
+    "invoice_number_label": "Bill No.",
+    "total_label": "Total",
+    "discount": false,
+    "deposit": true,
+    "ship_to": true,
+    "scan_quality": "none",
     "new_locale": false
   }
 }

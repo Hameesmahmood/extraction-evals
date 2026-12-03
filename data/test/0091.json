@@ -1,27 +1,21 @@
 {
   "document": "0091",
   "invoice": {
-    "invoice_number": "INV-2026-00970",
-    "invoice_date": "2026-01-18",
-    "due_date": null,
-    "vendor_name": "Meridian Print Works SAS",
-    "customer_name": "Pinecrest Trading SARL",
+    "invoice_number": "2026/53688",
+    "invoice_date": "2026-09-15",
+    "due_date": "2026-10-15",
+    "vendor_name": "Silverline Supplies SAS",
+    "customer_name": "Kestrel Software SAS",
     "currency": "EUR",
-    "subtotal": "87.25",
-    "tax": "17.45",
-    "total": "104.70",
+    "subtotal": "97.89",
+    "tax": "16.64",
+    "total": "99.85",
     "line_items": [
       {
-        "description": "Cat6 network cable, 3 m",
-        "quantity": "5",
-        "unit_price": "7.87",
-        "amount": "39.35"
-      },
-      {
-        "description": "Whiteboard markers, pack of 12",
-        "quantity": "5",
-        "unit_price": "9.58",
-        "amount": "47.90"
+        "description": "Delivery and handling",
+        "quantity": "3",
+        "unit_price": "32.63",
+        "amount": "97.89"
       }
     ]
   },
@@ -31,13 +25,17 @@
     "scanned": true,
     "multipage": false,
     "currency_style": "symbol",
-    "no_due_date": true,
+    "no_due_date": false,
     "tax_exempt": false,
-    "po_number": true,
+    "po_number": false,
     "order_date": false,
-    "previous_invoice": false,
+    "previous_invoice": true,
     "ambiguous_date": false,
-    "invoice_number_label": "Invoice No.",
-    "total_label": "Amount due"
+    "invoice_number_label": "Reference",
+    "total_label": "Total",
+    "discount": true,
+    "deposit": false,
+    "ship_to": false,
+    "scan_quality": "clean"
   }
 }

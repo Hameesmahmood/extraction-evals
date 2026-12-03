@@ -1,27 +1,39 @@
 {
   "document": "0029",
   "invoice": {
-    "invoice_number": "K009098",
-    "invoice_date": "2026-06-13",
-    "due_date": "2026-06-27",
-    "vendor_name": "Oakridge Labs Inc.",
-    "customer_name": "Kestrel Engineering Inc.",
+    "invoice_number": "38753",
+    "invoice_date": "2026-03-31",
+    "due_date": "2026-04-14",
+    "vendor_name": "Copperline Systems Inc.",
+    "customer_name": "Northwind Consulting Inc.",
     "currency": "USD",
-    "subtotal": "1310.68",
-    "tax": "108.13",
-    "total": "1418.81",
+    "subtotal": "6099.47",
+    "tax": "503.21",
+    "total": "6602.68",
     "line_items": [
       {
-        "description": "27-inch monitor",
-        "quantity": "3",
-        "unit_price": "365.18",
-        "amount": "1095.54"
+        "description": "A4 copy paper, box of 5 reams",
+        "quantity": "7",
+        "unit_price": "22.88",
+        "amount": "160.16"
       },
       {
-        "description": "Office chair, ergonomic",
-        "quantity": "1",
-        "unit_price": "215.14",
-        "amount": "215.14"
+        "description": "Website hosting, monthly",
+        "quantity": "11",
+        "unit_price": "46.51",
+        "amount": "511.61"
+      },
+      {
+        "description": "27-inch monitor",
+        "quantity": "10",
+        "unit_price": "354.85",
+        "amount": "3548.50"
+      },
+      {
+        "description": "USB-C docking station",
+        "quantity": "9",
+        "unit_price": "208.80",
+        "amount": "1879.20"
       }
     ]
   },
@@ -39,6 +51,10 @@
     "ambiguous_date": false,
     "invoice_number_label": "Document number",
     "total_label": "Amount payable",
+    "discount": false,
+    "deposit": false,
+    "ship_to": false,
+    "scan_quality": "none",
     "new_locale": false
   }
 }

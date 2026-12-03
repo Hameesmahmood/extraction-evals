@@ -1,68 +1,66 @@
 {
   "document": "0025",
   "invoice": {
-    "invoice_number": "M002892",
-    "invoice_date": "2026-02-23",
-    "due_date": "2026-03-25",
-    "vendor_name": "Northwind Logistics GmbH",
-    "customer_name": "Tidewater Software GmbH",
-    "currency": "EUR",
-    "subtotal": "7282.95",
-    "tax": null,
-    "total": "7282.95",
+    "invoice_number": "2026/11429",
+    "invoice_date": "2026-08-27",
+    "due_date": "2026-09-10",
+    "vendor_name": "Lakeside Engineering Pvt. Ltd.",
+    "customer_name": "Pinecrest Outfitters Pvt. Ltd.",
+    "currency": "INR",
+    "subtotal": "7800.88",
+    "tax": "1263.74",
+    "total": "8284.53",
     "line_items": [
       {
-        "description": "Toner cartridge, black",
+        "description": "Wireless keyboard and mouse",
         "quantity": "11",
-        "unit_price": "73.01",
-        "amount": "803.11"
+        "unit_price": "64.62",
+        "amount": "710.82"
       },
       {
-        "description": "Office chair, ergonomic",
-        "quantity": "5",
-        "unit_price": "418.29",
-        "amount": "2091.45"
+        "description": "Translation, per 1,000 words",
+        "quantity": "1",
+        "unit_price": "76.60",
+        "amount": "76.60"
       },
       {
-        "description": "Website hosting, monthly",
+        "description": "Delivery and handling",
+        "quantity": "3",
+        "unit_price": "43.64",
+        "amount": "130.92"
+      },
+      {
+        "description": "27-inch monitor",
+        "quantity": "6",
+        "unit_price": "355.81",
+        "amount": "2134.86"
+      },
+      {
+        "description": "Training session, half day",
         "quantity": "12",
-        "unit_price": "20.76",
-        "amount": "249.12"
-      },
-      {
-        "description": "Consulting, senior engineer (hours)",
-        "quantity": "16",
-        "unit_price": "145.01",
-        "amount": "2320.16"
-      },
-      {
-        "description": "Laptop stand, aluminium",
-        "quantity": "11",
-        "unit_price": "49.41",
-        "amount": "543.51"
-      },
-      {
-        "description": "Data migration (hours)",
-        "quantity": "12",
-        "unit_price": "106.30",
-        "amount": "1275.60"
+        "unit_price": "395.64",
+        "amount": "4747.68"
       }
     ]
   },
   "tags": {
     "layout": "receipt",
-    "locale": "de",
+    "locale": "in",
     "scanned": false,
     "multipage": false,
     "currency_style": "code",
     "no_due_date": false,
-    "tax_exempt": true,
+    "tax_exempt": false,
     "po_number": false,
     "order_date": false,
     "previous_invoice": false,
     "ambiguous_date": false,
     "invoice_number_label": "Invoice ID",
-    "total_label": "Total payable",
-    "new_locale": false
+    "total_label": "Total",
+    "discount": true,
+    "deposit": true,
+    "ship_to": true,
+    "scan_quality": "none",
+    "new_locale": true
   }
 }

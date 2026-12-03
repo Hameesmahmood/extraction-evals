@@ -1,67 +1,59 @@
 {
   "document": "0032",
   "invoice": {
-    "invoice_number": "51022",
-    "invoice_date": "2026-01-21",
-    "due_date": "2026-02-04",
-    "vendor_name": "Summit Trading Ltd",
-    "customer_name": "Juniper Supplies Ltd",
-    "currency": "GBP",
-    "subtotal": "4294.86",
-    "tax": "858.97",
-    "total": "5153.83",
+    "invoice_number": "2026/70079",
+    "invoice_date": "2026-01-11",
+    "due_date": null,
+    "vendor_name": "Redwood Studio Inc.",
+    "customer_name": "Juniper Systems Inc.",
+    "currency": "CAD",
+    "subtotal": "1761.74",
+    "tax": "229.03",
+    "total": "1990.77",
     "line_items": [
       {
-        "description": "Office chair, ergonomic",
-        "quantity": "5",
-        "unit_price": "308.54",
-        "amount": "1542.70"
-      },
-      {
-        "description": "Shipping cartons, bundle of 25",
+        "description": "Laptop stand, aluminium",
         "quantity": "11",
-        "unit_price": "36.55",
-        "amount": "402.05"
+        "unit_price": "56.52",
+        "amount": "621.72"
       },
       {
-        "description": "Wireless keyboard and mouse",
-        "quantity": "2",
-        "unit_price": "44.74",
-        "amount": "89.48"
+        "description": "Data migration (hours)",
+        "quantity": "2.5",
+        "unit_price": "112.32",
+        "amount": "280.80"
       },
       {
-        "description": "USB-C docking station",
-        "quantity": "11",
-        "unit_price": "197.17",
-        "amount": "2168.87"
+        "description": "Toner cartridge, black",
+        "quantity": "12",
+        "unit_price": "70.22",
+        "amount": "842.64"
       },
       {
         "description": "Cat6 network cable, 3 m",
-        "quantity": "11",
-        "unit_price": "4.18",
-        "amount": "45.98"
-      },
-      {
-        "description": "Delivery and handling",
         "quantity": "2",
-        "unit_price": "22.89",
-        "amount": "45.78"
+        "unit_price": "8.29",
+        "amount": "16.58"
       }
     ]
   },
   "tags": {
     "layout": "letter",
-    "locale": "uk",
+    "locale": "ca",
     "scanned": true,
     "multipage": false,
     "currency_style": "symbol",
-    "no_due_date": false,
+    "no_due_date": true,
     "tax_exempt": false,
     "po_number": false,
     "order_date": false,
     "previous_invoice": true,
     "ambiguous_date": false,
-    "invoice_number_label": "Invoice No.",
-    "total_label": "Total"
+    "invoice_number_label": "Reference",
+    "total_label": "Invoice total",
+    "discount": false,
+    "deposit": true,
+    "ship_to": false,
+    "scan_quality": "clean"
   }
 }

@@ -1,39 +1,21 @@
 {
   "document": "0027",
   "invoice": {
-    "invoice_number": "INV-2026-00556",
-    "invoice_date": "2026-04-20",
-    "due_date": "2026-06-19",
-    "vendor_name": "Summit Systems GmbH",
-    "customer_name": "Copperline Analytics GmbH",
+    "invoice_number": "61753",
+    "invoice_date": "2026-01-02",
+    "due_date": null,
+    "vendor_name": "Northwind Logistics GmbH",
+    "customer_name": "Willow Supplies GmbH",
     "currency": "EUR",
-    "subtotal": "3302.76",
-    "tax": "627.52",
-    "total": "3930.28",
+    "subtotal": "131.51",
+    "tax": "24.99",
+    "total": "156.50",
     "line_items": [
       {
-        "description": "Consulting, senior engineer (hours)",
-        "quantity": "16",
-        "unit_price": "99.30",
-        "amount": "1588.80"
-      },
-      {
-        "description": "Shipping cartons, bundle of 25",
-        "quantity": "3",
-        "unit_price": "28.34",
-        "amount": "85.02"
-      },
-      {
-        "description": "Cat6 network cable, 3 m",
-        "quantity": "6",
-        "unit_price": "7.06",
-        "amount": "42.36"
-      },
-      {
-        "description": "27-inch monitor",
-        "quantity": "6",
-        "unit_price": "264.43",
-        "amount": "1586.58"
+        "description": "Project management (hours)",
+        "quantity": "1.5",
+        "unit_price": "87.67",
+        "amount": "131.51"
       }
     ]
   },
@@ -42,14 +24,18 @@
     "locale": "de",
     "scanned": true,
     "multipage": false,
-    "currency_style": "symbol",
-    "no_due_date": false,
+    "currency_style": "code",
+    "no_due_date": true,
     "tax_exempt": false,
     "po_number": false,
-    "order_date": false,
+    "order_date": true,
     "previous_invoice": false,
-    "ambiguous_date": false,
-    "invoice_number_label": "Invoice No.",
-    "total_label": "Total due"
+    "ambiguous_date": true,
+    "invoice_number_label": "Reference",
+    "total_label": "Total due",
+    "discount": false,
+    "deposit": false,
+    "ship_to": true,
+    "scan_quality": "photo"
   }
 }

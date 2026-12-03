@@ -1,56 +1,48 @@
 {
   "document": "0011",
   "invoice": {
-    "invoice_number": "2026/97898",
-    "invoice_date": "2026-06-22",
-    "due_date": "2026-08-06",
-    "vendor_name": "Summit Outfitters SARL",
-    "customer_name": "Redwood Trading SAS",
-    "currency": "EUR",
-    "subtotal": "3206.70",
-    "tax": "641.34",
-    "total": "3848.04",
+    "invoice_number": "2026/65640",
+    "invoice_date": "2026-09-11",
+    "due_date": "2026-09-25",
+    "vendor_name": "Brightwater Systems Inc.",
+    "customer_name": "Silverline Consulting Ltd.",
+    "currency": "CAD",
+    "subtotal": "571.32",
+    "tax": "66.84",
+    "total": "581.03",
     "line_items": [
       {
-        "description": "Design review workshop",
-        "quantity": "4",
-        "unit_price": "450.37",
-        "amount": "1801.48"
+        "description": "Delivery and handling",
+        "quantity": "2",
+        "unit_price": "19.24",
+        "amount": "38.48"
       },
       {
-        "description": "Wireless keyboard and mouse",
-        "quantity": "3",
-        "unit_price": "73.51",
-        "amount": "220.53"
-      },
-      {
-        "description": "Toner cartridge, black",
-        "quantity": "5",
-        "unit_price": "58.21",
-        "amount": "291.05"
-      },
-      {
-        "description": "Server rack rental, monthly",
-        "quantity": "4",
-        "unit_price": "223.41",
-        "amount": "893.64"
+        "description": "Website hosting, monthly",
+        "quantity": "11",
+        "unit_price": "48.44",
+        "amount": "532.84"
       }
     ]
   },
   "tags": {
     "layout": "receipt",
-    "locale": "fr",
+    "locale": "ca",
     "scanned": false,
     "multipage": false,
-    "currency_style": "symbol",
+    "currency_style": "code",
     "no_due_date": false,
     "tax_exempt": false,
     "po_number": false,
     "order_date": false,
     "previous_invoice": false,
     "ambiguous_date": false,
-    "invoice_number_label": "Invoice ID",
+    "invoice_number_label": "Document number",
     "total_label": "Total payable",
+    "discount": true,
+    "deposit": false,
+    "ship_to": false,
+    "scan_quality": "none",
     "new_locale": false
   }
 }

@@ -226,6 +226,11 @@ class Spec:
     po_number: str | None = None
     order_date: date | None = None
     previous_invoice: tuple[str, Decimal, date] | None = None
+    # The hard tier: things whose right answer depends on how a field is defined.
+    discount: tuple[Decimal, Decimal] | None = None  # (rate, amount), taken off the subtotal before tax
+    deposit: tuple[Decimal, date] | None = None  # already paid: the balance due is total minus this
+    ship_to: tuple[str, list[str]] | None = None  # a different company receiving the goods
+    scan_quality: str = "none"  # "clean", "fax" or "photo" when scanned
     tags: dict[str, str | bool] = field(default_factory=dict)
 
 
@@ -278,9 +283,22 @@ def make_spec(rng: random.Random, index: int, document: str, unseen: bool = Fals
     issued = date(2026, 1, 1) + timedelta(days=rng.randint(0, 300))
     due = None if rng.random() < 0.2 else issued + timedelta(days=rng.choice((14, 30, 45, 60)))
     items = _line_items(rng, rng.randint(40, 50) if multipage else rng.randint(1, 6))
+    # Definitions, as the README and prompt v2 state them: the subtotal is the sum of the line items before
+    # any discount; tax is charged on the discounted amount; the total includes tax, after the discount and
+    # before any deposit already paid is taken off.
     subtotal = money(sum((i.amount for i in items), Decimal(0)))
+    discount = None
+    if rng.random() < 0.3:
+        rate = Decimal(rng.choice(("0.05", "0.10", "0.15")))
+        discount = (rate, money(subtotal * rate))
+    net = subtotal - (discount[1] if discount else Decimal(0))
     tax_exempt = rng.random() < 0.12
-    tax = None if tax_exempt else money(subtotal * locale.tax_rate)
+    tax = None if tax_exempt else money(net * locale.tax_rate)
+    total = net + (tax or Decimal(0))
+    deposit = None
+    if rng.random() < 0.25:
+        paid = money(total * Decimal(rng.choice(("0.2", "0.25", "0.3", "0.5"))))
+        deposit = (paid, issued - timedelta(days=rng.randint(5, 40)))
     vendor = _company(rng, locale)
 
     invoice = Invoice(
@@ -292,7 +310,7 @@ def make_spec(rng: random.Random, index: int, document: str, unseen: bool = Fals
         currency=locale.currency,
         subtotal=subtotal,
         tax=tax,
-        total=subtotal + (tax or Decimal(0)),
+        total=total,
         line_items=items,
     )
     spec = Spec(
@@ -306,7 +324,17 @@ def make_spec(rng: random.Random, index: int, document: str, unseen: bool = Fals
         labels={name: rng.choice(options) for name, options in (UNSEEN_LABELS if unseen else LABELS).items()},
         vendor_address=_address(rng, locale),
         customer_address=_address(rng, locale),
+        discount=discount,
+        deposit=deposit,
     )
+    if deposit:
+        # With a deposit, "Balance due" is what's left to pay, so the total can't carry that label.
+        spec.labels["total"] = rng.choice(("Invoice total", "Total"))
+    if rng.random() < 0.3:
+        spec.ship_to = (_company(rng, locale, avoid=vendor + invoice.customer_name), _address(rng, locale))
+    if scanned:
+        # Half the scans are worse than a flatbed's: a fax, or a phone photo.
+        spec.scan_quality = ("clean", "fax", "photo")[(index // 5) % 3]
     # Distractors: numbers and dates that look like the answer but aren't.
     if rng.random() < 0.4:
         spec.po_number = f"PO-{rng.randint(10000, 99999)}"
@@ -335,6 +363,10 @@ def make_spec(rng: random.Random, index: int, document: str, unseen: bool = Fals
         "ambiguous_date": locale.code in ("de", "fr", "ch") and issued.day <= 12 and issued.day != issued.month,
         "invoice_number_label": spec.labels["invoice_number"],
         "total_label": spec.labels["total"],
+        "discount": discount is not None,
+        "deposit": deposit is not None,
+        "ship_to": spec.ship_to is not None,
+        "scan_quality": spec.scan_quality,
     }
     if unseen:
         spec.tags["new_locale"] = locale in UNSEEN_LOCALES

@@ -1,50 +1,48 @@
 {
   "document": "0003",
   "invoice": {
-    "invoice_number": "61252",
-    "invoice_date": "2026-10-08",
-    "due_date": "2026-11-07",
-    "vendor_name": "Foxglove Logistics SA",
-    "customer_name": "Meridian Logistics SA",
-    "currency": "CHF",
-    "subtotal": "427.16",
-    "tax": "34.60",
-    "total": "461.76",
+    "invoice_number": "INV-2026-12194",
+    "invoice_date": "2026-05-06",
+    "due_date": null,
+    "vendor_name": "Juniper Analytics Ltd",
+    "customer_name": "Redwood Analytics Limited",
+    "currency": "GBP",
+    "subtotal": "286.14",
+    "tax": "57.23",
+    "total": "343.37",
     "line_items": [
       {
-        "description": "Cat6 network cable, 3 m",
-        "quantity": "10",
-        "unit_price": "8.24",
-        "amount": "82.40"
+        "description": "Wireless keyboard and mouse",
+        "quantity": "4",
+        "unit_price": "65.26",
+        "amount": "261.04"
       },
       {
-        "description": "A4 copy paper, box of 5 reams",
-        "quantity": "8",
-        "unit_price": "27.00",
-        "amount": "216.00"
-      },
-      {
-        "description": "Website hosting, monthly",
-        "quantity": "6",
-        "unit_price": "21.46",
-        "amount": "128.76"
+        "description": "Whiteboard markers, pack of 12",
+        "quantity": "2",
+        "unit_price": "12.55",
+        "amount": "25.10"
       }
     ]
   },
   "tags": {
     "layout": "receipt",
-    "locale": "ch",
+    "locale": "uk",
     "scanned": false,
     "multipage": false,
-    "currency_style": "symbol",
-    "no_due_date": false,
+    "currency_style": "code",
+    "no_due_date": true,
     "tax_exempt": false,
-    "po_number": false,
-    "order_date": true,
+    "po_number": true,
+    "order_date": false,
     "previous_invoice": false,
-    "ambiguous_date": true,
+    "ambiguous_date": false,
     "invoice_number_label": "Document number",
     "total_label": "Total payable",
-    "new_locale": true
+    "discount": false,
+    "deposit": false,
+    "ship_to": true,
+    "scan_quality": "none",
+    "new_locale": false
   }
 }

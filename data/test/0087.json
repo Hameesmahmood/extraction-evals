@@ -1,37 +1,53 @@
 {
   "document": "0087",
   "invoice": {
-    "invoice_number": "18419",
-    "invoice_date": "2026-05-17",
-    "due_date": "2026-06-16",
-    "vendor_name": "Kestrel Consulting LLC",
-    "customer_name": "Brightwater Consulting Inc.",
-    "currency": "USD",
-    "subtotal": "2154.32",
-    "tax": null,
-    "total": "2154.32",
+    "invoice_number": "INV-2026-44846",
+    "invoice_date": "2026-01-27",
+    "due_date": null,
+    "vendor_name": "Lakeside Supplies Limited",
+    "customer_name": "Juniper Consulting Limited",
+    "currency": "GBP",
+    "subtotal": "7809.93",
+    "tax": "1561.99",
+    "total": "9371.92",
     "line_items": [
       {
         "description": "27-inch monitor",
-        "quantity": "8",
-        "unit_price": "269.29",
-        "amount": "2154.32"
+        "quantity": "11",
+        "unit_price": "311.06",
+        "amount": "3421.66"
+      },
+      {
+        "description": "Laptop stand, aluminium",
+        "quantity": "3",
+        "unit_price": "63.85",
+        "amount": "191.55"
+      },
+      {
+        "description": "Office chair, ergonomic",
+        "quantity": "11",
+        "unit_price": "381.52",
+        "amount": "4196.72"
       }
     ]
   },
   "tags": {
     "layout": "label_value",
-    "locale": "us",
+    "locale": "uk",
     "scanned": false,
     "multipage": false,
-    "currency_style": "code",
-    "no_due_date": false,
-    "tax_exempt": true,
-    "po_number": true,
+    "currency_style": "symbol",
+    "no_due_date": true,
+    "tax_exempt": false,
+    "po_number": false,
     "order_date": false,
-    "previous_invoice": true,
+    "previous_invoice": false,
     "ambiguous_date": false,
-    "invoice_number_label": "Reference",
-    "total_label": "Balance due"
+    "invoice_number_label": "Invoice No.",
+    "total_label": "Total",
+    "discount": false,
+    "deposit": false,
+    "ship_to": false,
+    "scan_quality": "none"
   }
 }

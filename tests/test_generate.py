@@ -27,14 +27,26 @@ def test_the_same_seed_writes_byte_identical_files(tmp_path):
         assert (a / name).read_bytes() == (b / name).read_bytes(), name
 
 
-def test_every_answer_adds_up(sample):
-    _, truths = sample
-    for t in truths:
-        inv = t.invoice
+def test_every_answer_adds_up():
+    import random
+
+    from extraction_evals.generate.content import make_spec
+
+    rng = random.Random(9)
+    for index in range(200):
+        spec = make_spec(rng, index, f"{index:04d}")
+        inv = spec.invoice
         for item in inv.line_items:
             assert item.amount == money(item.quantity * item.unit_price)
         assert inv.subtotal == sum((i.amount for i in inv.line_items), Decimal(0))
-        assert inv.total == inv.subtotal + (inv.tax or Decimal(0))
+        # The total is after any discount and includes tax; a deposit doesn't change it.
+        discount = spec.discount[1] if spec.discount else Decimal(0)
+        assert inv.total == inv.subtotal - discount + (inv.tax or Decimal(0))
+        if inv.tax is not None:
+            assert inv.tax == money((inv.subtotal - discount) * spec.locale.tax_rate)
+        if spec.deposit:
+            assert Decimal(0) < spec.deposit[0] < inv.total
+            assert spec.labels["total"] in ("Invoice total", "Total")  # "Balance due" is the balance's
         assert inv.due_date is None or inv.due_date > inv.invoice_date
 
 
@@ -42,6 +54,8 @@ def test_layouts_and_scans_are_spread_evenly(sample):
     _, truths = sample
     assert set(Counter(t.tags["layout"] for t in truths).values()) == {10}
     assert sum(t.tags["scanned"] for t in truths) == 10
+    qualities = Counter(t.tags["scan_quality"] for t in truths if t.tags["scanned"])
+    assert set(qualities) == {"clean", "fax", "photo"} and qualities["clean"] >= 4
 
 
 def test_a_scan_has_no_text_layer_and_the_rest_show_their_invoice_number(sample):

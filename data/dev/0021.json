@@ -1,33 +1,57 @@
 {
   "document": "0021",
   "invoice": {
-    "invoice_number": "86959",
-    "invoice_date": "2026-08-19",
-    "due_date": "2026-09-02",
-    "vendor_name": "Bluebird Systems SARL",
-    "customer_name": "Tidewater Studio SAS",
-    "currency": "EUR",
-    "subtotal": "2691.76",
-    "tax": "538.35",
-    "total": "3230.11",
+    "invoice_number": "2026/39451",
+    "invoice_date": "2026-05-14",
+    "due_date": "2026-05-28",
+    "vendor_name": "Lakeside Outfitters Limited",
+    "customer_name": "Granite Outfitters Limited",
+    "currency": "GBP",
+    "subtotal": "10128.98",
+    "tax": "2025.80",
+    "total": "12154.78",
     "line_items": [
       {
+        "description": "Training session, half day",
+        "quantity": "10",
+        "unit_price": "680.22",
+        "amount": "6802.20"
+      },
+      {
+        "description": "A4 copy paper, box of 5 reams",
+        "quantity": "6",
+        "unit_price": "22.11",
+        "amount": "132.66"
+      },
+      {
+        "description": "27-inch monitor",
+        "quantity": "7",
+        "unit_price": "305.75",
+        "amount": "2140.25"
+      },
+      {
         "description": "Design review workshop",
-        "quantity": "5",
-        "unit_price": "528.45",
-        "amount": "2642.25"
+        "quantity": "1",
+        "unit_price": "479.33",
+        "amount": "479.33"
       },
       {
         "description": "Toner cartridge, black",
-        "quantity": "1",
-        "unit_price": "49.51",
-        "amount": "49.51"
+        "quantity": "4",
+        "unit_price": "60.59",
+        "amount": "242.36"
+      },
+      {
+        "description": "Consulting, senior engineer (hours)",
+        "quantity": "2.5",
+        "unit_price": "132.87",
+        "amount": "332.18"
       }
     ]
   },
   "tags": {
     "layout": "table",
-    "locale": "fr",
+    "locale": "uk",
     "scanned": false,
     "multipage": false,
     "currency_style": "code",
@@ -35,9 +59,13 @@
     "tax_exempt": false,
     "po_number": true,
     "order_date": false,
-    "previous_invoice": false,
+    "previous_invoice": true,
     "ambiguous_date": false,
-    "invoice_number_label": "Invoice number",
-    "total_label": "Total"
+    "invoice_number_label": "Inv #",
+    "total_label": "Total",
+    "discount": false,
+    "deposit": true,
+    "ship_to": false,
+    "scan_quality": "none"
   }
 }

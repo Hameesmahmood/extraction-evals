@@ -1,43 +1,71 @@
 {
   "document": "0047",
   "invoice": {
-    "invoice_number": "M004940",
-    "invoice_date": "2026-07-08",
-    "due_date": "2026-09-06",
-    "vendor_name": "Silverline Logistics Inc.",
-    "customer_name": "Foxglove Studio Inc.",
-    "currency": "CAD",
-    "subtotal": "1824.25",
-    "tax": "237.15",
-    "total": "2061.40",
+    "invoice_number": "51350",
+    "invoice_date": "2026-01-05",
+    "due_date": "2026-03-06",
+    "vendor_name": "Meridian Labs Limited",
+    "customer_name": "Summit Outfitters Limited",
+    "currency": "GBP",
+    "subtotal": "3406.94",
+    "tax": "681.39",
+    "total": "4088.33",
     "line_items": [
       {
-        "description": "Server rack rental, monthly",
-        "quantity": "10",
-        "unit_price": "177.98",
-        "amount": "1779.80"
+        "description": "Wireless keyboard and mouse",
+        "quantity": "12",
+        "unit_price": "74.02",
+        "amount": "888.24"
       },
       {
-        "description": "Cat6 network cable, 3 m",
+        "description": "Delivery and handling",
         "quantity": "7",
-        "unit_price": "6.35",
-        "amount": "44.45"
+        "unit_price": "15.52",
+        "amount": "108.64"
+      },
+      {
+        "description": "A4 copy paper, box of 5 reams",
+        "quantity": "11",
+        "unit_price": "29.37",
+        "amount": "323.07"
+      },
+      {
+        "description": "Translation, per 1,000 words",
+        "quantity": "1",
+        "unit_price": "129.18",
+        "amount": "129.18"
+      },
+      {
+        "description": "Consulting, senior engineer (hours)",
+        "quantity": "7.5",
+        "unit_price": "154.06",
+        "amount": "1155.45"
+      },
+      {
+        "description": "Office chair, ergonomic",
+        "quantity": "4",
+        "unit_price": "200.59",
+        "amount": "802.36"
       }
     ]
   },
   "tags": {
     "layout": "label_value",
-    "locale": "ca",
+    "locale": "uk",
     "scanned": false,
     "multipage": false,
     "currency_style": "code",
     "no_due_date": false,
     "tax_exempt": false,
-    "po_number": true,
+    "po_number": false,
     "order_date": false,
     "previous_invoice": true,
     "ambiguous_date": false,
-    "invoice_number_label": "Invoice #",
-    "total_label": "Total"
+    "invoice_number_label": "Invoice No.",
+    "total_label": "Invoice total",
+    "discount": false,
+    "deposit": true,
+    "ship_to": false,
+    "scan_quality": "none"
   }
 }

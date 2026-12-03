@@ -1,11 +1,11 @@
 {
   "document": "0001",
   "invoice": {
-    "invoice_number": "INV-2026-83050",
+    "invoice_number": "15974",
     "invoice_date": "2026-05-08",
     "due_date": "2026-05-22",
-    "vendor_name": "Northwind Labs Ltd.",
-    "customer_name": "Oakridge Analytics Ltd.",
+    "vendor_name": "Willow Outfitters Inc.",
+    "customer_name": "Kestrel Studio Ltd.",
     "currency": "CAD",
     "subtotal": "2586.76",
     "tax": "336.28",
@@ -57,12 +57,16 @@
     "currency_style": "symbol",
     "no_due_date": false,
     "tax_exempt": false,
-    "po_number": false,
-    "order_date": true,
+    "po_number": true,
+    "order_date": false,
     "previous_invoice": false,
     "ambiguous_date": false,
     "invoice_number_label": "Bill No.",
     "total_label": "Grand total",
+    "discount": false,
+    "deposit": false,
+    "ship_to": false,
+    "scan_quality": "none",
     "new_locale": false
   }
 }

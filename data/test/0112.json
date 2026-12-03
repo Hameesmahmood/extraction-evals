@@ -1,54 +1,54 @@
 {
   "document": "0112",
   "invoice": {
-    "invoice_number": "81207",
-    "invoice_date": "2026-07-29",
-    "due_date": "2026-08-28",
-    "vendor_name": "Pinecrest Analytics Inc.",
-    "customer_name": "Northwind Systems Inc.",
-    "currency": "USD",
-    "subtotal": "3687.55",
-    "tax": "304.22",
-    "total": "3991.77",
+    "invoice_number": "58586",
+    "invoice_date": "2026-06-18",
+    "due_date": "2026-08-17",
+    "vendor_name": "Lakeside Supplies Ltd",
+    "customer_name": "Granite Studio Limited",
+    "currency": "GBP",
+    "subtotal": "1287.56",
+    "tax": "257.51",
+    "total": "1545.07",
     "line_items": [
       {
-        "description": "Software licence, annual seat",
-        "quantity": "4",
-        "unit_price": "455.51",
-        "amount": "1822.04"
+        "description": "Delivery and handling",
+        "quantity": "11",
+        "unit_price": "25.48",
+        "amount": "280.28"
+      },
+      {
+        "description": "Laptop stand, aluminium",
+        "quantity": "3",
+        "unit_price": "43.93",
+        "amount": "131.79"
       },
       {
         "description": "Translation, per 1,000 words",
+        "quantity": "1",
+        "unit_price": "83.85",
+        "amount": "83.85"
+      },
+      {
+        "description": "Server rack rental, monthly",
         "quantity": "3",
-        "unit_price": "114.63",
-        "amount": "343.89"
+        "unit_price": "210.81",
+        "amount": "632.43"
       },
       {
         "description": "Consulting, senior engineer (hours)",
-        "quantity": "7.5",
-        "unit_price": "131.99",
-        "amount": "989.93"
-      },
-      {
-        "description": "Cat6 network cable, 3 m",
-        "quantity": "3",
-        "unit_price": "8.36",
-        "amount": "25.08"
-      },
-      {
-        "description": "Toner cartridge, black",
-        "quantity": "9",
-        "unit_price": "56.29",
-        "amount": "506.61"
+        "quantity": "1.5",
+        "unit_price": "106.14",
+        "amount": "159.21"
       }
     ]
   },
   "tags": {
     "layout": "letter",
-    "locale": "us",
+    "locale": "uk",
     "scanned": true,
     "multipage": false,
-    "currency_style": "symbol",
+    "currency_style": "code",
     "no_due_date": false,
     "tax_exempt": false,
     "po_number": false,
@@ -56,6 +56,10 @@
     "previous_invoice": false,
     "ambiguous_date": false,
     "invoice_number_label": "Inv #",
-    "total_label": "Total due"
+    "total_label": "Balance due",
+    "discount": false,
+    "deposit": false,
+    "ship_to": false,
+    "scan_quality": "fax"
   }
 }

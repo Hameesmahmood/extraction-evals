@@ -1,67 +1,65 @@
 {
   "document": "0014",
   "invoice": {
-    "invoice_number": "2026/23567",
-    "invoice_date": "2026-06-09",
-    "due_date": "2026-07-24",
-    "vendor_name": "Juniper Engineering Ltd",
-    "customer_name": "Oakridge Consulting Ltd",
-    "currency": "GBP",
-    "subtotal": "4708.72",
-    "tax": "941.74",
-    "total": "5650.46",
+    "invoice_number": "K012315",
+    "invoice_date": "2026-07-13",
+    "due_date": "2026-07-27",
+    "vendor_name": "Copperline Trading SAS",
+    "customer_name": "Brightwater Trading SAS",
+    "currency": "EUR",
+    "subtotal": "3444.27",
+    "tax": null,
+    "total": "3444.27",
     "line_items": [
       {
-        "description": "Software licence, annual seat",
-        "quantity": "1",
-        "unit_price": "196.67",
-        "amount": "196.67"
+        "description": "Server rack rental, monthly",
+        "quantity": "10",
+        "unit_price": "231.26",
+        "amount": "2312.60"
       },
       {
-        "description": "Toner cartridge, black",
-        "quantity": "10",
-        "unit_price": "85.99",
-        "amount": "859.90"
+        "description": "USB-C docking station",
+        "quantity": "6",
+        "unit_price": "125.10",
+        "amount": "750.60"
+      },
+      {
+        "description": "Whiteboard markers, pack of 12",
+        "quantity": "5",
+        "unit_price": "14.87",
+        "amount": "74.35"
       },
       {
         "description": "A4 copy paper, box of 5 reams",
+        "quantity": "8",
+        "unit_price": "25.13",
+        "amount": "201.04"
+      },
+      {
+        "description": "Toner cartridge, black",
         "quantity": "2",
-        "unit_price": "33.41",
-        "amount": "66.82"
-      },
-      {
-        "description": "Project management (hours)",
-        "quantity": "2.5",
-        "unit_price": "74.88",
-        "amount": "187.20"
-      },
-      {
-        "description": "Wireless keyboard and mouse",
-        "quantity": "7",
-        "unit_price": "49.39",
-        "amount": "345.73"
-      },
-      {
-        "description": "27-inch monitor",
-        "quantity": "10",
-        "unit_price": "305.24",
-        "amount": "3052.40"
+        "unit_price": "52.84",
+        "amount": "105.68"
       }
     ]
   },
   "tags": {
     "layout": "two_column",
-    "locale": "uk",
+    "locale": "fr",
     "scanned": false,
     "multipage": false,
-    "currency_style": "symbol",
+    "currency_style": "code",
     "no_due_date": false,
-    "tax_exempt": false,
-    "po_number": false,
-    "order_date": false,
-    "previous_invoice": true,
+    "tax_exempt": true,
+    "po_number": true,
+    "order_date": true,
+    "previous_invoice": false,
     "ambiguous_date": false,
-    "invoice_number_label": "Invoice #",
-    "total_label": "Amount due"
+    "invoice_number_label": "Invoice No.",
+    "total_label": "Total due",
+    "discount": false,
+    "deposit": false,
+    "ship_to": false,
+    "scan_quality": "none"
   }
 }

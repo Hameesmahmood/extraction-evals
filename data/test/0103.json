@@ -1,57 +1,45 @@
 {
   "document": "0103",
   "invoice": {
-    "invoice_number": "59115",
-    "invoice_date": "2026-06-16",
-    "due_date": "2026-08-15",
-    "vendor_name": "Brightwater Systems LLC",
-    "customer_name": "Meridian Consulting Inc.",
-    "currency": "USD",
-    "subtotal": "9089.39",
-    "tax": "749.87",
-    "total": "9839.26",
+    "invoice_number": "04245",
+    "invoice_date": "2026-03-19",
+    "due_date": "2026-04-02",
+    "vendor_name": "Meridian Outfitters SARL",
+    "customer_name": "Kestrel Consulting SAS",
+    "currency": "EUR",
+    "subtotal": "1256.36",
+    "tax": "251.27",
+    "total": "1507.63",
     "line_items": [
       {
-        "description": "Training session, half day",
+        "description": "A4 copy paper, box of 5 reams",
+        "quantity": "1",
+        "unit_price": "25.69",
+        "amount": "25.69"
+      },
+      {
+        "description": "27-inch monitor",
+        "quantity": "3",
+        "unit_price": "235.75",
+        "amount": "707.25"
+      },
+      {
+        "description": "Whiteboard markers, pack of 12",
+        "quantity": "8",
+        "unit_price": "14.39",
+        "amount": "115.12"
+      },
+      {
+        "description": "Website hosting, monthly",
         "quantity": "10",
-        "unit_price": "576.01",
-        "amount": "5760.10"
-      },
-      {
-        "description": "USB-C docking station",
-        "quantity": "6",
-        "unit_price": "155.23",
-        "amount": "931.38"
-      },
-      {
-        "description": "Translation, per 1,000 words",
-        "quantity": "11",
-        "unit_price": "91.63",
-        "amount": "1007.93"
-      },
-      {
-        "description": "Project management (hours)",
-        "quantity": "4",
-        "unit_price": "77.30",
-        "amount": "309.20"
-      },
-      {
-        "description": "Software licence, annual seat",
-        "quantity": "2",
-        "unit_price": "399.59",
-        "amount": "799.18"
-      },
-      {
-        "description": "Data migration (hours)",
-        "quantity": "2.5",
-        "unit_price": "112.64",
-        "amount": "281.60"
+        "unit_price": "40.83",
+        "amount": "408.30"
       }
     ]
   },
   "tags": {
     "layout": "label_value",
-    "locale": "us",
+    "locale": "fr",
     "scanned": false,
     "multipage": false,
     "currency_style": "code",
@@ -61,7 +49,11 @@
     "order_date": true,
     "previous_invoice": false,
     "ambiguous_date": false,
-    "invoice_number_label": "Reference",
-    "total_label": "Total due"
+    "invoice_number_label": "Inv #",
+    "total_label": "Invoice total",
+    "discount": false,
+    "deposit": true,
+    "ship_to": true,
+    "scan_quality": "none"
   }
 }

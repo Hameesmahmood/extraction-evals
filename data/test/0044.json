@@ -1,61 +1,65 @@
 {
   "document": "0044",
   "invoice": {
-    "invoice_number": "INV-2026-27216",
-    "invoice_date": "2026-01-30",
-    "due_date": "2026-03-16",
-    "vendor_name": "Harbor Analytics Ltd",
-    "customer_name": "Summit Supplies Ltd",
-    "currency": "GBP",
-    "subtotal": "12449.47",
-    "tax": "2489.89",
-    "total": "14939.36",
+    "invoice_number": "86880",
+    "invoice_date": "2026-03-10",
+    "due_date": "2026-05-09",
+    "vendor_name": "Lakeside Consulting LLC",
+    "customer_name": "Willow Outfitters LLC",
+    "currency": "USD",
+    "subtotal": "2738.87",
+    "tax": "203.36",
+    "total": "2668.34",
     "line_items": [
       {
-        "description": "Toner cartridge, black",
-        "quantity": "10",
-        "unit_price": "65.98",
-        "amount": "659.80"
-      },
-      {
-        "description": "Design review workshop",
-        "quantity": "8",
-        "unit_price": "686.75",
-        "amount": "5494.00"
-      },
-      {
         "description": "Training session, half day",
-        "quantity": "12",
-        "unit_price": "471.22",
-        "amount": "5654.64"
+        "quantity": "2",
+        "unit_price": "443.96",
+        "amount": "887.92"
+      },
+      {
+        "description": "Laptop stand, aluminium",
+        "quantity": "9",
+        "unit_price": "61.15",
+        "amount": "550.35"
       },
       {
         "description": "Wireless keyboard and mouse",
-        "quantity": "9",
-        "unit_price": "49.19",
-        "amount": "442.71"
+        "quantity": "7",
+        "unit_price": "68.67",
+        "amount": "480.69"
       },
       {
-        "description": "Consulting, senior engineer (hours)",
-        "quantity": "1.5",
-        "unit_price": "132.21",
-        "amount": "198.32"
+        "description": "Translation, per 1,000 words",
+        "quantity": "5",
+        "unit_price": "113.87",
+        "amount": "569.35"
+      },
+      {
+        "description": "Shipping cartons, bundle of 25",
+        "quantity": "8",
+        "unit_price": "31.32",
+        "amount": "250.56"
       }
     ]
   },
   "tags": {
     "layout": "letter",
-    "locale": "uk",
+    "locale": "us",
     "scanned": false,
     "multipage": false,
-    "currency_style": "symbol",
+    "currency_style": "code",
     "no_due_date": false,
     "tax_exempt": false,
-    "po_number": false,
+    "po_number": true,
     "order_date": false,
-    "previous_invoice": true,
+    "previous_invoice": false,
     "ambiguous_date": false,
-    "invoice_number_label": "Invoice #",
-    "total_label": "Amount due"
+    "invoice_number_label": "Invoice No.",
+    "total_label": "Total",
+    "discount": true,
+    "deposit": false,
+    "ship_to": true,
+    "scan_quality": "none"
   }
 }

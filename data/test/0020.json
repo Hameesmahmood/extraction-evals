@@ -1,61 +1,47 @@
 {
   "document": "0020",
   "invoice": {
-    "invoice_number": "INV-2026-88105",
-    "invoice_date": "2026-09-23",
-    "due_date": "2026-11-22",
-    "vendor_name": "Meridian Outfitters Inc.",
-    "customer_name": "Oakridge Systems Inc.",
-    "currency": "USD",
-    "subtotal": "2136.37",
-    "tax": "176.25",
-    "total": "2312.62",
+    "invoice_number": "INV-2026-47066",
+    "invoice_date": "2026-07-24",
+    "due_date": null,
+    "vendor_name": "Pinecrest Labs SAS",
+    "customer_name": "Foxglove Logistics SAS",
+    "currency": "EUR",
+    "subtotal": "3075.68",
+    "tax": "615.14",
+    "total": "3690.82",
     "line_items": [
       {
-        "description": "Delivery and handling",
-        "quantity": "11",
-        "unit_price": "44.22",
-        "amount": "486.42"
+        "description": "Project management (hours)",
+        "quantity": "1.5",
+        "unit_price": "72.69",
+        "amount": "109.04"
       },
       {
-        "description": "Website hosting, monthly",
-        "quantity": "9",
-        "unit_price": "33.17",
-        "amount": "298.53"
-      },
-      {
-        "description": "Cat6 network cable, 3 m",
-        "quantity": "2",
-        "unit_price": "8.65",
-        "amount": "17.30"
-      },
-      {
-        "description": "Laptop stand, aluminium",
-        "quantity": "8",
-        "unit_price": "45.37",
-        "amount": "362.96"
-      },
-      {
-        "description": "Toner cartridge, black",
+        "description": "Software licence, annual seat",
         "quantity": "12",
-        "unit_price": "80.93",
-        "amount": "971.16"
+        "unit_price": "247.22",
+        "amount": "2966.64"
       }
     ]
   },
   "tags": {
     "layout": "letter",
-    "locale": "us",
+    "locale": "fr",
     "scanned": false,
     "multipage": false,
     "currency_style": "code",
-    "no_due_date": false,
+    "no_due_date": true,
     "tax_exempt": false,
     "po_number": false,
-    "order_date": false,
+    "order_date": true,
     "previous_invoice": false,
     "ambiguous_date": false,
-    "invoice_number_label": "Invoice number",
-    "total_label": "Balance due"
+    "invoice_number_label": "Reference",
+    "total_label": "Invoice total",
+    "discount": false,
+    "deposit": true,
+    "ship_to": true,
+    "scan_quality": "none"
   }
 }

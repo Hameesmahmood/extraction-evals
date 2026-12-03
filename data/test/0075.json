@@ -1,49 +1,41 @@
 {
   "document": "0075",
   "invoice": {
-    "invoice_number": "INV-2026-69245",
-    "invoice_date": "2026-10-07",
-    "due_date": "2026-11-21",
-    "vendor_name": "Pinecrest Logistics Ltd",
-    "customer_name": "Copperline Engineering Ltd",
-    "currency": "GBP",
-    "subtotal": "1471.82",
-    "tax": "294.36",
-    "total": "1766.18",
+    "invoice_number": "2026/34924",
+    "invoice_date": "2026-04-23",
+    "due_date": "2026-06-22",
+    "vendor_name": "Summit Systems Inc.",
+    "customer_name": "Copperline Supplies Inc.",
+    "currency": "USD",
+    "subtotal": "894.41",
+    "tax": "73.79",
+    "total": "968.20",
     "line_items": [
       {
         "description": "Toner cartridge, black",
-        "quantity": "3",
-        "unit_price": "62.26",
-        "amount": "186.78"
-      },
-      {
-        "description": "Delivery and handling",
-        "quantity": "12",
-        "unit_price": "36.58",
-        "amount": "438.96"
-      },
-      {
-        "description": "Consulting, senior engineer (hours)",
-        "quantity": "7.5",
-        "unit_price": "112.81",
-        "amount": "846.08"
+        "quantity": "11",
+        "unit_price": "81.31",
+        "amount": "894.41"
       }
     ]
   },
   "tags": {
     "layout": "label_value",
-    "locale": "uk",
+    "locale": "us",
     "scanned": true,
     "multipage": false,
-    "currency_style": "symbol",
+    "currency_style": "code",
     "no_due_date": false,
     "tax_exempt": false,
     "po_number": false,
-    "order_date": false,
-    "previous_invoice": true,
+    "order_date": true,
+    "previous_invoice": false,
     "ambiguous_date": false,
-    "invoice_number_label": "Invoice No.",
-    "total_label": "Amount due"
+    "invoice_number_label": "Inv #",
+    "total_label": "Amount due",
+    "discount": false,
+    "deposit": false,
+    "ship_to": false,
+    "scan_quality": "photo"
   }
 }

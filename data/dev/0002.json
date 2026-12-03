@@ -1,49 +1,53 @@
 {
   "document": "0002",
   "invoice": {
-    "invoice_number": "10805",
-    "invoice_date": "2026-09-17",
-    "due_date": "2026-10-17",
-    "vendor_name": "Summit Studio GmbH",
-    "customer_name": "Northwind Studio GmbH",
+    "invoice_number": "INV-2026-73905",
+    "invoice_date": "2026-09-15",
+    "due_date": "2026-09-29",
+    "vendor_name": "Silverline Supplies SARL",
+    "customer_name": "Kestrel Studio SARL",
     "currency": "EUR",
-    "subtotal": "1764.94",
-    "tax": "335.34",
-    "total": "2100.28",
+    "subtotal": "1955.67",
+    "tax": "391.13",
+    "total": "2346.80",
     "line_items": [
       {
-        "description": "Office chair, ergonomic",
-        "quantity": "5",
-        "unit_price": "251.16",
-        "amount": "1255.80"
+        "description": "Translation, per 1,000 words",
+        "quantity": "9",
+        "unit_price": "96.28",
+        "amount": "866.52"
       },
       {
-        "description": "Data migration (hours)",
-        "quantity": "1.5",
-        "unit_price": "111.99",
-        "amount": "167.99"
+        "description": "Shipping cartons, bundle of 25",
+        "quantity": "10",
+        "unit_price": "33.99",
+        "amount": "339.90"
       },
       {
-        "description": "Wireless keyboard and mouse",
-        "quantity": "5",
-        "unit_price": "68.23",
-        "amount": "341.15"
+        "description": "Consulting, senior engineer (hours)",
+        "quantity": "7.5",
+        "unit_price": "99.90",
+        "amount": "749.25"
       }
     ]
   },
   "tags": {
     "layout": "two_column",
-    "locale": "de",
+    "locale": "fr",
     "scanned": false,
     "multipage": false,
-    "currency_style": "code",
+    "currency_style": "symbol",
     "no_due_date": false,
     "tax_exempt": false,
-    "po_number": true,
-    "order_date": false,
-    "previous_invoice": true,
+    "po_number": false,
+    "order_date": true,
+    "previous_invoice": false,
     "ambiguous_date": false,
     "invoice_number_label": "Invoice number",
-    "total_label": "Balance due"
+    "total_label": "Invoice total",
+    "discount": false,
+    "deposit": true,
+    "ship_to": false,
+    "scan_quality": "none"
   }
 }

@@ -1,38 +1,66 @@
 {
   "document": "0028",
   "invoice": {
-    "invoice_number": "2026/94582",
-    "invoice_date": "2026-09-26",
-    "due_date": "2026-10-26",
-    "vendor_name": "Tidewater Software Inc.",
-    "customer_name": "Lakeside Trading Inc.",
-    "currency": "CAD",
-    "subtotal": "1006.74",
-    "tax": "130.88",
-    "total": "1137.62",
+    "invoice_number": "84082",
+    "invoice_date": "2026-06-16",
+    "due_date": "2026-07-31",
+    "vendor_name": "Summit Consulting Ltd",
+    "customer_name": "Northwind Outfitters Limited",
+    "currency": "GBP",
+    "subtotal": "2750.56",
+    "tax": "550.11",
+    "total": "3300.67",
     "line_items": [
       {
-        "description": "Translation, per 1,000 words",
-        "quantity": "9",
-        "unit_price": "111.86",
-        "amount": "1006.74"
+        "description": "Whiteboard markers, pack of 12",
+        "quantity": "1",
+        "unit_price": "12.21",
+        "amount": "12.21"
+      },
+      {
+        "description": "27-inch monitor",
+        "quantity": "1",
+        "unit_price": "321.81",
+        "amount": "321.81"
+      },
+      {
+        "description": "Delivery and handling",
+        "quantity": "8",
+        "unit_price": "31.90",
+        "amount": "255.20"
+      },
+      {
+        "description": "Website hosting, monthly",
+        "quantity": "5",
+        "unit_price": "57.16",
+        "amount": "285.80"
+      },
+      {
+        "description": "Server rack rental, monthly",
+        "quantity": "6",
+        "unit_price": "312.59",
+        "amount": "1875.54"
       }
     ]
   },
   "tags": {
     "layout": "boxed",
-    "locale": "ca",
+    "locale": "uk",
     "scanned": false,
     "multipage": false,
-    "currency_style": "symbol",
+    "currency_style": "code",
     "no_due_date": false,
     "tax_exempt": false,
-    "po_number": false,
-    "order_date": true,
-    "previous_invoice": true,
+    "po_number": true,
+    "order_date": false,
+    "previous_invoice": false,
     "ambiguous_date": false,
-    "invoice_number_label": "Invoice ID",
-    "total_label": "Amount payable",
+    "invoice_number_label": "Bill No.",
+    "total_label": "Total payable",
+    "discount": false,
+    "deposit": false,
+    "ship_to": false,
+    "scan_quality": "none",
     "new_locale": false
   }
 }

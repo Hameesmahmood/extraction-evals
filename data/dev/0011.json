@@ -1,61 +1,47 @@
 {
   "document": "0011",
   "invoice": {
-    "invoice_number": "26561",
-    "invoice_date": "2026-08-15",
-    "due_date": "2026-09-14",
-    "vendor_name": "Meridian Systems Inc.",
-    "customer_name": "Willow Software Ltd.",
-    "currency": "CAD",
-    "subtotal": "9116.68",
-    "tax": "1185.17",
-    "total": "10301.85",
+    "invoice_number": "2026/24975",
+    "invoice_date": "2026-08-24",
+    "due_date": "2026-10-08",
+    "vendor_name": "Willow Systems GmbH",
+    "customer_name": "Northwind Outfitters GmbH",
+    "currency": "EUR",
+    "subtotal": "145.68",
+    "tax": null,
+    "total": "145.68",
     "line_items": [
       {
-        "description": "Consulting, senior engineer (hours)",
-        "quantity": "12",
-        "unit_price": "104.98",
-        "amount": "1259.76"
+        "description": "A4 copy paper, box of 5 reams",
+        "quantity": "4",
+        "unit_price": "22.02",
+        "amount": "88.08"
       },
       {
-        "description": "Project management (hours)",
-        "quantity": "2.5",
-        "unit_price": "117.92",
-        "amount": "294.80"
-      },
-      {
-        "description": "Software licence, annual seat",
-        "quantity": "7",
-        "unit_price": "478.92",
-        "amount": "3352.44"
-      },
-      {
-        "description": "Wireless keyboard and mouse",
-        "quantity": "2",
-        "unit_price": "51.40",
-        "amount": "102.80"
-      },
-      {
-        "description": "Training session, half day",
-        "quantity": "8",
-        "unit_price": "513.36",
-        "amount": "4106.88"
+        "description": "Toner cartridge, black",
+        "quantity": "1",
+        "unit_price": "57.60",
+        "amount": "57.60"
       }
     ]
   },
   "tags": {
     "layout": "label_value",
-    "locale": "ca",
+    "locale": "de",
     "scanned": true,
     "multipage": false,
-    "currency_style": "code",
+    "currency_style": "symbol",
     "no_due_date": false,
-    "tax_exempt": false,
-    "po_number": false,
-    "order_date": false,
+    "tax_exempt": true,
+    "po_number": true,
+    "order_date": true,
     "previous_invoice": false,
     "ambiguous_date": false,
-    "invoice_number_label": "Inv #",
-    "total_label": "Amount due"
+    "invoice_number_label": "Invoice number",
+    "total_label": "Amount due",
+    "discount": false,
+    "deposit": false,
+    "ship_to": false,
+    "scan_quality": "photo"
   }
 }

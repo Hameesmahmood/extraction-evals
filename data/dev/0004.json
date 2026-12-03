@@ -1,39 +1,27 @@
 {
   "document": "0004",
   "invoice": {
-    "invoice_number": "INV-2026-11268",
-    "invoice_date": "2026-04-21",
-    "due_date": "2026-06-05",
-    "vendor_name": "Meridian Outfitters SAS",
-    "customer_name": "Bluebird Trading SARL",
-    "currency": "EUR",
-    "subtotal": "6702.41",
-    "tax": "1340.48",
-    "total": "8042.89",
+    "invoice_number": "M053192",
+    "invoice_date": "2026-10-22",
+    "due_date": "2026-11-05",
+    "vendor_name": "Northwind Print Works Inc.",
+    "customer_name": "Willow Print Works Ltd.",
+    "currency": "CAD",
+    "subtotal": "254.88",
+    "tax": "31.48",
+    "total": "273.62",
     "line_items": [
       {
-        "description": "Office chair, ergonomic",
-        "quantity": "11",
-        "unit_price": "353.08",
-        "amount": "3883.88"
-      },
-      {
-        "description": "27-inch monitor",
-        "quantity": "7",
-        "unit_price": "371.73",
-        "amount": "2602.11"
-      },
-      {
-        "description": "Consulting, senior engineer (hours)",
-        "quantity": "1.5",
-        "unit_price": "144.28",
-        "amount": "216.42"
+        "description": "Data migration (hours)",
+        "quantity": "2.5",
+        "unit_price": "101.95",
+        "amount": "254.88"
       }
     ]
   },
   "tags": {
     "layout": "letter",
-    "locale": "fr",
+    "locale": "ca",
     "scanned": false,
     "multipage": false,
     "currency_style": "code",
@@ -43,7 +31,11 @@
     "order_date": false,
     "previous_invoice": true,
     "ambiguous_date": false,
-    "invoice_number_label": "Invoice No.",
-    "total_label": "Total"
+    "invoice_number_label": "Invoice #",
+    "total_label": "Invoice total",
+    "discount": true,
+    "deposit": true,
+    "ship_to": false,
+    "scan_quality": "none"
   }
 }

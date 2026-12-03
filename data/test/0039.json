@@ -1,61 +1,71 @@
 {
   "document": "0039",
   "invoice": {
-    "invoice_number": "B010612",
-    "invoice_date": "2026-05-13",
-    "due_date": "2026-06-27",
-    "vendor_name": "Silverline Engineering Ltd.",
-    "customer_name": "Meridian Logistics Inc.",
-    "currency": "CAD",
-    "subtotal": "8309.46",
-    "tax": "1080.23",
-    "total": "9389.69",
+    "invoice_number": "2026/59385",
+    "invoice_date": "2026-01-01",
+    "due_date": "2026-02-15",
+    "vendor_name": "Northwind Trading Inc.",
+    "customer_name": "Meridian Systems LLC",
+    "currency": "USD",
+    "subtotal": "4666.06",
+    "tax": null,
+    "total": "4199.45",
     "line_items": [
       {
-        "description": "Software licence, annual seat",
-        "quantity": "8",
-        "unit_price": "390.05",
-        "amount": "3120.40"
+        "description": "Cat6 network cable, 3 m",
+        "quantity": "5",
+        "unit_price": "5.64",
+        "amount": "28.20"
       },
       {
-        "description": "Training session, half day",
-        "quantity": "3",
-        "unit_price": "590.42",
-        "amount": "1771.26"
+        "description": "Office chair, ergonomic",
+        "quantity": "2",
+        "unit_price": "293.02",
+        "amount": "586.04"
       },
       {
-        "description": "Server rack rental, monthly",
+        "description": "Whiteboard markers, pack of 12",
         "quantity": "10",
-        "unit_price": "284.31",
-        "amount": "2843.10"
+        "unit_price": "15.55",
+        "amount": "155.50"
+      },
+      {
+        "description": "Delivery and handling",
+        "quantity": "4",
+        "unit_price": "44.87",
+        "amount": "179.48"
       },
       {
         "description": "27-inch monitor",
-        "quantity": "2",
-        "unit_price": "269.43",
-        "amount": "538.86"
+        "quantity": "10",
+        "unit_price": "350.08",
+        "amount": "3500.80"
       },
       {
-        "description": "Cat6 network cable, 3 m",
-        "quantity": "4",
-        "unit_price": "8.96",
-        "amount": "35.84"
+        "description": "Translation, per 1,000 words",
+        "quantity": "2",
+        "unit_price": "108.02",
+        "amount": "216.04"
       }
     ]
   },
   "tags": {
     "layout": "label_value",
-    "locale": "ca",
+    "locale": "us",
     "scanned": false,
     "multipage": false,
     "currency_style": "symbol",
     "no_due_date": false,
-    "tax_exempt": false,
-    "po_number": false,
+    "tax_exempt": true,
+    "po_number": true,
     "order_date": false,
-    "previous_invoice": false,
+    "previous_invoice": true,
     "ambiguous_date": false,
-    "invoice_number_label": "Reference",
-    "total_label": "Balance due"
+    "invoice_number_label": "Inv #",
+    "total_label": "Total",
+    "discount": true,
+    "deposit": true,
+    "ship_to": false,
+    "scan_quality": "none"
   }
 }

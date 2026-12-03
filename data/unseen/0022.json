@@ -1,30 +1,36 @@
 {
   "document": "0022",
   "invoice": {
-    "invoice_number": "64672",
-    "invoice_date": "2026-05-23",
-    "due_date": "2026-07-07",
-    "vendor_name": "Granite Studio LLP",
-    "customer_name": "Kestrel Analytics Pvt. Ltd.",
-    "currency": "INR",
-    "subtotal": "5496.24",
-    "tax": "989.32",
-    "total": "6485.56",
+    "invoice_number": "K081325",
+    "invoice_date": "2026-08-02",
+    "due_date": "2026-10-01",
+    "vendor_name": "Pinecrest Software Ltd.",
+    "customer_name": "Copperline Studio Ltd.",
+    "currency": "CAD",
+    "subtotal": "480.00",
+    "tax": "62.40",
+    "total": "542.40",
     "line_items": [
       {
-        "description": "Training session, half day",
-        "quantity": "8",
-        "unit_price": "687.03",
-        "amount": "5496.24"
+        "description": "Software licence, annual seat",
+        "quantity": "2",
+        "unit_price": "222.90",
+        "amount": "445.80"
+      },
+      {
+        "description": "Cat6 network cable, 3 m",
+        "quantity": "6",
+        "unit_price": "5.70",
+        "amount": "34.20"
       }
     ]
   },
   "tags": {
     "layout": "boxed",
-    "locale": "in",
+    "locale": "ca",
     "scanned": false,
     "multipage": false,
-    "currency_style": "code",
+    "currency_style": "symbol",
     "no_due_date": false,
     "tax_exempt": false,
     "po_number": false,
@@ -32,7 +38,11 @@
     "previous_invoice": true,
     "ambiguous_date": false,
     "invoice_number_label": "Bill No.",
-    "total_label": "Amount payable",
-    "new_locale": true
+    "total_label": "Total",
+    "discount": false,
+    "deposit": true,
+    "ship_to": false,
+    "scan_quality": "none",
+    "new_locale": false
   }
 }

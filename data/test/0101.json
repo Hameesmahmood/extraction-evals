@@ -1,49 +1,71 @@
 {
   "document": "0101",
   "invoice": {
-    "invoice_number": "2026/96640",
-    "invoice_date": "2026-03-16",
-    "due_date": "2026-03-30",
-    "vendor_name": "Redwood Engineering SAS",
-    "customer_name": "Lakeside Engineering SARL",
-    "currency": "EUR",
-    "subtotal": "1804.56",
-    "tax": null,
-    "total": "1804.56",
+    "invoice_number": "48962",
+    "invoice_date": "2026-07-11",
+    "due_date": "2026-08-10",
+    "vendor_name": "Pinecrest Software Ltd",
+    "customer_name": "Granite Consulting Limited",
+    "currency": "GBP",
+    "subtotal": "6548.83",
+    "tax": "1309.77",
+    "total": "7858.60",
     "line_items": [
       {
-        "description": "Shipping cartons, bundle of 25",
+        "description": "Office chair, ergonomic",
         "quantity": "4",
-        "unit_price": "36.06",
-        "amount": "144.24"
+        "unit_price": "233.40",
+        "amount": "933.60"
       },
       {
-        "description": "Consulting, senior engineer (hours)",
-        "quantity": "12",
-        "unit_price": "132.94",
-        "amount": "1595.28"
-      },
-      {
-        "description": "Cat6 network cable, 3 m",
+        "description": "Software licence, annual seat",
         "quantity": "8",
-        "unit_price": "8.13",
-        "amount": "65.04"
+        "unit_price": "352.82",
+        "amount": "2822.56"
+      },
+      {
+        "description": "Shipping cartons, bundle of 25",
+        "quantity": "5",
+        "unit_price": "18.89",
+        "amount": "94.45"
+      },
+      {
+        "description": "Training session, half day",
+        "quantity": "2",
+        "unit_price": "460.43",
+        "amount": "920.86"
+      },
+      {
+        "description": "A4 copy paper, box of 5 reams",
+        "quantity": "4",
+        "unit_price": "29.13",
+        "amount": "116.52"
+      },
+      {
+        "description": "Design review workshop",
+        "quantity": "2",
+        "unit_price": "830.42",
+        "amount": "1660.84"
       }
     ]
   },
   "tags": {
     "layout": "table",
-    "locale": "fr",
+    "locale": "uk",
     "scanned": false,
     "multipage": false,
     "currency_style": "code",
     "no_due_date": false,
-    "tax_exempt": true,
+    "tax_exempt": false,
     "po_number": true,
-    "order_date": true,
-    "previous_invoice": true,
+    "order_date": false,
+    "previous_invoice": false,
     "ambiguous_date": false,
-    "invoice_number_label": "Invoice #",
-    "total_label": "Amount due"
+    "invoice_number_label": "Inv #",
+    "total_label": "Total",
+    "discount": false,
+    "deposit": false,
+    "ship_to": false,
+    "scan_quality": "none"
   }
 }

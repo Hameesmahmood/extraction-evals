@@ -1,55 +1,41 @@
 {
   "document": "0052",
   "invoice": {
-    "invoice_number": "INV-2026-12209",
-    "invoice_date": "2026-02-09",
-    "due_date": "2026-03-11",
-    "vendor_name": "Brightwater Trading LLC",
-    "customer_name": "Meridian Labs Inc.",
-    "currency": "USD",
-    "subtotal": "2526.75",
-    "tax": "208.46",
-    "total": "2735.21",
+    "invoice_number": "INV-2026-69033",
+    "invoice_date": "2026-03-04",
+    "due_date": null,
+    "vendor_name": "Kestrel Analytics Limited",
+    "customer_name": "Meridian Engineering Limited",
+    "currency": "GBP",
+    "subtotal": "196.17",
+    "tax": "39.23",
+    "total": "235.40",
     "line_items": [
       {
-        "description": "Website hosting, monthly",
-        "quantity": "6",
-        "unit_price": "28.75",
-        "amount": "172.50"
-      },
-      {
-        "description": "Whiteboard markers, pack of 12",
-        "quantity": "9",
-        "unit_price": "14.20",
-        "amount": "127.80"
-      },
-      {
-        "description": "Laptop stand, aluminium",
-        "quantity": "3",
-        "unit_price": "31.11",
-        "amount": "93.33"
-      },
-      {
-        "description": "Data migration (hours)",
-        "quantity": "16",
-        "unit_price": "133.32",
-        "amount": "2133.12"
+        "description": "Consulting, senior engineer (hours)",
+        "quantity": "1.5",
+        "unit_price": "130.78",
+        "amount": "196.17"
       }
     ]
   },
   "tags": {
     "layout": "letter",
-    "locale": "us",
+    "locale": "uk",
     "scanned": false,
     "multipage": false,
-    "currency_style": "symbol",
-    "no_due_date": false,
+    "currency_style": "code",
+    "no_due_date": true,
     "tax_exempt": false,
     "po_number": true,
     "order_date": false,
-    "previous_invoice": false,
+    "previous_invoice": true,
     "ambiguous_date": false,
-    "invoice_number_label": "Reference",
-    "total_label": "Balance due"
+    "invoice_number_label": "Invoice number",
+    "total_label": "Total",
+    "discount": false,
+    "deposit": true,
+    "ship_to": false,
+    "scan_quality": "none"
   }
 }

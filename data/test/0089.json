@@ -1,39 +1,33 @@
 {
   "document": "0089",
   "invoice": {
-    "invoice_number": "07105",
-    "invoice_date": "2026-03-04",
-    "due_date": "2026-04-03",
-    "vendor_name": "Granite Print Works Ltd.",
-    "customer_name": "Kestrel Engineering Ltd.",
-    "currency": "CAD",
-    "subtotal": "1053.36",
-    "tax": "136.94",
-    "total": "1190.30",
+    "invoice_number": "INV-2026-21071",
+    "invoice_date": "2026-07-10",
+    "due_date": "2026-09-08",
+    "vendor_name": "Brightwater Studio Ltd",
+    "customer_name": "Juniper Systems Ltd",
+    "currency": "GBP",
+    "subtotal": "3394.42",
+    "tax": "678.88",
+    "total": "4073.30",
     "line_items": [
       {
-        "description": "Translation, per 1,000 words",
+        "description": "27-inch monitor",
         "quantity": "12",
-        "unit_price": "65.33",
-        "amount": "783.96"
+        "unit_price": "253.91",
+        "amount": "3046.92"
       },
       {
-        "description": "Project management (hours)",
-        "quantity": "2.5",
-        "unit_price": "102.13",
-        "amount": "255.33"
-      },
-      {
-        "description": "Cat6 network cable, 3 m",
-        "quantity": "3",
-        "unit_price": "4.69",
-        "amount": "14.07"
+        "description": "Toner cartridge, black",
+        "quantity": "5",
+        "unit_price": "69.50",
+        "amount": "347.50"
       }
     ]
   },
   "tags": {
     "layout": "table",
-    "locale": "ca",
+    "locale": "uk",
     "scanned": false,
     "multipage": false,
     "currency_style": "symbol",
@@ -44,6 +38,10 @@
     "previous_invoice": false,
     "ambiguous_date": false,
     "invoice_number_label": "Reference",
-    "total_label": "Amount due"
+    "total_label": "Invoice total",
+    "discount": false,
+    "deposit": true,
+    "ship_to": false,
+    "scan_quality": "none"
   }
 }

@@ -1,49 +1,47 @@
 {
   "document": "0017",
   "invoice": {
-    "invoice_number": "M017842",
-    "invoice_date": "2026-09-14",
-    "due_date": "2026-10-14",
-    "vendor_name": "Bluebird Systems SAS",
-    "customer_name": "Willow Engineering SARL",
-    "currency": "EUR",
-    "subtotal": "4065.58",
-    "tax": null,
-    "total": "4065.58",
+    "invoice_number": "A021119",
+    "invoice_date": "2026-06-25",
+    "due_date": "2026-07-09",
+    "vendor_name": "Pinecrest Outfitters Inc.",
+    "customer_name": "Redwood Software Ltd.",
+    "currency": "CAD",
+    "subtotal": "3154.59",
+    "tax": "410.10",
+    "total": "3564.69",
     "line_items": [
       {
-        "description": "Office chair, ergonomic",
-        "quantity": "7",
-        "unit_price": "244.10",
-        "amount": "1708.70"
+        "description": "Software licence, annual seat",
+        "quantity": "12",
+        "unit_price": "237.84",
+        "amount": "2854.08"
       },
       {
-        "description": "Server rack rental, monthly",
-        "quantity": "6",
-        "unit_price": "387.50",
-        "amount": "2325.00"
-      },
-      {
-        "description": "A4 copy paper, box of 5 reams",
-        "quantity": "1",
-        "unit_price": "31.88",
-        "amount": "31.88"
+        "description": "Shipping cartons, bundle of 25",
+        "quantity": "9",
+        "unit_price": "33.39",
+        "amount": "300.51"
       }
     ]
   },
   "tags": {
     "layout": "table",
-    "locale": "fr",
+    "locale": "ca",
     "scanned": true,
     "multipage": false,
     "currency_style": "code",
     "no_due_date": false,
-    "tax_exempt": true,
-    "po_number": true,
+    "tax_exempt": false,
+    "po_number": false,
     "order_date": false,
-    "previous_invoice": true,
+    "previous_invoice": false,
     "ambiguous_date": false,
     "invoice_number_label": "Inv #",
-    "total_label": "Total"
+    "total_label": "Total",
+    "discount": false,
+    "deposit": true,
+    "ship_to": true,
+    "scan_quality": "clean"
   }
 }

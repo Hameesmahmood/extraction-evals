@@ -1,33 +1,39 @@
 {
   "document": "0078",
   "invoice": {
-    "invoice_number": "43588",
-    "invoice_date": "2026-01-24",
-    "due_date": null,
-    "vendor_name": "Summit Engineering Ltd.",
-    "customer_name": "Lakeside Logistics Inc.",
+    "invoice_number": "04009",
+    "invoice_date": "2026-01-26",
+    "due_date": "2026-02-25",
+    "vendor_name": "Silverline Software Inc.",
+    "customer_name": "Copperline Supplies Ltd.",
     "currency": "CAD",
-    "subtotal": "525.19",
-    "tax": "68.27",
-    "total": "593.46",
+    "subtotal": "5233.66",
+    "tax": "578.32",
+    "total": "5026.93",
     "line_items": [
       {
-        "description": "Cat6 network cable, 3 m",
-        "quantity": "9",
-        "unit_price": "4.26",
-        "amount": "38.34"
-      },
-      {
-        "description": "Project management (hours)",
-        "quantity": "4",
-        "unit_price": "78.35",
-        "amount": "313.40"
-      },
-      {
         "description": "Website hosting, monthly",
-        "quantity": "5",
-        "unit_price": "34.69",
-        "amount": "173.45"
+        "quantity": "7",
+        "unit_price": "28.26",
+        "amount": "197.82"
+      },
+      {
+        "description": "Translation, per 1,000 words",
+        "quantity": "12",
+        "unit_price": "72.91",
+        "amount": "874.92"
+      },
+      {
+        "description": "27-inch monitor",
+        "quantity": "12",
+        "unit_price": "345.61",
+        "amount": "4147.32"
+      },
+      {
+        "description": "Whiteboard markers, pack of 12",
+        "quantity": "1",
+        "unit_price": "13.60",
+        "amount": "13.60"
       }
     ]
   },
@@ -37,13 +43,17 @@
     "scanned": false,
     "multipage": false,
     "currency_style": "code",
-    "no_due_date": true,
+    "no_due_date": false,
     "tax_exempt": false,
-    "po_number": true,
-    "order_date": false,
+    "po_number": false,
+    "order_date": true,
     "previous_invoice": false,
     "ambiguous_date": false,
     "invoice_number_label": "Invoice number",
-    "total_label": "Amount due"
+    "total_label": "Total",
+    "discount": true,
+    "deposit": false,
+    "ship_to": true,
+    "scan_quality": "none"
   }
 }

@@ -1,67 +1,59 @@
 {
   "document": "0014",
   "invoice": {
-    "invoice_number": "INV-2026-05111",
-    "invoice_date": "2026-02-03",
-    "due_date": "2026-04-04",
-    "vendor_name": "Foxglove Outfitters Inc.",
-    "customer_name": "Granite Print Works Inc.",
-    "currency": "CAD",
-    "subtotal": "5301.18",
-    "tax": "689.15",
-    "total": "5990.33",
+    "invoice_number": "2026/83917",
+    "invoice_date": "2026-03-10",
+    "due_date": "2026-04-24",
+    "vendor_name": "Meridian Consulting GmbH",
+    "customer_name": "Oakridge Systems GmbH",
+    "currency": "EUR",
+    "subtotal": "5233.11",
+    "tax": "845.15",
+    "total": "5293.29",
     "line_items": [
       {
-        "description": "Consulting, senior engineer (hours)",
-        "quantity": "2.5",
-        "unit_price": "114.46",
-        "amount": "286.15"
+        "description": "Design review workshop",
+        "quantity": "3",
+        "unit_price": "881.57",
+        "amount": "2644.71"
       },
       {
-        "description": "Project management (hours)",
-        "quantity": "12",
-        "unit_price": "93.82",
-        "amount": "1125.84"
+        "description": "Translation, per 1,000 words",
+        "quantity": "1",
+        "unit_price": "69.81",
+        "amount": "69.81"
       },
       {
-        "description": "Wireless keyboard and mouse",
-        "quantity": "7",
-        "unit_price": "82.79",
-        "amount": "579.53"
+        "description": "Training session, half day",
+        "quantity": "5",
+        "unit_price": "473.69",
+        "amount": "2368.45"
       },
       {
-        "description": "Software licence, annual seat",
-        "quantity": "7",
-        "unit_price": "194.80",
-        "amount": "1363.60"
-      },
-      {
-        "description": "Laptop stand, aluminium",
-        "quantity": "6",
-        "unit_price": "63.29",
-        "amount": "379.74"
-      },
-      {
-        "description": "USB-C docking station",
-        "quantity": "8",
-        "unit_price": "195.79",
-        "amount": "1566.32"
+        "description": "Toner cartridge, black",
+        "quantity": "2",
+        "unit_price": "75.07",
+        "amount": "150.14"
       }
     ]
   },
   "tags": {
     "layout": "two_column",
-    "locale": "ca",
+    "locale": "de",
     "scanned": false,
     "multipage": false,
     "currency_style": "code",
     "no_due_date": false,
     "tax_exempt": false,
-    "po_number": true,
+    "po_number": false,
     "order_date": false,
-    "previous_invoice": false,
-    "ambiguous_date": false,
-    "invoice_number_label": "Invoice No.",
-    "total_label": "Total"
+    "previous_invoice": true,
+    "ambiguous_date": true,
+    "invoice_number_label": "Inv #",
+    "total_label": "Invoice total",
+    "discount": true,
+    "deposit": true,
+    "ship_to": true,
+    "scan_quality": "none"
   }
 }

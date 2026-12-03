@@ -1,61 +1,53 @@
 {
   "document": "0061",
   "invoice": {
-    "invoice_number": "INV-2026-64390",
-    "invoice_date": "2026-09-17",
-    "due_date": "2026-11-01",
-    "vendor_name": "Redwood Software GmbH",
-    "customer_name": "Oakridge Outfitters GmbH",
-    "currency": "EUR",
-    "subtotal": "9193.87",
-    "tax": "1746.84",
-    "total": "10940.71",
+    "invoice_number": "2026/25879",
+    "invoice_date": "2026-07-24",
+    "due_date": "2026-08-07",
+    "vendor_name": "Summit Analytics Ltd",
+    "customer_name": "Harbor Studio Limited",
+    "currency": "GBP",
+    "subtotal": "5524.04",
+    "tax": "1104.81",
+    "total": "6628.85",
     "line_items": [
       {
-        "description": "Consulting, senior engineer (hours)",
-        "quantity": "12",
-        "unit_price": "153.64",
-        "amount": "1843.68"
+        "description": "Server rack rental, monthly",
+        "quantity": "4",
+        "unit_price": "201.15",
+        "amount": "804.60"
       },
       {
-        "description": "Shipping cartons, bundle of 25",
-        "quantity": "6",
-        "unit_price": "21.23",
-        "amount": "127.38"
+        "description": "Cat6 network cable, 3 m",
+        "quantity": "10",
+        "unit_price": "8.64",
+        "amount": "86.40"
       },
       {
         "description": "Training session, half day",
         "quantity": "8",
-        "unit_price": "713.93",
-        "amount": "5711.44"
-      },
-      {
-        "description": "Wireless keyboard and mouse",
-        "quantity": "9",
-        "unit_price": "83.41",
-        "amount": "750.69"
-      },
-      {
-        "description": "Toner cartridge, black",
-        "quantity": "9",
-        "unit_price": "84.52",
-        "amount": "760.68"
+        "unit_price": "579.13",
+        "amount": "4633.04"
       }
     ]
   },
   "tags": {
     "layout": "table",
-    "locale": "de",
+    "locale": "uk",
     "scanned": false,
     "multipage": false,
-    "currency_style": "code",
+    "currency_style": "symbol",
     "no_due_date": false,
     "tax_exempt": false,
     "po_number": false,
     "order_date": false,
-    "previous_invoice": true,
+    "previous_invoice": false,
     "ambiguous_date": false,
-    "invoice_number_label": "Inv #",
-    "total_label": "Total due"
+    "invoice_number_label": "Invoice No.",
+    "total_label": "Balance due",
+    "discount": false,
+    "deposit": false,
+    "ship_to": false,
+    "scan_quality": "none"
   }
 }

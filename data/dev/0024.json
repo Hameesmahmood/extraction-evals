@@ -1,61 +1,71 @@
 {
   "document": "0024",
   "invoice": {
-    "invoice_number": "2026/86089",
-    "invoice_date": "2026-08-20",
-    "due_date": "2026-09-19",
-    "vendor_name": "Juniper Software LLC",
-    "customer_name": "Brightwater Engineering LLC",
-    "currency": "USD",
-    "subtotal": "9028.69",
-    "tax": "744.87",
-    "total": "9773.56",
+    "invoice_number": "A062612",
+    "invoice_date": "2026-01-01",
+    "due_date": null,
+    "vendor_name": "Tidewater Studio GmbH",
+    "customer_name": "Northwind Outfitters GmbH",
+    "currency": "EUR",
+    "subtotal": "5889.34",
+    "tax": "1118.97",
+    "total": "7008.31",
     "line_items": [
       {
+        "description": "Office chair, ergonomic",
+        "quantity": "11",
+        "unit_price": "261.39",
+        "amount": "2875.29"
+      },
+      {
+        "description": "Cat6 network cable, 3 m",
+        "quantity": "8",
+        "unit_price": "8.42",
+        "amount": "67.36"
+      },
+      {
         "description": "Software licence, annual seat",
-        "quantity": "4",
-        "unit_price": "339.92",
-        "amount": "1359.68"
-      },
-      {
-        "description": "Training session, half day",
         "quantity": "7",
-        "unit_price": "545.84",
-        "amount": "3820.88"
-      },
-      {
-        "description": "A4 copy paper, box of 5 reams",
-        "quantity": "12",
-        "unit_price": "24.77",
-        "amount": "297.24"
-      },
-      {
-        "description": "Consulting, senior engineer (hours)",
-        "quantity": "1.5",
-        "unit_price": "141.66",
-        "amount": "212.49"
+        "unit_price": "244.51",
+        "amount": "1711.57"
       },
       {
         "description": "27-inch monitor",
-        "quantity": "10",
-        "unit_price": "333.84",
-        "amount": "3338.40"
+        "quantity": "4",
+        "unit_price": "237.00",
+        "amount": "948.00"
+      },
+      {
+        "description": "Delivery and handling",
+        "quantity": "12",
+        "unit_price": "19.76",
+        "amount": "237.12"
+      },
+      {
+        "description": "Whiteboard markers, pack of 12",
+        "quantity": "4",
+        "unit_price": "12.50",
+        "amount": "50.00"
       }
     ]
   },
   "tags": {
     "layout": "letter",
-    "locale": "us",
+    "locale": "de",
     "scanned": false,
     "multipage": false,
-    "currency_style": "symbol",
-    "no_due_date": false,
+    "currency_style": "code",
+    "no_due_date": true,
     "tax_exempt": false,
     "po_number": false,
-    "order_date": true,
-    "previous_invoice": true,
+    "order_date": false,
+    "previous_invoice": false,
     "ambiguous_date": false,
-    "invoice_number_label": "Reference",
-    "total_label": "Balance due"
+    "invoice_number_label": "Inv #",
+    "total_label": "Balance due",
+    "discount": false,
+    "deposit": false,
+    "ship_to": true,
+    "scan_quality": "none"
   }
 }

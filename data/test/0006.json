@@ -1,67 +1,71 @@
 {
   "document": "0006",
   "invoice": {
-    "invoice_number": "50738",
-    "invoice_date": "2026-09-21",
-    "due_date": "2026-11-05",
-    "vendor_name": "Harbor Software SAS",
-    "customer_name": "Kestrel Consulting SARL",
-    "currency": "EUR",
-    "subtotal": "3768.25",
-    "tax": "753.65",
-    "total": "4521.90",
+    "invoice_number": "75744",
+    "invoice_date": "2026-05-21",
+    "due_date": "2026-07-05",
+    "vendor_name": "Granite Studio Ltd",
+    "customer_name": "Bluebird Software Limited",
+    "currency": "GBP",
+    "subtotal": "13029.39",
+    "tax": "2605.88",
+    "total": "15635.27",
     "line_items": [
       {
-        "description": "Data migration (hours)",
-        "quantity": "16",
-        "unit_price": "92.48",
-        "amount": "1479.68"
+        "description": "Training session, half day",
+        "quantity": "6",
+        "unit_price": "575.12",
+        "amount": "3450.72"
       },
       {
-        "description": "Laptop stand, aluminium",
+        "description": "Server rack rental, monthly",
+        "quantity": "11",
+        "unit_price": "362.17",
+        "amount": "3983.87"
+      },
+      {
+        "description": "Data migration (hours)",
         "quantity": "4",
-        "unit_price": "26.17",
-        "amount": "104.68"
+        "unit_price": "85.82",
+        "amount": "343.28"
       },
       {
         "description": "Software licence, annual seat",
-        "quantity": "4",
-        "unit_price": "185.98",
-        "amount": "743.92"
+        "quantity": "12",
+        "unit_price": "349.27",
+        "amount": "4191.24"
       },
       {
-        "description": "USB-C docking station",
-        "quantity": "1",
-        "unit_price": "90.41",
-        "amount": "90.41"
-      },
-      {
-        "description": "Consulting, senior engineer (hours)",
-        "quantity": "2.5",
-        "unit_price": "125.45",
-        "amount": "313.63"
-      },
-      {
-        "description": "Office chair, ergonomic",
+        "description": "Website hosting, monthly",
         "quantity": "3",
-        "unit_price": "345.31",
-        "amount": "1035.93"
+        "unit_price": "52.87",
+        "amount": "158.61"
+      },
+      {
+        "description": "Translation, per 1,000 words",
+        "quantity": "7",
+        "unit_price": "128.81",
+        "amount": "901.67"
       }
     ]
   },
   "tags": {
     "layout": "two_column",
-    "locale": "fr",
+    "locale": "uk",
     "scanned": true,
     "multipage": false,
     "currency_style": "code",
     "no_due_date": false,
     "tax_exempt": false,
-    "po_number": false,
-    "order_date": false,
+    "po_number": true,
+    "order_date": true,
     "previous_invoice": false,
     "ambiguous_date": false,
-    "invoice_number_label": "Inv #",
-    "total_label": "Balance due"
+    "invoice_number_label": "Invoice No.",
+    "total_label": "Total",
+    "discount": false,
+    "deposit": true,
+    "ship_to": false,
+    "scan_quality": "fax"
   }
 }

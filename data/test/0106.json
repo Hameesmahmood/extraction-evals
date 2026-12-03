@@ -1,37 +1,59 @@
 {
   "document": "0106",
   "invoice": {
-    "invoice_number": "2026/67171",
-    "invoice_date": "2026-07-19",
-    "due_date": "2026-09-17",
-    "vendor_name": "Redwood Engineering Ltd",
-    "customer_name": "Willow Logistics Limited",
-    "currency": "GBP",
-    "subtotal": "4814.70",
-    "tax": "962.94",
-    "total": "5777.64",
+    "invoice_number": "B082780",
+    "invoice_date": "2026-07-06",
+    "due_date": "2026-08-05",
+    "vendor_name": "Copperline Print Works LLC",
+    "customer_name": "Juniper Supplies LLC",
+    "currency": "USD",
+    "subtotal": "6483.72",
+    "tax": null,
+    "total": "6483.72",
     "line_items": [
       {
+        "description": "27-inch monitor",
+        "quantity": "4",
+        "unit_price": "242.64",
+        "amount": "970.56"
+      },
+      {
+        "description": "Project management (hours)",
+        "quantity": "12",
+        "unit_price": "91.13",
+        "amount": "1093.56"
+      },
+      {
         "description": "Training session, half day",
-        "quantity": "11",
-        "unit_price": "437.70",
-        "amount": "4814.70"
+        "quantity": "8",
+        "unit_price": "352.80",
+        "amount": "2822.40"
+      },
+      {
+        "description": "USB-C docking station",
+        "quantity": "8",
+        "unit_price": "199.65",
+        "amount": "1597.20"
       }
     ]
   },
   "tags": {
     "layout": "two_column",
-    "locale": "uk",
+    "locale": "us",
     "scanned": false,
     "multipage": false,
     "currency_style": "symbol",
     "no_due_date": false,
-    "tax_exempt": false,
-    "po_number": false,
+    "tax_exempt": true,
+    "po_number": true,
     "order_date": false,
     "previous_invoice": false,
     "ambiguous_date": false,
-    "invoice_number_label": "Invoice number",
-    "total_label": "Amount due"
+    "invoice_number_label": "Invoice #",
+    "total_label": "Total due",
+    "discount": false,
+    "deposit": false,
+    "ship_to": true,
+    "scan_quality": "none"
   }
 }

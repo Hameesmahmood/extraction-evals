@@ -1,61 +1,71 @@
 {
   "document": "0023",
   "invoice": {
-    "invoice_number": "A077900",
-    "invoice_date": "2026-09-20",
-    "due_date": "2026-11-19",
-    "vendor_name": "Granite Supplies SARL",
-    "customer_name": "Redwood Consulting SAS",
-    "currency": "EUR",
-    "subtotal": "1346.89",
-    "tax": "269.38",
-    "total": "1616.27",
+    "invoice_number": "32316",
+    "invoice_date": "2026-04-12",
+    "due_date": null,
+    "vendor_name": "Pinecrest Analytics Inc.",
+    "customer_name": "Granite Software Inc.",
+    "currency": "CAD",
+    "subtotal": "13913.72",
+    "tax": "1627.91",
+    "total": "14150.26",
     "line_items": [
       {
-        "description": "Training session, half day",
-        "quantity": "1",
-        "unit_price": "619.85",
-        "amount": "619.85"
+        "description": "Whiteboard markers, pack of 12",
+        "quantity": "12",
+        "unit_price": "10.76",
+        "amount": "129.12"
       },
       {
-        "description": "Delivery and handling",
-        "quantity": "3",
-        "unit_price": "44.06",
-        "amount": "132.18"
+        "description": "Software licence, annual seat",
+        "quantity": "1",
+        "unit_price": "420.07",
+        "amount": "420.07"
       },
       {
         "description": "Website hosting, monthly",
-        "quantity": "1",
-        "unit_price": "37.32",
-        "amount": "37.32"
+        "quantity": "6",
+        "unit_price": "21.36",
+        "amount": "128.16"
       },
       {
-        "description": "Wireless keyboard and mouse",
-        "quantity": "3",
-        "unit_price": "77.88",
-        "amount": "233.64"
+        "description": "A4 copy paper, box of 5 reams",
+        "quantity": "8",
+        "unit_price": "28.43",
+        "amount": "227.44"
       },
       {
-        "description": "Laptop stand, aluminium",
-        "quantity": "5",
-        "unit_price": "64.78",
-        "amount": "323.90"
+        "description": "Training session, half day",
+        "quantity": "9",
+        "unit_price": "413.05",
+        "amount": "3717.45"
+      },
+      {
+        "description": "Design review workshop",
+        "quantity": "12",
+        "unit_price": "774.29",
+        "amount": "9291.48"
       }
     ]
   },
   "tags": {
     "layout": "label_value",
-    "locale": "fr",
+    "locale": "ca",
     "scanned": false,
     "multipage": false,
-    "currency_style": "code",
-    "no_due_date": false,
+    "currency_style": "symbol",
+    "no_due_date": true,
     "tax_exempt": false,
     "po_number": false,
     "order_date": false,
-    "previous_invoice": false,
+    "previous_invoice": true,
     "ambiguous_date": false,
-    "invoice_number_label": "Reference",
-    "total_label": "Balance due"
+    "invoice_number_label": "Inv #",
+    "total_label": "Amount due",
+    "discount": true,
+    "deposit": false,
+    "ship_to": false,
+    "scan_quality": "none"
   }
 }

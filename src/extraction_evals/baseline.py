@@ -25,8 +25,10 @@ LABELS = {
     "invoice_number": r"(?:Invoice No\.|Invoice #|Inv #|Invoice number|Reference)",
     "invoice_date": r"(?:Invoice date|Date of issue|Issued|(?<!Due )(?<!Order )(?<!due )\bDate)",
     "due_date": r"(?:Due date|Payment due|Due by|Pay by|payable by)",
-    "subtotal": r"(?:Subtotal|Net amount|Total before tax|net amount is)",
-    "total": r"(?:Total due|Amount due|Balance due|total due is|Total(?! before))",
+    # "come to" first: in a letter with a discount, the net amount comes after it and isn't the subtotal.
+    "subtotal": r"(?:Subtotal|Net amount|Total before tax|come to|net amount is)",
+    # "Invoice total" first: with a deposit, "Balance due" is what's left to pay, not the total.
+    "total": r"(?:Invoice total|invoice total is|Total due|Amount due|Balance due|total due is|Total(?! before))",
     "bill_to": r"(?:Bill to|Billed to|Invoice to|Customer)",
 }
 

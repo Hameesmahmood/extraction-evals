@@ -1,27 +1,21 @@
 {
   "document": "0099",
   "invoice": {
-    "invoice_number": "INV-2026-48009",
-    "invoice_date": "2026-06-23",
-    "due_date": "2026-08-22",
-    "vendor_name": "Bluebird Studio SARL",
-    "customer_name": "Lakeside Software SARL",
+    "invoice_number": "K047657",
+    "invoice_date": "2026-02-07",
+    "due_date": "2026-02-21",
+    "vendor_name": "Bluebird Print Works SARL",
+    "customer_name": "Northwind Labs SAS",
     "currency": "EUR",
-    "subtotal": "334.83",
-    "tax": "66.97",
-    "total": "401.80",
+    "subtotal": "405.72",
+    "tax": "73.03",
+    "total": "438.18",
     "line_items": [
       {
-        "description": "Whiteboard markers, pack of 12",
-        "quantity": "8",
-        "unit_price": "14.14",
-        "amount": "113.12"
-      },
-      {
-        "description": "Server rack rental, monthly",
-        "quantity": "1",
-        "unit_price": "221.71",
-        "amount": "221.71"
+        "description": "Wireless keyboard and mouse",
+        "quantity": "6",
+        "unit_price": "67.62",
+        "amount": "405.72"
       }
     ]
   },
@@ -36,8 +30,12 @@
     "po_number": false,
     "order_date": false,
     "previous_invoice": true,
-    "ambiguous_date": false,
-    "invoice_number_label": "Inv #",
-    "total_label": "Total"
+    "ambiguous_date": true,
+    "invoice_number_label": "Invoice #",
+    "total_label": "Invoice total",
+    "discount": true,
+    "deposit": true,
+    "ship_to": false,
+    "scan_quality": "none"
   }
 }

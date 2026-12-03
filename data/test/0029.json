@@ -1,43 +1,53 @@
 {
   "document": "0029",
   "invoice": {
-    "invoice_number": "INV-2026-16455",
-    "invoice_date": "2026-09-14",
-    "due_date": null,
-    "vendor_name": "Copperline Outfitters Limited",
-    "customer_name": "Pinecrest Trading Limited",
-    "currency": "GBP",
-    "subtotal": "819.45",
-    "tax": "163.89",
-    "total": "983.34",
+    "invoice_number": "51135",
+    "invoice_date": "2026-10-09",
+    "due_date": "2026-11-23",
+    "vendor_name": "Kestrel Software Ltd.",
+    "customer_name": "Copperline Studio Ltd.",
+    "currency": "CAD",
+    "subtotal": "1075.11",
+    "tax": "139.76",
+    "total": "1214.87",
     "line_items": [
       {
-        "description": "Project management (hours)",
-        "quantity": "7.5",
-        "unit_price": "95.68",
-        "amount": "717.60"
+        "description": "Software licence, annual seat",
+        "quantity": "6",
+        "unit_price": "139.24",
+        "amount": "835.44"
       },
       {
-        "description": "Whiteboard markers, pack of 12",
-        "quantity": "7",
-        "unit_price": "14.55",
-        "amount": "101.85"
+        "description": "Delivery and handling",
+        "quantity": "3",
+        "unit_price": "32.20",
+        "amount": "96.60"
+      },
+      {
+        "description": "Website hosting, monthly",
+        "quantity": "3",
+        "unit_price": "47.69",
+        "amount": "143.07"
       }
     ]
   },
   "tags": {
     "layout": "table",
-    "locale": "uk",
+    "locale": "ca",
     "scanned": false,
     "multipage": false,
     "currency_style": "code",
-    "no_due_date": true,
+    "no_due_date": false,
     "tax_exempt": false,
-    "po_number": false,
-    "order_date": false,
+    "po_number": true,
+    "order_date": true,
     "previous_invoice": false,
     "ambiguous_date": false,
-    "invoice_number_label": "Reference",
-    "total_label": "Balance due"
+    "invoice_number_label": "Invoice #",
+    "total_label": "Balance due",
+    "discount": false,
+    "deposit": false,
+    "ship_to": false,
+    "scan_quality": "none"
   }
 }

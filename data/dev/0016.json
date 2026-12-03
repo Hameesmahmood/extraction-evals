@@ -1,37 +1,47 @@
 {
   "document": "0016",
   "invoice": {
-    "invoice_number": "2026/48503",
-    "invoice_date": "2026-09-03",
-    "due_date": "2026-10-03",
-    "vendor_name": "Oakridge Labs Limited",
-    "customer_name": "Willow Logistics Ltd",
-    "currency": "GBP",
-    "subtotal": "3784.44",
-    "tax": "756.89",
-    "total": "4541.33",
+    "invoice_number": "INV-2026-15614",
+    "invoice_date": "2026-05-27",
+    "due_date": null,
+    "vendor_name": "Willow Software SAS",
+    "customer_name": "Kestrel Outfitters SARL",
+    "currency": "EUR",
+    "subtotal": "2687.51",
+    "tax": "537.50",
+    "total": "3225.01",
     "line_items": [
       {
-        "description": "Training session, half day",
-        "quantity": "6",
-        "unit_price": "630.74",
-        "amount": "3784.44"
+        "description": "A4 copy paper, box of 5 reams",
+        "quantity": "1",
+        "unit_price": "31.78",
+        "amount": "31.78"
+      },
+      {
+        "description": "Server rack rental, monthly",
+        "quantity": "7",
+        "unit_price": "379.39",
+        "amount": "2655.73"
       }
     ]
   },
   "tags": {
     "layout": "letter",
-    "locale": "uk",
+    "locale": "fr",
     "scanned": true,
     "multipage": false,
     "currency_style": "code",
-    "no_due_date": false,
+    "no_due_date": true,
     "tax_exempt": false,
-    "po_number": true,
+    "po_number": false,
     "order_date": false,
     "previous_invoice": false,
     "ambiguous_date": false,
-    "invoice_number_label": "Invoice number",
-    "total_label": "Total"
+    "invoice_number_label": "Invoice #",
+    "total_label": "Total",
+    "discount": false,
+    "deposit": false,
+    "ship_to": true,
+    "scan_quality": "clean"
   }
 }

@@ -1,37 +1,41 @@
 {
   "document": "0017",
   "invoice": {
-    "invoice_number": "84955",
-    "invoice_date": "2026-06-25",
-    "due_date": null,
-    "vendor_name": "Foxglove Outfitters SAS",
-    "customer_name": "Bluebird Consulting SAS",
-    "currency": "EUR",
-    "subtotal": "2910.48",
-    "tax": "582.10",
-    "total": "3492.58",
+    "invoice_number": "90282",
+    "invoice_date": "2026-09-02",
+    "due_date": "2026-11-01",
+    "vendor_name": "Harbor Labs Ltd",
+    "customer_name": "Oakridge Analytics Ltd",
+    "currency": "GBP",
+    "subtotal": "1739.75",
+    "tax": "313.15",
+    "total": "1878.92",
     "line_items": [
       {
         "description": "Server rack rental, monthly",
-        "quantity": "8",
-        "unit_price": "363.81",
-        "amount": "2910.48"
+        "quantity": "5",
+        "unit_price": "347.95",
+        "amount": "1739.75"
       }
     ]
   },
   "tags": {
     "layout": "table",
-    "locale": "fr",
+    "locale": "uk",
     "scanned": true,
     "multipage": false,
-    "currency_style": "symbol",
-    "no_due_date": true,
+    "currency_style": "code",
+    "no_due_date": false,
     "tax_exempt": false,
     "po_number": true,
-    "order_date": false,
+    "order_date": true,
     "previous_invoice": false,
     "ambiguous_date": false,
-    "invoice_number_label": "Invoice No.",
-    "total_label": "Balance due"
+    "invoice_number_label": "Invoice number",
+    "total_label": "Total",
+    "discount": true,
+    "deposit": false,
+    "ship_to": true,
+    "scan_quality": "clean"
   }
 }

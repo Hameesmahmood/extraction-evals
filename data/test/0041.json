@@ -1,37 +1,59 @@
 {
   "document": "0041",
   "invoice": {
-    "invoice_number": "M023856",
-    "invoice_date": "2026-09-18",
-    "due_date": "2026-11-02",
-    "vendor_name": "Meridian Trading Ltd.",
-    "customer_name": "Silverline Trading Ltd.",
-    "currency": "CAD",
-    "subtotal": "150.48",
-    "tax": "19.56",
-    "total": "170.04",
+    "invoice_number": "2026/64526",
+    "invoice_date": "2026-06-03",
+    "due_date": "2026-06-17",
+    "vendor_name": "Brightwater Print Works Limited",
+    "customer_name": "Northwind Outfitters Limited",
+    "currency": "GBP",
+    "subtotal": "6168.79",
+    "tax": "1172.07",
+    "total": "7032.42",
     "line_items": [
       {
-        "description": "A4 copy paper, box of 5 reams",
+        "description": "Design review workshop",
+        "quantity": "11",
+        "unit_price": "545.85",
+        "amount": "6004.35"
+      },
+      {
+        "description": "Cat6 network cable, 3 m",
+        "quantity": "7",
+        "unit_price": "7.71",
+        "amount": "53.97"
+      },
+      {
+        "description": "Delivery and handling",
+        "quantity": "1",
+        "unit_price": "38.17",
+        "amount": "38.17"
+      },
+      {
+        "description": "Whiteboard markers, pack of 12",
         "quantity": "6",
-        "unit_price": "25.08",
-        "amount": "150.48"
+        "unit_price": "12.05",
+        "amount": "72.30"
       }
     ]
   },
   "tags": {
     "layout": "table",
-    "locale": "ca",
+    "locale": "uk",
     "scanned": false,
     "multipage": false,
     "currency_style": "code",
     "no_due_date": false,
     "tax_exempt": false,
-    "po_number": true,
-    "order_date": false,
-    "previous_invoice": false,
+    "po_number": false,
+    "order_date": true,
+    "previous_invoice": true,
     "ambiguous_date": false,
-    "invoice_number_label": "Invoice No.",
-    "total_label": "Balance due"
+    "invoice_number_label": "Inv #",
+    "total_label": "Balance due",
+    "discount": true,
+    "deposit": false,
+    "ship_to": true,
+    "scan_quality": "none"
   }
 }

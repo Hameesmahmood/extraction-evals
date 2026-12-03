@@ -1,11 +1,11 @@
 {
   "document": "0001",
   "invoice": {
-    "invoice_number": "02101",
+    "invoice_number": "93788",
     "invoice_date": "2026-10-16",
     "due_date": null,
-    "vendor_name": "Tidewater Supplies LLC",
-    "customer_name": "Bluebird Analytics Inc.",
+    "vendor_name": "Willow Engineering LLC",
+    "customer_name": "Kestrel Supplies LLC",
     "currency": "USD",
     "subtotal": "2323.57",
     "tax": "191.69",
@@ -40,10 +40,14 @@
     "no_due_date": true,
     "tax_exempt": false,
     "po_number": false,
-    "order_date": false,
-    "previous_invoice": false,
+    "order_date": true,
+    "previous_invoice": true,
     "ambiguous_date": false,
-    "invoice_number_label": "Inv #",
-    "total_label": "Balance due"
+    "invoice_number_label": "Reference",
+    "total_label": "Total",
+    "discount": false,
+    "deposit": true,
+    "ship_to": false,
+    "scan_quality": "clean"
   }
 }

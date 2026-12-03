@@ -1,43 +1,47 @@
 {
   "document": "0116",
   "invoice": {
-    "invoice_number": "K083625",
-    "invoice_date": "2026-07-23",
-    "due_date": "2026-09-06",
-    "vendor_name": "Willow Software LLC",
-    "customer_name": "Oakridge Labs Inc.",
-    "currency": "USD",
-    "subtotal": "159.64",
-    "tax": "13.17",
-    "total": "172.81",
+    "invoice_number": "INV-2026-78620",
+    "invoice_date": "2026-05-15",
+    "due_date": "2026-06-14",
+    "vendor_name": "Silverline Studio GmbH",
+    "customer_name": "Brightwater Software GmbH",
+    "currency": "EUR",
+    "subtotal": "1081.69",
+    "tax": null,
+    "total": "1081.69",
     "line_items": [
       {
-        "description": "Whiteboard markers, pack of 12",
-        "quantity": "8",
-        "unit_price": "14.65",
-        "amount": "117.20"
+        "description": "Software licence, annual seat",
+        "quantity": "1",
+        "unit_price": "385.94",
+        "amount": "385.94"
       },
       {
-        "description": "Shipping cartons, bundle of 25",
-        "quantity": "2",
-        "unit_price": "21.22",
-        "amount": "42.44"
+        "description": "Translation, per 1,000 words",
+        "quantity": "5",
+        "unit_price": "139.15",
+        "amount": "695.75"
       }
     ]
   },
   "tags": {
     "layout": "letter",
-    "locale": "us",
+    "locale": "de",
     "scanned": false,
     "multipage": false,
     "currency_style": "symbol",
     "no_due_date": false,
-    "tax_exempt": false,
-    "po_number": true,
-    "order_date": true,
-    "previous_invoice": false,
+    "tax_exempt": true,
+    "po_number": false,
+    "order_date": false,
+    "previous_invoice": true,
     "ambiguous_date": false,
-    "invoice_number_label": "Reference",
-    "total_label": "Amount due"
+    "invoice_number_label": "Invoice No.",
+    "total_label": "Balance due",
+    "discount": false,
+    "deposit": false,
+    "ship_to": true,
+    "scan_quality": "none"
   }
 }

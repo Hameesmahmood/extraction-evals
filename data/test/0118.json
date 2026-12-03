@@ -1,43 +1,41 @@
 {
   "document": "0118",
   "invoice": {
-    "invoice_number": "INV-2026-75239",
-    "invoice_date": "2026-03-02",
-    "due_date": "2026-03-16",
-    "vendor_name": "Lakeside Outfitters Inc.",
-    "customer_name": "Harbor Print Works LLC",
-    "currency": "USD",
-    "subtotal": "3985.75",
-    "tax": "328.82",
-    "total": "4314.57",
+    "invoice_number": "76821",
+    "invoice_date": "2026-03-21",
+    "due_date": "2026-05-05",
+    "vendor_name": "Northwind Software GmbH",
+    "customer_name": "Harbor Studio GmbH",
+    "currency": "EUR",
+    "subtotal": "2543.04",
+    "tax": "483.18",
+    "total": "3026.22",
     "line_items": [
       {
-        "description": "Training session, half day",
-        "quantity": "10",
-        "unit_price": "375.71",
-        "amount": "3757.10"
-      },
-      {
-        "description": "Toner cartridge, black",
-        "quantity": "5",
-        "unit_price": "45.73",
-        "amount": "228.65"
+        "description": "Software licence, annual seat",
+        "quantity": "12",
+        "unit_price": "211.92",
+        "amount": "2543.04"
       }
     ]
   },
   "tags": {
     "layout": "two_column",
-    "locale": "us",
+    "locale": "de",
     "scanned": true,
     "multipage": false,
     "currency_style": "code",
     "no_due_date": false,
     "tax_exempt": false,
-    "po_number": false,
+    "po_number": true,
     "order_date": true,
     "previous_invoice": false,
     "ambiguous_date": false,
-    "invoice_number_label": "Inv #",
-    "total_label": "Amount due"
+    "invoice_number_label": "Invoice #",
+    "total_label": "Invoice total",
+    "discount": false,
+    "deposit": true,
+    "ship_to": false,
+    "scan_quality": "photo"
   }
 }

@@ -1,67 +1,53 @@
 {
   "document": "0095",
   "invoice": {
-    "invoice_number": "62220",
-    "invoice_date": "2026-04-05",
-    "due_date": "2026-06-04",
-    "vendor_name": "Bluebird Engineering Limited",
-    "customer_name": "Foxglove Supplies Ltd",
-    "currency": "GBP",
-    "subtotal": "5544.35",
-    "tax": "1108.87",
-    "total": "6653.22",
+    "invoice_number": "K073814",
+    "invoice_date": "2026-04-24",
+    "due_date": "2026-06-08",
+    "vendor_name": "Juniper Engineering SAS",
+    "customer_name": "Bluebird Studio SAS",
+    "currency": "EUR",
+    "subtotal": "8991.10",
+    "tax": "1798.22",
+    "total": "10789.32",
     "line_items": [
       {
-        "description": "Toner cartridge, black",
-        "quantity": "5",
-        "unit_price": "79.81",
-        "amount": "399.05"
+        "description": "Training session, half day",
+        "quantity": "8",
+        "unit_price": "575.31",
+        "amount": "4602.48"
       },
       {
-        "description": "Software licence, annual seat",
-        "quantity": "9",
-        "unit_price": "395.74",
-        "amount": "3561.66"
+        "description": "Office chair, ergonomic",
+        "quantity": "10",
+        "unit_price": "392.65",
+        "amount": "3926.50"
       },
       {
-        "description": "Website hosting, monthly",
-        "quantity": "3",
-        "unit_price": "56.18",
-        "amount": "168.54"
-      },
-      {
-        "description": "Wireless keyboard and mouse",
-        "quantity": "9",
-        "unit_price": "52.47",
-        "amount": "472.23"
-      },
-      {
-        "description": "Whiteboard markers, pack of 12",
+        "description": "Shipping cartons, bundle of 25",
         "quantity": "12",
-        "unit_price": "14.98",
-        "amount": "179.76"
-      },
-      {
-        "description": "27-inch monitor",
-        "quantity": "3",
-        "unit_price": "254.37",
-        "amount": "763.11"
+        "unit_price": "38.51",
+        "amount": "462.12"
       }
     ]
   },
   "tags": {
     "layout": "label_value",
-    "locale": "uk",
+    "locale": "fr",
     "scanned": false,
     "multipage": false,
-    "currency_style": "symbol",
+    "currency_style": "code",
     "no_due_date": false,
     "tax_exempt": false,
     "po_number": false,
     "order_date": false,
     "previous_invoice": false,
     "ambiguous_date": false,
-    "invoice_number_label": "Invoice #",
-    "total_label": "Amount due"
+    "invoice_number_label": "Invoice No.",
+    "total_label": "Total",
+    "discount": false,
+    "deposit": true,
+    "ship_to": false,
+    "scan_quality": "none"
   }
 }

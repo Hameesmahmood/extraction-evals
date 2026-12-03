@@ -1,21 +1,33 @@
 {
   "document": "0028",
   "invoice": {
-    "invoice_number": "A061826",
-    "invoice_date": "2026-10-07",
-    "due_date": "2026-10-21",
-    "vendor_name": "Bluebird Labs Inc.",
-    "customer_name": "Juniper Engineering Ltd.",
+    "invoice_number": "INV-2026-50124",
+    "invoice_date": "2026-02-24",
+    "due_date": "2026-04-10",
+    "vendor_name": "Silverline Labs Ltd.",
+    "customer_name": "Willow Engineering Inc.",
     "currency": "CAD",
-    "subtotal": "198.81",
-    "tax": "25.85",
-    "total": "224.66",
+    "subtotal": "768.00",
+    "tax": "84.86",
+    "total": "737.66",
     "line_items": [
       {
-        "description": "Laptop stand, aluminium",
-        "quantity": "3",
-        "unit_price": "66.27",
-        "amount": "198.81"
+        "description": "Delivery and handling",
+        "quantity": "2",
+        "unit_price": "13.74",
+        "amount": "27.48"
+      },
+      {
+        "description": "Cat6 network cable, 3 m",
+        "quantity": "9",
+        "unit_price": "5.08",
+        "amount": "45.72"
+      },
+      {
+        "description": "Toner cartridge, black",
+        "quantity": "9",
+        "unit_price": "77.20",
+        "amount": "694.80"
       }
     ]
   },
@@ -27,11 +39,15 @@
     "currency_style": "code",
     "no_due_date": false,
     "tax_exempt": false,
-    "po_number": true,
+    "po_number": false,
     "order_date": false,
     "previous_invoice": false,
     "ambiguous_date": false,
-    "invoice_number_label": "Invoice number",
-    "total_label": "Balance due"
+    "invoice_number_label": "Reference",
+    "total_label": "Total",
+    "discount": true,
+    "deposit": false,
+    "ship_to": false,
+    "scan_quality": "none"
   }
 }

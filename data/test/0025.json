@@ -1,49 +1,53 @@
 {
   "document": "0025",
   "invoice": {
-    "invoice_number": "2026/14967",
-    "invoice_date": "2026-06-05",
-    "due_date": null,
-    "vendor_name": "Silverline Print Works Inc.",
-    "customer_name": "Kestrel Consulting Inc.",
-    "currency": "CAD",
-    "subtotal": "2296.77",
-    "tax": "298.58",
-    "total": "2595.35",
+    "invoice_number": "M068753",
+    "invoice_date": "2026-10-21",
+    "due_date": "2026-12-20",
+    "vendor_name": "Tidewater Consulting Limited",
+    "customer_name": "Bluebird Outfitters Ltd",
+    "currency": "GBP",
+    "subtotal": "1618.88",
+    "tax": null,
+    "total": "1618.88",
     "line_items": [
       {
-        "description": "27-inch monitor",
-        "quantity": "1",
-        "unit_price": "338.29",
-        "amount": "338.29"
+        "description": "USB-C docking station",
+        "quantity": "10",
+        "unit_price": "117.02",
+        "amount": "1170.20"
       },
       {
-        "description": "A4 copy paper, box of 5 reams",
+        "description": "Cat6 network cable, 3 m",
+        "quantity": "12",
+        "unit_price": "5.77",
+        "amount": "69.24"
+      },
+      {
+        "description": "Laptop stand, aluminium",
         "quantity": "8",
-        "unit_price": "29.83",
-        "amount": "238.64"
-      },
-      {
-        "description": "Office chair, ergonomic",
-        "quantity": "6",
-        "unit_price": "286.64",
-        "amount": "1719.84"
+        "unit_price": "47.43",
+        "amount": "379.44"
       }
     ]
   },
   "tags": {
     "layout": "table",
-    "locale": "ca",
+    "locale": "uk",
     "scanned": false,
     "multipage": false,
-    "currency_style": "code",
-    "no_due_date": true,
-    "tax_exempt": false,
+    "currency_style": "symbol",
+    "no_due_date": false,
+    "tax_exempt": true,
     "po_number": false,
     "order_date": false,
-    "previous_invoice": true,
+    "previous_invoice": false,
     "ambiguous_date": false,
-    "invoice_number_label": "Invoice #",
-    "total_label": "Amount due"
+    "invoice_number_label": "Invoice No.",
+    "total_label": "Total due",
+    "discount": false,
+    "deposit": false,
+    "ship_to": true,
+    "scan_quality": "none"
   }
 }

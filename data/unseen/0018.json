@@ -1,56 +1,60 @@
 {
   "document": "0018",
   "invoice": {
-    "invoice_number": "INV-2026-75900",
-    "invoice_date": "2026-09-26",
-    "due_date": "2026-11-25",
-    "vendor_name": "Granite Labs SARL",
-    "customer_name": "Juniper Trading SARL",
+    "invoice_number": "65776",
+    "invoice_date": "2026-06-03",
+    "due_date": null,
+    "vendor_name": "Pinecrest Print Works GmbH",
+    "customer_name": "Kestrel Outfitters GmbH",
     "currency": "EUR",
-    "subtotal": "4447.38",
-    "tax": "889.48",
-    "total": "5336.86",
+    "subtotal": "8818.49",
+    "tax": "1675.51",
+    "total": "10494.00",
     "line_items": [
       {
-        "description": "Toner cartridge, black",
+        "description": "Server rack rental, monthly",
         "quantity": "8",
-        "unit_price": "78.41",
-        "amount": "627.28"
-      },
-      {
-        "description": "Software licence, annual seat",
-        "quantity": "8",
-        "unit_price": "366.38",
-        "amount": "2931.04"
+        "unit_price": "330.73",
+        "amount": "2645.84"
       },
       {
         "description": "Data migration (hours)",
-        "quantity": "7.5",
-        "unit_price": "117.29",
-        "amount": "879.68"
+        "quantity": "1.5",
+        "unit_price": "126.78",
+        "amount": "190.17"
+      },
+      {
+        "description": "Training session, half day",
+        "quantity": "9",
+        "unit_price": "651.78",
+        "amount": "5866.02"
       },
       {
         "description": "Whiteboard markers, pack of 12",
-        "quantity": "1",
-        "unit_price": "9.38",
-        "amount": "9.38"
+        "quantity": "9",
+        "unit_price": "12.94",
+        "amount": "116.46"
       }
     ]
   },
   "tags": {
     "layout": "boxed",
-    "locale": "fr",
+    "locale": "de",
     "scanned": false,
     "multipage": false,
     "currency_style": "symbol",
-    "no_due_date": false,
+    "no_due_date": true,
     "tax_exempt": false,
-    "po_number": true,
-    "order_date": true,
-    "previous_invoice": true,
-    "ambiguous_date": false,
-    "invoice_number_label": "Document number",
-    "total_label": "Amount payable",
+    "po_number": false,
+    "order_date": false,
+    "previous_invoice": false,
+    "ambiguous_date": true,
+    "invoice_number_label": "Bill No.",
+    "total_label": "Grand total",
+    "discount": false,
+    "deposit": false,
+    "ship_to": false,
+    "scan_quality": "none",
     "new_locale": false
   }
 }

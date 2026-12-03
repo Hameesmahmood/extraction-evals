@@ -1,61 +1,59 @@
 {
   "document": "0003",
   "invoice": {
-    "invoice_number": "48629",
-    "invoice_date": "2026-05-23",
-    "due_date": null,
-    "vendor_name": "Kestrel Analytics Ltd",
-    "customer_name": "Willow Systems Ltd",
-    "currency": "GBP",
-    "subtotal": "4818.89",
-    "tax": "963.78",
-    "total": "5782.67",
+    "invoice_number": "2026/83559",
+    "invoice_date": "2026-07-04",
+    "due_date": "2026-07-18",
+    "vendor_name": "Meridian Systems SARL",
+    "customer_name": "Summit Systems SARL",
+    "currency": "EUR",
+    "subtotal": "7544.77",
+    "tax": "1508.95",
+    "total": "9053.72",
     "line_items": [
       {
-        "description": "Software licence, annual seat",
-        "quantity": "1",
-        "unit_price": "127.53",
-        "amount": "127.53"
+        "description": "Office chair, ergonomic",
+        "quantity": "10",
+        "unit_price": "379.17",
+        "amount": "3791.70"
       },
       {
-        "description": "A4 copy paper, box of 5 reams",
-        "quantity": "7",
-        "unit_price": "29.39",
-        "amount": "205.73"
+        "description": "Server rack rental, monthly",
+        "quantity": "9",
+        "unit_price": "308.59",
+        "amount": "2777.31"
       },
       {
-        "description": "USB-C docking station",
-        "quantity": "6",
-        "unit_price": "109.85",
-        "amount": "659.10"
+        "description": "Delivery and handling",
+        "quantity": "4",
+        "unit_price": "27.16",
+        "amount": "108.64"
       },
       {
-        "description": "27-inch monitor",
-        "quantity": "1",
-        "unit_price": "354.18",
-        "amount": "354.18"
-      },
-      {
-        "description": "Training session, half day",
-        "quantity": "5",
-        "unit_price": "694.47",
-        "amount": "3472.35"
+        "description": "Toner cartridge, black",
+        "quantity": "12",
+        "unit_price": "72.26",
+        "amount": "867.12"
       }
     ]
   },
   "tags": {
     "layout": "label_value",
-    "locale": "uk",
+    "locale": "fr",
     "scanned": false,
     "multipage": false,
-    "currency_style": "symbol",
-    "no_due_date": true,
+    "currency_style": "code",
+    "no_due_date": false,
     "tax_exempt": false,
-    "po_number": true,
-    "order_date": false,
-    "previous_invoice": false,
-    "ambiguous_date": false,
-    "invoice_number_label": "Reference",
-    "total_label": "Total"
+    "po_number": false,
+    "order_date": true,
+    "previous_invoice": true,
+    "ambiguous_date": true,
+    "invoice_number_label": "Invoice #",
+    "total_label": "Total due",
+    "discount": false,
+    "deposit": false,
+    "ship_to": true,
+    "scan_quality": "none"
   }
 }

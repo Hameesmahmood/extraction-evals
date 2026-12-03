@@ -1,38 +1,66 @@
 {
   "document": "0004",
   "invoice": {
-    "invoice_number": "2026/45017",
-    "invoice_date": "2026-01-14",
-    "due_date": "2026-01-28",
-    "vendor_name": "Redwood Studio Limited",
-    "customer_name": "Foxglove Analytics Ltd",
-    "currency": "GBP",
-    "subtotal": "227.04",
-    "tax": "45.41",
-    "total": "272.45",
+    "invoice_number": "2026/98795",
+    "invoice_date": "2026-09-09",
+    "due_date": null,
+    "vendor_name": "Kestrel Logistics GmbH",
+    "customer_name": "Juniper Labs GmbH",
+    "currency": "EUR",
+    "subtotal": "3451.71",
+    "tax": "590.24",
+    "total": "3696.78",
     "line_items": [
       {
-        "description": "Shipping cartons, bundle of 25",
-        "quantity": "11",
-        "unit_price": "20.64",
-        "amount": "227.04"
+        "description": "Toner cartridge, black",
+        "quantity": "1",
+        "unit_price": "73.63",
+        "amount": "73.63"
+      },
+      {
+        "description": "27-inch monitor",
+        "quantity": "1",
+        "unit_price": "293.38",
+        "amount": "293.38"
+      },
+      {
+        "description": "Server rack rental, monthly",
+        "quantity": "2",
+        "unit_price": "328.45",
+        "amount": "656.90"
+      },
+      {
+        "description": "Consulting, senior engineer (hours)",
+        "quantity": "16",
+        "unit_price": "105.17",
+        "amount": "1682.72"
+      },
+      {
+        "description": "USB-C docking station",
+        "quantity": "4",
+        "unit_price": "186.27",
+        "amount": "745.08"
       }
     ]
   },
   "tags": {
     "layout": "boxed",
-    "locale": "uk",
+    "locale": "de",
     "scanned": false,
     "multipage": false,
     "currency_style": "symbol",
-    "no_due_date": false,
+    "no_due_date": true,
     "tax_exempt": false,
     "po_number": true,
-    "order_date": true,
+    "order_date": false,
     "previous_invoice": false,
     "ambiguous_date": false,
     "invoice_number_label": "Invoice ID",
     "total_label": "Total payable",
+    "discount": true,
+    "deposit": false,
+    "ship_to": false,
+    "scan_quality": "none",
     "new_locale": false
   }
 }

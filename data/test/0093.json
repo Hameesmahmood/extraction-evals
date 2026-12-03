@@ -1,39 +1,57 @@
 {
   "document": "0093",
   "invoice": {
-    "invoice_number": "K034103",
-    "invoice_date": "2026-07-12",
-    "due_date": "2026-09-10",
-    "vendor_name": "Juniper Analytics Inc.",
-    "customer_name": "Foxglove Print Works Inc.",
-    "currency": "CAD",
-    "subtotal": "2598.95",
-    "tax": "337.86",
-    "total": "2936.81",
+    "invoice_number": "23722",
+    "invoice_date": "2026-10-22",
+    "due_date": "2026-12-06",
+    "vendor_name": "Brightwater Logistics Ltd",
+    "customer_name": "Bluebird Software Ltd",
+    "currency": "GBP",
+    "subtotal": "9116.28",
+    "tax": "1823.26",
+    "total": "10939.54",
     "line_items": [
       {
-        "description": "Consulting, senior engineer (hours)",
-        "quantity": "7.5",
-        "unit_price": "102.70",
-        "amount": "770.25"
+        "description": "A4 copy paper, box of 5 reams",
+        "quantity": "9",
+        "unit_price": "23.85",
+        "amount": "214.65"
       },
       {
-        "description": "Server rack rental, monthly",
-        "quantity": "1",
-        "unit_price": "371.69",
-        "amount": "371.69"
+        "description": "Delivery and handling",
+        "quantity": "9",
+        "unit_price": "17.31",
+        "amount": "155.79"
+      },
+      {
+        "description": "27-inch monitor",
+        "quantity": "2",
+        "unit_price": "313.05",
+        "amount": "626.10"
       },
       {
         "description": "USB-C docking station",
-        "quantity": "9",
-        "unit_price": "161.89",
-        "amount": "1457.01"
+        "quantity": "11",
+        "unit_price": "97.41",
+        "amount": "1071.51"
+      },
+      {
+        "description": "Project management (hours)",
+        "quantity": "7.5",
+        "unit_price": "89.31",
+        "amount": "669.83"
+      },
+      {
+        "description": "Design review workshop",
+        "quantity": "10",
+        "unit_price": "637.84",
+        "amount": "6378.40"
       }
     ]
   },
   "tags": {
     "layout": "table",
-    "locale": "ca",
+    "locale": "uk",
     "scanned": false,
     "multipage": false,
     "currency_style": "code",
@@ -41,9 +59,13 @@
     "tax_exempt": false,
     "po_number": false,
     "order_date": false,
-    "previous_invoice": true,
+    "previous_invoice": false,
     "ambiguous_date": false,
-    "invoice_number_label": "Reference",
-    "total_label": "Total"
+    "invoice_number_label": "Invoice No.",
+    "total_label": "Invoice total",
+    "discount": false,
+    "deposit": true,
+    "ship_to": false,
+    "scan_quality": "none"
   }
 }

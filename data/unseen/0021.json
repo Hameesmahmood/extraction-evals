@@ -1,284 +1,48 @@
 {
   "document": "0021",
   "invoice": {
-    "invoice_number": "17165",
-    "invoice_date": "2026-06-07",
-    "due_date": null,
-    "vendor_name": "Copperline Analytics SA",
-    "customer_name": "Redwood Print Works SA",
-    "currency": "CHF",
-    "subtotal": "41241.30",
-    "tax": "3340.55",
-    "total": "44581.85",
+    "invoice_number": "INV-2026-07045",
+    "invoice_date": "2026-01-07",
+    "due_date": "2026-02-06",
+    "vendor_name": "Copperline Logistics SARL",
+    "customer_name": "Bluebird Supplies SARL",
+    "currency": "EUR",
+    "subtotal": "2965.00",
+    "tax": "533.70",
+    "total": "3202.20",
     "line_items": [
       {
-        "description": "Software licence, annual seat",
-        "quantity": "1",
-        "unit_price": "418.44",
-        "amount": "418.44"
-      },
-      {
         "description": "27-inch monitor",
         "quantity": "3",
-        "unit_price": "334.76",
-        "amount": "1004.28"
-      },
-      {
-        "description": "Translation, per 1,000 words",
-        "quantity": "10",
-        "unit_price": "108.21",
-        "amount": "1082.10"
-      },
-      {
-        "description": "Toner cartridge, black",
-        "quantity": "12",
-        "unit_price": "57.58",
-        "amount": "690.96"
-      },
-      {
-        "description": "Project management (hours)",
-        "quantity": "4",
-        "unit_price": "88.88",
-        "amount": "355.52"
-      },
-      {
-        "description": "Design review workshop",
-        "quantity": "11",
-        "unit_price": "726.74",
-        "amount": "7994.14"
-      },
-      {
-        "description": "USB-C docking station",
-        "quantity": "8",
-        "unit_price": "195.41",
-        "amount": "1563.28"
-      },
-      {
-        "description": "Wireless keyboard and mouse",
-        "quantity": "1",
-        "unit_price": "37.05",
-        "amount": "37.05"
-      },
-      {
-        "description": "A4 copy paper, box of 5 reams",
-        "quantity": "8",
-        "unit_price": "30.37",
-        "amount": "242.96"
-      },
-      {
-        "description": "Shipping cartons, bundle of 25",
-        "quantity": "7",
-        "unit_price": "18.84",
-        "amount": "131.88"
-      },
-      {
-        "description": "27-inch monitor",
-        "quantity": "10",
-        "unit_price": "321.58",
-        "amount": "3215.80"
-      },
-      {
-        "description": "A4 copy paper, box of 5 reams",
-        "quantity": "2",
-        "unit_price": "28.09",
-        "amount": "56.18"
-      },
-      {
-        "description": "Office chair, ergonomic",
-        "quantity": "12",
-        "unit_price": "364.61",
-        "amount": "4375.32"
-      },
-      {
-        "description": "Consulting, senior engineer (hours)",
-        "quantity": "7.5",
-        "unit_price": "144.72",
-        "amount": "1085.40"
-      },
-      {
-        "description": "Toner cartridge, black",
-        "quantity": "2",
-        "unit_price": "86.63",
-        "amount": "173.26"
-      },
-      {
-        "description": "Cat6 network cable, 3 m",
-        "quantity": "6",
-        "unit_price": "4.63",
-        "amount": "27.78"
-      },
-      {
-        "description": "Website hosting, monthly",
-        "quantity": "11",
-        "unit_price": "23.54",
-        "amount": "258.94"
-      },
-      {
-        "description": "Whiteboard markers, pack of 12",
-        "quantity": "8",
-        "unit_price": "10.76",
-        "amount": "86.08"
-      },
-      {
-        "description": "Website hosting, monthly",
-        "quantity": "1",
-        "unit_price": "46.64",
-        "amount": "46.64"
-      },
-      {
-        "description": "Laptop stand, aluminium",
-        "quantity": "10",
-        "unit_price": "45.43",
-        "amount": "454.30"
-      },
-      {
-        "description": "Project management (hours)",
-        "quantity": "12",
-        "unit_price": "119.39",
-        "amount": "1432.68"
+        "unit_price": "249.40",
+        "amount": "748.20"
       },
       {
         "description": "Software licence, annual seat",
-        "quantity": "12",
-        "unit_price": "312.72",
-        "amount": "3752.64"
-      },
-      {
-        "description": "Shipping cartons, bundle of 25",
-        "quantity": "4",
-        "unit_price": "29.47",
-        "amount": "117.88"
-      },
-      {
-        "description": "Translation, per 1,000 words",
         "quantity": "8",
-        "unit_price": "83.20",
-        "amount": "665.60"
-      },
-      {
-        "description": "Shipping cartons, bundle of 25",
-        "quantity": "3",
-        "unit_price": "32.97",
-        "amount": "98.91"
-      },
-      {
-        "description": "Translation, per 1,000 words",
-        "quantity": "1",
-        "unit_price": "63.16",
-        "amount": "63.16"
-      },
-      {
-        "description": "Training session, half day",
-        "quantity": "3",
-        "unit_price": "381.99",
-        "amount": "1145.97"
-      },
-      {
-        "description": "Delivery and handling",
-        "quantity": "6",
-        "unit_price": "17.67",
-        "amount": "106.02"
-      },
-      {
-        "description": "Consulting, senior engineer (hours)",
-        "quantity": "7.5",
-        "unit_price": "104.05",
-        "amount": "780.38"
-      },
-      {
-        "description": "Wireless keyboard and mouse",
-        "quantity": "11",
-        "unit_price": "38.81",
-        "amount": "426.91"
-      },
-      {
-        "description": "Whiteboard markers, pack of 12",
-        "quantity": "10",
-        "unit_price": "11.67",
-        "amount": "116.70"
-      },
-      {
-        "description": "USB-C docking station",
-        "quantity": "9",
-        "unit_price": "140.09",
-        "amount": "1260.81"
-      },
-      {
-        "description": "Design review workshop",
-        "quantity": "2",
-        "unit_price": "519.22",
-        "amount": "1038.44"
-      },
-      {
-        "description": "Training session, half day",
-        "quantity": "8",
-        "unit_price": "396.37",
-        "amount": "3170.96"
-      },
-      {
-        "description": "Laptop stand, aluminium",
-        "quantity": "4",
-        "unit_price": "65.50",
-        "amount": "262.00"
-      },
-      {
-        "description": "Project management (hours)",
-        "quantity": "1.5",
-        "unit_price": "90.36",
-        "amount": "135.54"
-      },
-      {
-        "description": "USB-C docking station",
-        "quantity": "8",
-        "unit_price": "151.61",
-        "amount": "1212.88"
-      },
-      {
-        "description": "Cat6 network cable, 3 m",
-        "quantity": "5",
-        "unit_price": "7.86",
-        "amount": "39.30"
-      },
-      {
-        "description": "Data migration (hours)",
-        "quantity": "16",
-        "unit_price": "98.91",
-        "amount": "1582.56"
-      },
-      {
-        "description": "Data migration (hours)",
-        "quantity": "1.5",
-        "unit_price": "112.51",
-        "amount": "168.77"
-      },
-      {
-        "description": "Data migration (hours)",
-        "quantity": "1.5",
-        "unit_price": "102.52",
-        "amount": "153.78"
-      },
-      {
-        "description": "Laptop stand, aluminium",
-        "quantity": "5",
-        "unit_price": "41.82",
-        "amount": "209.10"
+        "unit_price": "277.10",
+        "amount": "2216.80"
       }
     ]
   },
   "tags": {
     "layout": "receipt",
-    "locale": "ch",
+    "locale": "fr",
     "scanned": false,
-    "multipage": true,
-    "currency_style": "symbol",
-    "no_due_date": true,
+    "multipage": false,
+    "currency_style": "code",
+    "no_due_date": false,
     "tax_exempt": false,
-    "po_number": true,
+    "po_number": false,
     "order_date": true,
-    "previous_invoice": true,
+    "previous_invoice": false,
     "ambiguous_date": true,
-    "invoice_number_label": "Document number",
+    "invoice_number_label": "Invoice ID",
     "total_label": "Amount payable",
-    "new_locale": true
+    "discount": true,
+    "deposit": false,
+    "ship_to": false,
+    "scan_quality": "none",
+    "new_locale": false
   }
 }

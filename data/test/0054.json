@@ -1,51 +1,51 @@
 {
   "document": "0054",
   "invoice": {
-    "invoice_number": "INV-2026-13378",
-    "invoice_date": "2026-03-10",
-    "due_date": "2026-04-09",
-    "vendor_name": "Tidewater Analytics Ltd",
-    "customer_name": "Brightwater Systems Ltd",
-    "currency": "GBP",
-    "subtotal": "9760.39",
-    "tax": "1952.08",
-    "total": "11712.47",
+    "invoice_number": "INV-2026-58767",
+    "invoice_date": "2026-05-11",
+    "due_date": "2026-06-10",
+    "vendor_name": "Brightwater Studio Inc.",
+    "customer_name": "Copperline Software Inc.",
+    "currency": "CAD",
+    "subtotal": "5282.55",
+    "tax": "618.06",
+    "total": "5372.35",
     "line_items": [
       {
-        "description": "Data migration (hours)",
-        "quantity": "12",
-        "unit_price": "89.70",
-        "amount": "1076.40"
+        "description": "Office chair, ergonomic",
+        "quantity": "10",
+        "unit_price": "386.56",
+        "amount": "3865.60"
       },
       {
-        "description": "Design review workshop",
-        "quantity": "6",
-        "unit_price": "594.95",
-        "amount": "3569.70"
+        "description": "Toner cartridge, black",
+        "quantity": "4",
+        "unit_price": "82.76",
+        "amount": "331.04"
       },
       {
-        "description": "Whiteboard markers, pack of 12",
-        "quantity": "9",
-        "unit_price": "8.14",
-        "amount": "73.26"
-      },
-      {
-        "description": "Software licence, annual seat",
-        "quantity": "11",
-        "unit_price": "441.89",
-        "amount": "4860.79"
+        "description": "Translation, per 1,000 words",
+        "quantity": "7",
+        "unit_price": "119.46",
+        "amount": "836.22"
       },
       {
         "description": "A4 copy paper, box of 5 reams",
+        "quantity": "7",
+        "unit_price": "22.65",
+        "amount": "158.55"
+      },
+      {
+        "description": "Whiteboard markers, pack of 12",
         "quantity": "6",
-        "unit_price": "30.04",
-        "amount": "180.24"
+        "unit_price": "15.19",
+        "amount": "91.14"
       }
     ]
   },
   "tags": {
     "layout": "two_column",
-    "locale": "uk",
+    "locale": "ca",
     "scanned": true,
     "multipage": false,
     "currency_style": "code",
@@ -55,7 +55,11 @@
     "order_date": false,
     "previous_invoice": false,
     "ambiguous_date": false,
-    "invoice_number_label": "Inv #",
-    "total_label": "Total"
+    "invoice_number_label": "Invoice number",
+    "total_label": "Total",
+    "discount": true,
+    "deposit": false,
+    "ship_to": false,
+    "scan_quality": "fax"
   }
 }

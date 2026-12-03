@@ -1,22 +1,16 @@
 {
   "document": "0002",
   "invoice": {
-    "invoice_number": "17391",
-    "invoice_date": "2026-06-22",
+    "invoice_number": "INV-2026-49350",
+    "invoice_date": "2026-03-15",
     "due_date": null,
-    "vendor_name": "Northwind Analytics LLP",
-    "customer_name": "Foxglove Analytics Pvt. Ltd.",
-    "currency": "INR",
-    "subtotal": "218.21",
-    "tax": "39.28",
-    "total": "257.49",
+    "vendor_name": "Brightwater Consulting SARL",
+    "customer_name": "Juniper Supplies SARL",
+    "currency": "EUR",
+    "subtotal": "146.89",
+    "tax": null,
+    "total": "146.89",
     "line_items": [
-      {
-        "description": "Toner cartridge, black",
-        "quantity": "1",
-        "unit_price": "71.32",
-        "amount": "71.32"
-      },
       {
         "description": "USB-C docking station",
         "quantity": "1",
@@ -27,18 +21,22 @@
   },
   "tags": {
     "layout": "boxed",
-    "locale": "in",
+    "locale": "fr",
     "scanned": false,
     "multipage": false,
     "currency_style": "symbol",
     "no_due_date": true,
-    "tax_exempt": false,
-    "po_number": true,
+    "tax_exempt": true,
+    "po_number": false,
     "order_date": true,
     "previous_invoice": false,
     "ambiguous_date": false,
-    "invoice_number_label": "Bill No.",
+    "invoice_number_label": "Document number",
     "total_label": "Amount payable",
-    "new_locale": true
+    "discount": false,
+    "deposit": false,
+    "ship_to": false,
+    "scan_quality": "none",
+    "new_locale": false
   }
 }

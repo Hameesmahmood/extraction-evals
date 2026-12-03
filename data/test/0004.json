@@ -1,45 +1,21 @@
 {
   "document": "0004",
   "invoice": {
-    "invoice_number": "INV-2026-96157",
-    "invoice_date": "2026-05-08",
-    "due_date": "2026-05-22",
-    "vendor_name": "Brightwater Logistics Ltd.",
-    "customer_name": "Kestrel Trading Inc.",
+    "invoice_number": "A096606",
+    "invoice_date": "2026-01-13",
+    "due_date": "2026-03-14",
+    "vendor_name": "Northwind Supplies Ltd.",
+    "customer_name": "Tidewater Trading Ltd.",
     "currency": "CAD",
-    "subtotal": "5475.33",
-    "tax": "711.79",
-    "total": "6187.12",
+    "subtotal": "105.41",
+    "tax": "13.70",
+    "total": "119.11",
     "line_items": [
       {
-        "description": "Software licence, annual seat",
-        "quantity": "6",
-        "unit_price": "144.40",
-        "amount": "866.40"
-      },
-      {
-        "description": "Project management (hours)",
-        "quantity": "7.5",
-        "unit_price": "101.24",
-        "amount": "759.30"
-      },
-      {
-        "description": "A4 copy paper, box of 5 reams",
-        "quantity": "10",
-        "unit_price": "31.60",
-        "amount": "316.00"
-      },
-      {
-        "description": "Laptop stand, aluminium",
-        "quantity": "7",
-        "unit_price": "52.85",
-        "amount": "369.95"
-      },
-      {
-        "description": "Training session, half day",
-        "quantity": "9",
-        "unit_price": "351.52",
-        "amount": "3163.68"
+        "description": "USB-C docking station",
+        "quantity": "1",
+        "unit_price": "105.41",
+        "amount": "105.41"
       }
     ]
   },
@@ -48,14 +24,18 @@
     "locale": "ca",
     "scanned": false,
     "multipage": false,
-    "currency_style": "symbol",
+    "currency_style": "code",
     "no_due_date": false,
     "tax_exempt": false,
-    "po_number": false,
+    "po_number": true,
     "order_date": false,
     "previous_invoice": false,
     "ambiguous_date": false,
-    "invoice_number_label": "Invoice number",
-    "total_label": "Amount due"
+    "invoice_number_label": "Invoice #",
+    "total_label": "Balance due",
+    "discount": false,
+    "deposit": false,
+    "ship_to": false,
+    "scan_quality": "none"
   }
 }

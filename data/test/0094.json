@@ -1,27 +1,57 @@
 {
   "document": "0094",
   "invoice": {
-    "invoice_number": "45302",
-    "invoice_date": "2026-09-09",
-    "due_date": "2026-11-08",
-    "vendor_name": "Juniper Analytics GmbH",
-    "customer_name": "Pinecrest Analytics GmbH",
-    "currency": "EUR",
-    "subtotal": "78.08",
-    "tax": "14.84",
-    "total": "92.92",
+    "invoice_number": "A052726",
+    "invoice_date": "2026-04-11",
+    "due_date": "2026-06-10",
+    "vendor_name": "Summit Engineering Inc.",
+    "customer_name": "Juniper Software Inc.",
+    "currency": "CAD",
+    "subtotal": "5934.80",
+    "tax": "771.52",
+    "total": "6706.32",
     "line_items": [
       {
-        "description": "Shipping cartons, bundle of 25",
+        "description": "Toner cartridge, black",
+        "quantity": "10",
+        "unit_price": "52.15",
+        "amount": "521.50"
+      },
+      {
+        "description": "Website hosting, monthly",
         "quantity": "2",
-        "unit_price": "39.04",
-        "amount": "78.08"
+        "unit_price": "23.66",
+        "amount": "47.32"
+      },
+      {
+        "description": "Consulting, senior engineer (hours)",
+        "quantity": "7.5",
+        "unit_price": "148.49",
+        "amount": "1113.68"
+      },
+      {
+        "description": "Server rack rental, monthly",
+        "quantity": "1",
+        "unit_price": "307.97",
+        "amount": "307.97"
+      },
+      {
+        "description": "Office chair, ergonomic",
+        "quantity": "5",
+        "unit_price": "363.94",
+        "amount": "1819.70"
+      },
+      {
+        "description": "Software licence, annual seat",
+        "quantity": "9",
+        "unit_price": "236.07",
+        "amount": "2124.63"
       }
     ]
   },
   "tags": {
     "layout": "two_column",
-    "locale": "de",
+    "locale": "ca",
     "scanned": false,
     "multipage": false,
     "currency_style": "symbol",
@@ -29,9 +59,13 @@
     "tax_exempt": false,
     "po_number": false,
     "order_date": false,
-    "previous_invoice": true,
+    "previous_invoice": false,
     "ambiguous_date": false,
-    "invoice_number_label": "Reference",
-    "total_label": "Total"
+    "invoice_number_label": "Inv #",
+    "total_label": "Total",
+    "discount": false,
+    "deposit": true,
+    "ship_to": false,
+    "scan_quality": "none"
   }
 }

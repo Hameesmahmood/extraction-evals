@@ -1,55 +1,59 @@
 {
   "document": "0085",
   "invoice": {
-    "invoice_number": "B096181",
-    "invoice_date": "2026-03-18",
-    "due_date": "2026-05-17",
-    "vendor_name": "Willow Print Works Ltd",
-    "customer_name": "Brightwater Logistics Ltd",
-    "currency": "GBP",
-    "subtotal": "3486.60",
-    "tax": null,
-    "total": "3486.60",
+    "invoice_number": "A034227",
+    "invoice_date": "2026-03-22",
+    "due_date": "2026-05-21",
+    "vendor_name": "Harbor Consulting LLC",
+    "customer_name": "Summit Trading Inc.",
+    "currency": "USD",
+    "subtotal": "868.71",
+    "tax": "71.67",
+    "total": "940.38",
     "line_items": [
       {
-        "description": "A4 copy paper, box of 5 reams",
+        "description": "Wireless keyboard and mouse",
+        "quantity": "1",
+        "unit_price": "67.11",
+        "amount": "67.11"
+      },
+      {
+        "description": "Delivery and handling",
         "quantity": "4",
-        "unit_price": "29.40",
-        "amount": "117.60"
+        "unit_price": "31.27",
+        "amount": "125.08"
       },
       {
-        "description": "Software licence, annual seat",
-        "quantity": "11",
-        "unit_price": "194.91",
-        "amount": "2144.01"
+        "description": "A4 copy paper, box of 5 reams",
+        "quantity": "12",
+        "unit_price": "28.79",
+        "amount": "345.48"
       },
       {
-        "description": "Toner cartridge, black",
-        "quantity": "9",
-        "unit_price": "79.81",
-        "amount": "718.29"
-      },
-      {
-        "description": "Laptop stand, aluminium",
-        "quantity": "10",
-        "unit_price": "50.67",
-        "amount": "506.70"
+        "description": "USB-C docking station",
+        "quantity": "2",
+        "unit_price": "165.52",
+        "amount": "331.04"
       }
     ]
   },
   "tags": {
     "layout": "table",
-    "locale": "uk",
+    "locale": "us",
     "scanned": false,
     "multipage": false,
     "currency_style": "symbol",
     "no_due_date": false,
-    "tax_exempt": true,
-    "po_number": false,
-    "order_date": false,
+    "tax_exempt": false,
+    "po_number": true,
+    "order_date": true,
     "previous_invoice": false,
     "ambiguous_date": false,
-    "invoice_number_label": "Invoice No.",
-    "total_label": "Total"
+    "invoice_number_label": "Invoice #",
+    "total_label": "Balance due",
+    "discount": false,
+    "deposit": false,
+    "ship_to": false,
+    "scan_quality": "none"
   }
 }

@@ -1,50 +1,66 @@
 {
   "document": "0013",
   "invoice": {
-    "invoice_number": "B096602",
-    "invoice_date": "2026-06-01",
-    "due_date": null,
-    "vendor_name": "Meridian Consulting Inc.",
-    "customer_name": "Foxglove Supplies Inc.",
-    "currency": "USD",
-    "subtotal": "413.62",
-    "tax": "34.12",
-    "total": "447.74",
+    "invoice_number": "30497",
+    "invoice_date": "2026-06-30",
+    "due_date": "2026-07-30",
+    "vendor_name": "Pinecrest Systems Ltd.",
+    "customer_name": "Granite Labs Inc.",
+    "currency": "CAD",
+    "subtotal": "5476.35",
+    "tax": "711.93",
+    "total": "6188.28",
     "line_items": [
       {
-        "description": "Website hosting, monthly",
-        "quantity": "10",
-        "unit_price": "33.38",
-        "amount": "333.80"
-      },
-      {
-        "description": "Whiteboard markers, pack of 12",
-        "quantity": "1",
-        "unit_price": "14.84",
-        "amount": "14.84"
-      },
-      {
-        "description": "Delivery and handling",
+        "description": "Server rack rental, monthly",
         "quantity": "3",
-        "unit_price": "21.66",
-        "amount": "64.98"
+        "unit_price": "223.82",
+        "amount": "671.46"
+      },
+      {
+        "description": "Office chair, ergonomic",
+        "quantity": "10",
+        "unit_price": "301.32",
+        "amount": "3013.20"
+      },
+      {
+        "description": "Website hosting, monthly",
+        "quantity": "11",
+        "unit_price": "50.75",
+        "amount": "558.25"
+      },
+      {
+        "description": "Wireless keyboard and mouse",
+        "quantity": "6",
+        "unit_price": "55.04",
+        "amount": "330.24"
+      },
+      {
+        "description": "Training session, half day",
+        "quantity": "2",
+        "unit_price": "451.60",
+        "amount": "903.20"
       }
     ]
   },
   "tags": {
     "layout": "receipt",
-    "locale": "us",
+    "locale": "ca",
     "scanned": false,
     "multipage": false,
     "currency_style": "code",
-    "no_due_date": true,
+    "no_due_date": false,
     "tax_exempt": false,
-    "po_number": false,
+    "po_number": true,
     "order_date": true,
     "previous_invoice": false,
     "ambiguous_date": false,
     "invoice_number_label": "Bill No.",
-    "total_label": "Total payable",
+    "total_label": "Amount payable",
+    "discount": false,
+    "deposit": false,
+    "ship_to": true,
+    "scan_quality": "none",
     "new_locale": false
   }
 }

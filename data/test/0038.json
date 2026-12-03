@@ -1,49 +1,47 @@
 {
   "document": "0038",
   "invoice": {
-    "invoice_number": "K072893",
-    "invoice_date": "2026-01-15",
-    "due_date": "2026-02-14",
-    "vendor_name": "Copperline Supplies Ltd.",
-    "customer_name": "Oakridge Systems Ltd.",
-    "currency": "CAD",
-    "subtotal": "7474.36",
-    "tax": "971.67",
-    "total": "8446.03",
+    "invoice_number": "A025854",
+    "invoice_date": "2026-05-28",
+    "due_date": null,
+    "vendor_name": "Kestrel Studio GmbH",
+    "customer_name": "Meridian Labs GmbH",
+    "currency": "EUR",
+    "subtotal": "298.41",
+    "tax": "51.03",
+    "total": "319.60",
     "line_items": [
       {
-        "description": "USB-C docking station",
-        "quantity": "8",
-        "unit_price": "124.80",
-        "amount": "998.40"
+        "description": "Cat6 network cable, 3 m",
+        "quantity": "12",
+        "unit_price": "7.70",
+        "amount": "92.40"
       },
       {
-        "description": "Training session, half day",
-        "quantity": "10",
-        "unit_price": "642.71",
-        "amount": "6427.10"
-      },
-      {
-        "description": "Shipping cartons, bundle of 25",
-        "quantity": "2",
-        "unit_price": "24.43",
-        "amount": "48.86"
+        "description": "A4 copy paper, box of 5 reams",
+        "quantity": "9",
+        "unit_price": "22.89",
+        "amount": "206.01"
       }
     ]
   },
   "tags": {
     "layout": "two_column",
-    "locale": "ca",
+    "locale": "de",
     "scanned": true,
     "multipage": false,
-    "currency_style": "code",
-    "no_due_date": false,
+    "currency_style": "symbol",
+    "no_due_date": true,
     "tax_exempt": false,
-    "po_number": true,
-    "order_date": true,
-    "previous_invoice": false,
+    "po_number": false,
+    "order_date": false,
+    "previous_invoice": true,
     "ambiguous_date": false,
-    "invoice_number_label": "Invoice No.",
-    "total_label": "Total due"
+    "invoice_number_label": "Reference",
+    "total_label": "Balance due",
+    "discount": true,
+    "deposit": false,
+    "ship_to": false,
+    "scan_quality": "fax"
   }
 }

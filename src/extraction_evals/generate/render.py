@@ -9,7 +9,7 @@ import io
 import random
 
 import pypdfium2 as pdfium
-from PIL import Image, ImageFilter
+from PIL import Image, ImageChops, ImageFilter
 from reportlab.lib.pagesizes import A4
 from reportlab.lib.utils import ImageReader, simpleSplit
 from reportlab.pdfgen.canvas import Canvas
@@ -73,14 +73,30 @@ def _meta(spec: Spec) -> list[tuple[str, str]]:
     return rows
 
 
+def _percent(rate) -> str:
+    return f"{float(rate * 100):g}%"
+
+
 def _totals(spec: Spec) -> list[tuple[str, str, bool]]:
+    """Subtotal, then any discount, tax, the total, and any deposit with the balance left to pay."""
     inv, loc, style = spec.invoice, spec.locale, spec.currency_style
     rows = [(spec.labels["subtotal"], loc.amount(inv.subtotal, style), False)]
+    if spec.discount:
+        rate, amount = spec.discount
+        rows.append((f"Discount ({_percent(rate)})", "-" + loc.amount(amount, style), False))
     if inv.tax is not None:
-        rate = f"{float(loc.tax_rate * 100):g}%"
-        rows.append((f"{loc.tax_name} ({rate})", loc.amount(inv.tax, style), False))
-    rows.append((spec.labels["total"], loc.amount(inv.total, style), True))
+        rows.append((f"{loc.tax_name} ({_percent(loc.tax_rate)})", loc.amount(inv.tax, style), False))
+    rows.append((spec.labels["total"], loc.amount(inv.total, style), not spec.deposit))
+    if spec.deposit:
+        paid, when = spec.deposit
+        rows.append((f"Deposit paid {loc.date(when)}", "-" + loc.amount(paid, style), False))
+        rows.append(("Balance due", loc.amount(inv.total - paid, style), True))
     return rows
+
+
+def _ship_to_lines(spec: Spec) -> list[str]:
+    name, address = spec.ship_to
+    return [name, *address]
 
 
 def _previous_note(spec: Spec) -> str | None:
@@ -150,11 +166,20 @@ def _table(p: Page, spec: Spec):
         p.text(RIGHT, value, 9.5, align="right")
         p.down(14)
     p.down(14)
+    block = p.y
     p.text(LEFT, spec.labels["bill_to"], 9, bold=True)
     p.down(14)
     for line in [inv.customer_name, *spec.customer_address]:
         p.text(LEFT, line, 10)
         p.down(13)
+    if spec.ship_to:
+        after, p.y = p.y, block
+        p.text(300, "Ship to", 9, bold=True)
+        p.down(14)
+        for line in _ship_to_lines(spec):
+            p.text(300, line, 10)
+            p.down(13)
+        p.y = min(p.y, after)
     p.down(18)
     _items_table(p, spec, (370, 450, RIGHT), grid=True)
     _totals_block(p, spec, 360)
@@ -179,6 +204,13 @@ def _two_column(p: Page, spec: Spec):
     for line in [inv.customer_name, *spec.customer_address]:
         p.text(LEFT, line, 10)
         p.down(13)
+    if spec.ship_to:
+        p.down(10)
+        p.text(LEFT, "Ship to", 8, grey=True)
+        p.down(13)
+        for line in _ship_to_lines(spec):
+            p.text(LEFT, line, 10)
+            p.down(13)
     bottom, p.y = p.y, top
     for label, value in _meta(spec):
         p.text(right, label, 8, grey=True)
@@ -200,6 +232,7 @@ def _label_value(p: Page, spec: Spec):
         ("Vendor address", ", ".join(spec.vendor_address)),
         (spec.labels["bill_to"], inv.customer_name),
         ("Customer address", ", ".join(spec.customer_address)),
+        *([("Ship to", ", ".join(_ship_to_lines(spec)))] if spec.ship_to else []),
         *_meta(spec),
     ]
     for label, value in rows:
@@ -238,6 +271,9 @@ def _letter(p: Page, spec: Spec):
         p.text(LEFT, line, 10)
         p.down(13)
     p.down(18)
+    if spec.ship_to:
+        p.para(f"Delivery address: {', '.join(_ship_to_lines(spec))}", 9.5)
+        p.down(8)
     p.para(f"Dear accounts team at {inv.customer_name},")
     p.down(6)
     extras = []
@@ -256,15 +292,32 @@ def _letter(p: Page, spec: Spec):
             x=LEFT + 12,
         )
     p.down(6)
-    sentence = f"The net amount is {loc.amount(inv.subtotal, style)}. "
-    if inv.tax is not None:
-        sentence += (
-            f"With {loc.tax_name} at {float(loc.tax_rate * 100):g}% ({loc.amount(inv.tax, style)}), the total due is "
-            f"{loc.amount(inv.total, style)}"
+    amount, date_of = (lambda value: loc.amount(value, style)), loc.date
+    if spec.discount:
+        rate, off = spec.discount
+        sentence = (
+            f"The goods and services come to {amount(inv.subtotal)}; less a {_percent(rate)} discount of "
+            f"{amount(off)}, the net amount is {amount(inv.subtotal - off)}. "
         )
     else:
-        sentence += f"No {loc.tax_name} applies, so the total due is {loc.amount(inv.total, style)}"
-    sentence += f", payable by {loc.date(inv.due_date)}." if inv.due_date else ", payable on receipt."
+        sentence = f"The net amount is {amount(inv.subtotal)}. "
+    # With a deposit, "due" belongs to the balance, so the total is named for what it is.
+    total_phrase = "the invoice total is" if spec.deposit else "the total due is"
+    if inv.tax is not None:
+        sentence += (
+            f"With {loc.tax_name} at {_percent(loc.tax_rate)} ({amount(inv.tax)}), {total_phrase} {amount(inv.total)}"
+        )
+    else:
+        sentence += f"No {loc.tax_name} applies, so {total_phrase} {amount(inv.total)}"
+    if spec.deposit:
+        paid, when = spec.deposit
+        sentence += (
+            f". Less the deposit of {amount(paid)} you paid on {date_of(when)}, the balance of "
+            f"{amount(inv.total - paid)} is payable"
+        )
+        sentence += f" by {date_of(inv.due_date)}." if inv.due_date else " on receipt."
+    else:
+        sentence += f", payable by {date_of(inv.due_date)}." if inv.due_date else ", payable on receipt."
     p.para(sentence)
     if previous := _previous_note(spec):
         p.down(6)
@@ -296,7 +349,14 @@ def _receipt(p: Page, spec: Spec):
     p.text(left, f"{spec.labels['bill_to']}: {inv.customer_name}", 9.5)
     p.down(13)
     p.text(left, ", ".join(spec.customer_address), 9, grey=True)
-    p.down(16)
+    p.down(13)
+    if spec.ship_to:
+        name, address = spec.ship_to
+        p.text(left, f"Ship to: {name}", 9.5)
+        p.down(13)
+        p.text(left, ", ".join(address), 9, grey=True)
+        p.down(13)
+    p.down(3)
     dashes()
     for item in inv.line_items:
         p.room(30)
@@ -344,6 +404,9 @@ def _boxed(p: Page, spec: Spec):
         p.down(height + gap)
     client = f"{inv.customer_name}, {', '.join(spec.customer_address)}"
     box(LEFT, RIGHT - LEFT, spec.labels["bill_to"], client)
+    if spec.ship_to:
+        p.down(height + gap)
+        box(LEFT, RIGHT - LEFT, "Ship to", ", ".join(_ship_to_lines(spec)))
     p.down(height + 22)
 
     cols = {"#": LEFT, "Qty": LEFT + 62, "Description": LEFT + 78, "Unit price": 460, "Amount": RIGHT}
@@ -391,21 +454,43 @@ def render(spec: Spec) -> bytes:
     return buffer.getvalue()
 
 
-def scan(pdf: bytes, rng: random.Random) -> bytes:
-    """Re-renders every page as a slightly rotated, noisy, blurred JPEG, leaving no text layer."""
+def _noise(rng: random.Random, size: tuple[int, int], scale: int = 2) -> Image.Image:
+    """Seeded noise (PIL's own isn't seedable), made at reduced size and smoothed up to `size`."""
+    w, h = max(1, size[0] // scale), max(1, size[1] // scale)
+    return Image.frombytes("L", (w, h), rng.randbytes(w * h)).resize(size, Image.Resampling.BILINEAR)
+
+
+def _degrade(image: Image.Image, rng: random.Random, quality: str) -> tuple[Image.Image, int]:
+    """One page image made to look scanned. Returns the image and the JPEG quality to save it at."""
+    if quality == "fax":
+        # Low resolution, black and white only, speckled, and tilted further than a flatbed scan.
+        image = image.resize((image.width * 2 // 3, image.height * 2 // 3), Image.Resampling.BILINEAR)
+        image = image.rotate(rng.uniform(-2.5, 2.5), resample=Image.Resampling.BICUBIC, fillcolor=255)
+        image = Image.blend(image, _noise(rng, image.size, scale=1), 0.22)
+        return image.point(lambda v: 255 if v > 150 else 0), 45
+    if quality == "photo":
+        # A phone photo: tilted, lit unevenly from one corner, softly focused, heavily compressed.
+        image = image.rotate(rng.uniform(-3.5, 3.5), resample=Image.Resampling.BICUBIC, fillcolor=235)
+        # Rotated while square, then stretched: rotating a non-square image would leave black corners.
+        shade = Image.linear_gradient("L").rotate(rng.choice((0, 90, 180, 270))).resize(image.size)
+        shade = shade.point(lambda v: 255 - v * 75 // 255)  # from full brightness down to about 70%
+        image = ImageChops.multiply(image, shade)
+        image = Image.blend(image, _noise(rng, image.size), 0.12).filter(ImageFilter.GaussianBlur(1.1))
+        return image, 30
+    image = image.rotate(rng.uniform(-1.6, 1.6), resample=Image.Resampling.BICUBIC, fillcolor=255)
+    return Image.blend(image, _noise(rng, image.size), 0.1).filter(ImageFilter.GaussianBlur(0.6)), 55
+
+
+def scan(pdf: bytes, rng: random.Random, quality: str = "clean") -> bytes:
+    """Re-renders every page as a scanned-looking JPEG ("clean", "fax" or "photo"), leaving no text layer."""
     buffer = io.BytesIO()
     canvas = Canvas(buffer, pagesize=A4, invariant=1)
     document = pdfium.PdfDocument(pdf)
     try:
         for page in document:
-            image = page.render(scale=150 / 72).to_pil().convert("L")
-            image = image.rotate(rng.uniform(-1.6, 1.6), resample=Image.Resampling.BICUBIC, fillcolor=255)
-            # Noise from the seeded generator (PIL's own noise isn't seedable), at half size, then smoothed.
-            w, h = image.width // 2, image.height // 2
-            noise = Image.frombytes("L", (w, h), rng.randbytes(w * h)).resize(image.size, Image.Resampling.BILINEAR)
-            image = Image.blend(image, noise, 0.1).filter(ImageFilter.GaussianBlur(0.6))
+            image, jpeg_quality = _degrade(page.render(scale=150 / 72).to_pil().convert("L"), rng, quality)
             jpeg = io.BytesIO()
-            image.save(jpeg, "JPEG", quality=55)
+            image.save(jpeg, "JPEG", quality=jpeg_quality)
             canvas.drawImage(ImageReader(jpeg), 0, 0, WIDTH, HEIGHT)
             canvas.showPage()
     finally:

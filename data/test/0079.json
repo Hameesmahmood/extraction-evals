@@ -1,61 +1,71 @@
 {
   "document": "0079",
   "invoice": {
-    "invoice_number": "INV-2026-27981",
-    "invoice_date": "2026-04-09",
+    "invoice_number": "INV-2026-05520",
+    "invoice_date": "2026-10-03",
     "due_date": null,
-    "vendor_name": "Meridian Studio SAS",
-    "customer_name": "Granite Systems SAS",
-    "currency": "EUR",
-    "subtotal": "7548.32",
-    "tax": null,
-    "total": "7548.32",
+    "vendor_name": "Kestrel Trading Inc.",
+    "customer_name": "Oakridge Trading LLC",
+    "currency": "USD",
+    "subtotal": "8760.44",
+    "tax": "722.74",
+    "total": "9483.18",
     "line_items": [
       {
-        "description": "27-inch monitor",
-        "quantity": "7",
-        "unit_price": "211.35",
-        "amount": "1479.45"
+        "description": "Server rack rental, monthly",
+        "quantity": "9",
+        "unit_price": "399.16",
+        "amount": "3592.44"
       },
       {
-        "description": "Office chair, ergonomic",
-        "quantity": "11",
-        "unit_price": "307.51",
-        "amount": "3382.61"
+        "description": "USB-C docking station",
+        "quantity": "2",
+        "unit_price": "123.67",
+        "amount": "247.34"
       },
       {
-        "description": "Consulting, senior engineer (hours)",
-        "quantity": "2.5",
-        "unit_price": "128.58",
-        "amount": "321.45"
+        "description": "Wireless keyboard and mouse",
+        "quantity": "8",
+        "unit_price": "50.06",
+        "amount": "400.48"
       },
       {
-        "description": "Data migration (hours)",
-        "quantity": "16",
-        "unit_price": "131.88",
-        "amount": "2110.08"
+        "description": "Delivery and handling",
+        "quantity": "6",
+        "unit_price": "42.63",
+        "amount": "255.78"
       },
       {
-        "description": "Project management (hours)",
-        "quantity": "2.5",
-        "unit_price": "101.89",
-        "amount": "254.73"
+        "description": "Toner cartridge, black",
+        "quantity": "6",
+        "unit_price": "60.56",
+        "amount": "363.36"
+      },
+      {
+        "description": "Training session, half day",
+        "quantity": "8",
+        "unit_price": "487.63",
+        "amount": "3901.04"
       }
     ]
   },
   "tags": {
     "layout": "label_value",
-    "locale": "fr",
+    "locale": "us",
     "scanned": false,
     "multipage": false,
-    "currency_style": "code",
+    "currency_style": "symbol",
     "no_due_date": true,
-    "tax_exempt": true,
+    "tax_exempt": false,
     "po_number": true,
     "order_date": false,
     "previous_invoice": false,
-    "ambiguous_date": true,
-    "invoice_number_label": "Inv #",
-    "total_label": "Total due"
+    "ambiguous_date": false,
+    "invoice_number_label": "Invoice No.",
+    "total_label": "Total due",
+    "discount": false,
+    "deposit": false,
+    "ship_to": false,
+    "scan_quality": "none"
   }
 }

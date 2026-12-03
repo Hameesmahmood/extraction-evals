@@ -1,67 +1,41 @@
 {
   "document": "0023",
   "invoice": {
-    "invoice_number": "63818",
-    "invoice_date": "2026-05-18",
-    "due_date": "2026-07-17",
-    "vendor_name": "Summit Outfitters Limited",
-    "customer_name": "Harbor Engineering Ltd",
-    "currency": "GBP",
-    "subtotal": "3326.50",
-    "tax": "665.30",
-    "total": "3991.80",
+    "invoice_number": "93121",
+    "invoice_date": "2026-08-01",
+    "due_date": null,
+    "vendor_name": "Kestrel Supplies Ltd.",
+    "customer_name": "Summit Labs Inc.",
+    "currency": "CAD",
+    "subtotal": "97.08",
+    "tax": "12.62",
+    "total": "109.70",
     "line_items": [
       {
-        "description": "Toner cartridge, black",
-        "quantity": "4",
-        "unit_price": "58.58",
-        "amount": "234.32"
-      },
-      {
-        "description": "Wireless keyboard and mouse",
-        "quantity": "4",
-        "unit_price": "63.00",
-        "amount": "252.00"
-      },
-      {
-        "description": "Office chair, ergonomic",
-        "quantity": "2",
-        "unit_price": "325.68",
-        "amount": "651.36"
-      },
-      {
-        "description": "Delivery and handling",
-        "quantity": "6",
-        "unit_price": "19.37",
-        "amount": "116.22"
-      },
-      {
-        "description": "Data migration (hours)",
-        "quantity": "12",
-        "unit_price": "112.51",
-        "amount": "1350.12"
-      },
-      {
-        "description": "Consulting, senior engineer (hours)",
-        "quantity": "7.5",
-        "unit_price": "96.33",
-        "amount": "722.48"
+        "description": "A4 copy paper, box of 5 reams",
+        "quantity": "3",
+        "unit_price": "32.36",
+        "amount": "97.08"
       }
     ]
   },
   "tags": {
     "layout": "label_value",
-    "locale": "uk",
+    "locale": "ca",
     "scanned": false,
     "multipage": false,
-    "currency_style": "code",
-    "no_due_date": false,
+    "currency_style": "symbol",
+    "no_due_date": true,
     "tax_exempt": false,
     "po_number": false,
     "order_date": false,
     "previous_invoice": false,
     "ambiguous_date": false,
-    "invoice_number_label": "Invoice #",
-    "total_label": "Total due"
+    "invoice_number_label": "Invoice No.",
+    "total_label": "Amount due",
+    "discount": false,
+    "deposit": false,
+    "ship_to": true,
+    "scan_quality": "none"
   }
 }

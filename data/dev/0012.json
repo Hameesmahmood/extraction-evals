@@ -1,37 +1,59 @@
 {
   "document": "0012",
   "invoice": {
-    "invoice_number": "94737",
-    "invoice_date": "2026-01-20",
-    "due_date": "2026-03-21",
-    "vendor_name": "Granite Systems SARL",
-    "customer_name": "Copperline Systems SARL",
-    "currency": "EUR",
-    "subtotal": "696.84",
-    "tax": "139.37",
-    "total": "836.21",
+    "invoice_number": "2026/8162",
+    "invoice_date": "2026-04-28",
+    "due_date": "2026-05-28",
+    "vendor_name": "Bluebird Analytics Ltd.",
+    "customer_name": "Juniper Analytics Inc.",
+    "currency": "CAD",
+    "subtotal": "2956.53",
+    "tax": "384.35",
+    "total": "3340.88",
     "line_items": [
       {
-        "description": "Toner cartridge, black",
+        "description": "Server rack rental, monthly",
+        "quantity": "1",
+        "unit_price": "342.87",
+        "amount": "342.87"
+      },
+      {
+        "description": "Website hosting, monthly",
         "quantity": "12",
-        "unit_price": "58.07",
-        "amount": "696.84"
+        "unit_price": "21.06",
+        "amount": "252.72"
+      },
+      {
+        "description": "Office chair, ergonomic",
+        "quantity": "8",
+        "unit_price": "284.40",
+        "amount": "2275.20"
+      },
+      {
+        "description": "Whiteboard markers, pack of 12",
+        "quantity": "6",
+        "unit_price": "14.29",
+        "amount": "85.74"
       }
     ]
   },
   "tags": {
     "layout": "letter",
-    "locale": "fr",
+    "locale": "ca",
     "scanned": false,
     "multipage": false,
-    "currency_style": "symbol",
+    "currency_style": "code",
     "no_due_date": false,
     "tax_exempt": false,
     "po_number": false,
     "order_date": false,
     "previous_invoice": false,
     "ambiguous_date": false,
-    "invoice_number_label": "Invoice number",
-    "total_label": "Balance due"
+    "invoice_number_label": "Invoice No.",
+    "total_label": "Total",
+    "discount": false,
+    "deposit": false,
+    "ship_to": true,
+    "scan_quality": "none"
   }
 }

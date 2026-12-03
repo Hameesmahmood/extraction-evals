@@ -1,61 +1,47 @@
 {
   "document": "0063",
   "invoice": {
-    "invoice_number": "2026/50038",
-    "invoice_date": "2026-01-19",
-    "due_date": "2026-03-20",
-    "vendor_name": "Northwind Outfitters SAS",
-    "customer_name": "Lakeside Engineering SAS",
-    "currency": "EUR",
-    "subtotal": "1578.99",
-    "tax": "315.80",
-    "total": "1894.79",
+    "invoice_number": "M076011",
+    "invoice_date": "2026-07-27",
+    "due_date": "2026-09-10",
+    "vendor_name": "Copperline Outfitters Ltd.",
+    "customer_name": "Pinecrest Systems Inc.",
+    "currency": "CAD",
+    "subtotal": "5221.51",
+    "tax": "678.80",
+    "total": "5900.31",
     "line_items": [
       {
-        "description": "A4 copy paper, box of 5 reams",
-        "quantity": "11",
-        "unit_price": "23.14",
-        "amount": "254.54"
+        "description": "Training session, half day",
+        "quantity": "7",
+        "unit_price": "708.49",
+        "amount": "4959.43"
       },
       {
-        "description": "Laptop stand, aluminium",
-        "quantity": "11",
-        "unit_price": "37.08",
-        "amount": "407.88"
-      },
-      {
-        "description": "Data migration (hours)",
-        "quantity": "4",
-        "unit_price": "119.63",
-        "amount": "478.52"
-      },
-      {
-        "description": "Translation, per 1,000 words",
-        "quantity": "5",
-        "unit_price": "83.02",
-        "amount": "415.10"
-      },
-      {
-        "description": "Website hosting, monthly",
-        "quantity": "1",
-        "unit_price": "22.95",
-        "amount": "22.95"
+        "description": "Delivery and handling",
+        "quantity": "7",
+        "unit_price": "37.44",
+        "amount": "262.08"
       }
     ]
   },
   "tags": {
     "layout": "label_value",
-    "locale": "fr",
+    "locale": "ca",
     "scanned": false,
     "multipage": false,
     "currency_style": "symbol",
     "no_due_date": false,
     "tax_exempt": false,
-    "po_number": true,
-    "order_date": false,
-    "previous_invoice": false,
+    "po_number": false,
+    "order_date": true,
+    "previous_invoice": true,
     "ambiguous_date": false,
-    "invoice_number_label": "Invoice No.",
-    "total_label": "Balance due"
+    "invoice_number_label": "Inv #",
+    "total_label": "Total",
+    "discount": false,
+    "deposit": false,
+    "ship_to": false,
+    "scan_quality": "none"
   }
 }

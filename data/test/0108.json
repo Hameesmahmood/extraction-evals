@@ -1,45 +1,33 @@
 {
   "document": "0108",
   "invoice": {
-    "invoice_number": "INV-2026-69258",
-    "invoice_date": "2026-04-22",
-    "due_date": "2026-05-06",
-    "vendor_name": "Tidewater Labs Inc.",
-    "customer_name": "Harbor Systems Ltd.",
-    "currency": "CAD",
-    "subtotal": "1094.01",
-    "tax": "142.22",
-    "total": "1236.23",
+    "invoice_number": "2026/66499",
+    "invoice_date": "2026-05-25",
+    "due_date": "2026-07-24",
+    "vendor_name": "Lakeside Supplies SAS",
+    "customer_name": "Kestrel Engineering SAS",
+    "currency": "EUR",
+    "subtotal": "1198.72",
+    "tax": "215.77",
+    "total": "1294.62",
     "line_items": [
       {
-        "description": "Shipping cartons, bundle of 25",
-        "quantity": "1",
-        "unit_price": "32.55",
-        "amount": "32.55"
+        "description": "Server rack rental, monthly",
+        "quantity": "2",
+        "unit_price": "376.98",
+        "amount": "753.96"
       },
       {
-        "description": "Laptop stand, aluminium",
-        "quantity": "3",
-        "unit_price": "64.94",
-        "amount": "194.82"
-      },
-      {
-        "description": "Delivery and handling",
+        "description": "Project management (hours)",
         "quantity": "4",
-        "unit_price": "41.70",
-        "amount": "166.80"
-      },
-      {
-        "description": "USB-C docking station",
-        "quantity": "4",
-        "unit_price": "174.96",
-        "amount": "699.84"
+        "unit_price": "111.19",
+        "amount": "444.76"
       }
     ]
   },
   "tags": {
     "layout": "letter",
-    "locale": "ca",
+    "locale": "fr",
     "scanned": false,
     "multipage": false,
     "currency_style": "symbol",
@@ -49,7 +37,11 @@
     "order_date": false,
     "previous_invoice": true,
     "ambiguous_date": false,
-    "invoice_number_label": "Invoice number",
-    "total_label": "Balance due"
+    "invoice_number_label": "Invoice #",
+    "total_label": "Invoice total",
+    "discount": true,
+    "deposit": true,
+    "ship_to": false,
+    "scan_quality": "none"
   }
 }

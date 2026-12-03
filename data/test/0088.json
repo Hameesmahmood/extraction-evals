@@ -1,33 +1,39 @@
 {
   "document": "0088",
   "invoice": {
-    "invoice_number": "INV-2026-56604",
-    "invoice_date": "2026-10-12",
-    "due_date": "2026-11-11",
-    "vendor_name": "Bluebird Consulting Limited",
-    "customer_name": "Pinecrest Print Works Limited",
+    "invoice_number": "80128",
+    "invoice_date": "2026-07-21",
+    "due_date": "2026-08-04",
+    "vendor_name": "Copperline Analytics Limited",
+    "customer_name": "Oakridge Supplies Limited",
     "currency": "GBP",
-    "subtotal": "3946.79",
-    "tax": "789.36",
-    "total": "4736.15",
+    "subtotal": "5732.74",
+    "tax": "1089.22",
+    "total": "6535.32",
     "line_items": [
       {
-        "description": "USB-C docking station",
+        "description": "A4 copy paper, box of 5 reams",
+        "quantity": "9",
+        "unit_price": "31.93",
+        "amount": "287.37"
+      },
+      {
+        "description": "Training session, half day",
         "quantity": "6",
-        "unit_price": "175.56",
-        "amount": "1053.36"
+        "unit_price": "738.51",
+        "amount": "4431.06"
       },
       {
-        "description": "Server rack rental, monthly",
-        "quantity": "4",
-        "unit_price": "334.77",
-        "amount": "1339.08"
-      },
-      {
-        "description": "Office chair, ergonomic",
+        "description": "Wireless keyboard and mouse",
         "quantity": "5",
-        "unit_price": "310.87",
-        "amount": "1554.35"
+        "unit_price": "52.55",
+        "amount": "262.75"
+      },
+      {
+        "description": "Toner cartridge, black",
+        "quantity": "12",
+        "unit_price": "62.63",
+        "amount": "751.56"
       }
     ]
   },
@@ -39,11 +45,15 @@
     "currency_style": "code",
     "no_due_date": false,
     "tax_exempt": false,
-    "po_number": true,
+    "po_number": false,
     "order_date": true,
     "previous_invoice": false,
     "ambiguous_date": false,
-    "invoice_number_label": "Invoice No.",
-    "total_label": "Total"
+    "invoice_number_label": "Invoice #",
+    "total_label": "Total",
+    "discount": true,
+    "deposit": false,
+    "ship_to": true,
+    "scan_quality": "none"
   }
 }

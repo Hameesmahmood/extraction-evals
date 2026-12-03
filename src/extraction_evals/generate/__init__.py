@@ -31,7 +31,7 @@ def generate_set(directory: Path, seed: int, count: int, unseen: bool = False) -
         # Tagged from the rendered document, not the plan: a long invoice in a compact layout can still fit.
         spec.tags["multipage"] = len(PdfReader(io.BytesIO(pdf)).pages) > 1
         if spec.scanned:
-            pdf = scan(pdf, rng)
+            pdf = scan(pdf, rng, spec.scan_quality)
         (directory / f"{name}.pdf").write_bytes(pdf)
         truth = Truth(document=name, invoice=spec.invoice, tags=spec.tags)
         (directory / f"{name}.json").write_text(json.dumps(truth.model_dump(mode="json"), indent=2) + "\n")

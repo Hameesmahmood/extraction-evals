@@ -1,43 +1,65 @@
 {
   "document": "0074",
   "invoice": {
-    "invoice_number": "2026/27620",
-    "invoice_date": "2026-07-05",
-    "due_date": "2026-09-03",
-    "vendor_name": "Copperline Outfitters Ltd",
-    "customer_name": "Meridian Systems Ltd",
-    "currency": "GBP",
-    "subtotal": "1593.96",
-    "tax": "318.79",
-    "total": "1912.75",
+    "invoice_number": "INV-2026-03818",
+    "invoice_date": "2026-01-12",
+    "due_date": "2026-02-11",
+    "vendor_name": "Redwood Engineering GmbH",
+    "customer_name": "Kestrel Trading GmbH",
+    "currency": "EUR",
+    "subtotal": "4811.19",
+    "tax": "914.13",
+    "total": "5725.32",
     "line_items": [
       {
-        "description": "Project management (hours)",
-        "quantity": "12",
-        "unit_price": "110.17",
-        "amount": "1322.04"
+        "description": "Training session, half day",
+        "quantity": "5",
+        "unit_price": "517.84",
+        "amount": "2589.20"
       },
       {
-        "description": "Wireless keyboard and mouse",
-        "quantity": "4",
-        "unit_price": "67.98",
-        "amount": "271.92"
+        "description": "Project management (hours)",
+        "quantity": "1.5",
+        "unit_price": "91.05",
+        "amount": "136.58"
+      },
+      {
+        "description": "Translation, per 1,000 words",
+        "quantity": "12",
+        "unit_price": "124.53",
+        "amount": "1494.36"
+      },
+      {
+        "description": "27-inch monitor",
+        "quantity": "1",
+        "unit_price": "342.34",
+        "amount": "342.34"
+      },
+      {
+        "description": "Shipping cartons, bundle of 25",
+        "quantity": "7",
+        "unit_price": "35.53",
+        "amount": "248.71"
       }
     ]
   },
   "tags": {
     "layout": "two_column",
-    "locale": "uk",
+    "locale": "de",
     "scanned": false,
     "multipage": false,
     "currency_style": "code",
     "no_due_date": false,
     "tax_exempt": false,
-    "po_number": false,
+    "po_number": true,
     "order_date": false,
     "previous_invoice": false,
-    "ambiguous_date": false,
-    "invoice_number_label": "Invoice No.",
-    "total_label": "Amount due"
+    "ambiguous_date": true,
+    "invoice_number_label": "Reference",
+    "total_label": "Total",
+    "discount": false,
+    "deposit": false,
+    "ship_to": false,
+    "scan_quality": "none"
   }
 }

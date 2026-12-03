@@ -1,43 +1,71 @@
 {
   "document": "0057",
   "invoice": {
-    "invoice_number": "2026/47405",
-    "invoice_date": "2026-08-25",
-    "due_date": "2026-09-08",
-    "vendor_name": "Foxglove Supplies Inc.",
-    "customer_name": "Willow Outfitters Inc.",
-    "currency": "CAD",
-    "subtotal": "4475.34",
-    "tax": null,
-    "total": "4475.34",
+    "invoice_number": "45131",
+    "invoice_date": "2026-02-15",
+    "due_date": "2026-03-01",
+    "vendor_name": "Bluebird Trading LLC",
+    "customer_name": "Harbor Supplies Inc.",
+    "currency": "USD",
+    "subtotal": "4221.03",
+    "tax": "348.23",
+    "total": "4569.26",
     "line_items": [
       {
-        "description": "Toner cartridge, black",
-        "quantity": "2",
-        "unit_price": "45.63",
-        "amount": "91.26"
+        "description": "Wireless keyboard and mouse",
+        "quantity": "10",
+        "unit_price": "49.75",
+        "amount": "497.50"
       },
       {
-        "description": "27-inch monitor",
-        "quantity": "12",
-        "unit_price": "365.34",
-        "amount": "4384.08"
+        "description": "Software licence, annual seat",
+        "quantity": "7",
+        "unit_price": "232.55",
+        "amount": "1627.85"
+      },
+      {
+        "description": "Project management (hours)",
+        "quantity": "4",
+        "unit_price": "105.59",
+        "amount": "422.36"
+      },
+      {
+        "description": "A4 copy paper, box of 5 reams",
+        "quantity": "8",
+        "unit_price": "29.47",
+        "amount": "235.76"
+      },
+      {
+        "description": "Translation, per 1,000 words",
+        "quantity": "2",
+        "unit_price": "116.17",
+        "amount": "232.34"
+      },
+      {
+        "description": "Server rack rental, monthly",
+        "quantity": "6",
+        "unit_price": "200.87",
+        "amount": "1205.22"
       }
     ]
   },
   "tags": {
     "layout": "table",
-    "locale": "ca",
+    "locale": "us",
     "scanned": false,
     "multipage": false,
-    "currency_style": "code",
+    "currency_style": "symbol",
     "no_due_date": false,
-    "tax_exempt": true,
-    "po_number": true,
+    "tax_exempt": false,
+    "po_number": false,
     "order_date": false,
-    "previous_invoice": false,
+    "previous_invoice": true,
     "ambiguous_date": false,
     "invoice_number_label": "Invoice number",
-    "total_label": "Total"
+    "total_label": "Balance due",
+    "discount": false,
+    "deposit": false,
+    "ship_to": true,
+    "scan_quality": "none"
   }
 }

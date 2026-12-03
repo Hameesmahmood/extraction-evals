@@ -1,51 +1,39 @@
 {
   "document": "0037",
   "invoice": {
-    "invoice_number": "INV-2026-81550",
-    "invoice_date": "2026-01-06",
-    "due_date": "2026-02-20",
-    "vendor_name": "Lakeside Print Works GmbH",
-    "customer_name": "Harbor Print Works GmbH",
-    "currency": "EUR",
-    "subtotal": "5384.32",
-    "tax": "1023.02",
-    "total": "6407.34",
+    "invoice_number": "M095961",
+    "invoice_date": "2026-03-16",
+    "due_date": "2026-05-15",
+    "vendor_name": "Pinecrest Supplies Inc.",
+    "customer_name": "Oakridge Labs Inc.",
+    "currency": "USD",
+    "subtotal": "3441.74",
+    "tax": "255.55",
+    "total": "3353.12",
     "line_items": [
       {
-        "description": "Training session, half day",
-        "quantity": "10",
-        "unit_price": "471.50",
-        "amount": "4715.00"
+        "description": "Consulting, senior engineer (hours)",
+        "quantity": "1.5",
+        "unit_price": "156.08",
+        "amount": "234.12"
       },
       {
-        "description": "Delivery and handling",
-        "quantity": "12",
-        "unit_price": "15.48",
-        "amount": "185.76"
+        "description": "Software licence, annual seat",
+        "quantity": "4",
+        "unit_price": "413.94",
+        "amount": "1655.76"
       },
       {
-        "description": "Wireless keyboard and mouse",
-        "quantity": "5",
-        "unit_price": "77.51",
-        "amount": "387.55"
-      },
-      {
-        "description": "A4 copy paper, box of 5 reams",
-        "quantity": "1",
-        "unit_price": "24.55",
-        "amount": "24.55"
-      },
-      {
-        "description": "Whiteboard markers, pack of 12",
-        "quantity": "6",
-        "unit_price": "11.91",
-        "amount": "71.46"
+        "description": "Design review workshop",
+        "quantity": "2",
+        "unit_price": "775.93",
+        "amount": "1551.86"
       }
     ]
   },
   "tags": {
     "layout": "table",
-    "locale": "de",
+    "locale": "us",
     "scanned": false,
     "multipage": false,
     "currency_style": "code",
@@ -54,8 +42,12 @@
     "po_number": true,
     "order_date": false,
     "previous_invoice": false,
-    "ambiguous_date": true,
-    "invoice_number_label": "Invoice #",
-    "total_label": "Total due"
+    "ambiguous_date": false,
+    "invoice_number_label": "Reference",
+    "total_label": "Total",
+    "discount": true,
+    "deposit": true,
+    "ship_to": false,
+    "scan_quality": "none"
   }
 }

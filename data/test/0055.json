@@ -1,306 +1,42 @@
 {
   "document": "0055",
   "invoice": {
-    "invoice_number": "B026087",
-    "invoice_date": "2026-03-14",
-    "due_date": "2026-05-13",
-    "vendor_name": "Harbor Analytics GmbH",
-    "customer_name": "Oakridge Software GmbH",
-    "currency": "EUR",
-    "subtotal": "43071.73",
-    "tax": "8183.63",
-    "total": "51255.36",
+    "invoice_number": "INV-2026-55929",
+    "invoice_date": "2026-10-10",
+    "due_date": "2026-10-24",
+    "vendor_name": "Redwood Labs Inc.",
+    "customer_name": "Granite Labs LLC",
+    "currency": "USD",
+    "subtotal": "2049.49",
+    "tax": "169.08",
+    "total": "2218.57",
     "line_items": [
       {
-        "description": "Design review workshop",
-        "quantity": "5",
-        "unit_price": "682.62",
-        "amount": "3413.10"
-      },
-      {
-        "description": "Data migration (hours)",
-        "quantity": "4",
-        "unit_price": "83.88",
-        "amount": "335.52"
-      },
-      {
-        "description": "Shipping cartons, bundle of 25",
-        "quantity": "12",
-        "unit_price": "25.67",
-        "amount": "308.04"
-      },
-      {
-        "description": "Project management (hours)",
-        "quantity": "1.5",
-        "unit_price": "75.84",
-        "amount": "113.76"
-      },
-      {
-        "description": "Training session, half day",
-        "quantity": "2",
-        "unit_price": "491.72",
-        "amount": "983.44"
-      },
-      {
-        "description": "USB-C docking station",
-        "quantity": "8",
-        "unit_price": "134.62",
-        "amount": "1076.96"
-      },
-      {
-        "description": "Training session, half day",
+        "description": "Wireless keyboard and mouse",
         "quantity": "9",
-        "unit_price": "534.05",
-        "amount": "4806.45"
-      },
-      {
-        "description": "Cat6 network cable, 3 m",
-        "quantity": "12",
-        "unit_price": "8.12",
-        "amount": "97.44"
-      },
-      {
-        "description": "Cat6 network cable, 3 m",
-        "quantity": "7",
-        "unit_price": "5.02",
-        "amount": "35.14"
+        "unit_price": "78.41",
+        "amount": "705.69"
       },
       {
         "description": "Laptop stand, aluminium",
-        "quantity": "4",
-        "unit_price": "30.64",
-        "amount": "122.56"
-      },
-      {
-        "description": "Design review workshop",
-        "quantity": "6",
-        "unit_price": "760.99",
-        "amount": "4565.94"
-      },
-      {
-        "description": "Delivery and handling",
-        "quantity": "3",
-        "unit_price": "27.93",
-        "amount": "83.79"
-      },
-      {
-        "description": "27-inch monitor",
-        "quantity": "3",
-        "unit_price": "344.71",
-        "amount": "1034.13"
+        "quantity": "11",
+        "unit_price": "52.50",
+        "amount": "577.50"
       },
       {
         "description": "Office chair, ergonomic",
-        "quantity": "12",
-        "unit_price": "246.11",
-        "amount": "2953.32"
-      },
-      {
-        "description": "Shipping cartons, bundle of 25",
-        "quantity": "1",
-        "unit_price": "30.75",
-        "amount": "30.75"
-      },
-      {
-        "description": "Laptop stand, aluminium",
-        "quantity": "12",
-        "unit_price": "25.58",
-        "amount": "306.96"
-      },
-      {
-        "description": "Delivery and handling",
-        "quantity": "5",
-        "unit_price": "23.67",
-        "amount": "118.35"
-      },
-      {
-        "description": "Software licence, annual seat",
-        "quantity": "9",
-        "unit_price": "300.46",
-        "amount": "2704.14"
-      },
-      {
-        "description": "Consulting, senior engineer (hours)",
-        "quantity": "1.5",
-        "unit_price": "143.97",
-        "amount": "215.96"
-      },
-      {
-        "description": "Software licence, annual seat",
-        "quantity": "8",
-        "unit_price": "256.73",
-        "amount": "2053.84"
-      },
-      {
-        "description": "A4 copy paper, box of 5 reams",
-        "quantity": "1",
-        "unit_price": "30.47",
-        "amount": "30.47"
-      },
-      {
-        "description": "27-inch monitor",
-        "quantity": "7",
-        "unit_price": "251.62",
-        "amount": "1761.34"
-      },
-      {
-        "description": "A4 copy paper, box of 5 reams",
-        "quantity": "12",
-        "unit_price": "28.75",
-        "amount": "345.00"
-      },
-      {
-        "description": "Consulting, senior engineer (hours)",
-        "quantity": "1.5",
-        "unit_price": "100.01",
-        "amount": "150.02"
-      },
-      {
-        "description": "Website hosting, monthly",
-        "quantity": "6",
-        "unit_price": "35.71",
-        "amount": "214.26"
-      },
-      {
-        "description": "USB-C docking station",
-        "quantity": "12",
-        "unit_price": "108.31",
-        "amount": "1299.72"
-      },
-      {
-        "description": "Whiteboard markers, pack of 12",
         "quantity": "2",
-        "unit_price": "14.22",
-        "amount": "28.44"
-      },
-      {
-        "description": "Server rack rental, monthly",
-        "quantity": "5",
-        "unit_price": "377.21",
-        "amount": "1886.05"
-      },
-      {
-        "description": "Consulting, senior engineer (hours)",
-        "quantity": "2.5",
-        "unit_price": "101.99",
-        "amount": "254.98"
-      },
-      {
-        "description": "Toner cartridge, black",
-        "quantity": "2",
-        "unit_price": "51.84",
-        "amount": "103.68"
-      },
-      {
-        "description": "Wireless keyboard and mouse",
-        "quantity": "4",
-        "unit_price": "45.19",
-        "amount": "180.76"
-      },
-      {
-        "description": "Software licence, annual seat",
-        "quantity": "1",
-        "unit_price": "259.14",
-        "amount": "259.14"
-      },
-      {
-        "description": "Translation, per 1,000 words",
-        "quantity": "9",
-        "unit_price": "70.39",
-        "amount": "633.51"
-      },
-      {
-        "description": "Delivery and handling",
-        "quantity": "1",
-        "unit_price": "29.88",
-        "amount": "29.88"
-      },
-      {
-        "description": "Training session, half day",
-        "quantity": "2",
-        "unit_price": "519.66",
-        "amount": "1039.32"
-      },
-      {
-        "description": "Toner cartridge, black",
-        "quantity": "11",
-        "unit_price": "75.38",
-        "amount": "829.18"
-      },
-      {
-        "description": "Translation, per 1,000 words",
-        "quantity": "10",
-        "unit_price": "63.65",
-        "amount": "636.50"
-      },
-      {
-        "description": "27-inch monitor",
-        "quantity": "6",
-        "unit_price": "357.20",
-        "amount": "2143.20"
-      },
-      {
-        "description": "Wireless keyboard and mouse",
-        "quantity": "10",
-        "unit_price": "42.15",
-        "amount": "421.50"
-      },
-      {
-        "description": "USB-C docking station",
-        "quantity": "9",
-        "unit_price": "198.00",
-        "amount": "1782.00"
-      },
-      {
-        "description": "A4 copy paper, box of 5 reams",
-        "quantity": "4",
-        "unit_price": "28.49",
-        "amount": "113.96"
-      },
-      {
-        "description": "Cat6 network cable, 3 m",
-        "quantity": "7",
-        "unit_price": "4.91",
-        "amount": "34.37"
-      },
-      {
-        "description": "Project management (hours)",
-        "quantity": "16",
-        "unit_price": "112.91",
-        "amount": "1806.56"
-      },
-      {
-        "description": "Wireless keyboard and mouse",
-        "quantity": "6",
-        "unit_price": "56.77",
-        "amount": "340.62"
-      },
-      {
-        "description": "Toner cartridge, black",
-        "quantity": "2",
-        "unit_price": "66.30",
-        "amount": "132.60"
-      },
-      {
-        "description": "Server rack rental, monthly",
-        "quantity": "4",
-        "unit_price": "282.25",
-        "amount": "1129.00"
-      },
-      {
-        "description": "Shipping cartons, bundle of 25",
-        "quantity": "4",
-        "unit_price": "31.52",
-        "amount": "126.08"
+        "unit_price": "383.15",
+        "amount": "766.30"
       }
     ]
   },
   "tags": {
     "layout": "label_value",
-    "locale": "de",
+    "locale": "us",
     "scanned": false,
-    "multipage": true,
-    "currency_style": "code",
+    "multipage": false,
+    "currency_style": "symbol",
     "no_due_date": false,
     "tax_exempt": false,
     "po_number": true,
@@ -308,6 +44,10 @@
     "previous_invoice": true,
     "ambiguous_date": false,
     "invoice_number_label": "Invoice number",
-    "total_label": "Balance due"
+    "total_label": "Total",
+    "discount": false,
+    "deposit": false,
+    "ship_to": false,
+    "scan_quality": "none"
   }
 }

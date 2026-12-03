@@ -1,44 +1,42 @@
 {
   "document": "0014",
   "invoice": {
-    "invoice_number": "A031027",
-    "invoice_date": "2026-04-25",
-    "due_date": "2026-06-24",
-    "vendor_name": "Foxglove Engineering LLP",
-    "customer_name": "Tidewater Software Pvt. Ltd.",
-    "currency": "INR",
-    "subtotal": "352.48",
-    "tax": "63.45",
-    "total": "415.93",
+    "invoice_number": "2026/12930",
+    "invoice_date": "2026-01-09",
+    "due_date": "2026-02-08",
+    "vendor_name": "Kestrel Engineering Ltd",
+    "customer_name": "Meridian Engineering Ltd",
+    "currency": "GBP",
+    "subtotal": "241.92",
+    "tax": "48.38",
+    "total": "290.30",
     "line_items": [
       {
         "description": "Translation, per 1,000 words",
-        "quantity": "4",
-        "unit_price": "66.26",
-        "amount": "265.04"
-      },
-      {
-        "description": "Website hosting, monthly",
         "quantity": "2",
-        "unit_price": "43.72",
-        "amount": "87.44"
+        "unit_price": "120.96",
+        "amount": "241.92"
       }
     ]
   },
   "tags": {
     "layout": "boxed",
-    "locale": "in",
+    "locale": "uk",
     "scanned": false,
     "multipage": false,
-    "currency_style": "symbol",
+    "currency_style": "code",
     "no_due_date": false,
     "tax_exempt": false,
     "po_number": true,
     "order_date": false,
     "previous_invoice": false,
     "ambiguous_date": false,
-    "invoice_number_label": "Invoice ID",
-    "total_label": "Amount payable",
-    "new_locale": true
+    "invoice_number_label": "Document number",
+    "total_label": "Invoice total",
+    "discount": false,
+    "deposit": true,
+    "ship_to": false,
+    "scan_quality": "none",
+    "new_locale": false
   }
 }

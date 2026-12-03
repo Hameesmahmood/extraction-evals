@@ -1,37 +1,41 @@
 {
   "document": "0119",
   "invoice": {
-    "invoice_number": "45113",
-    "invoice_date": "2026-04-07",
-    "due_date": "2026-04-21",
-    "vendor_name": "Redwood Systems Ltd.",
-    "customer_name": "Silverline Supplies Inc.",
-    "currency": "CAD",
-    "subtotal": "350.24",
-    "tax": null,
-    "total": "350.24",
+    "invoice_number": "72480",
+    "invoice_date": "2026-08-06",
+    "due_date": null,
+    "vendor_name": "Brightwater Outfitters GmbH",
+    "customer_name": "Harbor Labs GmbH",
+    "currency": "EUR",
+    "subtotal": "2454.65",
+    "tax": "466.38",
+    "total": "2921.03",
     "line_items": [
       {
-        "description": "Delivery and handling",
+        "description": "Office chair, ergonomic",
         "quantity": "11",
-        "unit_price": "31.84",
-        "amount": "350.24"
+        "unit_price": "223.15",
+        "amount": "2454.65"
       }
     ]
   },
   "tags": {
     "layout": "label_value",
-    "locale": "ca",
+    "locale": "de",
     "scanned": false,
     "multipage": false,
     "currency_style": "code",
-    "no_due_date": false,
-    "tax_exempt": true,
+    "no_due_date": true,
+    "tax_exempt": false,
     "po_number": false,
-    "order_date": false,
+    "order_date": true,
     "previous_invoice": false,
-    "ambiguous_date": false,
-    "invoice_number_label": "Invoice No.",
-    "total_label": "Balance due"
+    "ambiguous_date": true,
+    "invoice_number_label": "Reference",
+    "total_label": "Amount due",
+    "discount": false,
+    "deposit": false,
+    "ship_to": true,
+    "scan_quality": "none"
   }
 }

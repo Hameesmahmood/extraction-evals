@@ -1,61 +1,71 @@
 {
   "document": "0120",
   "invoice": {
-    "invoice_number": "63935",
-    "invoice_date": "2026-07-29",
-    "due_date": "2026-09-12",
-    "vendor_name": "Redwood Software Ltd.",
-    "customer_name": "Kestrel Software Inc.",
-    "currency": "CAD",
-    "subtotal": "3045.91",
-    "tax": "395.97",
-    "total": "3441.88",
+    "invoice_number": "2026/62096",
+    "invoice_date": "2026-04-24",
+    "due_date": "2026-05-08",
+    "vendor_name": "Copperline Analytics Inc.",
+    "customer_name": "Granite Trading Inc.",
+    "currency": "USD",
+    "subtotal": "9406.59",
+    "tax": null,
+    "total": "9406.59",
     "line_items": [
-      {
-        "description": "Toner cartridge, black",
-        "quantity": "6",
-        "unit_price": "55.08",
-        "amount": "330.48"
-      },
-      {
-        "description": "USB-C docking station",
-        "quantity": "11",
-        "unit_price": "176.19",
-        "amount": "1938.09"
-      },
-      {
-        "description": "A4 copy paper, box of 5 reams",
-        "quantity": "7",
-        "unit_price": "30.60",
-        "amount": "214.20"
-      },
-      {
-        "description": "Project management (hours)",
-        "quantity": "1.5",
-        "unit_price": "83.49",
-        "amount": "125.24"
-      },
       {
         "description": "Software licence, annual seat",
         "quantity": "1",
-        "unit_price": "437.90",
-        "amount": "437.90"
+        "unit_price": "408.66",
+        "amount": "408.66"
+      },
+      {
+        "description": "Shipping cartons, bundle of 25",
+        "quantity": "7",
+        "unit_price": "39.21",
+        "amount": "274.47"
+      },
+      {
+        "description": "Design review workshop",
+        "quantity": "12",
+        "unit_price": "655.58",
+        "amount": "7866.96"
+      },
+      {
+        "description": "Translation, per 1,000 words",
+        "quantity": "2",
+        "unit_price": "115.23",
+        "amount": "230.46"
+      },
+      {
+        "description": "Toner cartridge, black",
+        "quantity": "6",
+        "unit_price": "79.64",
+        "amount": "477.84"
+      },
+      {
+        "description": "Website hosting, monthly",
+        "quantity": "5",
+        "unit_price": "29.64",
+        "amount": "148.20"
       }
     ]
   },
   "tags": {
     "layout": "letter",
-    "locale": "ca",
+    "locale": "us",
     "scanned": false,
     "multipage": false,
-    "currency_style": "symbol",
+    "currency_style": "code",
     "no_due_date": false,
-    "tax_exempt": false,
-    "po_number": false,
-    "order_date": false,
+    "tax_exempt": true,
+    "po_number": true,
+    "order_date": true,
     "previous_invoice": false,
     "ambiguous_date": false,
     "invoice_number_label": "Invoice #",
-    "total_label": "Total due"
+    "total_label": "Invoice total",
+    "discount": false,
+    "deposit": true,
+    "ship_to": false,
+    "scan_quality": "none"
   }
 }

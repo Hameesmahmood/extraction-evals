@@ -1,44 +1,72 @@
 {
   "document": "0026",
   "invoice": {
-    "invoice_number": "2026/5811",
-    "invoice_date": "2026-04-08",
-    "due_date": "2026-06-07",
-    "vendor_name": "Willow Systems LLC",
-    "customer_name": "Northwind Supplies Inc.",
-    "currency": "USD",
-    "subtotal": "518.96",
-    "tax": "42.81",
-    "total": "561.77",
+    "invoice_number": "K085847",
+    "invoice_date": "2026-07-16",
+    "due_date": "2026-07-30",
+    "vendor_name": "Juniper Trading AG",
+    "customer_name": "Summit Trading AG",
+    "currency": "CHF",
+    "subtotal": "7031.57",
+    "tax": "484.12",
+    "total": "6460.95",
     "line_items": [
       {
-        "description": "Wireless keyboard and mouse",
-        "quantity": "8",
-        "unit_price": "36.34",
-        "amount": "290.72"
+        "description": "Software licence, annual seat",
+        "quantity": "2",
+        "unit_price": "349.83",
+        "amount": "699.66"
       },
       {
-        "description": "A4 copy paper, box of 5 reams",
+        "description": "Consulting, senior engineer (hours)",
+        "quantity": "4",
+        "unit_price": "99.76",
+        "amount": "399.04"
+      },
+      {
+        "description": "Shipping cartons, bundle of 25",
+        "quantity": "5",
+        "unit_price": "33.63",
+        "amount": "168.15"
+      },
+      {
+        "description": "Toner cartridge, black",
+        "quantity": "9",
+        "unit_price": "74.56",
+        "amount": "671.04"
+      },
+      {
+        "description": "Delivery and handling",
+        "quantity": "7",
+        "unit_price": "18.16",
+        "amount": "127.12"
+      },
+      {
+        "description": "Training session, half day",
         "quantity": "8",
-        "unit_price": "28.53",
-        "amount": "228.24"
+        "unit_price": "620.82",
+        "amount": "4966.56"
       }
     ]
   },
   "tags": {
     "layout": "boxed",
-    "locale": "us",
+    "locale": "ch",
     "scanned": false,
     "multipage": false,
-    "currency_style": "symbol",
+    "currency_style": "code",
     "no_due_date": false,
     "tax_exempt": false,
-    "po_number": true,
+    "po_number": false,
     "order_date": false,
-    "previous_invoice": false,
+    "previous_invoice": true,
     "ambiguous_date": false,
-    "invoice_number_label": "Document number",
-    "total_label": "Grand total",
-    "new_locale": false
+    "invoice_number_label": "Invoice ID",
+    "total_label": "Total payable",
+    "discount": true,
+    "deposit": false,
+    "ship_to": false,
+    "scan_quality": "none",
+    "new_locale": true
   }
 }

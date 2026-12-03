@@ -1,33 +1,39 @@
 {
   "document": "0097",
   "invoice": {
-    "invoice_number": "2026/56844",
-    "invoice_date": "2026-09-01",
-    "due_date": null,
-    "vendor_name": "Summit Studio Ltd.",
-    "customer_name": "Tidewater Print Works Ltd.",
+    "invoice_number": "B006899",
+    "invoice_date": "2026-07-12",
+    "due_date": "2026-08-26",
+    "vendor_name": "Pinecrest Consulting Ltd.",
+    "customer_name": "Tidewater Supplies Ltd.",
     "currency": "CAD",
-    "subtotal": "1662.16",
-    "tax": "216.08",
-    "total": "1878.24",
+    "subtotal": "801.81",
+    "tax": null,
+    "total": "801.81",
     "line_items": [
       {
-        "description": "Office chair, ergonomic",
+        "description": "Cat6 network cable, 3 m",
         "quantity": "6",
-        "unit_price": "211.09",
-        "amount": "1266.54"
+        "unit_price": "5.28",
+        "amount": "31.68"
       },
       {
-        "description": "Toner cartridge, black",
-        "quantity": "3",
-        "unit_price": "50.09",
-        "amount": "150.27"
+        "description": "Whiteboard markers, pack of 12",
+        "quantity": "2",
+        "unit_price": "13.34",
+        "amount": "26.68"
+      },
+      {
+        "description": "Website hosting, monthly",
+        "quantity": "4",
+        "unit_price": "52.81",
+        "amount": "211.24"
       },
       {
         "description": "Wireless keyboard and mouse",
-        "quantity": "5",
-        "unit_price": "49.07",
-        "amount": "245.35"
+        "quantity": "7",
+        "unit_price": "76.03",
+        "amount": "532.21"
       }
     ]
   },
@@ -36,14 +42,18 @@
     "locale": "ca",
     "scanned": true,
     "multipage": false,
-    "currency_style": "code",
-    "no_due_date": true,
-    "tax_exempt": false,
+    "currency_style": "symbol",
+    "no_due_date": false,
+    "tax_exempt": true,
     "po_number": false,
     "order_date": false,
     "previous_invoice": false,
     "ambiguous_date": false,
-    "invoice_number_label": "Reference",
-    "total_label": "Total"
+    "invoice_number_label": "Inv #",
+    "total_label": "Amount due",
+    "discount": false,
+    "deposit": false,
+    "ship_to": true,
+    "scan_quality": "fax"
   }
 }

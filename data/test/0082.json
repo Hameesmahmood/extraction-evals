@@ -1,39 +1,39 @@
 {
   "document": "0082",
   "invoice": {
-    "invoice_number": "INV-2026-28295",
-    "invoice_date": "2026-05-14",
-    "due_date": "2026-07-13",
-    "vendor_name": "Bluebird Engineering Ltd.",
-    "customer_name": "Tidewater Logistics Inc.",
+    "invoice_number": "INV-2026-15289",
+    "invoice_date": "2026-01-23",
+    "due_date": "2026-03-24",
+    "vendor_name": "Copperline Software Inc.",
+    "customer_name": "Granite Analytics Ltd.",
     "currency": "CAD",
-    "subtotal": "5530.31",
-    "tax": "718.94",
-    "total": "6249.25",
+    "subtotal": "3140.12",
+    "tax": "408.22",
+    "total": "3548.34",
     "line_items": [
       {
-        "description": "Design review workshop",
-        "quantity": "7",
-        "unit_price": "645.78",
-        "amount": "4520.46"
-      },
-      {
         "description": "Delivery and handling",
-        "quantity": "2",
-        "unit_price": "36.96",
-        "amount": "73.92"
+        "quantity": "11",
+        "unit_price": "14.83",
+        "amount": "163.13"
       },
       {
-        "description": "Website hosting, monthly",
-        "quantity": "7",
-        "unit_price": "45.14",
-        "amount": "315.98"
+        "description": "USB-C docking station",
+        "quantity": "3",
+        "unit_price": "112.57",
+        "amount": "337.71"
       },
       {
-        "description": "Project management (hours)",
-        "quantity": "7.5",
-        "unit_price": "82.66",
-        "amount": "619.95"
+        "description": "Data migration (hours)",
+        "quantity": "1.5",
+        "unit_price": "87.73",
+        "amount": "131.60"
+      },
+      {
+        "description": "Consulting, senior engineer (hours)",
+        "quantity": "16",
+        "unit_price": "156.73",
+        "amount": "2507.68"
       }
     ]
   },
@@ -47,9 +47,13 @@
     "tax_exempt": false,
     "po_number": false,
     "order_date": false,
-    "previous_invoice": false,
+    "previous_invoice": true,
     "ambiguous_date": false,
-    "invoice_number_label": "Invoice No.",
-    "total_label": "Balance due"
+    "invoice_number_label": "Reference",
+    "total_label": "Total due",
+    "discount": false,
+    "deposit": false,
+    "ship_to": false,
+    "scan_quality": "none"
   }
 }

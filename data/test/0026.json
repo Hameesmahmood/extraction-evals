@@ -1,61 +1,65 @@
 {
   "document": "0026",
   "invoice": {
-    "invoice_number": "M013675",
-    "invoice_date": "2026-07-15",
-    "due_date": null,
-    "vendor_name": "Kestrel Outfitters Ltd",
-    "customer_name": "Willow Studio Limited",
-    "currency": "GBP",
-    "subtotal": "6492.26",
-    "tax": "1298.45",
-    "total": "7790.71",
+    "invoice_number": "52732",
+    "invoice_date": "2026-07-19",
+    "due_date": "2026-08-18",
+    "vendor_name": "Summit Supplies SARL",
+    "customer_name": "Kestrel Supplies SARL",
+    "currency": "EUR",
+    "subtotal": "5118.17",
+    "tax": null,
+    "total": "5118.17",
     "line_items": [
       {
-        "description": "Cat6 network cable, 3 m",
-        "quantity": "1",
-        "unit_price": "5.21",
-        "amount": "5.21"
+        "description": "Consulting, senior engineer (hours)",
+        "quantity": "16",
+        "unit_price": "131.91",
+        "amount": "2110.56"
       },
       {
-        "description": "USB-C docking station",
+        "description": "Project management (hours)",
+        "quantity": "16",
+        "unit_price": "84.92",
+        "amount": "1358.72"
+      },
+      {
+        "description": "Laptop stand, aluminium",
         "quantity": "5",
-        "unit_price": "168.92",
-        "amount": "844.60"
+        "unit_price": "40.61",
+        "amount": "203.05"
       },
       {
-        "description": "Training session, half day",
+        "description": "Shipping cartons, bundle of 25",
         "quantity": "8",
-        "unit_price": "553.88",
-        "amount": "4431.04"
+        "unit_price": "29.26",
+        "amount": "234.08"
       },
       {
-        "description": "Toner cartridge, black",
-        "quantity": "10",
-        "unit_price": "89.41",
-        "amount": "894.10"
-      },
-      {
-        "description": "Translation, per 1,000 words",
-        "quantity": "3",
-        "unit_price": "105.77",
-        "amount": "317.31"
+        "description": "Office chair, ergonomic",
+        "quantity": "4",
+        "unit_price": "302.94",
+        "amount": "1211.76"
       }
     ]
   },
   "tags": {
     "layout": "two_column",
-    "locale": "uk",
+    "locale": "fr",
     "scanned": false,
     "multipage": false,
-    "currency_style": "code",
-    "no_due_date": true,
-    "tax_exempt": false,
+    "currency_style": "symbol",
+    "no_due_date": false,
+    "tax_exempt": true,
     "po_number": true,
     "order_date": false,
-    "previous_invoice": true,
+    "previous_invoice": false,
     "ambiguous_date": false,
-    "invoice_number_label": "Inv #",
-    "total_label": "Total due"
+    "invoice_number_label": "Invoice No.",
+    "total_label": "Total",
+    "discount": false,
+    "deposit": false,
+    "ship_to": false,
+    "scan_quality": "none"
   }
 }

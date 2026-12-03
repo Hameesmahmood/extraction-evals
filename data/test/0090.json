@@ -1,27 +1,27 @@
 {
   "document": "0090",
   "invoice": {
-    "invoice_number": "23178",
-    "invoice_date": "2026-07-22",
-    "due_date": null,
-    "vendor_name": "Juniper Trading LLC",
-    "customer_name": "Kestrel Engineering LLC",
+    "invoice_number": "17170",
+    "invoice_date": "2026-05-21",
+    "due_date": "2026-07-05",
+    "vendor_name": "Granite Trading Inc.",
+    "customer_name": "Willow Logistics LLC",
     "currency": "USD",
-    "subtotal": "1642.82",
-    "tax": "135.53",
-    "total": "1778.35",
+    "subtotal": "2099.44",
+    "tax": "173.20",
+    "total": "2272.64",
     "line_items": [
       {
-        "description": "27-inch monitor",
-        "quantity": "6",
-        "unit_price": "266.91",
-        "amount": "1601.46"
+        "description": "Toner cartridge, black",
+        "quantity": "4",
+        "unit_price": "63.54",
+        "amount": "254.16"
       },
       {
-        "description": "Whiteboard markers, pack of 12",
-        "quantity": "4",
-        "unit_price": "10.34",
-        "amount": "41.36"
+        "description": "Data migration (hours)",
+        "quantity": "16",
+        "unit_price": "115.33",
+        "amount": "1845.28"
       }
     ]
   },
@@ -30,14 +30,18 @@
     "locale": "us",
     "scanned": false,
     "multipage": false,
-    "currency_style": "symbol",
-    "no_due_date": true,
+    "currency_style": "code",
+    "no_due_date": false,
     "tax_exempt": false,
     "po_number": false,
-    "order_date": true,
+    "order_date": false,
     "previous_invoice": false,
     "ambiguous_date": false,
-    "invoice_number_label": "Invoice No.",
-    "total_label": "Balance due"
+    "invoice_number_label": "Invoice number",
+    "total_label": "Total due",
+    "discount": false,
+    "deposit": false,
+    "ship_to": true,
+    "scan_quality": "none"
   }
 }

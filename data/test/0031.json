@@ -1,21 +1,33 @@
 {
   "document": "0031",
   "invoice": {
-    "invoice_number": "2026/5428",
-    "invoice_date": "2026-06-30",
-    "due_date": "2026-08-29",
-    "vendor_name": "Summit Logistics Limited",
-    "customer_name": "Granite Software Ltd",
+    "invoice_number": "INV-2026-39691",
+    "invoice_date": "2026-06-02",
+    "due_date": "2026-06-16",
+    "vendor_name": "Brightwater Print Works Limited",
+    "customer_name": "Lakeside Systems Limited",
     "currency": "GBP",
-    "subtotal": "159.03",
-    "tax": "31.81",
-    "total": "190.84",
+    "subtotal": "1049.51",
+    "tax": "209.90",
+    "total": "1259.41",
     "line_items": [
       {
-        "description": "Project management (hours)",
-        "quantity": "1.5",
-        "unit_price": "106.02",
-        "amount": "159.03"
+        "description": "A4 copy paper, box of 5 reams",
+        "quantity": "4",
+        "unit_price": "28.48",
+        "amount": "113.92"
+      },
+      {
+        "description": "Laptop stand, aluminium",
+        "quantity": "7",
+        "unit_price": "53.01",
+        "amount": "371.07"
+      },
+      {
+        "description": "Toner cartridge, black",
+        "quantity": "11",
+        "unit_price": "51.32",
+        "amount": "564.52"
       }
     ]
   },
@@ -24,14 +36,18 @@
     "locale": "uk",
     "scanned": false,
     "multipage": false,
-    "currency_style": "symbol",
+    "currency_style": "code",
     "no_due_date": false,
     "tax_exempt": false,
-    "po_number": true,
+    "po_number": false,
     "order_date": false,
     "previous_invoice": false,
     "ambiguous_date": false,
-    "invoice_number_label": "Inv #",
-    "total_label": "Amount due"
+    "invoice_number_label": "Invoice number",
+    "total_label": "Total",
+    "discount": false,
+    "deposit": false,
+    "ship_to": true,
+    "scan_quality": "none"
   }
 }

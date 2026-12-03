@@ -1,61 +1,71 @@
 {
   "document": "0068",
   "invoice": {
-    "invoice_number": "23805",
-    "invoice_date": "2026-01-26",
-    "due_date": "2026-02-09",
-    "vendor_name": "Tidewater Systems LLC",
-    "customer_name": "Granite Software Inc.",
-    "currency": "USD",
-    "subtotal": "4386.28",
-    "tax": "361.87",
-    "total": "4748.15",
+    "invoice_number": "K084336",
+    "invoice_date": "2026-03-25",
+    "due_date": "2026-04-24",
+    "vendor_name": "Copperline Studio Limited",
+    "customer_name": "Kestrel Systems Limited",
+    "currency": "GBP",
+    "subtotal": "3539.03",
+    "tax": "707.81",
+    "total": "4246.84",
     "line_items": [
       {
-        "description": "Wireless keyboard and mouse",
-        "quantity": "3",
-        "unit_price": "84.10",
-        "amount": "252.30"
-      },
-      {
-        "description": "Project management (hours)",
-        "quantity": "16",
-        "unit_price": "112.83",
-        "amount": "1805.28"
-      },
-      {
-        "description": "Office chair, ergonomic",
-        "quantity": "7",
-        "unit_price": "226.52",
-        "amount": "1585.64"
+        "description": "Website hosting, monthly",
+        "quantity": "12",
+        "unit_price": "47.77",
+        "amount": "573.24"
       },
       {
         "description": "Data migration (hours)",
-        "quantity": "4",
-        "unit_price": "139.71",
-        "amount": "558.84"
+        "quantity": "2.5",
+        "unit_price": "95.28",
+        "amount": "238.20"
       },
       {
-        "description": "USB-C docking station",
+        "description": "Translation, per 1,000 words",
+        "quantity": "4",
+        "unit_price": "107.20",
+        "amount": "428.80"
+      },
+      {
+        "description": "Whiteboard markers, pack of 12",
+        "quantity": "8",
+        "unit_price": "12.46",
+        "amount": "99.68"
+      },
+      {
+        "description": "A4 copy paper, box of 5 reams",
         "quantity": "1",
-        "unit_price": "184.22",
-        "amount": "184.22"
+        "unit_price": "29.99",
+        "amount": "29.99"
+      },
+      {
+        "description": "Server rack rental, monthly",
+        "quantity": "12",
+        "unit_price": "180.76",
+        "amount": "2169.12"
       }
     ]
   },
   "tags": {
     "layout": "letter",
-    "locale": "us",
+    "locale": "uk",
     "scanned": false,
     "multipage": false,
     "currency_style": "symbol",
     "no_due_date": false,
     "tax_exempt": false,
     "po_number": false,
-    "order_date": true,
+    "order_date": false,
     "previous_invoice": false,
     "ambiguous_date": false,
-    "invoice_number_label": "Reference",
-    "total_label": "Amount due"
+    "invoice_number_label": "Invoice No.",
+    "total_label": "Invoice total",
+    "discount": false,
+    "deposit": true,
+    "ship_to": false,
+    "scan_quality": "none"
   }
 }
