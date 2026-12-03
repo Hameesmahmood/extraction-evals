@@ -1,0 +1,51 @@
+{
+  "document": "0014",
+  "mode": "pdf",
+  "model": "claude-haiku-5-5",
+  "response": {
+    "data": {
+      "currency": "EUR",
+      "customer_name": "Oakridge Systems GmbH",
+      "due_date": "2026-04-24",
+      "invoice_date": "2026-03-10",
+      "invoice_number": "2026/83917",
+      "line_items": [
+        {
+          "amount": 2644.71,
+          "description": "Design review workshop",
+          "quantity": 3,
+          "unit_price": 881.57
+        },
+        {
+          "amount": 69.81,
+          "description": "Translation, per 1,000 words",
+          "quantity": 1,
+          "unit_price": 69.81
+        },
+        {
+          "amount": 2368.45,
+          "description": "Training session, half day",
+          "quantity": 5,
+          "unit_price": 473.69
+        },
+        {
+          "amount": 150.14,
+          "description": "Toner cartridge, black",
+          "quantity": 2,
+          "unit_price": 75.07
+        }
+      ],
+      "subtotal": 5233.11,
+      "tax": 845.15,
+      "total": 5293.29,
+      "vendor_name": "Meridian Consulting GmbH"
+    },
+    "input_tokens": 3099,
+    "latency_s": 2.344,
+    "output_tokens": 277,
+    "problem": "",
+    "raw": "{\"invoice_number\":\"2026/83917\",\"invoice_date\":\"2026-03-10\",\"due_date\":\"2026-04-24\",\"vendor_name\":\"Meridian Consulting GmbH\",\"customer_name\":\"Oakridge Systems GmbH\",\"currency\":\"EUR\",\"subtotal\":5233.11,\"tax\":845.15,\"total\":5293.29,\"line_items\":[{\"description\":\"Design review workshop\",\"quantity\":3,\"unit_price\":881.57,\"amount\":2644.71},{\"description\":\"Translation, per 1,000 words\",\"quantity\":1,\"unit_price\":69.81,\"amount\":69.81},{\"description\":\"Training session, half day\",\"quantity\":5,\"unit_price\":473.69,\"amount\":2368.45},{\"description\":\"Toner cartridge, black\",\"quantity\":2,\"unit_price\":75.07,\"amount\":150.14}]}",
+    "stop_reason": "end_turn"
+  },
+  "structured": true
+}

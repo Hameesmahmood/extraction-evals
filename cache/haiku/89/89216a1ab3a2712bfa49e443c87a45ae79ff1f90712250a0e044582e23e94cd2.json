@@ -1,0 +1,51 @@
+{
+  "document": "0088",
+  "mode": "pdf",
+  "model": "claude-haiku-5-5",
+  "response": {
+    "data": {
+      "currency": "GBP",
+      "customer_name": "Oakridge Supplies Limited",
+      "due_date": "2026-08-04",
+      "invoice_date": "2026-07-21",
+      "invoice_number": "80128",
+      "line_items": [
+        {
+          "amount": 287.37,
+          "description": "A4 copy paper, box of 5 reams",
+          "quantity": 9,
+          "unit_price": 31.93
+        },
+        {
+          "amount": 4431.06,
+          "description": "Training session, half day",
+          "quantity": 6,
+          "unit_price": 738.51
+        },
+        {
+          "amount": 262.75,
+          "description": "Wireless keyboard and mouse",
+          "quantity": 5,
+          "unit_price": 52.55
+        },
+        {
+          "amount": 751.56,
+          "description": "Toner cartridge, black",
+          "quantity": 12,
+          "unit_price": 62.63
+        }
+      ],
+      "subtotal": 5732.74,
+      "tax": 1089.22,
+      "total": 6535.32,
+      "vendor_name": "Copperline Analytics Limited"
+    },
+    "input_tokens": 2721,
+    "latency_s": 1.99,
+    "output_tokens": 283,
+    "problem": "",
+    "raw": "{\"invoice_number\":\"80128\",\"invoice_date\":\"2026-07-21\",\"due_date\":\"2026-08-04\",\"vendor_name\":\"Copperline Analytics Limited\",\"customer_name\":\"Oakridge Supplies Limited\",\"currency\":\"GBP\",\"subtotal\":5732.74,\"tax\":1089.22,\"total\":6535.32,\"line_items\":[{\"description\":\"A4 copy paper, box of 5 reams\",\"quantity\":9,\"unit_price\":31.93,\"amount\":287.37},{\"description\":\"Training session, half day\",\"quantity\":6,\"unit_price\":738.51,\"amount\":4431.06},{\"description\":\"Wireless keyboard and mouse\",\"quantity\":5,\"unit_price\":52.55,\"amount\":262.75},{\"description\":\"Toner cartridge, black\",\"quantity\":12,\"unit_price\":62.63,\"amount\":751.56}]}",
+    "stop_reason": "end_turn"
+  },
+  "structured": true
+}

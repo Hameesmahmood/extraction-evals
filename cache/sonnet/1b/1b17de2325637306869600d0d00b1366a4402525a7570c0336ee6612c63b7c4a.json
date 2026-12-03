@@ -1,0 +1,45 @@
+{
+  "document": "0009",
+  "mode": "pdf",
+  "model": "claude-sonnet-5-5",
+  "response": {
+    "data": {
+      "currency": "GBP",
+      "customer_name": "Summit Systems Limited",
+      "due_date": "2026-10-10",
+      "invoice_date": "2026-08-11",
+      "invoice_number": "65086",
+      "line_items": [
+        {
+          "amount": 1220.64,
+          "description": "Consulting, senior engineer (hours)",
+          "quantity": 12,
+          "unit_price": 101.72
+        },
+        {
+          "amount": 499.6,
+          "description": "Wireless keyboard and mouse",
+          "quantity": 10,
+          "unit_price": 49.96
+        },
+        {
+          "amount": 179.92,
+          "description": "A4 copy paper, box of 5 reams",
+          "quantity": 8,
+          "unit_price": 22.49
+        }
+      ],
+      "subtotal": 1900.16,
+      "tax": 361.03,
+      "total": 2166.18,
+      "vendor_name": "Brightwater Systems Ltd"
+    },
+    "input_tokens": 2982,
+    "latency_s": 2.907,
+    "output_tokens": 249,
+    "problem": "",
+    "raw": "{\"invoice_number\":\"65086\",\"invoice_date\":\"2026-08-11\",\"due_date\":\"2026-10-10\",\"vendor_name\":\"Brightwater Systems Ltd\",\"customer_name\":\"Summit Systems Limited\",\"currency\":\"GBP\",\"subtotal\":1900.16,\"tax\":361.03,\"total\":2166.18,\"line_items\":[{\"description\":\"Consulting, senior engineer (hours)\",\"quantity\":12,\"unit_price\":101.72,\"amount\":1220.64},{\"description\":\"Wireless keyboard and mouse\",\"quantity\":10,\"unit_price\":49.96,\"amount\":499.6},{\"description\":\"A4 copy paper, box of 5 reams\",\"quantity\":8,\"unit_price\":22.49,\"amount\":179.92}]}",
+    "stop_reason": "end_turn"
+  },
+  "structured": true
+}

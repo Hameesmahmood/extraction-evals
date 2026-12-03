@@ -1,0 +1,63 @@
+{
+  "document": "0047",
+  "mode": "pdf",
+  "model": "claude-haiku-5-5",
+  "response": {
+    "data": {
+      "currency": "GBP",
+      "customer_name": "Summit Outfitters Limited",
+      "due_date": "2026-03-06",
+      "invoice_date": "2026-01-05",
+      "invoice_number": "51350",
+      "line_items": [
+        {
+          "amount": 888.24,
+          "description": "Wireless keyboard and mouse",
+          "quantity": 12,
+          "unit_price": 74.02
+        },
+        {
+          "amount": 108.64,
+          "description": "Delivery and handling",
+          "quantity": 7,
+          "unit_price": 15.52
+        },
+        {
+          "amount": 323.07,
+          "description": "A4 copy paper, box of 5 reams",
+          "quantity": 11,
+          "unit_price": 29.37
+        },
+        {
+          "amount": 129.18,
+          "description": "Translation, per 1,000 words",
+          "quantity": 1,
+          "unit_price": 129.18
+        },
+        {
+          "amount": 1155.45,
+          "description": "Consulting, senior engineer (hours)",
+          "quantity": 7.5,
+          "unit_price": 154.06
+        },
+        {
+          "amount": 802.36,
+          "description": "Office chair, ergonomic",
+          "quantity": 4,
+          "unit_price": 200.59
+        }
+      ],
+      "subtotal": 3406.94,
+      "tax": 681.39,
+      "total": 4088.33,
+      "vendor_name": "Meridian Labs Limited"
+    },
+    "input_tokens": 3152,
+    "latency_s": 2.593,
+    "output_tokens": 369,
+    "problem": "",
+    "raw": "{\"invoice_number\":\"51350\",\"invoice_date\":\"2026-01-05\",\"due_date\":\"2026-03-06\",\"vendor_name\":\"Meridian Labs Limited\",\"customer_name\":\"Summit Outfitters Limited\",\"currency\":\"GBP\",\"subtotal\":3406.94,\"tax\":681.39,\"total\":4088.33,\"line_items\":[{\"description\":\"Wireless keyboard and mouse\",\"quantity\":12,\"unit_price\":74.02,\"amount\":888.24},{\"description\":\"Delivery and handling\",\"quantity\":7,\"unit_price\":15.52,\"amount\":108.64},{\"description\":\"A4 copy paper, box of 5 reams\",\"quantity\":11,\"unit_price\":29.37,\"amount\":323.07},{\"description\":\"Translation, per 1,000 words\",\"quantity\":1,\"unit_price\":129.18,\"amount\":129.18},{\"description\":\"Consulting, senior engineer (hours)\",\"quantity\":7.5,\"unit_price\":154.06,\"amount\":1155.45},{\"description\":\"Office chair, ergonomic\",\"quantity\":4,\"unit_price\":200.59,\"amount\":802.36}]}",
+    "stop_reason": "end_turn"
+  },
+  "structured": true
+}

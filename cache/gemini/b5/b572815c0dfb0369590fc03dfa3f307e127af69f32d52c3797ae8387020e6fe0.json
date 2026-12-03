@@ -1,0 +1,57 @@
+{
+  "document": "0005",
+  "mode": "pdf",
+  "model": "gemini-3.5-flash-lite",
+  "response": {
+    "data": {
+      "currency": "EUR",
+      "customer_name": "Lakeside Consulting GmbH",
+      "due_date": "2026-04-23",
+      "invoice_date": "2026-04-09",
+      "invoice_number": "67567",
+      "line_items": [
+        {
+          "amount": 231.36,
+          "description": "Toner cartridge, black",
+          "quantity": 4,
+          "unit_price": 57.84
+        },
+        {
+          "amount": 3554.7,
+          "description": "Office chair, ergonomic",
+          "quantity": 10,
+          "unit_price": 355.47
+        },
+        {
+          "amount": 31.51,
+          "description": "A4 copy paper, box of 5 reams",
+          "quantity": 1,
+          "unit_price": 31.51
+        },
+        {
+          "amount": 3285.52,
+          "description": "Software licence, annual seat",
+          "quantity": 8,
+          "unit_price": 410.69
+        },
+        {
+          "amount": 1169.28,
+          "description": "Server rack rental, monthly",
+          "quantity": 4,
+          "unit_price": 292.32
+        }
+      ],
+      "subtotal": 8272.37,
+      "tax": 1571.75,
+      "total": 9844.12,
+      "vendor_name": "Granite Consulting GmbH"
+    },
+    "input_tokens": 876,
+    "latency_s": 1.752,
+    "output_tokens": 416,
+    "problem": "",
+    "raw": "{\n  \"invoice_number\": \"67567\",\n  \"invoice_date\": \"2026-04-09\",\n  \"due_date\": \"2026-04-23\",\n  \"vendor_name\": \"Granite Consulting GmbH\",\n  \"customer_name\": \"Lakeside Consulting GmbH\",\n  \"currency\": \"EUR\",\n  \"subtotal\": 8272.37,\n  \"tax\": 1571.75,\n  \"total\": 9844.12,\n  \"line_items\": [\n    {\n      \"description\": \"Toner cartridge, black\",\n      \"quantity\": 4,\n      \"unit_price\": 57.84,\n      \"amount\": 231.36\n    },\n    {\n      \"description\": \"Office chair, ergonomic\",\n      \"quantity\": 10,\n      \"unit_price\": 355.47,\n      \"amount\": 3554.70\n    },\n    {\n      \"description\": \"A4 copy paper, box of 5 reams\",\n      \"quantity\": 1,\n      \"unit_price\": 31.51,\n      \"amount\": 31.51\n    },\n    {\n      \"description\": \"Software licence, annual seat\",\n      \"quantity\": 8,\n      \"unit_price\": 410.69,\n      \"amount\": 3285.52\n    },\n    {\n      \"description\": \"Server rack rental, monthly\",\n      \"quantity\": 4,\n      \"unit_price\": 292.32,\n      \"amount\": 1169.28\n    }\n  ]\n}",
+    "stop_reason": "STOP"
+  },
+  "structured": true
+}

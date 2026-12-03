@@ -1,0 +1,63 @@
+{
+  "document": "0057",
+  "mode": "pdf",
+  "model": "claude-haiku-5-5",
+  "response": {
+    "data": {
+      "currency": "USD",
+      "customer_name": "Harbor Supplies Inc.",
+      "due_date": "2026-03-01",
+      "invoice_date": "2026-02-15",
+      "invoice_number": "45131",
+      "line_items": [
+        {
+          "amount": 497.5,
+          "description": "Wireless keyboard and mouse",
+          "quantity": 10,
+          "unit_price": 49.75
+        },
+        {
+          "amount": 1627.85,
+          "description": "Software licence, annual seat",
+          "quantity": 7,
+          "unit_price": 232.55
+        },
+        {
+          "amount": 422.36,
+          "description": "Project management (hours)",
+          "quantity": 4,
+          "unit_price": 105.59
+        },
+        {
+          "amount": 235.76,
+          "description": "A4 copy paper, box of 5 reams",
+          "quantity": 8,
+          "unit_price": 29.47
+        },
+        {
+          "amount": 232.34,
+          "description": "Translation, per 1,000 words",
+          "quantity": 2,
+          "unit_price": 116.17
+        },
+        {
+          "amount": 1205.22,
+          "description": "Server rack rental, monthly",
+          "quantity": 6,
+          "unit_price": 200.87
+        }
+      ],
+      "subtotal": 4221.03,
+      "tax": 348.23,
+      "total": 4569.26,
+      "vendor_name": "Bluebird Trading LLC"
+    },
+    "input_tokens": 2505,
+    "latency_s": 2.933,
+    "output_tokens": 439,
+    "problem": "",
+    "raw": "```json\n{\n  \"invoice_number\": \"45131\",\n  \"invoice_date\": \"2026-02-15\",\n  \"due_date\": \"2026-03-01\",\n  \"vendor_name\": \"Bluebird Trading LLC\",\n  \"customer_name\": \"Harbor Supplies Inc.\",\n  \"currency\": \"USD\",\n  \"subtotal\": 4221.03,\n  \"tax\": 348.23,\n  \"total\": 4569.26,\n  \"line_items\": [\n    {\"description\": \"Wireless keyboard and mouse\", \"quantity\": 10, \"unit_price\": 49.75, \"amount\": 497.50},\n    {\"description\": \"Software licence, annual seat\", \"quantity\": 7, \"unit_price\": 232.55, \"amount\": 1627.85},\n    {\"description\": \"Project management (hours)\", \"quantity\": 4, \"unit_price\": 105.59, \"amount\": 422.36},\n    {\"description\": \"A4 copy paper, box of 5 reams\", \"quantity\": 8, \"unit_price\": 29.47, \"amount\": 235.76},\n    {\"description\": \"Translation, per 1,000 words\", \"quantity\": 2, \"unit_price\": 116.17, \"amount\": 232.34},\n    {\"description\": \"Server rack rental, monthly\", \"quantity\": 6, \"unit_price\": 200.87, \"amount\": 1205.22}\n  ]\n}\n```",
+    "stop_reason": "end_turn"
+  },
+  "structured": false
+}

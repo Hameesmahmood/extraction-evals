@@ -1,0 +1,63 @@
+{
+  "document": "0023",
+  "mode": "pdf",
+  "model": "claude-haiku-5-5",
+  "response": {
+    "data": {
+      "currency": "CAD",
+      "customer_name": "Granite Software Inc.",
+      "due_date": null,
+      "invoice_date": "2026-04-12",
+      "invoice_number": "32316",
+      "line_items": [
+        {
+          "amount": 129.12,
+          "description": "Whiteboard markers, pack of 12",
+          "quantity": 12,
+          "unit_price": 10.76
+        },
+        {
+          "amount": 420.07,
+          "description": "Software licence, annual seat",
+          "quantity": 1,
+          "unit_price": 420.07
+        },
+        {
+          "amount": 128.16,
+          "description": "Website hosting, monthly",
+          "quantity": 6,
+          "unit_price": 21.36
+        },
+        {
+          "amount": 227.44,
+          "description": "A4 copy paper, box of 5 reams",
+          "quantity": 8,
+          "unit_price": 28.43
+        },
+        {
+          "amount": 3717.45,
+          "description": "Training session, half day",
+          "quantity": 9,
+          "unit_price": 413.05
+        },
+        {
+          "amount": 9291.48,
+          "description": "Design review workshop",
+          "quantity": 12,
+          "unit_price": 774.29
+        }
+      ],
+      "subtotal": 13913.72,
+      "tax": 1627.91,
+      "total": 14150.26,
+      "vendor_name": "Pinecrest Analytics Inc."
+    },
+    "input_tokens": 3106,
+    "latency_s": 2.462,
+    "output_tokens": 356,
+    "problem": "",
+    "raw": "{\"invoice_number\":\"32316\",\"invoice_date\":\"2026-04-12\",\"due_date\":null,\"vendor_name\":\"Pinecrest Analytics Inc.\",\"customer_name\":\"Granite Software Inc.\",\"currency\":\"CAD\",\"subtotal\":13913.72,\"tax\":1627.91,\"total\":14150.26,\"line_items\":[{\"description\":\"Whiteboard markers, pack of 12\",\"quantity\":12,\"unit_price\":10.76,\"amount\":129.12},{\"description\":\"Software licence, annual seat\",\"quantity\":1,\"unit_price\":420.07,\"amount\":420.07},{\"description\":\"Website hosting, monthly\",\"quantity\":6,\"unit_price\":21.36,\"amount\":128.16},{\"description\":\"A4 copy paper, box of 5 reams\",\"quantity\":8,\"unit_price\":28.43,\"amount\":227.44},{\"description\":\"Training session, half day\",\"quantity\":9,\"unit_price\":413.05,\"amount\":3717.45},{\"description\":\"Design review workshop\",\"quantity\":12,\"unit_price\":774.29,\"amount\":9291.48}]}",
+    "stop_reason": "end_turn"
+  },
+  "structured": true
+}

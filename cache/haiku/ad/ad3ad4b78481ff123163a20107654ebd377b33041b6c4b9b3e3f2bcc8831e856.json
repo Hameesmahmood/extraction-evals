@@ -1,0 +1,63 @@
+{
+  "document": "0039",
+  "mode": "pdf",
+  "model": "claude-haiku-5-5",
+  "response": {
+    "data": {
+      "currency": "USD",
+      "customer_name": "Meridian Systems LLC",
+      "due_date": "2026-02-15",
+      "invoice_date": "2026-01-01",
+      "invoice_number": "2026/59385",
+      "line_items": [
+        {
+          "amount": 28.2,
+          "description": "Cat6 network cable, 3 m",
+          "quantity": 5,
+          "unit_price": 5.64
+        },
+        {
+          "amount": 586.04,
+          "description": "Office chair, ergonomic",
+          "quantity": 2,
+          "unit_price": 293.02
+        },
+        {
+          "amount": 155.5,
+          "description": "Whiteboard markers, pack of 12",
+          "quantity": 10,
+          "unit_price": 15.55
+        },
+        {
+          "amount": 179.48,
+          "description": "Delivery and handling",
+          "quantity": 4,
+          "unit_price": 44.87
+        },
+        {
+          "amount": 3500.8,
+          "description": "27-inch monitor",
+          "quantity": 10,
+          "unit_price": 350.08
+        },
+        {
+          "amount": 216.04,
+          "description": "Translation, per 1,000 words",
+          "quantity": 2,
+          "unit_price": 108.02
+        }
+      ],
+      "subtotal": 4666.06,
+      "tax": null,
+      "total": 3359.56,
+      "vendor_name": "Northwind Trading Inc."
+    },
+    "input_tokens": 2754,
+    "latency_s": 1.876,
+    "output_tokens": 360,
+    "problem": "",
+    "raw": "{\"invoice_number\":\"2026/59385\",\"invoice_date\":\"2026-01-01\",\"due_date\":\"2026-02-15\",\"vendor_name\":\"Northwind Trading Inc.\",\"customer_name\":\"Meridian Systems LLC\",\"currency\":\"USD\",\"subtotal\":4666.06,\"tax\":null,\"total\":3359.56,\"line_items\":[{\"description\":\"Cat6 network cable, 3 m\",\"quantity\":5,\"unit_price\":5.64,\"amount\":28.20},{\"description\":\"Office chair, ergonomic\",\"quantity\":2,\"unit_price\":293.02,\"amount\":586.04},{\"description\":\"Whiteboard markers, pack of 12\",\"quantity\":10,\"unit_price\":15.55,\"amount\":155.50},{\"description\":\"Delivery and handling\",\"quantity\":4,\"unit_price\":44.87,\"amount\":179.48},{\"description\":\"27-inch monitor\",\"quantity\":10,\"unit_price\":350.08,\"amount\":3500.80},{\"description\":\"Translation, per 1,000 words\",\"quantity\":2,\"unit_price\":108.02,\"amount\":216.04}]}",
+    "stop_reason": "end_turn"
+  },
+  "structured": true
+}

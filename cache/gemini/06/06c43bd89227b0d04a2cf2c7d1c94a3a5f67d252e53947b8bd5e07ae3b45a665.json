@@ -1,0 +1,57 @@
+{
+  "document": "0074",
+  "mode": "pdf",
+  "model": "gemini-3.5-flash-lite",
+  "response": {
+    "data": {
+      "currency": "EUR",
+      "customer_name": "Kestrel Trading GmbH",
+      "due_date": "2026-02-11",
+      "invoice_date": "2026-01-12",
+      "invoice_number": "INV-2026-03818",
+      "line_items": [
+        {
+          "amount": 2589.2,
+          "description": "Training session, half day",
+          "quantity": 5,
+          "unit_price": 517.84
+        },
+        {
+          "amount": 136.58,
+          "description": "Project management (hours)",
+          "quantity": 1.5,
+          "unit_price": 91.05
+        },
+        {
+          "amount": 1494.36,
+          "description": "Translation, per 1,000 words",
+          "quantity": 12,
+          "unit_price": 124.53
+        },
+        {
+          "amount": 342.34,
+          "description": "27-inch monitor",
+          "quantity": 1,
+          "unit_price": 342.34
+        },
+        {
+          "amount": 248.71,
+          "description": "Shipping cartons, bundle of 25",
+          "quantity": 7,
+          "unit_price": 35.53
+        }
+      ],
+      "subtotal": 4811.19,
+      "tax": 914.13,
+      "total": 5725.32,
+      "vendor_name": "Redwood Engineering GmbH"
+    },
+    "input_tokens": 584,
+    "latency_s": 1.996,
+    "output_tokens": 424,
+    "problem": "",
+    "raw": "{\n  \"invoice_number\": \"INV-2026-03818\",\n  \"invoice_date\": \"2026-01-12\",\n  \"due_date\": \"2026-02-11\",\n  \"vendor_name\": \"Redwood Engineering GmbH\",\n  \"customer_name\": \"Kestrel Trading GmbH\",\n  \"currency\": \"EUR\",\n  \"subtotal\": 4811.19,\n  \"tax\": 914.13,\n  \"total\": 5725.32,\n  \"line_items\": [\n    {\n      \"description\": \"Training session, half day\",\n      \"quantity\": 5,\n      \"unit_price\": 517.84,\n      \"amount\": 2589.20\n    },\n    {\n      \"description\": \"Project management (hours)\",\n      \"quantity\": 1.5,\n      \"unit_price\": 91.05,\n      \"amount\": 136.58\n    },\n    {\n      \"description\": \"Translation, per 1,000 words\",\n      \"quantity\": 12,\n      \"unit_price\": 124.53,\n      \"amount\": 1494.36\n    },\n    {\n      \"description\": \"27-inch monitor\",\n      \"quantity\": 1,\n      \"unit_price\": 342.34,\n      \"amount\": 342.34\n    },\n    {\n      \"description\": \"Shipping cartons, bundle of 25\",\n      \"quantity\": 7,\n      \"unit_price\": 35.53,\n      \"amount\": 248.71\n    }\n  ]\n}",
+    "stop_reason": "STOP"
+  },
+  "structured": true
+}

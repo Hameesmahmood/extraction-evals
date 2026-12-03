@@ -1,0 +1,57 @@
+{
+  "document": "0005",
+  "mode": "pdf",
+  "model": "claude-haiku-5-5",
+  "response": {
+    "data": {
+      "currency": "EUR",
+      "customer_name": "Lakeside Consulting GmbH",
+      "due_date": "2026-04-23",
+      "invoice_date": "2026-04-09",
+      "invoice_number": "67567",
+      "line_items": [
+        {
+          "amount": 231.36,
+          "description": "Toner cartridge, black",
+          "quantity": 4,
+          "unit_price": 57.84
+        },
+        {
+          "amount": 3554.7,
+          "description": "Office chair, ergonomic",
+          "quantity": 10,
+          "unit_price": 355.47
+        },
+        {
+          "amount": 31.51,
+          "description": "A4 copy paper, box of 5 reams",
+          "quantity": 1,
+          "unit_price": 31.51
+        },
+        {
+          "amount": 3285.52,
+          "description": "Software licence, annual seat",
+          "quantity": 8,
+          "unit_price": 410.69
+        },
+        {
+          "amount": 1169.28,
+          "description": "Server rack rental, monthly",
+          "quantity": 4,
+          "unit_price": 292.32
+        }
+      ],
+      "subtotal": 8272.37,
+      "tax": 1571.75,
+      "total": 9844.12,
+      "vendor_name": "Granite Consulting GmbH"
+    },
+    "input_tokens": 3001,
+    "latency_s": 2.548,
+    "output_tokens": 327,
+    "problem": "",
+    "raw": "{\"invoice_number\":\"67567\",\"invoice_date\":\"2026-04-09\",\"due_date\":\"2026-04-23\",\"vendor_name\":\"Granite Consulting GmbH\",\"customer_name\":\"Lakeside Consulting GmbH\",\"currency\":\"EUR\",\"subtotal\":8272.37,\"tax\":1571.75,\"total\":9844.12,\"line_items\":[{\"description\":\"Toner cartridge, black\",\"quantity\":4,\"unit_price\":57.84,\"amount\":231.36},{\"description\":\"Office chair, ergonomic\",\"quantity\":10,\"unit_price\":355.47,\"amount\":3554.70},{\"description\":\"A4 copy paper, box of 5 reams\",\"quantity\":1,\"unit_price\":31.51,\"amount\":31.51},{\"description\":\"Software licence, annual seat\",\"quantity\":8,\"unit_price\":410.69,\"amount\":3285.52},{\"description\":\"Server rack rental, monthly\",\"quantity\":4,\"unit_price\":292.32,\"amount\":1169.28}]}",
+    "stop_reason": "end_turn"
+  },
+  "structured": true
+}

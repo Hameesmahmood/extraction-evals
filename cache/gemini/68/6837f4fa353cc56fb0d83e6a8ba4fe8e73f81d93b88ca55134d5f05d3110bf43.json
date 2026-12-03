@@ -1,0 +1,57 @@
+{
+  "document": "0025",
+  "mode": "pdf",
+  "model": "gemini-3.5-flash-lite",
+  "response": {
+    "data": {
+      "currency": "INR",
+      "customer_name": "Pinecrest Outfitters Pvt. Ltd.",
+      "due_date": "2026-09-10",
+      "invoice_date": "2026-08-27",
+      "invoice_number": "2026/11429",
+      "line_items": [
+        {
+          "amount": 710.82,
+          "description": "Wireless keyboard and mouse",
+          "quantity": 11,
+          "unit_price": 64.62
+        },
+        {
+          "amount": 76.6,
+          "description": "Translation, per 1,000 words",
+          "quantity": 1,
+          "unit_price": 76.6
+        },
+        {
+          "amount": 130.92,
+          "description": "Delivery and handling",
+          "quantity": 3,
+          "unit_price": 43.64
+        },
+        {
+          "amount": 2134.86,
+          "description": "27-inch monitor",
+          "quantity": 6,
+          "unit_price": 355.81
+        },
+        {
+          "amount": 4747.68,
+          "description": "Training session, half day",
+          "quantity": 12,
+          "unit_price": 395.64
+        }
+      ],
+      "subtotal": 7800.88,
+      "tax": 1263.74,
+      "total": 8284.53,
+      "vendor_name": "Lakeside Engineering Pvt. Ltd."
+    },
+    "input_tokens": 876,
+    "latency_s": 2.0,
+    "output_tokens": 420,
+    "problem": "",
+    "raw": "{\n  \"invoice_number\": \"2026/11429\",\n  \"invoice_date\": \"2026-08-27\",\n  \"due_date\": \"2026-09-10\",\n  \"vendor_name\": \"Lakeside Engineering Pvt. Ltd.\",\n  \"customer_name\": \"Pinecrest Outfitters Pvt. Ltd.\",\n  \"currency\": \"INR\",\n  \"subtotal\": 7800.88,\n  \"tax\": 1263.74,\n  \"total\": 8284.53,\n  \"line_items\": [\n    {\n      \"description\": \"Wireless keyboard and mouse\",\n      \"quantity\": 11,\n      \"unit_price\": 64.62,\n      \"amount\": 710.82\n    },\n    {\n      \"description\": \"Translation, per 1,000 words\",\n      \"quantity\": 1,\n      \"unit_price\": 76.60,\n      \"amount\": 76.60\n    },\n    {\n      \"description\": \"Delivery and handling\",\n      \"quantity\": 3,\n      \"unit_price\": 43.64,\n      \"amount\": 130.92\n    },\n    {\n      \"description\": \"27-inch monitor\",\n      \"quantity\": 6,\n      \"unit_price\": 355.81,\n      \"amount\": 2134.86\n    },\n    {\n      \"description\": \"Training session, half day\",\n      \"quantity\": 12,\n      \"unit_price\": 395.64,\n      \"amount\": 4747.68\n    }\n  ]\n}",
+    "stop_reason": "STOP"
+  },
+  "structured": true
+}

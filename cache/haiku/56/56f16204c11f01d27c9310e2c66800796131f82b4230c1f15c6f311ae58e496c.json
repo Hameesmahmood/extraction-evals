@@ -1,0 +1,45 @@
+{
+  "document": "0025",
+  "mode": "pdf",
+  "model": "claude-haiku-5-5",
+  "response": {
+    "data": {
+      "currency": "GBP",
+      "customer_name": "Bluebird Outfitters Ltd",
+      "due_date": "2026-12-20",
+      "invoice_date": "2026-10-21",
+      "invoice_number": "M068753",
+      "line_items": [
+        {
+          "amount": 1170.2,
+          "description": "USB-C docking station",
+          "quantity": 10,
+          "unit_price": 117.02
+        },
+        {
+          "amount": 69.24,
+          "description": "Cat6 network cable, 3 m",
+          "quantity": 12,
+          "unit_price": 5.77
+        },
+        {
+          "amount": 379.44,
+          "description": "Laptop stand, aluminium",
+          "quantity": 8,
+          "unit_price": 47.43
+        }
+      ],
+      "subtotal": 1618.88,
+      "tax": null,
+      "total": 1618.88,
+      "vendor_name": "Tidewater Consulting Limited"
+    },
+    "input_tokens": 2584,
+    "latency_s": 2.331,
+    "output_tokens": 243,
+    "problem": "",
+    "raw": "{\"invoice_number\":\"M068753\",\"invoice_date\":\"2026-10-21\",\"due_date\":\"2026-12-20\",\"vendor_name\":\"Tidewater Consulting Limited\",\"customer_name\":\"Bluebird Outfitters Ltd\",\"currency\":\"GBP\",\"subtotal\":1618.88,\"tax\":null,\"total\":1618.88,\"line_items\":[{\"description\":\"USB-C docking station\",\"quantity\":10,\"unit_price\":117.02,\"amount\":1170.20},{\"description\":\"Cat6 network cable, 3 m\",\"quantity\":12,\"unit_price\":5.77,\"amount\":69.24},{\"description\":\"Laptop stand, aluminium\",\"quantity\":8,\"unit_price\":47.43,\"amount\":379.44}]}",
+    "stop_reason": "end_turn"
+  },
+  "structured": true
+}

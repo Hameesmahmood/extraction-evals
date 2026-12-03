@@ -1,0 +1,39 @@
+{
+  "document": "0021",
+  "mode": "pdf",
+  "model": "claude-haiku-5-5",
+  "response": {
+    "data": {
+      "currency": "EUR",
+      "customer_name": "Bluebird Supplies SARL",
+      "due_date": "2026-02-06",
+      "invoice_date": "2026-01-07",
+      "invoice_number": "INV-2026-07045",
+      "line_items": [
+        {
+          "amount": 748.2,
+          "description": "27-inch monitor",
+          "quantity": 3,
+          "unit_price": 249.4
+        },
+        {
+          "amount": 2216.8,
+          "description": "Software licence, annual seat",
+          "quantity": 8,
+          "unit_price": 277.1
+        }
+      ],
+      "subtotal": 2965.0,
+      "tax": 533.7,
+      "total": 3202.2,
+      "vendor_name": "Copperline Logistics SARL"
+    },
+    "input_tokens": 2974,
+    "latency_s": 3.973,
+    "output_tokens": 202,
+    "problem": "",
+    "raw": "{\"invoice_number\":\"INV-2026-07045\",\"invoice_date\":\"2026-01-07\",\"due_date\":\"2026-02-06\",\"vendor_name\":\"Copperline Logistics SARL\",\"customer_name\":\"Bluebird Supplies SARL\",\"currency\":\"EUR\",\"subtotal\":2965.00,\"tax\":533.70,\"total\":3202.20,\"line_items\":[{\"description\":\"27-inch monitor\",\"quantity\":3,\"unit_price\":249.40,\"amount\":748.20},{\"description\":\"Software licence, annual seat\",\"quantity\":8,\"unit_price\":277.10,\"amount\":2216.80}]}",
+    "stop_reason": "end_turn"
+  },
+  "structured": true
+}

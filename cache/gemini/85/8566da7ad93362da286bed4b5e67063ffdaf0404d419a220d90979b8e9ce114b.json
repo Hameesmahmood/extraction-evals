@@ -1,0 +1,33 @@
+{
+  "document": "0023",
+  "mode": "pdf",
+  "model": "gemini-3.5-flash-lite",
+  "response": {
+    "data": {
+      "currency": "CAD",
+      "customer_name": "Summit Labs Inc.",
+      "due_date": null,
+      "invoice_date": "2026-08-01",
+      "invoice_number": "93121",
+      "line_items": [
+        {
+          "amount": 97.08,
+          "description": "A4 copy paper, box of 5 reams",
+          "quantity": 3,
+          "unit_price": 32.36
+        }
+      ],
+      "subtotal": 97.08,
+      "tax": 12.62,
+      "total": 109.7,
+      "vendor_name": "Kestrel Supplies Ltd."
+    },
+    "input_tokens": 876,
+    "latency_s": 1.263,
+    "output_tokens": 184,
+    "problem": "",
+    "raw": "{\n  \"invoice_number\": \"93121\",\n  \"invoice_date\": \"2026-08-01\",\n  \"due_date\": null,\n  \"vendor_name\": \"Kestrel Supplies Ltd.\",\n  \"customer_name\": \"Summit Labs Inc.\",\n  \"currency\": \"CAD\",\n  \"subtotal\": 97.08,\n  \"tax\": 12.62,\n  \"total\": 109.70,\n  \"line_items\": [\n    {\n      \"description\": \"A4 copy paper, box of 5 reams\",\n      \"quantity\": 3,\n      \"unit_price\": 32.36,\n      \"amount\": 97.08\n    }\n  ]\n}",
+    "stop_reason": "STOP"
+  },
+  "structured": true
+}

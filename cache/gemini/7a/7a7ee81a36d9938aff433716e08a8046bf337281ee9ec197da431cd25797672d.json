@@ -1,0 +1,57 @@
+{
+  "document": "0112",
+  "mode": "pdf",
+  "model": "gemini-3.5-flash-lite",
+  "response": {
+    "data": {
+      "currency": "GBP",
+      "customer_name": "Granite Studio Limited",
+      "due_date": "2026-08-17",
+      "invoice_date": "2026-06-18",
+      "invoice_number": "58586",
+      "line_items": [
+        {
+          "amount": 280.28,
+          "description": "Delivery and handling",
+          "quantity": 11.0,
+          "unit_price": 25.48
+        },
+        {
+          "amount": 131.79,
+          "description": "Laptop stand, aluminium",
+          "quantity": 3.0,
+          "unit_price": 43.93
+        },
+        {
+          "amount": 83.85,
+          "description": "Translation, per 1,000 words",
+          "quantity": 1.0,
+          "unit_price": 83.85
+        },
+        {
+          "amount": 632.43,
+          "description": "Server rack rental, monthly",
+          "quantity": 3.0,
+          "unit_price": 210.81
+        },
+        {
+          "amount": 159.21,
+          "description": "Consulting, senior engineer (hours)",
+          "quantity": 1.5,
+          "unit_price": 106.14
+        }
+      ],
+      "subtotal": 1287.56,
+      "tax": 257.51,
+      "total": 1545.07,
+      "vendor_name": "Lakeside Supplies Ltd"
+    },
+    "input_tokens": 584,
+    "latency_s": 2.501,
+    "output_tokens": 419,
+    "problem": "",
+    "raw": "{\n  \"invoice_number\": \"58586\",\n  \"invoice_date\": \"2026-06-18\",\n  \"due_date\": \"2026-08-17\",\n  \"vendor_name\": \"Lakeside Supplies Ltd\",\n  \"customer_name\": \"Granite Studio Limited\",\n  \"currency\": \"GBP\",\n  \"subtotal\": 1287.56,\n  \"tax\": 257.51,\n  \"total\": 1545.07,\n  \"line_items\": [\n    {\n      \"description\": \"Delivery and handling\",\n      \"quantity\": 11.0,\n      \"unit_price\": 25.48,\n      \"amount\": 280.28\n    },\n    {\n      \"description\": \"Laptop stand, aluminium\",\n      \"quantity\": 3.0,\n      \"unit_price\": 43.93,\n      \"amount\": 131.79\n    },\n    {\n      \"description\": \"Translation, per 1,000 words\",\n      \"quantity\": 1.0,\n      \"unit_price\": 83.85,\n      \"amount\": 83.85\n    },\n    {\n      \"description\": \"Server rack rental, monthly\",\n      \"quantity\": 3.0,\n      \"unit_price\": 210.81,\n      \"amount\": 632.43\n    },\n    {\n      \"description\": \"Consulting, senior engineer (hours)\",\n      \"quantity\": 1.5,\n      \"unit_price\": 106.14,\n      \"amount\": 159.21\n    }\n  ]\n}",
+    "stop_reason": "STOP"
+  },
+  "structured": true
+}

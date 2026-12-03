@@ -1,0 +1,39 @@
+{
+  "document": "0022",
+  "mode": "pdf",
+  "model": "claude-haiku-5-5",
+  "response": {
+    "data": {
+      "currency": "EUR",
+      "customer_name": "Kestrel Supplies SAS",
+      "due_date": null,
+      "invoice_date": "2026-04-17",
+      "invoice_number": "29719",
+      "line_items": [
+        {
+          "amount": 41.42,
+          "description": "Delivery and handling",
+          "quantity": 2,
+          "unit_price": 20.71
+        },
+        {
+          "amount": 3528.8,
+          "description": "Training session, half day",
+          "quantity": 8,
+          "unit_price": 441.1
+        }
+      ],
+      "subtotal": 3570.22,
+      "tax": 714.04,
+      "total": 4284.26,
+      "vendor_name": "Juniper Software SARL"
+    },
+    "input_tokens": 2731,
+    "latency_s": 2.573,
+    "output_tokens": 186,
+    "problem": "",
+    "raw": "{\"invoice_number\":\"29719\",\"invoice_date\":\"2026-04-17\",\"due_date\":null,\"vendor_name\":\"Juniper Software SARL\",\"customer_name\":\"Kestrel Supplies SAS\",\"currency\":\"EUR\",\"subtotal\":3570.22,\"tax\":714.04,\"total\":4284.26,\"line_items\":[{\"description\":\"Delivery and handling\",\"quantity\":2,\"unit_price\":20.71,\"amount\":41.42},{\"description\":\"Training session, half day\",\"quantity\":8,\"unit_price\":441.10,\"amount\":3528.80}]}",
+    "stop_reason": "end_turn"
+  },
+  "structured": true
+}

@@ -1,0 +1,51 @@
+{
+  "document": "0012",
+  "mode": "pdf",
+  "model": "gemini-3.5-flash-lite",
+  "response": {
+    "data": {
+      "currency": "CAD",
+      "customer_name": "Juniper Analytics Inc.",
+      "due_date": "2026-05-28",
+      "invoice_date": "2026-04-28",
+      "invoice_number": "2026/8162",
+      "line_items": [
+        {
+          "amount": 342.87,
+          "description": "Server rack rental, monthly",
+          "quantity": 1,
+          "unit_price": 342.87
+        },
+        {
+          "amount": 252.72,
+          "description": "Website hosting, monthly",
+          "quantity": 12,
+          "unit_price": 21.06
+        },
+        {
+          "amount": 2275.2,
+          "description": "Office chair, ergonomic",
+          "quantity": 8,
+          "unit_price": 284.4
+        },
+        {
+          "amount": 85.74,
+          "description": "Whiteboard markers, pack of 12",
+          "quantity": 6,
+          "unit_price": 14.29
+        }
+      ],
+      "subtotal": 2956.53,
+      "tax": 384.35,
+      "total": 3340.88,
+      "vendor_name": "Bluebird Analytics Ltd."
+    },
+    "input_tokens": 584,
+    "latency_s": 1.561,
+    "output_tokens": 359,
+    "problem": "",
+    "raw": "{\n  \"invoice_number\": \"2026/8162\",\n  \"invoice_date\": \"2026-04-28\",\n  \"due_date\": \"2026-05-28\",\n  \"vendor_name\": \"Bluebird Analytics Ltd.\",\n  \"customer_name\": \"Juniper Analytics Inc.\",\n  \"currency\": \"CAD\",\n  \"subtotal\": 2956.53,\n  \"tax\": 384.35,\n  \"total\": 3340.88,\n  \"line_items\": [\n    {\n      \"description\": \"Server rack rental, monthly\",\n      \"quantity\": 1,\n      \"unit_price\": 342.87,\n      \"amount\": 342.87\n    },\n    {\n      \"description\": \"Website hosting, monthly\",\n      \"quantity\": 12,\n      \"unit_price\": 21.06,\n      \"amount\": 252.72\n    },\n    {\n      \"description\": \"Office chair, ergonomic\",\n      \"quantity\": 8,\n      \"unit_price\": 284.40,\n      \"amount\": 2275.20\n    },\n    {\n      \"description\": \"Whiteboard markers, pack of 12\",\n      \"quantity\": 6,\n      \"unit_price\": 14.29,\n      \"amount\": 85.74\n    }\n  ]\n}",
+    "stop_reason": "STOP"
+  },
+  "structured": true
+}

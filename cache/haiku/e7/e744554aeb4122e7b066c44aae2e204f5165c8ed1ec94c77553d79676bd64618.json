@@ -1,0 +1,51 @@
+{
+  "document": "0082",
+  "mode": "text",
+  "model": "claude-haiku-5-5",
+  "response": {
+    "data": {
+      "currency": "CAD",
+      "customer_name": "Granite Analytics Ltd.",
+      "due_date": "2026-03-24",
+      "invoice_date": "2026-01-23",
+      "invoice_number": "INV-2026-15289",
+      "line_items": [
+        {
+          "amount": 163.13,
+          "description": "Delivery and handling",
+          "quantity": 11,
+          "unit_price": 14.83
+        },
+        {
+          "amount": 337.71,
+          "description": "USB-C docking station",
+          "quantity": 3,
+          "unit_price": 112.57
+        },
+        {
+          "amount": 131.6,
+          "description": "Data migration (hours)",
+          "quantity": 1.5,
+          "unit_price": 87.73
+        },
+        {
+          "amount": 2507.68,
+          "description": "Consulting, senior engineer (hours)",
+          "quantity": 16,
+          "unit_price": 156.73
+        }
+      ],
+      "subtotal": 3140.12,
+      "tax": 408.22,
+      "total": 3548.34,
+      "vendor_name": "Copperline Software Inc."
+    },
+    "input_tokens": 1476,
+    "latency_s": 1.526,
+    "output_tokens": 283,
+    "problem": "",
+    "raw": "{\"invoice_number\":\"INV-2026-15289\",\"invoice_date\":\"2026-01-23\",\"due_date\":\"2026-03-24\",\"vendor_name\":\"Copperline Software Inc.\",\"customer_name\":\"Granite Analytics Ltd.\",\"currency\":\"CAD\",\"subtotal\":3140.12,\"tax\":408.22,\"total\":3548.34,\"line_items\":[{\"description\":\"Delivery and handling\",\"quantity\":11,\"unit_price\":14.83,\"amount\":163.13},{\"description\":\"USB-C docking station\",\"quantity\":3,\"unit_price\":112.57,\"amount\":337.71},{\"description\":\"Data migration (hours)\",\"quantity\":1.5,\"unit_price\":87.73,\"amount\":131.60},{\"description\":\"Consulting, senior engineer (hours)\",\"quantity\":16,\"unit_price\":156.73,\"amount\":2507.68}]}",
+    "stop_reason": "end_turn"
+  },
+  "structured": true
+}

@@ -1,0 +1,45 @@
+{
+  "document": "0081",
+  "mode": "pdf",
+  "model": "gemini-3.5-flash-lite",
+  "response": {
+    "data": {
+      "currency": "EUR",
+      "customer_name": "Bluebird Trading SARL",
+      "due_date": "2026-05-05",
+      "invoice_date": "2026-04-21",
+      "invoice_number": "INV-2026-94440",
+      "line_items": [
+        {
+          "amount": 564.9,
+          "description": "USB-C docking station",
+          "quantity": 6.0,
+          "unit_price": 94.15
+        },
+        {
+          "amount": 1614.72,
+          "description": "Data migration (hours)",
+          "quantity": 16.0,
+          "unit_price": 100.92
+        },
+        {
+          "amount": 1721.74,
+          "description": "Design review workshop",
+          "quantity": 2.0,
+          "unit_price": 860.87
+        }
+      ],
+      "subtotal": 3901.36,
+      "tax": 663.23,
+      "total": 3979.39,
+      "vendor_name": "Willow Print Works SARL"
+    },
+    "input_tokens": 876,
+    "latency_s": 1.527,
+    "output_tokens": 315,
+    "problem": "",
+    "raw": "{\n  \"invoice_number\": \"INV-2026-94440\",\n  \"invoice_date\": \"2026-04-21\",\n  \"due_date\": \"2026-05-05\",\n  \"vendor_name\": \"Willow Print Works SARL\",\n  \"customer_name\": \"Bluebird Trading SARL\",\n  \"currency\": \"EUR\",\n  \"subtotal\": 3901.36,\n  \"tax\": 663.23,\n  \"total\": 3979.39,\n  \"line_items\": [\n    {\n      \"description\": \"USB-C docking station\",\n      \"quantity\": 6.0,\n      \"unit_price\": 94.15,\n      \"amount\": 564.90\n    },\n    {\n      \"description\": \"Data migration (hours)\",\n      \"quantity\": 16.0,\n      \"unit_price\": 100.92,\n      \"amount\": 1614.72\n    },\n    {\n      \"description\": \"Design review workshop\",\n      \"quantity\": 2.0,\n      \"unit_price\": 860.87,\n      \"amount\": 1721.74\n    }\n  ]\n}",
+    "stop_reason": "STOP"
+  },
+  "structured": true
+}

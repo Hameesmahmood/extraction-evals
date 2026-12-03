@@ -1,0 +1,51 @@
+{
+  "document": "0085",
+  "mode": "text",
+  "model": "claude-haiku-5-5",
+  "response": {
+    "data": {
+      "currency": "USD",
+      "customer_name": "Summit Trading Inc.",
+      "due_date": "2026-05-21",
+      "invoice_date": "2026-03-22",
+      "invoice_number": "A034227",
+      "line_items": [
+        {
+          "amount": 67.11,
+          "description": "Wireless keyboard and mouse",
+          "quantity": 1,
+          "unit_price": 67.11
+        },
+        {
+          "amount": 125.08,
+          "description": "Delivery and handling",
+          "quantity": 4,
+          "unit_price": 31.27
+        },
+        {
+          "amount": 345.48,
+          "description": "A4 copy paper, box of 5 reams",
+          "quantity": 12,
+          "unit_price": 28.79
+        },
+        {
+          "amount": 331.04,
+          "description": "USB-C docking station",
+          "quantity": 2,
+          "unit_price": 165.52
+        }
+      ],
+      "subtotal": 868.71,
+      "tax": 71.67,
+      "total": 940.38,
+      "vendor_name": "Harbor Consulting LLC"
+    },
+    "input_tokens": 1468,
+    "latency_s": 2.583,
+    "output_tokens": 276,
+    "problem": "",
+    "raw": "{\"invoice_number\":\"A034227\",\"invoice_date\":\"2026-03-22\",\"due_date\":\"2026-05-21\",\"vendor_name\":\"Harbor Consulting LLC\",\"customer_name\":\"Summit Trading Inc.\",\"currency\":\"USD\",\"subtotal\":868.71,\"tax\":71.67,\"total\":940.38,\"line_items\":[{\"description\":\"Wireless keyboard and mouse\",\"quantity\":1,\"unit_price\":67.11,\"amount\":67.11},{\"description\":\"Delivery and handling\",\"quantity\":4,\"unit_price\":31.27,\"amount\":125.08},{\"description\":\"A4 copy paper, box of 5 reams\",\"quantity\":12,\"unit_price\":28.79,\"amount\":345.48},{\"description\":\"USB-C docking station\",\"quantity\":2,\"unit_price\":165.52,\"amount\":331.04}]}",
+    "stop_reason": "end_turn"
+  },
+  "structured": true
+}

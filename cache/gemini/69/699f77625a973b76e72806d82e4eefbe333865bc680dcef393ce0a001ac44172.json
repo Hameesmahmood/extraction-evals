@@ -1,0 +1,51 @@
+{
+  "document": "0103",
+  "mode": "pdf",
+  "model": "gemini-3.5-flash-lite",
+  "response": {
+    "data": {
+      "currency": "EUR",
+      "customer_name": "Kestrel Consulting SAS",
+      "due_date": "2026-04-02",
+      "invoice_date": "2026-03-19",
+      "invoice_number": "04245",
+      "line_items": [
+        {
+          "amount": 25.69,
+          "description": "A4 copy paper, box of 5 reams",
+          "quantity": 1,
+          "unit_price": 25.69
+        },
+        {
+          "amount": 707.25,
+          "description": "27-inch monitor",
+          "quantity": 3,
+          "unit_price": 235.75
+        },
+        {
+          "amount": 115.12,
+          "description": "Whiteboard markers, pack of 12",
+          "quantity": 8,
+          "unit_price": 14.39
+        },
+        {
+          "amount": 408.3,
+          "description": "Website hosting, monthly",
+          "quantity": 10,
+          "unit_price": 40.83
+        }
+      ],
+      "subtotal": 1256.36,
+      "tax": 251.27,
+      "total": 1507.63,
+      "vendor_name": "Meridian Outfitters SARL"
+    },
+    "input_tokens": 584,
+    "latency_s": 2.207,
+    "output_tokens": 231,
+    "problem": "",
+    "raw": "{\"invoice_number\":\"04245\",\"invoice_date\":\"2026-03-19\",\"due_date\":\"2026-04-02\",\"vendor_name\":\"Meridian Outfitters SARL\",\"customer_name\":\"Kestrel Consulting SAS\",\"currency\":\"EUR\",\"subtotal\":1256.36,\"tax\":251.27,\"total\":1507.63,\"line_items\":[{\"description\":\"A4 copy paper, box of 5 reams\",\"quantity\":1,\"unit_price\":25.69,\"amount\":25.69},{\"description\":\"27-inch monitor\",\"quantity\":3,\"unit_price\":235.75,\"amount\":707.25},{\"description\":\"Whiteboard markers, pack of 12\",\"quantity\":8,\"unit_price\":14.39,\"amount\":115.12},{\"description\":\"Website hosting, monthly\",\"quantity\":10,\"unit_price\":40.83,\"amount\":408.3}]}",
+    "stop_reason": "STOP"
+  },
+  "structured": true
+}

@@ -1,0 +1,39 @@
+{
+  "document": "0090",
+  "mode": "pdf",
+  "model": "claude-haiku-5-5",
+  "response": {
+    "data": {
+      "currency": "USD",
+      "customer_name": "Willow Logistics LLC",
+      "due_date": "2026-07-05",
+      "invoice_date": "2026-05-21",
+      "invoice_number": "17170",
+      "line_items": [
+        {
+          "amount": 254.16,
+          "description": "Toner cartridge, black",
+          "quantity": 4,
+          "unit_price": 63.54
+        },
+        {
+          "amount": 1845.28,
+          "description": "Data migration (hours)",
+          "quantity": 16,
+          "unit_price": 115.33
+        }
+      ],
+      "subtotal": 2099.44,
+      "tax": 173.2,
+      "total": 2272.64,
+      "vendor_name": "Granite Trading Inc."
+    },
+    "input_tokens": 2371,
+    "latency_s": 2.093,
+    "output_tokens": 212,
+    "problem": "",
+    "raw": "{\"invoice_number\": \"17170\", \"invoice_date\": \"2026-05-21\", \"due_date\": \"2026-07-05\", \"vendor_name\": \"Granite Trading Inc.\", \"customer_name\": \"Willow Logistics LLC\", \"currency\": \"USD\", \"subtotal\": 2099.44, \"tax\": 173.20, \"total\": 2272.64, \"line_items\": [{\"description\": \"Toner cartridge, black\", \"quantity\": 4, \"unit_price\": 63.54, \"amount\": 254.16}, {\"description\": \"Data migration (hours)\", \"quantity\": 16, \"unit_price\": 115.33, \"amount\": 1845.28}]}",
+    "stop_reason": "end_turn"
+  },
+  "structured": false
+}

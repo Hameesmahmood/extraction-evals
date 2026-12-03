@@ -1,0 +1,33 @@
+{
+  "document": "0099",
+  "mode": "pdf",
+  "model": "gemini-3.5-flash-lite",
+  "response": {
+    "data": {
+      "currency": "EUR",
+      "customer_name": "Northwind Labs SAS",
+      "due_date": "2026-02-21",
+      "invoice_date": "2026-02-07",
+      "invoice_number": "K047657",
+      "line_items": [
+        {
+          "amount": 405.72,
+          "description": "Wireless keyboard and mouse",
+          "quantity": 6.0,
+          "unit_price": 67.62
+        }
+      ],
+      "subtotal": 405.72,
+      "tax": 73.03,
+      "total": 438.18,
+      "vendor_name": "Bluebird Print Works SARL"
+    },
+    "input_tokens": 584,
+    "latency_s": 2.204,
+    "output_tokens": 196,
+    "problem": "",
+    "raw": "{\n  \"invoice_number\": \"K047657\",\n  \"invoice_date\": \"2026-02-07\",\n  \"due_date\": \"2026-02-21\",\n  \"vendor_name\": \"Bluebird Print Works SARL\",\n  \"customer_name\": \"Northwind Labs SAS\",\n  \"currency\": \"EUR\",\n  \"subtotal\": 405.72,\n  \"tax\": 73.03,\n  \"total\": 438.18,\n  \"line_items\": [\n    {\n      \"description\": \"Wireless keyboard and mouse\",\n      \"quantity\": 6.0,\n      \"unit_price\": 67.62,\n      \"amount\": 405.72\n    }\n  ]\n}",
+    "stop_reason": "STOP"
+  },
+  "structured": true
+}

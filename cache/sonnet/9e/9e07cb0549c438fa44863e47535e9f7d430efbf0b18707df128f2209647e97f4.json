@@ -1,0 +1,57 @@
+{
+  "document": "0045",
+  "mode": "pdf",
+  "model": "claude-sonnet-5-5",
+  "response": {
+    "data": {
+      "currency": "GBP",
+      "customer_name": "Northwind Analytics Ltd",
+      "due_date": null,
+      "invoice_date": "2026-10-24",
+      "invoice_number": "INV-2026-92525",
+      "line_items": [
+        {
+          "amount": 282.33,
+          "description": "Data migration (hours)",
+          "quantity": 2.5,
+          "unit_price": 112.93
+        },
+        {
+          "amount": 162.08,
+          "description": "Wireless keyboard and mouse",
+          "quantity": 2,
+          "unit_price": 81.04
+        },
+        {
+          "amount": 115.83,
+          "description": "Website hosting, monthly",
+          "quantity": 3,
+          "unit_price": 38.61
+        },
+        {
+          "amount": 1919.12,
+          "description": "Office chair, ergonomic",
+          "quantity": 8,
+          "unit_price": 239.89
+        },
+        {
+          "amount": 149.31,
+          "description": "Delivery and handling",
+          "quantity": 7,
+          "unit_price": 21.33
+        }
+      ],
+      "subtotal": 2628.67,
+      "tax": 499.45,
+      "total": 2996.69,
+      "vendor_name": "Willow Labs Ltd"
+    },
+    "input_tokens": 3027,
+    "latency_s": 3.081,
+    "output_tokens": 318,
+    "problem": "",
+    "raw": "{\"invoice_number\":\"INV-2026-92525\",\"invoice_date\":\"2026-10-24\",\"due_date\":null,\"vendor_name\":\"Willow Labs Ltd\",\"customer_name\":\"Northwind Analytics Ltd\",\"currency\":\"GBP\",\"subtotal\":2628.67,\"tax\":499.45,\"total\":2996.69,\"line_items\":[{\"description\":\"Data migration (hours)\",\"quantity\":2.5,\"unit_price\":112.93,\"amount\":282.33},{\"description\":\"Wireless keyboard and mouse\",\"quantity\":2,\"unit_price\":81.04,\"amount\":162.08},{\"description\":\"Website hosting, monthly\",\"quantity\":3,\"unit_price\":38.61,\"amount\":115.83},{\"description\":\"Office chair, ergonomic\",\"quantity\":8,\"unit_price\":239.89,\"amount\":1919.12},{\"description\":\"Delivery and handling\",\"quantity\":7,\"unit_price\":21.33,\"amount\":149.31}]}",
+    "stop_reason": "end_turn"
+  },
+  "structured": true
+}

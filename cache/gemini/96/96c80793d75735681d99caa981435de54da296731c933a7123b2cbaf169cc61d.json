@@ -1,0 +1,51 @@
+{
+  "document": "0078",
+  "mode": "pdf",
+  "model": "gemini-3.5-flash-lite",
+  "response": {
+    "data": {
+      "currency": "CAD",
+      "customer_name": "Copperline Supplies Ltd.",
+      "due_date": "2026-02-25",
+      "invoice_date": "2026-01-26",
+      "invoice_number": "04009",
+      "line_items": [
+        {
+          "amount": 197.82,
+          "description": "Website hosting, monthly",
+          "quantity": 7,
+          "unit_price": 28.26
+        },
+        {
+          "amount": 874.92,
+          "description": "Translation, per 1,000 words",
+          "quantity": 12,
+          "unit_price": 72.91
+        },
+        {
+          "amount": 4147.32,
+          "description": "27-inch monitor",
+          "quantity": 12,
+          "unit_price": 345.61
+        },
+        {
+          "amount": 13.6,
+          "description": "Whiteboard markers, pack of 12",
+          "quantity": 1,
+          "unit_price": 13.6
+        }
+      ],
+      "subtotal": 5233.66,
+      "tax": 578.32,
+      "total": 5026.93,
+      "vendor_name": "Silverline Software Inc."
+    },
+    "input_tokens": 876,
+    "latency_s": 1.602,
+    "output_tokens": 361,
+    "problem": "",
+    "raw": "{\n  \"invoice_number\": \"04009\",\n  \"invoice_date\": \"2026-01-26\",\n  \"due_date\": \"2026-02-25\",\n  \"vendor_name\": \"Silverline Software Inc.\",\n  \"customer_name\": \"Copperline Supplies Ltd.\",\n  \"currency\": \"CAD\",\n  \"subtotal\": 5233.66,\n  \"tax\": 578.32,\n  \"total\": 5026.93,\n  \"line_items\": [\n    {\n      \"description\": \"Website hosting, monthly\",\n      \"quantity\": 7,\n      \"unit_price\": 28.26,\n      \"amount\": 197.82\n    },\n    {\n      \"description\": \"Translation, per 1,000 words\",\n      \"quantity\": 12,\n      \"unit_price\": 72.91,\n      \"amount\": 874.92\n    },\n    {\n      \"description\": \"27-inch monitor\",\n      \"quantity\": 12,\n      \"unit_price\": 345.61,\n      \"amount\": 4147.32\n    },\n    {\n      \"description\": \"Whiteboard markers, pack of 12\",\n      \"quantity\": 1,\n      \"unit_price\": 13.60,\n      \"amount\": 13.60\n    }\n  ]\n}",
+    "stop_reason": "STOP"
+  },
+  "structured": true
+}

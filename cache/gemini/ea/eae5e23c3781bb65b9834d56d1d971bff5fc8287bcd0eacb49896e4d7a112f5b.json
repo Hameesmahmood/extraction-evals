@@ -1,0 +1,51 @@
+{
+  "document": "0008",
+  "mode": "pdf",
+  "model": "gemini-3.5-flash-lite",
+  "response": {
+    "data": {
+      "currency": "EUR",
+      "customer_name": "Juniper Supplies SAS",
+      "due_date": "2026-07-03",
+      "invoice_date": "2026-05-19",
+      "invoice_number": "26688",
+      "line_items": [
+        {
+          "amount": 1301.04,
+          "description": "Project management (hours)",
+          "quantity": 12.0,
+          "unit_price": 108.42
+        },
+        {
+          "amount": 344.34,
+          "description": "Delivery and handling",
+          "quantity": 9.0,
+          "unit_price": 38.26
+        },
+        {
+          "amount": 372.6,
+          "description": "A4 copy paper, box of 5 reams",
+          "quantity": 12.0,
+          "unit_price": 31.05
+        },
+        {
+          "amount": 517.4,
+          "description": "Consulting, senior engineer (hours)",
+          "quantity": 4.0,
+          "unit_price": 129.35
+        }
+      ],
+      "subtotal": 2535.38,
+      "tax": 507.08,
+      "total": 3042.46,
+      "vendor_name": "Oakridge Logistics SAS"
+    },
+    "input_tokens": 876,
+    "latency_s": 1.577,
+    "output_tokens": 368,
+    "problem": "",
+    "raw": "{\n  \"invoice_number\": \"26688\",\n  \"invoice_date\": \"2026-05-19\",\n  \"due_date\": \"2026-07-03\",\n  \"vendor_name\": \"Oakridge Logistics SAS\",\n  \"customer_name\": \"Juniper Supplies SAS\",\n  \"currency\": \"EUR\",\n  \"subtotal\": 2535.38,\n  \"tax\": 507.08,\n  \"total\": 3042.46,\n  \"line_items\": [\n    {\n      \"description\": \"Project management (hours)\",\n      \"quantity\": 12.0,\n      \"unit_price\": 108.42,\n      \"amount\": 1301.04\n    },\n    {\n      \"description\": \"Delivery and handling\",\n      \"quantity\": 9.0,\n      \"unit_price\": 38.26,\n      \"amount\": 344.34\n    },\n    {\n      \"description\": \"A4 copy paper, box of 5 reams\",\n      \"quantity\": 12.0,\n      \"unit_price\": 31.05,\n      \"amount\": 372.60\n    },\n    {\n      \"description\": \"Consulting, senior engineer (hours)\",\n      \"quantity\": 4.0,\n      \"unit_price\": 129.35,\n      \"amount\": 517.40\n    }\n  ]\n}",
+    "stop_reason": "STOP"
+  },
+  "structured": true
+}

@@ -1,0 +1,63 @@
+{
+  "document": "0030",
+  "mode": "pdf",
+  "model": "gemini-3.5-flash-lite",
+  "response": {
+    "data": {
+      "currency": "GBP",
+      "customer_name": "Willow Systems Ltd",
+      "due_date": "2026-03-03",
+      "invoice_date": "2026-02-01",
+      "invoice_number": "2026/54328",
+      "line_items": [
+        {
+          "amount": 1020.0,
+          "description": "Consulting, senior engineer (hours)",
+          "quantity": 7.5,
+          "unit_price": 136.0
+        },
+        {
+          "amount": 3748.95,
+          "description": "Design review workshop",
+          "quantity": 5.0,
+          "unit_price": 749.79
+        },
+        {
+          "amount": 178.2,
+          "description": "Shipping cartons, bundle of 25",
+          "quantity": 5.0,
+          "unit_price": 35.64
+        },
+        {
+          "amount": 271.32,
+          "description": "A4 copy paper, box of 5 reams",
+          "quantity": 12.0,
+          "unit_price": 22.61
+        },
+        {
+          "amount": 1537.9,
+          "description": "USB-C docking station",
+          "quantity": 10.0,
+          "unit_price": 153.79
+        },
+        {
+          "amount": 3549.9,
+          "description": "27-inch monitor",
+          "quantity": 10.0,
+          "unit_price": 354.99
+        }
+      ],
+      "subtotal": 10306.27,
+      "tax": 2061.25,
+      "total": 12367.52,
+      "vendor_name": "Granite Trading Ltd"
+    },
+    "input_tokens": 876,
+    "latency_s": 2.697,
+    "output_tokens": 493,
+    "problem": "",
+    "raw": "{\n  \"invoice_number\": \"2026/54328\",\n  \"invoice_date\": \"2026-02-01\",\n  \"due_date\": \"2026-03-03\",\n  \"vendor_name\": \"Granite Trading Ltd\",\n  \"customer_name\": \"Willow Systems Ltd\",\n  \"currency\": \"GBP\",\n  \"subtotal\": 10306.27,\n  \"tax\": 2061.25,\n  \"total\": 12367.52,\n  \"line_items\": [\n    {\n      \"description\": \"Consulting, senior engineer (hours)\",\n      \"quantity\": 7.5,\n      \"unit_price\": 136.00,\n      \"amount\": 1020.00\n    },\n    {\n      \"description\": \"Design review workshop\",\n      \"quantity\": 5.0,\n      \"unit_price\": 749.79,\n      \"amount\": 3748.95\n    },\n    {\n      \"description\": \"Shipping cartons, bundle of 25\",\n      \"quantity\": 5.0,\n      \"unit_price\": 35.64,\n      \"amount\": 178.20\n    },\n    {\n      \"description\": \"A4 copy paper, box of 5 reams\",\n      \"quantity\": 12.0,\n      \"unit_price\": 22.61,\n      \"amount\": 271.32\n    },\n    {\n      \"description\": \"USB-C docking station\",\n      \"quantity\": 10.0,\n      \"unit_price\": 153.79,\n      \"amount\": 1537.90\n    },\n    {\n      \"description\": \"27-inch monitor\",\n      \"quantity\": 10.0,\n      \"unit_price\": 354.99,\n      \"amount\": 3549.90\n    }\n  ]\n}",
+    "stop_reason": "STOP"
+  },
+  "structured": true
+}

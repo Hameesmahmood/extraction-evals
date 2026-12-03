@@ -1,0 +1,45 @@
+{
+  "document": "0095",
+  "mode": "pdf",
+  "model": "claude-haiku-5-5",
+  "response": {
+    "data": {
+      "currency": "EUR",
+      "customer_name": "Bluebird Studio SAS",
+      "due_date": "2026-06-08",
+      "invoice_date": "2026-04-24",
+      "invoice_number": "K073814",
+      "line_items": [
+        {
+          "amount": 4602.48,
+          "description": "Training session, half day",
+          "quantity": 8,
+          "unit_price": 575.31
+        },
+        {
+          "amount": 3926.5,
+          "description": "Office chair, ergonomic",
+          "quantity": 10,
+          "unit_price": 392.65
+        },
+        {
+          "amount": 462.12,
+          "description": "Shipping cartons, bundle of 25",
+          "quantity": 12,
+          "unit_price": 38.51
+        }
+      ],
+      "subtotal": 8991.1,
+      "tax": 1798.22,
+      "total": 10789.32,
+      "vendor_name": "Juniper Engineering SAS"
+    },
+    "input_tokens": 3022,
+    "latency_s": 1.623,
+    "output_tokens": 242,
+    "problem": "",
+    "raw": "{\"invoice_number\":\"K073814\",\"invoice_date\":\"2026-04-24\",\"due_date\":\"2026-06-08\",\"vendor_name\":\"Juniper Engineering SAS\",\"customer_name\":\"Bluebird Studio SAS\",\"currency\":\"EUR\",\"subtotal\":8991.10,\"tax\":1798.22,\"total\":10789.32,\"line_items\":[{\"description\":\"Training session, half day\",\"quantity\":8,\"unit_price\":575.31,\"amount\":4602.48},{\"description\":\"Office chair, ergonomic\",\"quantity\":10,\"unit_price\":392.65,\"amount\":3926.50},{\"description\":\"Shipping cartons, bundle of 25\",\"quantity\":12,\"unit_price\":38.51,\"amount\":462.12}]}",
+    "stop_reason": "end_turn"
+  },
+  "structured": true
+}

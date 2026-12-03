@@ -1,0 +1,45 @@
+{
+  "document": "0019",
+  "mode": "pdf",
+  "model": "claude-sonnet-5-5",
+  "response": {
+    "data": {
+      "currency": "EUR",
+      "customer_name": "Summit Supplies GmbH",
+      "due_date": "2026-07-24",
+      "invoice_date": "2026-06-09",
+      "invoice_number": "58218",
+      "line_items": [
+        {
+          "amount": 54.2,
+          "description": "A4 copy paper, box of 5 reams",
+          "quantity": 2,
+          "unit_price": 27.1
+        },
+        {
+          "amount": 3218.7,
+          "description": "Design review workshop",
+          "quantity": 5,
+          "unit_price": 643.74
+        },
+        {
+          "amount": 681.6,
+          "description": "Toner cartridge, black",
+          "quantity": 8,
+          "unit_price": 85.2
+        }
+      ],
+      "subtotal": 3954.5,
+      "tax": null,
+      "total": 3954.5,
+      "vendor_name": "Bluebird Trading GmbH"
+    },
+    "input_tokens": 2975,
+    "latency_s": 2.742,
+    "output_tokens": 238,
+    "problem": "",
+    "raw": "{\"invoice_number\":\"58218\",\"invoice_date\":\"2026-06-09\",\"due_date\":\"2026-07-24\",\"vendor_name\":\"Bluebird Trading GmbH\",\"customer_name\":\"Summit Supplies GmbH\",\"currency\":\"EUR\",\"subtotal\":3954.5,\"tax\":null,\"total\":3954.5,\"line_items\":[{\"description\":\"A4 copy paper, box of 5 reams\",\"quantity\":2,\"unit_price\":27.1,\"amount\":54.2},{\"description\":\"Design review workshop\",\"quantity\":5,\"unit_price\":643.74,\"amount\":3218.7},{\"description\":\"Toner cartridge, black\",\"quantity\":8,\"unit_price\":85.2,\"amount\":681.6}]}",
+    "stop_reason": "end_turn"
+  },
+  "structured": true
+}

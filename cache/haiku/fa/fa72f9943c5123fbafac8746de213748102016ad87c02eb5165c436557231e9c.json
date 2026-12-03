@@ -1,0 +1,39 @@
+{
+  "document": "0038",
+  "mode": "pdf",
+  "model": "claude-haiku-5-5",
+  "response": {
+    "data": {
+      "currency": "EUR",
+      "customer_name": "Meridian Labs GmbH",
+      "due_date": null,
+      "invoice_date": "2026-05-28",
+      "invoice_number": "A025854",
+      "line_items": [
+        {
+          "amount": 92.4,
+          "description": "Cat6 network cable, 3 m",
+          "quantity": 12,
+          "unit_price": 7.7
+        },
+        {
+          "amount": 206.01,
+          "description": "A4 copy paper, box of 5 reams",
+          "quantity": 9,
+          "unit_price": 22.89
+        }
+      ],
+      "subtotal": 298.41,
+      "tax": 51.03,
+      "total": 319.6,
+      "vendor_name": "Kestrel Studio GmbH"
+    },
+    "input_tokens": 2731,
+    "latency_s": 2.568,
+    "output_tokens": 201,
+    "problem": "",
+    "raw": "{\"invoice_number\":\"A025854\",\"invoice_date\":\"2026-05-28\",\"due_date\":null,\"vendor_name\":\"Kestrel Studio GmbH\",\"customer_name\":\"Meridian Labs GmbH\",\"currency\":\"EUR\",\"subtotal\":298.41,\"tax\":51.03,\"total\":319.6,\"line_items\":[{\"description\":\"Cat6 network cable, 3 m\",\"quantity\":12,\"unit_price\":7.7,\"amount\":92.4},{\"description\":\"A4 copy paper, box of 5 reams\",\"quantity\":9,\"unit_price\":22.89,\"amount\":206.01}]}",
+    "stop_reason": "end_turn"
+  },
+  "structured": true
+}

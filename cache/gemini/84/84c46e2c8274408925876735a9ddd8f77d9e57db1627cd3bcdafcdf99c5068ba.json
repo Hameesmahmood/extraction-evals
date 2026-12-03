@@ -1,0 +1,57 @@
+{
+  "document": "0001",
+  "mode": "pdf",
+  "model": "gemini-3.5-flash-lite",
+  "response": {
+    "data": {
+      "currency": "USD",
+      "customer_name": "Harbor Print Works LLC",
+      "due_date": "2026-04-26",
+      "invoice_date": "2026-04-12",
+      "invoice_number": "M083500",
+      "line_items": [
+        {
+          "amount": 763.0,
+          "description": "Translation, per 1,000 words",
+          "quantity": 10.0,
+          "unit_price": 76.3
+        },
+        {
+          "amount": 1532.4,
+          "description": "Software licence, annual seat",
+          "quantity": 10.0,
+          "unit_price": 153.24
+        },
+        {
+          "amount": 207.05,
+          "description": "Data migration (hours)",
+          "quantity": 1.5,
+          "unit_price": 138.03
+        },
+        {
+          "amount": 386.28,
+          "description": "Delivery and handling",
+          "quantity": 12.0,
+          "unit_price": 32.19
+        },
+        {
+          "amount": 604.32,
+          "description": "Wireless keyboard and mouse",
+          "quantity": 12.0,
+          "unit_price": 50.36
+        }
+      ],
+      "subtotal": 3493.05,
+      "tax": 288.18,
+      "total": 3781.23,
+      "vendor_name": "Juniper Supplies Inc."
+    },
+    "input_tokens": 584,
+    "latency_s": 2.67,
+    "output_tokens": 424,
+    "problem": "",
+    "raw": "{\n  \"invoice_number\": \"M083500\",\n  \"invoice_date\": \"2026-04-12\",\n  \"due_date\": \"2026-04-26\",\n  \"vendor_name\": \"Juniper Supplies Inc.\",\n  \"customer_name\": \"Harbor Print Works LLC\",\n  \"currency\": \"USD\",\n  \"subtotal\": 3493.05,\n  \"tax\": 288.18,\n  \"total\": 3781.23,\n  \"line_items\": [\n    {\n      \"description\": \"Translation, per 1,000 words\",\n      \"quantity\": 10.0,\n      \"unit_price\": 76.30,\n      \"amount\": 763.00\n    },\n    {\n      \"description\": \"Software licence, annual seat\",\n      \"quantity\": 10.0,\n      \"unit_price\": 153.24,\n      \"amount\": 1532.40\n    },\n    {\n      \"description\": \"Data migration (hours)\",\n      \"quantity\": 1.5,\n      \"unit_price\": 138.03,\n      \"amount\": 207.05\n    },\n    {\n      \"description\": \"Delivery and handling\",\n      \"quantity\": 12.0,\n      \"unit_price\": 32.19,\n      \"amount\": 386.28\n    },\n    {\n      \"description\": \"Wireless keyboard and mouse\",\n      \"quantity\": 12.0,\n      \"unit_price\": 50.36,\n      \"amount\": 604.32\n    }\n  ]\n}",
+    "stop_reason": "STOP"
+  },
+  "structured": true
+}

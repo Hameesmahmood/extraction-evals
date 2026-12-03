@@ -1,0 +1,51 @@
+{
+  "document": "0008",
+  "mode": "pdf",
+  "model": "claude-haiku-5-5",
+  "response": {
+    "data": {
+      "currency": "EUR",
+      "customer_name": "Juniper Supplies SAS",
+      "due_date": "2026-07-03",
+      "invoice_date": "2026-05-19",
+      "invoice_number": "26688",
+      "line_items": [
+        {
+          "amount": 1301.04,
+          "description": "Project management (hours)",
+          "quantity": 12,
+          "unit_price": 108.42
+        },
+        {
+          "amount": 344.34,
+          "description": "Delivery and handling",
+          "quantity": 9,
+          "unit_price": 38.26
+        },
+        {
+          "amount": 372.6,
+          "description": "A4 copy paper, box of 5 reams",
+          "quantity": 12,
+          "unit_price": 31.05
+        },
+        {
+          "amount": 517.4,
+          "description": "Consulting, senior engineer (hours)",
+          "quantity": 4,
+          "unit_price": 129.35
+        }
+      ],
+      "subtotal": 2535.38,
+      "tax": 507.08,
+      "total": 3042.46,
+      "vendor_name": "Oakridge Logistics SAS"
+    },
+    "input_tokens": 2648,
+    "latency_s": 2.437,
+    "output_tokens": 283,
+    "problem": "",
+    "raw": "{\"invoice_number\":\"26688\",\"invoice_date\":\"2026-05-19\",\"due_date\":\"2026-07-03\",\"vendor_name\":\"Oakridge Logistics SAS\",\"customer_name\":\"Juniper Supplies SAS\",\"currency\":\"EUR\",\"subtotal\":2535.38,\"tax\":507.08,\"total\":3042.46,\"line_items\":[{\"description\":\"Project management (hours)\",\"quantity\":12,\"unit_price\":108.42,\"amount\":1301.04},{\"description\":\"Delivery and handling\",\"quantity\":9,\"unit_price\":38.26,\"amount\":344.34},{\"description\":\"A4 copy paper, box of 5 reams\",\"quantity\":12,\"unit_price\":31.05,\"amount\":372.6},{\"description\":\"Consulting, senior engineer (hours)\",\"quantity\":4,\"unit_price\":129.35,\"amount\":517.4}]}",
+    "stop_reason": "end_turn"
+  },
+  "structured": true
+}

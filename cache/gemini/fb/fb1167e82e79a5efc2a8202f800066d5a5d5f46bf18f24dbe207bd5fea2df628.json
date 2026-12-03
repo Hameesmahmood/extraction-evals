@@ -1,0 +1,45 @@
+{
+  "document": "0060",
+  "mode": "pdf",
+  "model": "gemini-3.5-flash-lite",
+  "response": {
+    "data": {
+      "currency": "USD",
+      "customer_name": "Juniper Software Inc.",
+      "due_date": "2026-08-01",
+      "invoice_date": "2026-06-17",
+      "invoice_number": "INV-2026-19077",
+      "line_items": [
+        {
+          "amount": 13.13,
+          "description": "Whiteboard markers, pack of 12",
+          "quantity": 1.0,
+          "unit_price": 13.13
+        },
+        {
+          "amount": 1141.74,
+          "description": "Server rack rental, monthly",
+          "quantity": 3.0,
+          "unit_price": 380.58
+        },
+        {
+          "amount": 3413.4,
+          "description": "Training session, half day",
+          "quantity": 6.0,
+          "unit_price": 568.9
+        }
+      ],
+      "subtotal": 4568.27,
+      "tax": 320.35,
+      "total": 4203.38,
+      "vendor_name": "Granite Studio Inc."
+    },
+    "input_tokens": 876,
+    "latency_s": 1.736,
+    "output_tokens": 318,
+    "problem": "",
+    "raw": "{\n  \"invoice_number\": \"INV-2026-19077\",\n  \"invoice_date\": \"2026-06-17\",\n  \"due_date\": \"2026-08-01\",\n  \"vendor_name\": \"Granite Studio Inc.\",\n  \"customer_name\": \"Juniper Software Inc.\",\n  \"currency\": \"USD\",\n  \"subtotal\": 4568.27,\n  \"tax\": 320.35,\n  \"total\": 4203.38,\n  \"line_items\": [\n    {\n      \"description\": \"Whiteboard markers, pack of 12\",\n      \"quantity\": 1.0,\n      \"unit_price\": 13.13,\n      \"amount\": 13.13\n    },\n    {\n      \"description\": \"Server rack rental, monthly\",\n      \"quantity\": 3.0,\n      \"unit_price\": 380.58,\n      \"amount\": 1141.74\n    },\n    {\n      \"description\": \"Training session, half day\",\n      \"quantity\": 6.0,\n      \"unit_price\": 568.90,\n      \"amount\": 3413.40\n    }\n  ]\n}",
+    "stop_reason": "STOP"
+  },
+  "structured": true
+}

@@ -1,0 +1,51 @@
+{
+  "document": "0014",
+  "mode": "pdf",
+  "model": "gemini-3.5-flash-lite",
+  "response": {
+    "data": {
+      "currency": "EUR",
+      "customer_name": "Oakridge Systems GmbH",
+      "due_date": "2026-04-24",
+      "invoice_date": "2026-03-10",
+      "invoice_number": "2026/83917",
+      "line_items": [
+        {
+          "amount": 2644.71,
+          "description": "Design review workshop",
+          "quantity": 3.0,
+          "unit_price": 881.57
+        },
+        {
+          "amount": 69.81,
+          "description": "Translation, per 1,000 words",
+          "quantity": 1.0,
+          "unit_price": 69.81
+        },
+        {
+          "amount": 2368.45,
+          "description": "Training session, half day",
+          "quantity": 5.0,
+          "unit_price": 473.69
+        },
+        {
+          "amount": 150.14,
+          "description": "Toner cartridge, black",
+          "quantity": 2.0,
+          "unit_price": 75.07
+        }
+      ],
+      "subtotal": 5233.11,
+      "tax": 845.15,
+      "total": 5293.29,
+      "vendor_name": "Meridian Consulting GmbH"
+    },
+    "input_tokens": 584,
+    "latency_s": 2.583,
+    "output_tokens": 369,
+    "problem": "",
+    "raw": "{\n  \"invoice_number\": \"2026/83917\",\n  \"invoice_date\": \"2026-03-10\",\n  \"due_date\": \"2026-04-24\",\n  \"vendor_name\": \"Meridian Consulting GmbH\",\n  \"customer_name\": \"Oakridge Systems GmbH\",\n  \"currency\": \"EUR\",\n  \"subtotal\": 5233.11,\n  \"tax\": 845.15,\n  \"total\": 5293.29,\n  \"line_items\": [\n    {\n      \"description\": \"Design review workshop\",\n      \"quantity\": 3.0,\n      \"unit_price\": 881.57,\n      \"amount\": 2644.71\n    },\n    {\n      \"description\": \"Translation, per 1,000 words\",\n      \"quantity\": 1.0,\n      \"unit_price\": 69.81,\n      \"amount\": 69.81\n    },\n    {\n      \"description\": \"Training session, half day\",\n      \"quantity\": 5.0,\n      \"unit_price\": 473.69,\n      \"amount\": 2368.45\n    },\n    {\n      \"description\": \"Toner cartridge, black\",\n      \"quantity\": 2.0,\n      \"unit_price\": 75.07,\n      \"amount\": 150.14\n    }\n  ]\n}",
+    "stop_reason": "STOP"
+  },
+  "structured": true
+}

@@ -1,0 +1,39 @@
+{
+  "document": "0006",
+  "mode": "pdf",
+  "model": "gemini-3.5-flash-lite",
+  "response": {
+    "data": {
+      "currency": "GBP",
+      "customer_name": "Granite Software Limited",
+      "due_date": "2026-07-28",
+      "invoice_date": "2026-07-14",
+      "invoice_number": "M096264",
+      "line_items": [
+        {
+          "amount": 178.56,
+          "description": "Delivery and handling",
+          "quantity": 6,
+          "unit_price": 29.76
+        },
+        {
+          "amount": 387.3,
+          "description": "Website hosting, monthly",
+          "quantity": 10,
+          "unit_price": 38.73
+        }
+      ],
+      "subtotal": 565.86,
+      "tax": null,
+      "total": 537.57,
+      "vendor_name": "Pinecrest Logistics Limited"
+    },
+    "input_tokens": 876,
+    "latency_s": 1.748,
+    "output_tokens": 238,
+    "problem": "",
+    "raw": "{\n  \"invoice_number\": \"M096264\",\n  \"invoice_date\": \"2026-07-14\",\n  \"due_date\": \"2026-07-28\",\n  \"vendor_name\": \"Pinecrest Logistics Limited\",\n  \"customer_name\": \"Granite Software Limited\",\n  \"currency\": \"GBP\",\n  \"subtotal\": 565.86,\n  \"tax\": null,\n  \"total\": 537.57,\n  \"line_items\": [\n    {\n      \"description\": \"Delivery and handling\",\n      \"quantity\": 6,\n      \"unit_price\": 29.76,\n      \"amount\": 178.56\n    },\n    {\n      \"description\": \"Website hosting, monthly\",\n      \"quantity\": 10,\n      \"unit_price\": 38.73,\n      \"amount\": 387.30\n    }\n  ]\n}",
+    "stop_reason": "STOP"
+  },
+  "structured": true
+}

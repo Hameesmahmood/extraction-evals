@@ -1,0 +1,45 @@
+{
+  "document": "0081",
+  "mode": "pdf",
+  "model": "claude-sonnet-5-5",
+  "response": {
+    "data": {
+      "currency": "EUR",
+      "customer_name": "Bluebird Trading SARL",
+      "due_date": "2026-05-05",
+      "invoice_date": "2026-04-21",
+      "invoice_number": "INV-2026-94440",
+      "line_items": [
+        {
+          "amount": 564.9,
+          "description": "USB-C docking station",
+          "quantity": 6,
+          "unit_price": 94.15
+        },
+        {
+          "amount": 1614.72,
+          "description": "Data migration (hours)",
+          "quantity": 16,
+          "unit_price": 100.92
+        },
+        {
+          "amount": 1721.74,
+          "description": "Design review workshop",
+          "quantity": 2,
+          "unit_price": 860.87
+        }
+      ],
+      "subtotal": 3901.36,
+      "tax": 663.23,
+      "total": 3979.39,
+      "vendor_name": "Willow Print Works SARL"
+    },
+    "input_tokens": 2731,
+    "latency_s": 2.927,
+    "output_tokens": 236,
+    "problem": "",
+    "raw": "{\"invoice_number\":\"INV-2026-94440\",\"invoice_date\":\"2026-04-21\",\"due_date\":\"2026-05-05\",\"vendor_name\":\"Willow Print Works SARL\",\"customer_name\":\"Bluebird Trading SARL\",\"currency\":\"EUR\",\"subtotal\":3901.36,\"tax\":663.23,\"total\":3979.39,\"line_items\":[{\"description\":\"USB-C docking station\",\"quantity\":6,\"unit_price\":94.15,\"amount\":564.9},{\"description\":\"Data migration (hours)\",\"quantity\":16,\"unit_price\":100.92,\"amount\":1614.72},{\"description\":\"Design review workshop\",\"quantity\":2,\"unit_price\":860.87,\"amount\":1721.74}]}",
+    "stop_reason": "end_turn"
+  },
+  "structured": true
+}

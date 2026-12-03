@@ -1,0 +1,63 @@
+{
+  "document": "0006",
+  "mode": "pdf",
+  "model": "gemini-3.5-flash-lite",
+  "response": {
+    "data": {
+      "currency": "GBP",
+      "customer_name": "Bluebird Software Limited",
+      "due_date": "2026-07-05",
+      "invoice_date": "2026-05-21",
+      "invoice_number": "75744",
+      "line_items": [
+        {
+          "amount": 3450.72,
+          "description": "Training session, half day",
+          "quantity": 6,
+          "unit_price": 575.12
+        },
+        {
+          "amount": 3983.87,
+          "description": "Server rack rental, monthly",
+          "quantity": 11,
+          "unit_price": 362.17
+        },
+        {
+          "amount": 343.28,
+          "description": "Data migration (hours)",
+          "quantity": 4,
+          "unit_price": 85.82
+        },
+        {
+          "amount": 4191.24,
+          "description": "Software licence, annual seat",
+          "quantity": 12,
+          "unit_price": 349.27
+        },
+        {
+          "amount": 158.61,
+          "description": "Website hosting, monthly",
+          "quantity": 3,
+          "unit_price": 52.87
+        },
+        {
+          "amount": 901.67,
+          "description": "Translation, per 1,000 words",
+          "quantity": 7,
+          "unit_price": 128.81
+        }
+      ],
+      "subtotal": 13029.39,
+      "tax": 2605.88,
+      "total": 15635.27,
+      "vendor_name": "Granite Studio Ltd"
+    },
+    "input_tokens": 584,
+    "latency_s": 2.385,
+    "output_tokens": 469,
+    "problem": "",
+    "raw": "{\n  \"invoice_number\": \"75744\",\n  \"invoice_date\": \"2026-05-21\",\n  \"due_date\": \"2026-07-05\",\n  \"vendor_name\": \"Granite Studio Ltd\",\n  \"customer_name\": \"Bluebird Software Limited\",\n  \"currency\": \"GBP\",\n  \"subtotal\": 13029.39,\n  \"tax\": 2605.88,\n  \"total\": 15635.27,\n  \"line_items\": [\n    {\n      \"description\": \"Training session, half day\",\n      \"quantity\": 6,\n      \"unit_price\": 575.12,\n      \"amount\": 3450.72\n    },\n    {\n      \"description\": \"Server rack rental, monthly\",\n      \"quantity\": 11,\n      \"unit_price\": 362.17,\n      \"amount\": 3983.87\n    },\n    {\n      \"description\": \"Data migration (hours)\",\n      \"quantity\": 4,\n      \"unit_price\": 85.82,\n      \"amount\": 343.28\n    },\n    {\n      \"description\": \"Software licence, annual seat\",\n      \"quantity\": 12,\n      \"unit_price\": 349.27,\n      \"amount\": 4191.24\n    },\n    {\n      \"description\": \"Website hosting, monthly\",\n      \"quantity\": 3,\n      \"unit_price\": 52.87,\n      \"amount\": 158.61\n    },\n    {\n      \"description\": \"Translation, per 1,000 words\",\n      \"quantity\": 7,\n      \"unit_price\": 128.81,\n      \"amount\": 901.67\n    }\n  ]\n}",
+    "stop_reason": "STOP"
+  },
+  "structured": true
+}

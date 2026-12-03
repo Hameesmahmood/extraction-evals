@@ -1,0 +1,51 @@
+{
+  "document": "0043",
+  "mode": "pdf",
+  "model": "gemini-3.5-flash-lite",
+  "response": {
+    "data": {
+      "currency": "GBP",
+      "customer_name": "Brightwater Consulting Ltd",
+      "due_date": "2026-07-05",
+      "invoice_date": "2026-05-06",
+      "invoice_number": "INV-2026-52530",
+      "line_items": [
+        {
+          "amount": 5781.16,
+          "description": "Training session, half day",
+          "quantity": 11,
+          "unit_price": 525.56
+        },
+        {
+          "amount": 3424.5,
+          "description": "Server rack rental, monthly",
+          "quantity": 9,
+          "unit_price": 380.5
+        },
+        {
+          "amount": 326.16,
+          "description": "Delivery and handling",
+          "quantity": 9,
+          "unit_price": 36.24
+        },
+        {
+          "amount": 1509.6,
+          "description": "Data migration (hours)",
+          "quantity": 16,
+          "unit_price": 94.35
+        }
+      ],
+      "subtotal": 11041.42,
+      "tax": 2097.87,
+      "total": 12587.22,
+      "vendor_name": "Redwood Engineering Ltd"
+    },
+    "input_tokens": 876,
+    "latency_s": 1.754,
+    "output_tokens": 285,
+    "problem": "",
+    "raw": "{\"invoice_number\": \"INV-2026-52530\", \"invoice_date\": \"2026-05-06\", \"due_date\": \"2026-07-05\", \"vendor_name\": \"Redwood Engineering Ltd\", \"customer_name\": \"Brightwater Consulting Ltd\", \"currency\": \"GBP\", \"subtotal\": 11041.42, \"tax\": 2097.87, \"total\": 12587.22, \"line_items\": [{\"description\": \"Training session, half day\", \"quantity\": 11, \"unit_price\": 525.56, \"amount\": 5781.16}, {\"description\": \"Server rack rental, monthly\", \"quantity\": 9, \"unit_price\": 380.50, \"amount\": 3424.50}, {\"description\": \"Delivery and handling\", \"quantity\": 9, \"unit_price\": 36.24, \"amount\": 326.16}, {\"description\": \"Data migration (hours)\", \"quantity\": 16, \"unit_price\": 94.35, \"amount\": 1509.60}]}",
+    "stop_reason": "STOP"
+  },
+  "structured": true
+}

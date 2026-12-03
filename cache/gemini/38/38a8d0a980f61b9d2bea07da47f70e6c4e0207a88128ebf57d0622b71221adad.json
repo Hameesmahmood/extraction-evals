@@ -1,0 +1,51 @@
+{
+  "document": "0106",
+  "mode": "pdf",
+  "model": "gemini-3.5-flash-lite",
+  "response": {
+    "data": {
+      "currency": "USD",
+      "customer_name": "Juniper Supplies LLC",
+      "due_date": "2026-08-05",
+      "invoice_date": "2026-07-06",
+      "invoice_number": "B082780",
+      "line_items": [
+        {
+          "amount": 970.56,
+          "description": "27-inch monitor",
+          "quantity": 4,
+          "unit_price": 242.64
+        },
+        {
+          "amount": 1093.56,
+          "description": "Project management (hours)",
+          "quantity": 12,
+          "unit_price": 91.13
+        },
+        {
+          "amount": 2822.4,
+          "description": "Training session, half day",
+          "quantity": 8,
+          "unit_price": 352.8
+        },
+        {
+          "amount": 1597.2,
+          "description": "USB-C docking station",
+          "quantity": 8,
+          "unit_price": 199.65
+        }
+      ],
+      "subtotal": 6483.72,
+      "tax": null,
+      "total": 6483.72,
+      "vendor_name": "Copperline Print Works LLC"
+    },
+    "input_tokens": 584,
+    "latency_s": 2.201,
+    "output_tokens": 353,
+    "problem": "",
+    "raw": "{\n  \"invoice_number\": \"B082780\",\n  \"invoice_date\": \"2026-07-06\",\n  \"due_date\": \"2026-08-05\",\n  \"vendor_name\": \"Copperline Print Works LLC\",\n  \"customer_name\": \"Juniper Supplies LLC\",\n  \"currency\": \"USD\",\n  \"subtotal\": 6483.72,\n  \"tax\": null,\n  \"total\": 6483.72,\n  \"line_items\": [\n    {\n      \"description\": \"27-inch monitor\",\n      \"quantity\": 4,\n      \"unit_price\": 242.64,\n      \"amount\": 970.56\n    },\n    {\n      \"description\": \"Project management (hours)\",\n      \"quantity\": 12,\n      \"unit_price\": 91.13,\n      \"amount\": 1093.56\n    },\n    {\n      \"description\": \"Training session, half day\",\n      \"quantity\": 8,\n      \"unit_price\": 352.80,\n      \"amount\": 2822.40\n    },\n    {\n      \"description\": \"USB-C docking station\",\n      \"quantity\": 8,\n      \"unit_price\": 199.65,\n      \"amount\": 1597.20\n    }\n  ]\n}",
+    "stop_reason": "STOP"
+  },
+  "structured": true
+}

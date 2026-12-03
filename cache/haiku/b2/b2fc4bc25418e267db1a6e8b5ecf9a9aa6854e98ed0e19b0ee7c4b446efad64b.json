@@ -1,0 +1,39 @@
+{
+  "document": "0116",
+  "mode": "pdf",
+  "model": "claude-haiku-5-5",
+  "response": {
+    "data": {
+      "currency": "EUR",
+      "customer_name": "Brightwater Software GmbH",
+      "due_date": "2026-06-14",
+      "invoice_date": "2026-05-15",
+      "invoice_number": "INV-2026-78620",
+      "line_items": [
+        {
+          "amount": 385.94,
+          "description": "Software licence, annual seat",
+          "quantity": 1,
+          "unit_price": 385.94
+        },
+        {
+          "amount": 695.75,
+          "description": "Translation, per 1,000 words",
+          "quantity": 5,
+          "unit_price": 139.15
+        }
+      ],
+      "subtotal": 1081.69,
+      "tax": null,
+      "total": 1081.69,
+      "vendor_name": "Silverline Studio GmbH"
+    },
+    "input_tokens": 3041,
+    "latency_s": 2.272,
+    "output_tokens": 202,
+    "problem": "",
+    "raw": "{\"invoice_number\":\"INV-2026-78620\",\"invoice_date\":\"2026-05-15\",\"due_date\":\"2026-06-14\",\"vendor_name\":\"Silverline Studio GmbH\",\"customer_name\":\"Brightwater Software GmbH\",\"currency\":\"EUR\",\"subtotal\":1081.69,\"tax\":null,\"total\":1081.69,\"line_items\":[{\"description\":\"Software licence, annual seat\",\"quantity\":1,\"unit_price\":385.94,\"amount\":385.94},{\"description\":\"Translation, per 1,000 words\",\"quantity\":5,\"unit_price\":139.15,\"amount\":695.75}]}",
+    "stop_reason": "end_turn"
+  },
+  "structured": true
+}

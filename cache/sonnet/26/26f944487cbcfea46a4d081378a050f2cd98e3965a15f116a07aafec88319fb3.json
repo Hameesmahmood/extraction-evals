@@ -1,0 +1,33 @@
+{
+  "document": "0024",
+  "mode": "pdf",
+  "model": "claude-sonnet-5-5",
+  "response": {
+    "data": {
+      "currency": "EUR",
+      "customer_name": "Redwood Analytics GmbH",
+      "due_date": "2026-05-10",
+      "invoice_date": "2026-03-11",
+      "invoice_number": "58724",
+      "line_items": [
+        {
+          "amount": 61.86,
+          "description": "A4 copy paper, box of 5 reams",
+          "quantity": 2,
+          "unit_price": 30.93
+        }
+      ],
+      "subtotal": 61.86,
+      "tax": 11.75,
+      "total": 73.61,
+      "vendor_name": "Harbor Consulting GmbH"
+    },
+    "input_tokens": 3016,
+    "latency_s": 2.565,
+    "output_tokens": 163,
+    "problem": "",
+    "raw": "{\"invoice_number\":\"58724\",\"invoice_date\":\"2026-03-11\",\"due_date\":\"2026-05-10\",\"vendor_name\":\"Harbor Consulting GmbH\",\"customer_name\":\"Redwood Analytics GmbH\",\"currency\":\"EUR\",\"subtotal\":61.86,\"tax\":11.75,\"total\":73.61,\"line_items\":[{\"description\":\"A4 copy paper, box of 5 reams\",\"quantity\":2,\"unit_price\":30.93,\"amount\":61.86}]}",
+    "stop_reason": "end_turn"
+  },
+  "structured": true
+}

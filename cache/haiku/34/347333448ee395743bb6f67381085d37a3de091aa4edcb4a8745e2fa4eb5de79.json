@@ -1,0 +1,45 @@
+{
+  "document": "0055",
+  "mode": "pdf",
+  "model": "claude-haiku-5-5",
+  "response": {
+    "data": {
+      "currency": "USD",
+      "customer_name": "Granite Labs LLC",
+      "due_date": "2026-10-24",
+      "invoice_date": "2026-10-10",
+      "invoice_number": "INV-2026-55929",
+      "line_items": [
+        {
+          "amount": 705.69,
+          "description": "Wireless keyboard and mouse",
+          "quantity": 9,
+          "unit_price": 78.41
+        },
+        {
+          "amount": 577.5,
+          "description": "Laptop stand, aluminium",
+          "quantity": 11,
+          "unit_price": 52.5
+        },
+        {
+          "amount": 766.3,
+          "description": "Office chair, ergonomic",
+          "quantity": 2,
+          "unit_price": 383.15
+        }
+      ],
+      "subtotal": 2049.49,
+      "tax": 169.08,
+      "total": 2218.57,
+      "vendor_name": "Redwood Labs Inc."
+    },
+    "input_tokens": 2630,
+    "latency_s": 1.602,
+    "output_tokens": 244,
+    "problem": "",
+    "raw": "{\"invoice_number\":\"INV-2026-55929\",\"invoice_date\":\"2026-10-10\",\"due_date\":\"2026-10-24\",\"vendor_name\":\"Redwood Labs Inc.\",\"customer_name\":\"Granite Labs LLC\",\"currency\":\"USD\",\"subtotal\":2049.49,\"tax\":169.08,\"total\":2218.57,\"line_items\":[{\"description\":\"Wireless keyboard and mouse\",\"quantity\":9,\"unit_price\":78.41,\"amount\":705.69},{\"description\":\"Laptop stand, aluminium\",\"quantity\":11,\"unit_price\":52.5,\"amount\":577.5},{\"description\":\"Office chair, ergonomic\",\"quantity\":2,\"unit_price\":383.15,\"amount\":766.3}]}",
+    "stop_reason": "end_turn"
+  },
+  "structured": true
+}

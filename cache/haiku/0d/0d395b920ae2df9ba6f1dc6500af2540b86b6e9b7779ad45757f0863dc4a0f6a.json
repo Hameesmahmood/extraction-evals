@@ -1,0 +1,45 @@
+{
+  "document": "0030",
+  "mode": "pdf",
+  "model": "claude-haiku-5-5",
+  "response": {
+    "data": {
+      "currency": "EUR",
+      "customer_name": "Brightwater Software GmbH",
+      "due_date": "2026-11-11",
+      "invoice_date": "2026-10-12",
+      "invoice_number": "48457",
+      "line_items": [
+        {
+          "amount": 95.91,
+          "description": "Laptop stand, aluminium",
+          "quantity": 3,
+          "unit_price": 31.97
+        },
+        {
+          "amount": 63.95,
+          "description": "Whiteboard markers, pack of 12",
+          "quantity": 5,
+          "unit_price": 12.79
+        },
+        {
+          "amount": 274.8,
+          "description": "27-inch monitor",
+          "quantity": 1,
+          "unit_price": 274.8
+        }
+      ],
+      "subtotal": 434.66,
+      "tax": 74.33,
+      "total": 465.52,
+      "vendor_name": "Oakridge Outfitters GmbH"
+    },
+    "input_tokens": 2393,
+    "latency_s": 1.598,
+    "output_tokens": 328,
+    "problem": "",
+    "raw": "```json\n{\n  \"invoice_number\": \"48457\",\n  \"invoice_date\": \"2026-10-12\",\n  \"due_date\": \"2026-11-11\",\n  \"vendor_name\": \"Oakridge Outfitters GmbH\",\n  \"customer_name\": \"Brightwater Software GmbH\",\n  \"currency\": \"EUR\",\n  \"subtotal\": 434.66,\n  \"tax\": 74.33,\n  \"total\": 465.52,\n  \"line_items\": [\n    {\n      \"description\": \"Laptop stand, aluminium\",\n      \"quantity\": 3,\n      \"unit_price\": 31.97,\n      \"amount\": 95.91\n    },\n    {\n      \"description\": \"Whiteboard markers, pack of 12\",\n      \"quantity\": 5,\n      \"unit_price\": 12.79,\n      \"amount\": 63.95\n    },\n    {\n      \"description\": \"27-inch monitor\",\n      \"quantity\": 1,\n      \"unit_price\": 274.80,\n      \"amount\": 274.80\n    }\n  ]\n}\n```",
+    "stop_reason": "end_turn"
+  },
+  "structured": false
+}

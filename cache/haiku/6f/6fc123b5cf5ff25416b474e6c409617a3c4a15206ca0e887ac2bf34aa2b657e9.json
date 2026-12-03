@@ -1,0 +1,33 @@
+{
+  "document": "0027",
+  "mode": "pdf",
+  "model": "claude-haiku-5-5",
+  "response": {
+    "data": {
+      "currency": "EUR",
+      "customer_name": "Willow Supplies GmbH",
+      "due_date": null,
+      "invoice_date": "2026-01-02",
+      "invoice_number": "61753",
+      "line_items": [
+        {
+          "amount": 131.51,
+          "description": "Project management (hours)",
+          "quantity": 1.5,
+          "unit_price": 87.67
+        }
+      ],
+      "subtotal": 131.51,
+      "tax": 24.99,
+      "total": 156.5,
+      "vendor_name": "Northwind Logistics GmbH"
+    },
+    "input_tokens": 2154,
+    "latency_s": 1.866,
+    "output_tokens": 205,
+    "problem": "",
+    "raw": "```json\n{\n  \"invoice_number\": \"61753\",\n  \"invoice_date\": \"2026-01-02\",\n  \"due_date\": null,\n  \"vendor_name\": \"Northwind Logistics GmbH\",\n  \"customer_name\": \"Willow Supplies GmbH\",\n  \"currency\": \"EUR\",\n  \"subtotal\": 131.51,\n  \"tax\": 24.99,\n  \"total\": 156.50,\n  \"line_items\": [\n    {\n      \"description\": \"Project management (hours)\",\n      \"quantity\": 1.5,\n      \"unit_price\": 87.67,\n      \"amount\": 131.51\n    }\n  ]\n}\n```",
+    "stop_reason": "end_turn"
+  },
+  "structured": false
+}

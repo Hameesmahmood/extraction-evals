@@ -1,0 +1,51 @@
+{
+  "document": "0009",
+  "mode": "pdf",
+  "model": "claude-haiku-5-5",
+  "response": {
+    "data": {
+      "currency": "USD",
+      "customer_name": "Redwood Trading Inc.",
+      "due_date": "2026-04-10",
+      "invoice_date": "2026-02-09",
+      "invoice_number": "INV-2026-80563",
+      "line_items": [
+        {
+          "amount": 1455.84,
+          "description": "Consulting, senior engineer (hours)",
+          "quantity": 12,
+          "unit_price": 121.32
+        },
+        {
+          "amount": 1060.52,
+          "description": "Server rack rental, monthly",
+          "quantity": 4,
+          "unit_price": 265.13
+        },
+        {
+          "amount": 531.28,
+          "description": "Laptop stand, aluminium",
+          "quantity": 8,
+          "unit_price": 66.41
+        },
+        {
+          "amount": 3538.92,
+          "description": "27-inch monitor",
+          "quantity": 12,
+          "unit_price": 294.91
+        }
+      ],
+      "subtotal": 6586.56,
+      "tax": 543.39,
+      "total": 7129.95,
+      "vendor_name": "Willow Labs Inc."
+    },
+    "input_tokens": 3055,
+    "latency_s": 1.591,
+    "output_tokens": 287,
+    "problem": "",
+    "raw": "{\"invoice_number\":\"INV-2026-80563\",\"invoice_date\":\"2026-02-09\",\"due_date\":\"2026-04-10\",\"vendor_name\":\"Willow Labs Inc.\",\"customer_name\":\"Redwood Trading Inc.\",\"currency\":\"USD\",\"subtotal\":6586.56,\"tax\":543.39,\"total\":7129.95,\"line_items\":[{\"description\":\"Consulting, senior engineer (hours)\",\"quantity\":12,\"unit_price\":121.32,\"amount\":1455.84},{\"description\":\"Server rack rental, monthly\",\"quantity\":4,\"unit_price\":265.13,\"amount\":1060.52},{\"description\":\"Laptop stand, aluminium\",\"quantity\":8,\"unit_price\":66.41,\"amount\":531.28},{\"description\":\"27-inch monitor\",\"quantity\":12,\"unit_price\":294.91,\"amount\":3538.92}]}",
+    "stop_reason": "end_turn"
+  },
+  "structured": true
+}

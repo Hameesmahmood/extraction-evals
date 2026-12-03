@@ -1,0 +1,57 @@
+{
+  "document": "0054",
+  "mode": "pdf",
+  "model": "claude-haiku-5-5",
+  "response": {
+    "data": {
+      "currency": "CAD",
+      "customer_name": "Coppertine Software Inc.",
+      "due_date": "2026-06-10",
+      "invoice_date": "2026-05-11",
+      "invoice_number": "INV-2026-58767",
+      "line_items": [
+        {
+          "amount": 3865.6,
+          "description": "Office chair, ergonomic",
+          "quantity": 10,
+          "unit_price": 386.56
+        },
+        {
+          "amount": 331.04,
+          "description": "Toner cartridge, black",
+          "quantity": 4,
+          "unit_price": 82.76
+        },
+        {
+          "amount": 836.22,
+          "description": "Translation, per 1,000 words",
+          "quantity": 7,
+          "unit_price": 119.46
+        },
+        {
+          "amount": 158.55,
+          "description": "A4 copy paper, box of 5 reams",
+          "quantity": 7,
+          "unit_price": 22.65
+        },
+        {
+          "amount": 91.14,
+          "description": "Whiteboard markers, pack of 12",
+          "quantity": 6,
+          "unit_price": 15.19
+        }
+      ],
+      "subtotal": 5282.55,
+      "tax": 618.06,
+      "total": 5372.35,
+      "vendor_name": "Brightwater Studio Inc."
+    },
+    "input_tokens": 2731,
+    "latency_s": 1.784,
+    "output_tokens": 335,
+    "problem": "",
+    "raw": "{\"invoice_number\":\"INV-2026-58767\",\"invoice_date\":\"2026-05-11\",\"due_date\":\"2026-06-10\",\"vendor_name\":\"Brightwater Studio Inc.\",\"customer_name\":\"Coppertine Software Inc.\",\"currency\":\"CAD\",\"subtotal\":5282.55,\"tax\":618.06,\"total\":5372.35,\"line_items\":[{\"description\":\"Office chair, ergonomic\",\"quantity\":10,\"unit_price\":386.56,\"amount\":3865.60},{\"description\":\"Toner cartridge, black\",\"quantity\":4,\"unit_price\":82.76,\"amount\":331.04},{\"description\":\"Translation, per 1,000 words\",\"quantity\":7,\"unit_price\":119.46,\"amount\":836.22},{\"description\":\"A4 copy paper, box of 5 reams\",\"quantity\":7,\"unit_price\":22.65,\"amount\":158.55},{\"description\":\"Whiteboard markers, pack of 12\",\"quantity\":6,\"unit_price\":15.19,\"amount\":91.14}]}",
+    "stop_reason": "end_turn"
+  },
+  "structured": true
+}

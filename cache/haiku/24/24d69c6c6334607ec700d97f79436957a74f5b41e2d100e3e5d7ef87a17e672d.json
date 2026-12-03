@@ -1,0 +1,33 @@
+{
+  "document": "0071",
+  "mode": "text",
+  "model": "claude-haiku-5-5",
+  "response": {
+    "data": {
+      "currency": "EUR",
+      "customer_name": "Oakridge Consulting GmbH",
+      "due_date": "2026-01-26",
+      "invoice_date": "2026-01-12",
+      "invoice_number": "78044",
+      "line_items": [
+        {
+          "amount": 10.77,
+          "description": "Whiteboard markers, pack of 12",
+          "quantity": 1,
+          "unit_price": 10.77
+        }
+      ],
+      "subtotal": 10.77,
+      "tax": 2.05,
+      "total": 12.82,
+      "vendor_name": "Tidewater Software GmbH"
+    },
+    "input_tokens": 1360,
+    "latency_s": 2.179,
+    "output_tokens": 175,
+    "problem": "",
+    "raw": "{\"invoice_number\": \"78044\", \"invoice_date\": \"2026-01-12\", \"due_date\": \"2026-01-26\", \"vendor_name\": \"Tidewater Software GmbH\", \"customer_name\": \"Oakridge Consulting GmbH\", \"currency\": \"EUR\", \"subtotal\": 10.77, \"tax\": 2.05, \"total\": 12.82, \"line_items\": [{\"description\": \"Whiteboard markers, pack of 12\", \"quantity\": 1, \"unit_price\": 10.77, \"amount\": 10.77}]}",
+    "stop_reason": "end_turn"
+  },
+  "structured": true
+}

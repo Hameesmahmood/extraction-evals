@@ -1,0 +1,33 @@
+{
+  "document": "0024",
+  "mode": "pdf",
+  "model": "gemini-3.5-flash-lite",
+  "response": {
+    "data": {
+      "currency": "EUR",
+      "customer_name": "Redwood Analytics GmbH",
+      "due_date": "2026-05-10",
+      "invoice_date": "2026-03-11",
+      "invoice_number": "58724",
+      "line_items": [
+        {
+          "amount": 61.86,
+          "description": "A4 copy paper, box of 5 reams",
+          "quantity": 2.0,
+          "unit_price": 30.93
+        }
+      ],
+      "subtotal": 61.86,
+      "tax": 11.75,
+      "total": 73.61,
+      "vendor_name": "Harbor Consulting GmbH"
+    },
+    "input_tokens": 876,
+    "latency_s": 1.819,
+    "output_tokens": 196,
+    "problem": "",
+    "raw": "{\n  \"invoice_number\": \"58724\",\n  \"invoice_date\": \"2026-03-11\",\n  \"due_date\": \"2026-05-10\",\n  \"vendor_name\": \"Harbor Consulting GmbH\",\n  \"customer_name\": \"Redwood Analytics GmbH\",\n  \"currency\": \"EUR\",\n  \"subtotal\": 61.86,\n  \"tax\": 11.75,\n  \"total\": 73.61,\n  \"line_items\": [\n    {\n      \"description\": \"A4 copy paper, box of 5 reams\",\n      \"quantity\": 2.0,\n      \"unit_price\": 30.93,\n      \"amount\": 61.86\n    }\n  ]\n}",
+    "stop_reason": "STOP"
+  },
+  "structured": true
+}

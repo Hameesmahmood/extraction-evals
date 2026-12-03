@@ -1,0 +1,51 @@
+{
+  "document": "0092",
+  "mode": "pdf",
+  "model": "gemini-3.5-flash-lite",
+  "response": {
+    "data": {
+      "currency": "CAD",
+      "customer_name": "Northwind Analytics Inc.",
+      "due_date": "2026-09-28",
+      "invoice_date": "2026-08-14",
+      "invoice_number": "B025145",
+      "line_items": [
+        {
+          "amount": 19.36,
+          "description": "Shipping cartons, bundle of 25",
+          "quantity": 1.0,
+          "unit_price": 19.36
+        },
+        {
+          "amount": 931.28,
+          "description": "Consulting, senior engineer (hours)",
+          "quantity": 7.5,
+          "unit_price": 124.17
+        },
+        {
+          "amount": 333.28,
+          "description": "Translation, per 1,000 words",
+          "quantity": 4.0,
+          "unit_price": 83.32
+        },
+        {
+          "amount": 63.06,
+          "description": "Website hosting, monthly",
+          "quantity": 3.0,
+          "unit_price": 21.02
+        }
+      ],
+      "subtotal": 1346.98,
+      "tax": 175.11,
+      "total": 1522.09,
+      "vendor_name": "Lakeside Analytics Ltd."
+    },
+    "input_tokens": 584,
+    "latency_s": 2.89,
+    "output_tokens": 369,
+    "problem": "",
+    "raw": "{\n  \"invoice_number\": \"B025145\",\n  \"invoice_date\": \"2026-08-14\",\n  \"due_date\": \"2026-09-28\",\n  \"vendor_name\": \"Lakeside Analytics Ltd.\",\n  \"customer_name\": \"Northwind Analytics Inc.\",\n  \"currency\": \"CAD\",\n  \"subtotal\": 1346.98,\n  \"tax\": 175.11,\n  \"total\": 1522.09,\n  \"line_items\": [\n    {\n      \"description\": \"Shipping cartons, bundle of 25\",\n      \"quantity\": 1.0,\n      \"unit_price\": 19.36,\n      \"amount\": 19.36\n    },\n    {\n      \"description\": \"Consulting, senior engineer (hours)\",\n      \"quantity\": 7.5,\n      \"unit_price\": 124.17,\n      \"amount\": 931.28\n    },\n    {\n      \"description\": \"Translation, per 1,000 words\",\n      \"quantity\": 4.0,\n      \"unit_price\": 83.32,\n      \"amount\": 333.28\n    },\n    {\n      \"description\": \"Website hosting, monthly\",\n      \"quantity\": 3.0,\n      \"unit_price\": 21.02,\n      \"amount\": 63.06\n    }\n  ]\n}",
+    "stop_reason": "STOP"
+  },
+  "structured": true
+}

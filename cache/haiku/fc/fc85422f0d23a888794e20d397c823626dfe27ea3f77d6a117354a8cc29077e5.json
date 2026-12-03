@@ -1,0 +1,51 @@
+{
+  "document": "0070",
+  "mode": "pdf",
+  "model": "claude-haiku-5-5",
+  "response": {
+    "data": {
+      "currency": "EUR",
+      "customer_name": "Granite Logistics SAS",
+      "due_date": "2026-02-08",
+      "invoice_date": "2026-01-25",
+      "invoice_number": "INV-2026-49304",
+      "line_items": [
+        {
+          "amount": 706.68,
+          "description": "Laptop stand, aluminium",
+          "quantity": 12,
+          "unit_price": 58.89
+        },
+        {
+          "amount": 791.25,
+          "description": "Data migration (hours)",
+          "quantity": 7.5,
+          "unit_price": 105.5
+        },
+        {
+          "amount": 894.69,
+          "description": "Translation, per 1,000 words",
+          "quantity": 9,
+          "unit_price": 99.41
+        },
+        {
+          "amount": 42.36,
+          "description": "Delivery and handling",
+          "quantity": 1,
+          "unit_price": 42.36
+        }
+      ],
+      "subtotal": 2434.98,
+      "tax": 487.0,
+      "total": 2921.98,
+      "vendor_name": "Pinecrest Print Works SAS"
+    },
+    "input_tokens": 2340,
+    "latency_s": 1.873,
+    "output_tokens": 284,
+    "problem": "",
+    "raw": "{\"invoice_number\":\"INV-2026-49304\",\"invoice_date\":\"2026-01-25\",\"due_date\":\"2026-02-08\",\"vendor_name\":\"Pinecrest Print Works SAS\",\"customer_name\":\"Granite Logistics SAS\",\"currency\":\"EUR\",\"subtotal\":2434.98,\"tax\":487.00,\"total\":2921.98,\"line_items\":[{\"description\":\"Laptop stand, aluminium\",\"quantity\":12,\"unit_price\":58.89,\"amount\":706.68},{\"description\":\"Data migration (hours)\",\"quantity\":7.5,\"unit_price\":105.50,\"amount\":791.25},{\"description\":\"Translation, per 1,000 words\",\"quantity\":9,\"unit_price\":99.41,\"amount\":894.69},{\"description\":\"Delivery and handling\",\"quantity\":1,\"unit_price\":42.36,\"amount\":42.36}]}",
+    "stop_reason": "end_turn"
+  },
+  "structured": true
+}

@@ -1,0 +1,51 @@
+{
+  "document": "0082",
+  "mode": "pdf",
+  "model": "gemini-3.5-flash-lite",
+  "response": {
+    "data": {
+      "currency": "CAD",
+      "customer_name": "Granite Analytics Ltd.",
+      "due_date": "2026-03-24",
+      "invoice_date": "2026-01-23",
+      "invoice_number": "INV-2026-15289",
+      "line_items": [
+        {
+          "amount": 163.13,
+          "description": "Delivery and handling",
+          "quantity": 11,
+          "unit_price": 14.83
+        },
+        {
+          "amount": 337.71,
+          "description": "USB-C docking station",
+          "quantity": 3,
+          "unit_price": 112.57
+        },
+        {
+          "amount": 131.6,
+          "description": "Data migration (hours)",
+          "quantity": 1.5,
+          "unit_price": 87.73
+        },
+        {
+          "amount": 2507.68,
+          "description": "Consulting, senior engineer (hours)",
+          "quantity": 16,
+          "unit_price": 156.73
+        }
+      ],
+      "subtotal": 3140.12,
+      "tax": 408.22,
+      "total": 3548.34,
+      "vendor_name": "Copperline Software Inc."
+    },
+    "input_tokens": 584,
+    "latency_s": 1.934,
+    "output_tokens": 363,
+    "problem": "",
+    "raw": "{\n  \"invoice_number\": \"INV-2026-15289\",\n  \"invoice_date\": \"2026-01-23\",\n  \"due_date\": \"2026-03-24\",\n  \"vendor_name\": \"Copperline Software Inc.\",\n  \"customer_name\": \"Granite Analytics Ltd.\",\n  \"currency\": \"CAD\",\n  \"subtotal\": 3140.12,\n  \"tax\": 408.22,\n  \"total\": 3548.34,\n  \"line_items\": [\n    {\n      \"description\": \"Delivery and handling\",\n      \"quantity\": 11,\n      \"unit_price\": 14.83,\n      \"amount\": 163.13\n    },\n    {\n      \"description\": \"USB-C docking station\",\n      \"quantity\": 3,\n      \"unit_price\": 112.57,\n      \"amount\": 337.71\n    },\n    {\n      \"description\": \"Data migration (hours)\",\n      \"quantity\": 1.5,\n      \"unit_price\": 87.73,\n      \"amount\": 131.60\n    },\n    {\n      \"description\": \"Consulting, senior engineer (hours)\",\n      \"quantity\": 16,\n      \"unit_price\": 156.73,\n      \"amount\": 2507.68\n    }\n  ]\n}",
+    "stop_reason": "STOP"
+  },
+  "structured": true
+}

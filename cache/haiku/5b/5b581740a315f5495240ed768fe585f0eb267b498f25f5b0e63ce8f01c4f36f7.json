@@ -1,0 +1,57 @@
+{
+  "document": "0020",
+  "mode": "pdf",
+  "model": "claude-haiku-5-5",
+  "response": {
+    "data": {
+      "currency": "EUR",
+      "customer_name": "Oakridge Consulting SAS",
+      "due_date": "2026-08-24",
+      "invoice_date": "2026-07-10",
+      "invoice_number": "INV-2026-47798",
+      "line_items": [
+        {
+          "amount": 878.5,
+          "description": "Translation, per 1,000 words",
+          "quantity": 10,
+          "unit_price": 87.85
+        },
+        {
+          "amount": 4.4,
+          "description": "Cat6 network cable, 3 m",
+          "quantity": 1,
+          "unit_price": 4.4
+        },
+        {
+          "amount": 133.98,
+          "description": "Whiteboard markers, pack of 12",
+          "quantity": 11,
+          "unit_price": 12.18
+        },
+        {
+          "amount": 3427.13,
+          "description": "Design review workshop",
+          "quantity": 7,
+          "unit_price": 489.59
+        },
+        {
+          "amount": 313.49,
+          "description": "27-inch monitor",
+          "quantity": 1,
+          "unit_price": 313.49
+        }
+      ],
+      "subtotal": 4757.5,
+      "tax": 951.5,
+      "total": 5709.0,
+      "vendor_name": "Lakeside Analytics SAS"
+    },
+    "input_tokens": 2670,
+    "latency_s": 1.97,
+    "output_tokens": 328,
+    "problem": "",
+    "raw": "{\"invoice_number\":\"INV-2026-47798\",\"invoice_date\":\"2026-07-10\",\"due_date\":\"2026-08-24\",\"vendor_name\":\"Lakeside Analytics SAS\",\"customer_name\":\"Oakridge Consulting SAS\",\"currency\":\"EUR\",\"subtotal\":4757.50,\"tax\":951.50,\"total\":5709.00,\"line_items\":[{\"description\":\"Translation, per 1,000 words\",\"quantity\":10,\"unit_price\":87.85,\"amount\":878.50},{\"description\":\"Cat6 network cable, 3 m\",\"quantity\":1,\"unit_price\":4.40,\"amount\":4.40},{\"description\":\"Whiteboard markers, pack of 12\",\"quantity\":11,\"unit_price\":12.18,\"amount\":133.98},{\"description\":\"Design review workshop\",\"quantity\":7,\"unit_price\":489.59,\"amount\":3427.13},{\"description\":\"27-inch monitor\",\"quantity\":1,\"unit_price\":313.49,\"amount\":313.49}]}",
+    "stop_reason": "end_turn"
+  },
+  "structured": true
+}

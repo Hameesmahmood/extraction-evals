@@ -1,0 +1,33 @@
+{
+  "document": "0056",
+  "mode": "pdf",
+  "model": "claude-haiku-5-5",
+  "response": {
+    "data": {
+      "currency": "EUR",
+      "customer_name": "Meridian Systems GmbH",
+      "due_date": "2026-09-28",
+      "invoice_date": "2026-08-29",
+      "invoice_number": "87348",
+      "line_items": [
+        {
+          "amount": 1138.77,
+          "description": "Translation, per 1,000 words",
+          "quantity": 9,
+          "unit_price": 126.53
+        }
+      ],
+      "subtotal": 1138.77,
+      "tax": 183.91,
+      "total": 1151.86,
+      "vendor_name": "Lakeside Engineering GmbH"
+    },
+    "input_tokens": 3084,
+    "latency_s": 1.388,
+    "output_tokens": 162,
+    "problem": "",
+    "raw": "{\"invoice_number\":\"87348\",\"invoice_date\":\"2026-08-29\",\"due_date\":\"2026-09-28\",\"vendor_name\":\"Lakeside Engineering GmbH\",\"customer_name\":\"Meridian Systems GmbH\",\"currency\":\"EUR\",\"subtotal\":1138.77,\"tax\":183.91,\"total\":1151.86,\"line_items\":[{\"description\":\"Translation, per 1,000 words\",\"quantity\":9,\"unit_price\":126.53,\"amount\":1138.77}]}",
+    "stop_reason": "end_turn"
+  },
+  "structured": true
+}

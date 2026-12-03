@@ -1,0 +1,57 @@
+{
+  "document": "0112",
+  "mode": "pdf",
+  "model": "claude-haiku-5-5",
+  "response": {
+    "data": {
+      "currency": "GBP",
+      "customer_name": "Granite Studio Limited",
+      "due_date": "2026-08-17",
+      "invoice_date": "2026-06-18",
+      "invoice_number": "58586",
+      "line_items": [
+        {
+          "amount": 280.28,
+          "description": "Delivery and handling",
+          "quantity": 11,
+          "unit_price": 25.48
+        },
+        {
+          "amount": 131.79,
+          "description": "Laptop stand, aluminium",
+          "quantity": 3,
+          "unit_price": 43.93
+        },
+        {
+          "amount": 83.85,
+          "description": "Translation, per 1,000 words",
+          "quantity": 1,
+          "unit_price": 83.85
+        },
+        {
+          "amount": 632.43,
+          "description": "Server rack rental, monthly",
+          "quantity": 3,
+          "unit_price": 210.81
+        },
+        {
+          "amount": 159.21,
+          "description": "Consulting, senior engineer (hours)",
+          "quantity": 1.5,
+          "unit_price": 106.14
+        }
+      ],
+      "subtotal": 1287.56,
+      "tax": 257.51,
+      "total": 1545.07,
+      "vendor_name": "Lakeside Supplies Ltd"
+    },
+    "input_tokens": 2731,
+    "latency_s": 1.824,
+    "output_tokens": 323,
+    "problem": "",
+    "raw": "{\"invoice_number\":\"58586\",\"invoice_date\":\"2026-06-18\",\"due_date\":\"2026-08-17\",\"vendor_name\":\"Lakeside Supplies Ltd\",\"customer_name\":\"Granite Studio Limited\",\"currency\":\"GBP\",\"subtotal\":1287.56,\"tax\":257.51,\"total\":1545.07,\"line_items\":[{\"description\":\"Delivery and handling\",\"quantity\":11,\"unit_price\":25.48,\"amount\":280.28},{\"description\":\"Laptop stand, aluminium\",\"quantity\":3,\"unit_price\":43.93,\"amount\":131.79},{\"description\":\"Translation, per 1,000 words\",\"quantity\":1,\"unit_price\":83.85,\"amount\":83.85},{\"description\":\"Server rack rental, monthly\",\"quantity\":3,\"unit_price\":210.81,\"amount\":632.43},{\"description\":\"Consulting, senior engineer (hours)\",\"quantity\":1.5,\"unit_price\":106.14,\"amount\":159.21}]}",
+    "stop_reason": "end_turn"
+  },
+  "structured": true
+}

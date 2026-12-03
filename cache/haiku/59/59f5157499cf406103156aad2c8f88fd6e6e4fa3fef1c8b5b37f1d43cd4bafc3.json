@@ -1,0 +1,39 @@
+{
+  "document": "0108",
+  "mode": "pdf",
+  "model": "claude-haiku-5-5",
+  "response": {
+    "data": {
+      "currency": "EUR",
+      "customer_name": "Kestrel Engineering SAS",
+      "due_date": "2026-07-24",
+      "invoice_date": "2026-05-25",
+      "invoice_number": "2026/66499",
+      "line_items": [
+        {
+          "amount": 753.96,
+          "description": "Server rack rental, monthly",
+          "quantity": 2,
+          "unit_price": 376.98
+        },
+        {
+          "amount": 444.76,
+          "description": "Project management (hours)",
+          "quantity": 4,
+          "unit_price": 111.19
+        }
+      ],
+      "subtotal": 1198.72,
+      "tax": 215.77,
+      "total": 906.23,
+      "vendor_name": "Lakeside Supplies SAS"
+    },
+    "input_tokens": 2689,
+    "latency_s": 2.367,
+    "output_tokens": 199,
+    "problem": "",
+    "raw": "{\"invoice_number\":\"2026/66499\",\"invoice_date\":\"2026-05-25\",\"due_date\":\"2026-07-24\",\"vendor_name\":\"Lakeside Supplies SAS\",\"customer_name\":\"Kestrel Engineering SAS\",\"currency\":\"EUR\",\"subtotal\":1198.72,\"tax\":215.77,\"total\":906.23,\"line_items\":[{\"description\":\"Server rack rental, monthly\",\"quantity\":2,\"unit_price\":376.98,\"amount\":753.96},{\"description\":\"Project management (hours)\",\"quantity\":4,\"unit_price\":111.19,\"amount\":444.76}]}",
+    "stop_reason": "end_turn"
+  },
+  "structured": true
+}

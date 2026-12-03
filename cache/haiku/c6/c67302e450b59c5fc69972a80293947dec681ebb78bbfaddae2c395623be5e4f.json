@@ -1,0 +1,63 @@
+{
+  "document": "0093",
+  "mode": "pdf",
+  "model": "claude-haiku-5-5",
+  "response": {
+    "data": {
+      "currency": "GBP",
+      "customer_name": "Bluebird Software Ltd",
+      "due_date": "2026-12-06",
+      "invoice_date": "2026-10-22",
+      "invoice_number": "23722",
+      "line_items": [
+        {
+          "amount": 214.65,
+          "description": "A4 copy paper, box of 5 reams",
+          "quantity": 9,
+          "unit_price": 23.85
+        },
+        {
+          "amount": 155.79,
+          "description": "Delivery and handling",
+          "quantity": 9,
+          "unit_price": 17.31
+        },
+        {
+          "amount": 626.1,
+          "description": "27-inch monitor",
+          "quantity": 2,
+          "unit_price": 313.05
+        },
+        {
+          "amount": 1071.51,
+          "description": "USB-C docking station",
+          "quantity": 11,
+          "unit_price": 97.41
+        },
+        {
+          "amount": 669.83,
+          "description": "Project management (hours)",
+          "quantity": 7.5,
+          "unit_price": 89.31
+        },
+        {
+          "amount": 6378.4,
+          "description": "Design review workshop",
+          "quantity": 10,
+          "unit_price": 637.84
+        }
+      ],
+      "subtotal": 9116.28,
+      "tax": 1823.26,
+      "total": 10939.54,
+      "vendor_name": "Brightwater Logistics Ltd"
+    },
+    "input_tokens": 2471,
+    "latency_s": 1.866,
+    "output_tokens": 429,
+    "problem": "",
+    "raw": "```json\n{\n  \"invoice_number\": \"23722\",\n  \"invoice_date\": \"2026-10-22\",\n  \"due_date\": \"2026-12-06\",\n  \"vendor_name\": \"Brightwater Logistics Ltd\",\n  \"customer_name\": \"Bluebird Software Ltd\",\n  \"currency\": \"GBP\",\n  \"subtotal\": 9116.28,\n  \"tax\": 1823.26,\n  \"total\": 10939.54,\n  \"line_items\": [\n    {\"description\": \"A4 copy paper, box of 5 reams\", \"quantity\": 9, \"unit_price\": 23.85, \"amount\": 214.65},\n    {\"description\": \"Delivery and handling\", \"quantity\": 9, \"unit_price\": 17.31, \"amount\": 155.79},\n    {\"description\": \"27-inch monitor\", \"quantity\": 2, \"unit_price\": 313.05, \"amount\": 626.10},\n    {\"description\": \"USB-C docking station\", \"quantity\": 11, \"unit_price\": 97.41, \"amount\": 1071.51},\n    {\"description\": \"Project management (hours)\", \"quantity\": 7.5, \"unit_price\": 89.31, \"amount\": 669.83},\n    {\"description\": \"Design review workshop\", \"quantity\": 10, \"unit_price\": 637.84, \"amount\": 6378.40}\n  ]\n}\n```",
+    "stop_reason": "end_turn"
+  },
+  "structured": false
+}

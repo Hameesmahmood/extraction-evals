@@ -1,0 +1,39 @@
+{
+  "document": "0007",
+  "mode": "pdf",
+  "model": "claude-sonnet-5-5",
+  "response": {
+    "data": {
+      "currency": "EUR",
+      "customer_name": "Pinecrest Systems SARL",
+      "due_date": "2026-03-08",
+      "invoice_date": "2026-02-06",
+      "invoice_number": "K034035",
+      "line_items": [
+        {
+          "amount": 433.1,
+          "description": "Delivery and handling",
+          "quantity": 10,
+          "unit_price": 43.31
+        },
+        {
+          "amount": 76.2,
+          "description": "Whiteboard markers, pack of 12",
+          "quantity": 5,
+          "unit_price": 15.24
+        }
+      ],
+      "subtotal": 509.3,
+      "tax": 101.86,
+      "total": 611.16,
+      "vendor_name": "Juniper Labs SARL"
+    },
+    "input_tokens": 2976,
+    "latency_s": 3.875,
+    "output_tokens": 198,
+    "problem": "",
+    "raw": "{\"invoice_number\":\"K034035\",\"invoice_date\":\"2026-02-06\",\"due_date\":\"2026-03-08\",\"vendor_name\":\"Juniper Labs SARL\",\"customer_name\":\"Pinecrest Systems SARL\",\"currency\":\"EUR\",\"subtotal\":509.3,\"tax\":101.86,\"total\":611.16,\"line_items\":[{\"description\":\"Delivery and handling\",\"quantity\":10,\"unit_price\":43.31,\"amount\":433.1},{\"description\":\"Whiteboard markers, pack of 12\",\"quantity\":5,\"unit_price\":15.24,\"amount\":76.2}]}",
+    "stop_reason": "end_turn"
+  },
+  "structured": true
+}

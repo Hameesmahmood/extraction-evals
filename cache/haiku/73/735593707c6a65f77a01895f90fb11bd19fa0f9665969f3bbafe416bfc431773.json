@@ -1,0 +1,51 @@
+{
+  "document": "0011",
+  "mode": "pdf",
+  "model": "claude-haiku-5-5",
+  "response": {
+    "data": {
+      "currency": "EUR",
+      "customer_name": "Silverline Supplies GmbH",
+      "due_date": "2026-07-22",
+      "invoice_date": "2026-06-22",
+      "invoice_number": "2026/77994",
+      "line_items": [
+        {
+          "amount": 163.96,
+          "description": "Delivery and handling",
+          "quantity": 4,
+          "unit_price": 40.99
+        },
+        {
+          "amount": 1340.32,
+          "description": "Data migration (hours)",
+          "quantity": 16,
+          "unit_price": 83.77
+        },
+        {
+          "amount": 1455.04,
+          "description": "Project management (hours)",
+          "quantity": 16,
+          "unit_price": 90.94
+        },
+        {
+          "amount": 1323.1,
+          "description": "Office chair, ergonomic",
+          "quantity": 5,
+          "unit_price": 264.62
+        }
+      ],
+      "subtotal": 4282.42,
+      "tax": null,
+      "total": 4282.42,
+      "vendor_name": "Juniper Print Works GmbH"
+    },
+    "input_tokens": 2154,
+    "latency_s": 1.763,
+    "output_tokens": 378,
+    "problem": "",
+    "raw": "```json\n{\n  \"invoice_number\": \"2026/77994\",\n  \"invoice_date\": \"2026-06-22\",\n  \"due_date\": \"2026-07-22\",\n  \"vendor_name\": \"Juniper Print Works GmbH\",\n  \"customer_name\": \"Silverline Supplies GmbH\",\n  \"currency\": \"EUR\",\n  \"subtotal\": 4282.42,\n  \"tax\": null,\n  \"total\": 4282.42,\n  \"line_items\": [\n    {\n      \"description\": \"Delivery and handling\",\n      \"quantity\": 4,\n      \"unit_price\": 40.99,\n      \"amount\": 163.96\n    },\n    {\n      \"description\": \"Data migration (hours)\",\n      \"quantity\": 16,\n      \"unit_price\": 83.77,\n      \"amount\": 1340.32\n    },\n    {\n      \"description\": \"Project management (hours)\",\n      \"quantity\": 16,\n      \"unit_price\": 90.94,\n      \"amount\": 1455.04\n    },\n    {\n      \"description\": \"Office chair, ergonomic\",\n      \"quantity\": 5,\n      \"unit_price\": 264.62,\n      \"amount\": 1323.10\n    }\n  ]\n}\n```",
+    "stop_reason": "end_turn"
+  },
+  "structured": false
+}

@@ -1,0 +1,33 @@
+{
+  "document": "0015",
+  "mode": "pdf",
+  "model": "gemini-3.5-flash-lite",
+  "response": {
+    "data": {
+      "currency": "EUR",
+      "customer_name": "Silverline Systems SAS",
+      "due_date": null,
+      "invoice_date": "2026-07-30",
+      "invoice_number": "67107",
+      "line_items": [
+        {
+          "amount": 362.94,
+          "description": "USB-C docking station",
+          "quantity": 3,
+          "unit_price": 120.98
+        }
+      ],
+      "subtotal": 362.94,
+      "tax": 61.7,
+      "total": 370.2,
+      "vendor_name": "Pinecrest Engineering SAS"
+    },
+    "input_tokens": 876,
+    "latency_s": 1.192,
+    "output_tokens": 182,
+    "problem": "",
+    "raw": "{\n  \"invoice_number\": \"67107\",\n  \"invoice_date\": \"2026-07-30\",\n  \"due_date\": null,\n  \"vendor_name\": \"Pinecrest Engineering SAS\",\n  \"customer_name\": \"Silverline Systems SAS\",\n  \"currency\": \"EUR\",\n  \"subtotal\": 362.94,\n  \"tax\": 61.70,\n  \"total\": 370.20,\n  \"line_items\": [\n    {\n      \"description\": \"USB-C docking station\",\n      \"quantity\": 3,\n      \"unit_price\": 120.98,\n      \"amount\": 362.94\n    }\n  ]\n}",
+    "stop_reason": "STOP"
+  },
+  "structured": true
+}

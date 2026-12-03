@@ -1,0 +1,33 @@
+{
+  "document": "0004",
+  "mode": "pdf",
+  "model": "claude-haiku-5-5",
+  "response": {
+    "data": {
+      "currency": "CAD",
+      "customer_name": "Tidewater Trading Ltd.",
+      "due_date": "2026-03-14",
+      "invoice_date": "2026-01-13",
+      "invoice_number": "A096606",
+      "line_items": [
+        {
+          "amount": 105.41,
+          "description": "USB-C docking station",
+          "quantity": 1,
+          "unit_price": 105.41
+        }
+      ],
+      "subtotal": 105.41,
+      "tax": 13.7,
+      "total": 119.11,
+      "vendor_name": "Northwind Supplies Ltd."
+    },
+    "input_tokens": 2383,
+    "latency_s": 1.233,
+    "output_tokens": 213,
+    "problem": "",
+    "raw": "```json\n{\n  \"invoice_number\": \"A096606\",\n  \"invoice_date\": \"2026-01-13\",\n  \"due_date\": \"2026-03-14\",\n  \"vendor_name\": \"Northwind Supplies Ltd.\",\n  \"customer_name\": \"Tidewater Trading Ltd.\",\n  \"currency\": \"CAD\",\n  \"subtotal\": 105.41,\n  \"tax\": 13.70,\n  \"total\": 119.11,\n  \"line_items\": [\n    {\n      \"description\": \"USB-C docking station\",\n      \"quantity\": 1,\n      \"unit_price\": 105.41,\n      \"amount\": 105.41\n    }\n  ]\n}\n```",
+    "stop_reason": "end_turn"
+  },
+  "structured": false
+}

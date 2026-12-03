@@ -1,0 +1,33 @@
+{
+  "document": "0014",
+  "mode": "pdf",
+  "model": "claude-haiku-5-5",
+  "response": {
+    "data": {
+      "currency": "GBP",
+      "customer_name": "Meridian Engineering Ltd",
+      "due_date": "2026-02-08",
+      "invoice_date": "2026-01-09",
+      "invoice_number": "2026/12930",
+      "line_items": [
+        {
+          "amount": 241.92,
+          "description": "Translation, per 1,000 words",
+          "quantity": 2,
+          "unit_price": 120.96
+        }
+      ],
+      "subtotal": 241.92,
+      "tax": 48.38,
+      "total": 290.3,
+      "vendor_name": "Kestrel Engineering Ltd"
+    },
+    "input_tokens": 2949,
+    "latency_s": 1.735,
+    "output_tokens": 163,
+    "problem": "",
+    "raw": "{\"invoice_number\":\"2026/12930\",\"invoice_date\":\"2026-01-09\",\"due_date\":\"2026-02-08\",\"vendor_name\":\"Kestrel Engineering Ltd\",\"customer_name\":\"Meridian Engineering Ltd\",\"currency\":\"GBP\",\"subtotal\":241.92,\"tax\":48.38,\"total\":290.30,\"line_items\":[{\"description\":\"Translation, per 1,000 words\",\"quantity\":2,\"unit_price\":120.96,\"amount\":241.92}]}",
+    "stop_reason": "end_turn"
+  },
+  "structured": true
+}

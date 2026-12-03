@@ -1,0 +1,63 @@
+{
+  "document": "0006",
+  "mode": "pdf",
+  "model": "claude-sonnet-5-5",
+  "response": {
+    "data": {
+      "currency": "GBP",
+      "customer_name": "Bluebird Software Limited",
+      "due_date": "2026-07-05",
+      "invoice_date": "2026-05-21",
+      "invoice_number": "75744",
+      "line_items": [
+        {
+          "amount": 3450.72,
+          "description": "Training session, half day",
+          "quantity": 6,
+          "unit_price": 575.12
+        },
+        {
+          "amount": 3983.87,
+          "description": "Server rack rental, monthly",
+          "quantity": 11,
+          "unit_price": 362.17
+        },
+        {
+          "amount": 343.28,
+          "description": "Data migration (hours)",
+          "quantity": 4,
+          "unit_price": 85.82
+        },
+        {
+          "amount": 4191.24,
+          "description": "Software licence, annual seat",
+          "quantity": 12,
+          "unit_price": 349.27
+        },
+        {
+          "amount": 158.61,
+          "description": "Website hosting, monthly",
+          "quantity": 3,
+          "unit_price": 52.87
+        },
+        {
+          "amount": 901.67,
+          "description": "Translation, per 1,000 words",
+          "quantity": 7,
+          "unit_price": 128.81
+        }
+      ],
+      "subtotal": 13029.39,
+      "tax": 2605.88,
+      "total": 15635.27,
+      "vendor_name": "Granite Studio Ltd"
+    },
+    "input_tokens": 2731,
+    "latency_s": 3.329,
+    "output_tokens": 353,
+    "problem": "",
+    "raw": "{\"invoice_number\":\"75744\",\"invoice_date\":\"2026-05-21\",\"due_date\":\"2026-07-05\",\"vendor_name\":\"Granite Studio Ltd\",\"customer_name\":\"Bluebird Software Limited\",\"currency\":\"GBP\",\"subtotal\":13029.39,\"tax\":2605.88,\"total\":15635.27,\"line_items\":[{\"description\":\"Training session, half day\",\"quantity\":6,\"unit_price\":575.12,\"amount\":3450.72},{\"description\":\"Server rack rental, monthly\",\"quantity\":11,\"unit_price\":362.17,\"amount\":3983.87},{\"description\":\"Data migration (hours)\",\"quantity\":4,\"unit_price\":85.82,\"amount\":343.28},{\"description\":\"Software licence, annual seat\",\"quantity\":12,\"unit_price\":349.27,\"amount\":4191.24},{\"description\":\"Website hosting, monthly\",\"quantity\":3,\"unit_price\":52.87,\"amount\":158.61},{\"description\":\"Translation, per 1,000 words\",\"quantity\":7,\"unit_price\":128.81,\"amount\":901.67}]}",
+    "stop_reason": "end_turn"
+  },
+  "structured": true
+}

@@ -1,0 +1,57 @@
+{
+  "document": "0025",
+  "mode": "pdf",
+  "model": "claude-haiku-5-5",
+  "response": {
+    "data": {
+      "currency": "INR",
+      "customer_name": "Pinecrest Outfitters Pvt. Ltd.",
+      "due_date": "2026-09-10",
+      "invoice_date": "2026-08-27",
+      "invoice_number": "2026/11429",
+      "line_items": [
+        {
+          "amount": 710.82,
+          "description": "Wireless keyboard and mouse",
+          "quantity": 11,
+          "unit_price": 64.62
+        },
+        {
+          "amount": 76.6,
+          "description": "Translation, per 1,000 words",
+          "quantity": 1,
+          "unit_price": 76.6
+        },
+        {
+          "amount": 130.92,
+          "description": "Delivery and handling",
+          "quantity": 3,
+          "unit_price": 43.64
+        },
+        {
+          "amount": 2134.86,
+          "description": "27-inch monitor",
+          "quantity": 6,
+          "unit_price": 355.81
+        },
+        {
+          "amount": 4747.68,
+          "description": "Training session, half day",
+          "quantity": 12,
+          "unit_price": 395.64
+        }
+      ],
+      "subtotal": 7800.88,
+      "tax": 1263.74,
+      "total": 8284.53,
+      "vendor_name": "Lakeside Engineering Pvt. Ltd."
+    },
+    "input_tokens": 3122,
+    "latency_s": 1.96,
+    "output_tokens": 334,
+    "problem": "",
+    "raw": "{\"invoice_number\":\"2026/11429\",\"invoice_date\":\"2026-08-27\",\"due_date\":\"2026-09-10\",\"vendor_name\":\"Lakeside Engineering Pvt. Ltd.\",\"customer_name\":\"Pinecrest Outfitters Pvt. Ltd.\",\"currency\":\"INR\",\"subtotal\":7800.88,\"tax\":1263.74,\"total\":8284.53,\"line_items\":[{\"description\":\"Wireless keyboard and mouse\",\"quantity\":11,\"unit_price\":64.62,\"amount\":710.82},{\"description\":\"Translation, per 1,000 words\",\"quantity\":1,\"unit_price\":76.60,\"amount\":76.60},{\"description\":\"Delivery and handling\",\"quantity\":3,\"unit_price\":43.64,\"amount\":130.92},{\"description\":\"27-inch monitor\",\"quantity\":6,\"unit_price\":355.81,\"amount\":2134.86},{\"description\":\"Training session, half day\",\"quantity\":12,\"unit_price\":395.64,\"amount\":4747.68}]}",
+    "stop_reason": "end_turn"
+  },
+  "structured": true
+}

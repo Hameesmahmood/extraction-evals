@@ -1,0 +1,51 @@
+{
+  "document": "0016",
+  "mode": "pdf",
+  "model": "claude-sonnet-5-5",
+  "response": {
+    "data": {
+      "currency": "USD",
+      "customer_name": "Copperline Labs LLC",
+      "due_date": "2026-07-11",
+      "invoice_date": "2026-05-27",
+      "invoice_number": "K010517",
+      "line_items": [
+        {
+          "amount": 135.06,
+          "description": "Shipping cartons, bundle of 25",
+          "quantity": 6,
+          "unit_price": 22.51
+        },
+        {
+          "amount": 561.6,
+          "description": "USB-C docking station",
+          "quantity": 5,
+          "unit_price": 112.32
+        },
+        {
+          "amount": 214.73,
+          "description": "Data migration (hours)",
+          "quantity": 2.5,
+          "unit_price": 85.89
+        },
+        {
+          "amount": 224.48,
+          "description": "Consulting, senior engineer (hours)",
+          "quantity": 1.5,
+          "unit_price": 149.65
+        }
+      ],
+      "subtotal": 1135.87,
+      "tax": 93.71,
+      "total": 1229.58,
+      "vendor_name": "Lakeside Labs Inc."
+    },
+    "input_tokens": 3036,
+    "latency_s": 2.841,
+    "output_tokens": 285,
+    "problem": "",
+    "raw": "{\"invoice_number\":\"K010517\",\"invoice_date\":\"2026-05-27\",\"due_date\":\"2026-07-11\",\"vendor_name\":\"Lakeside Labs Inc.\",\"customer_name\":\"Copperline Labs LLC\",\"currency\":\"USD\",\"subtotal\":1135.87,\"tax\":93.71,\"total\":1229.58,\"line_items\":[{\"description\":\"Shipping cartons, bundle of 25\",\"quantity\":6,\"unit_price\":22.51,\"amount\":135.06},{\"description\":\"USB-C docking station\",\"quantity\":5,\"unit_price\":112.32,\"amount\":561.6},{\"description\":\"Data migration (hours)\",\"quantity\":2.5,\"unit_price\":85.89,\"amount\":214.73},{\"description\":\"Consulting, senior engineer (hours)\",\"quantity\":1.5,\"unit_price\":149.65,\"amount\":224.48}]}",
+    "stop_reason": "end_turn"
+  },
+  "structured": true
+}

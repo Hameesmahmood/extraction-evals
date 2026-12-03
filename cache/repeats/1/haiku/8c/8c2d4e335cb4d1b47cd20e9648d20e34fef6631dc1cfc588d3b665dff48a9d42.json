@@ -1,0 +1,33 @@
+{
+  "document": "0004",
+  "mode": "pdf",
+  "model": "claude-haiku-5-5",
+  "response": {
+    "data": {
+      "currency": "CAD",
+      "customer_name": "Willow Print Works Ltd.",
+      "due_date": "2026-11-05",
+      "invoice_date": "2026-10-22",
+      "invoice_number": "M053192",
+      "line_items": [
+        {
+          "amount": 254.88,
+          "description": "Data migration (hours)",
+          "quantity": 2.5,
+          "unit_price": 101.95
+        }
+      ],
+      "subtotal": 254.88,
+      "tax": 31.48,
+      "total": 273.62,
+      "vendor_name": "Northwind Print Works Inc."
+    },
+    "input_tokens": 3062,
+    "latency_s": 2.477,
+    "output_tokens": 159,
+    "problem": "",
+    "raw": "{\"invoice_number\":\"M053192\",\"invoice_date\":\"2026-10-22\",\"due_date\":\"2026-11-05\",\"vendor_name\":\"Northwind Print Works Inc.\",\"customer_name\":\"Willow Print Works Ltd.\",\"currency\":\"CAD\",\"subtotal\":254.88,\"tax\":31.48,\"total\":273.62,\"line_items\":[{\"description\":\"Data migration (hours)\",\"quantity\":2.5,\"unit_price\":101.95,\"amount\":254.88}]}",
+    "stop_reason": "end_turn"
+  },
+  "structured": true
+}

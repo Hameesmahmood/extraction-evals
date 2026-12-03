@@ -1,0 +1,57 @@
+{
+  "document": "0049",
+  "mode": "pdf",
+  "model": "gemini-3.5-flash-lite",
+  "response": {
+    "data": {
+      "currency": "GBP",
+      "customer_name": "Kestrel Outfitters Limited",
+      "due_date": "2026-11-19",
+      "invoice_date": "2026-09-20",
+      "invoice_number": "38317",
+      "line_items": [
+        {
+          "amount": 2008.96,
+          "description": "Data migration (hours)",
+          "quantity": 16,
+          "unit_price": 125.56
+        },
+        {
+          "amount": 1767.24,
+          "description": "Training session, half day",
+          "quantity": 4,
+          "unit_price": 441.81
+        },
+        {
+          "amount": 207.15,
+          "description": "Wireless keyboard and mouse",
+          "quantity": 3,
+          "unit_price": 69.05
+        },
+        {
+          "amount": 426.8,
+          "description": "Delivery and handling",
+          "quantity": 11,
+          "unit_price": 38.8
+        },
+        {
+          "amount": 272.22,
+          "description": "Toner cartridge, black",
+          "quantity": 6,
+          "unit_price": 45.37
+        }
+      ],
+      "subtotal": 4682.37,
+      "tax": 936.47,
+      "total": 5618.84,
+      "vendor_name": "Oakridge Trading Limited"
+    },
+    "input_tokens": 876,
+    "latency_s": 2.314,
+    "output_tokens": 404,
+    "problem": "",
+    "raw": "{\n  \"invoice_number\": \"38317\",\n  \"invoice_date\": \"2026-09-20\",\n  \"due_date\": \"2026-11-19\",\n  \"vendor_name\": \"Oakridge Trading Limited\",\n  \"customer_name\": \"Kestrel Outfitters Limited\",\n  \"currency\": \"GBP\",\n  \"subtotal\": 4682.37,\n  \"tax\": 936.47,\n  \"total\": 5618.84,\n  \"line_items\": [\n    {\n      \"description\": \"Data migration (hours)\",\n      \"quantity\": 16,\n      \"unit_price\": 125.56,\n      \"amount\": 2008.96\n    },\n    {\n      \"description\": \"Training session, half day\",\n      \"quantity\": 4,\n      \"unit_price\": 441.81,\n      \"amount\": 1767.24\n    },\n    {\n      \"description\": \"Wireless keyboard and mouse\",\n      \"quantity\": 3,\n      \"unit_price\": 69.05,\n      \"amount\": 207.15\n    },\n    {\n      \"description\": \"Delivery and handling\",\n      \"quantity\": 11,\n      \"unit_price\": 38.80,\n      \"amount\": 426.80\n    },\n    {\n      \"description\": \"Toner cartridge, black\",\n      \"quantity\": 6,\n      \"unit_price\": 45.37,\n      \"amount\": 272.22\n    }\n  ]\n}",
+    "stop_reason": "STOP"
+  },
+  "structured": true
+}

@@ -1,0 +1,57 @@
+{
+  "document": "0080",
+  "mode": "pdf",
+  "model": "gemini-3.5-flash-lite",
+  "response": {
+    "data": {
+      "currency": "EUR",
+      "customer_name": "Harbor Software GmbH",
+      "due_date": "2026-09-12",
+      "invoice_date": "2026-08-13",
+      "invoice_number": "M069469",
+      "line_items": [
+        {
+          "amount": 309.33,
+          "description": "Data migration (hours)",
+          "quantity": 2.5,
+          "unit_price": 123.73
+        },
+        {
+          "amount": 345.28,
+          "description": "Project management (hours)",
+          "quantity": 4.0,
+          "unit_price": 86.32
+        },
+        {
+          "amount": 27.26,
+          "description": "Shipping cartons, bundle of 25",
+          "quantity": 1.0,
+          "unit_price": 27.26
+        },
+        {
+          "amount": 29.46,
+          "description": "Cat6 network cable, 3 m",
+          "quantity": 6.0,
+          "unit_price": 4.91
+        },
+        {
+          "amount": 65.02,
+          "description": "Toner cartridge, black",
+          "quantity": 1.0,
+          "unit_price": 65.02
+        }
+      ],
+      "subtotal": 776.35,
+      "tax": 147.51,
+      "total": 923.86,
+      "vendor_name": "Lakeside Outfitters GmbH"
+    },
+    "input_tokens": 584,
+    "latency_s": 2.134,
+    "output_tokens": 322,
+    "problem": "",
+    "raw": "{\"invoice_number\": \"M069469\", \"invoice_date\": \"2026-08-13\", \"due_date\": \"2026-09-12\", \"vendor_name\": \"Lakeside Outfitters GmbH\", \"customer_name\": \"Harbor Software GmbH\", \"currency\": \"EUR\", \"subtotal\": 776.35, \"tax\": 147.51, \"total\": 923.86, \"line_items\": [{\"description\": \"Data migration (hours)\", \"quantity\": 2.5, \"unit_price\": 123.73, \"amount\": 309.33}, {\"description\": \"Project management (hours)\", \"quantity\": 4.0, \"unit_price\": 86.32, \"amount\": 345.28}, {\"description\": \"Shipping cartons, bundle of 25\", \"quantity\": 1.0, \"unit_price\": 27.26, \"amount\": 27.26}, {\"description\": \"Cat6 network cable, 3 m\", \"quantity\": 6.0, \"unit_price\": 4.91, \"amount\": 29.46}, {\"description\": \"Toner cartridge, black\", \"quantity\": 1.0, \"unit_price\": 65.02, \"amount\": 65.02}]}",
+    "stop_reason": "STOP"
+  },
+  "structured": true
+}

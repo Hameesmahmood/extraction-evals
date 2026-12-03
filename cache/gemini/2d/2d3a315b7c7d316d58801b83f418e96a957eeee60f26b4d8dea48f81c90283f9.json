@@ -1,0 +1,45 @@
+{
+  "document": "0025",
+  "mode": "pdf",
+  "model": "gemini-3.5-flash-lite",
+  "response": {
+    "data": {
+      "currency": "GBP",
+      "customer_name": "Bluebird Outfitters Ltd",
+      "due_date": "2026-12-20",
+      "invoice_date": "2026-10-21",
+      "invoice_number": "M068753",
+      "line_items": [
+        {
+          "amount": 1170.2,
+          "description": "USB-C docking station",
+          "quantity": 10,
+          "unit_price": 117.02
+        },
+        {
+          "amount": 69.24,
+          "description": "Cat6 network cable, 3 m",
+          "quantity": 12,
+          "unit_price": 5.77
+        },
+        {
+          "amount": 379.44,
+          "description": "Laptop stand, aluminium",
+          "quantity": 8,
+          "unit_price": 47.43
+        }
+      ],
+      "subtotal": 1618.88,
+      "tax": null,
+      "total": 1618.88,
+      "vendor_name": "Tidewater Consulting Limited"
+    },
+    "input_tokens": 584,
+    "latency_s": 1.559,
+    "output_tokens": 299,
+    "problem": "",
+    "raw": "{\n  \"invoice_number\": \"M068753\",\n  \"invoice_date\": \"2026-10-21\",\n  \"due_date\": \"2026-12-20\",\n  \"vendor_name\": \"Tidewater Consulting Limited\",\n  \"customer_name\": \"Bluebird Outfitters Ltd\",\n  \"currency\": \"GBP\",\n  \"subtotal\": 1618.88,\n  \"tax\": null,\n  \"total\": 1618.88,\n  \"line_items\": [\n    {\n      \"description\": \"USB-C docking station\",\n      \"quantity\": 10,\n      \"unit_price\": 117.02,\n      \"amount\": 1170.20\n    },\n    {\n      \"description\": \"Cat6 network cable, 3 m\",\n      \"quantity\": 12,\n      \"unit_price\": 5.77,\n      \"amount\": 69.24\n    },\n    {\n      \"description\": \"Laptop stand, aluminium\",\n      \"quantity\": 8,\n      \"unit_price\": 47.43,\n      \"amount\": 379.44\n    }\n  ]\n}",
+    "stop_reason": "STOP"
+  },
+  "structured": true
+}

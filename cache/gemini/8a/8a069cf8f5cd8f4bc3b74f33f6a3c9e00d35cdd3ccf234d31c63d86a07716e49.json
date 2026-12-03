@@ -1,0 +1,63 @@
+{
+  "document": "0024",
+  "mode": "pdf",
+  "model": "gemini-3.5-flash-lite",
+  "response": {
+    "data": {
+      "currency": "EUR",
+      "customer_name": "Northwind Outfitters GmbH",
+      "due_date": null,
+      "invoice_date": "2026-01-01",
+      "invoice_number": "A062612",
+      "line_items": [
+        {
+          "amount": 2875.29,
+          "description": "Office chair, ergonomic",
+          "quantity": 11,
+          "unit_price": 261.39
+        },
+        {
+          "amount": 67.36,
+          "description": "Cat6 network cable, 3 m",
+          "quantity": 8,
+          "unit_price": 8.42
+        },
+        {
+          "amount": 1711.57,
+          "description": "Software licence, annual seat",
+          "quantity": 7,
+          "unit_price": 244.51
+        },
+        {
+          "amount": 948.0,
+          "description": "27-inch monitor",
+          "quantity": 4,
+          "unit_price": 237.0
+        },
+        {
+          "amount": 237.12,
+          "description": "Delivery and handling",
+          "quantity": 12,
+          "unit_price": 19.76
+        },
+        {
+          "amount": 50.0,
+          "description": "Whiteboard markers, pack of 12",
+          "quantity": 4,
+          "unit_price": 12.5
+        }
+      ],
+      "subtotal": 5889.34,
+      "tax": 1118.97,
+      "total": 7008.31,
+      "vendor_name": "Tidewater Studio GmbH"
+    },
+    "input_tokens": 876,
+    "latency_s": 1.847,
+    "output_tokens": 456,
+    "problem": "",
+    "raw": "{\n  \"invoice_number\": \"A062612\",\n  \"invoice_date\": \"2026-01-01\",\n  \"due_date\": null,\n  \"vendor_name\": \"Tidewater Studio GmbH\",\n  \"customer_name\": \"Northwind Outfitters GmbH\",\n  \"currency\": \"EUR\",\n  \"subtotal\": 5889.34,\n  \"tax\": 1118.97,\n  \"total\": 7008.31,\n  \"line_items\": [\n    {\n      \"description\": \"Office chair, ergonomic\",\n      \"quantity\": 11,\n      \"unit_price\": 261.39,\n      \"amount\": 2875.29\n    },\n    {\n      \"description\": \"Cat6 network cable, 3 m\",\n      \"quantity\": 8,\n      \"unit_price\": 8.42,\n      \"amount\": 67.36\n    },\n    {\n      \"description\": \"Software licence, annual seat\",\n      \"quantity\": 7,\n      \"unit_price\": 244.51,\n      \"amount\": 1711.57\n    },\n    {\n      \"description\": \"27-inch monitor\",\n      \"quantity\": 4,\n      \"unit_price\": 237.00,\n      \"amount\": 948.00\n    },\n    {\n      \"description\": \"Delivery and handling\",\n      \"quantity\": 12,\n      \"unit_price\": 19.76,\n      \"amount\": 237.12\n    },\n    {\n      \"description\": \"Whiteboard markers, pack of 12\",\n      \"quantity\": 4,\n      \"unit_price\": 12.50,\n      \"amount\": 50.00\n    }\n  ]\n}",
+    "stop_reason": "STOP"
+  },
+  "structured": true
+}

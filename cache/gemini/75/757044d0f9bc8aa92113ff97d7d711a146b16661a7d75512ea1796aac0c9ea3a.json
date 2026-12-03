@@ -1,0 +1,33 @@
+{
+  "document": "0071",
+  "mode": "pdf",
+  "model": "gemini-3.5-flash-lite",
+  "response": {
+    "data": {
+      "currency": "EUR",
+      "customer_name": "Oakridge Consulting GmbH",
+      "due_date": "2026-01-26",
+      "invoice_date": "2026-01-12",
+      "invoice_number": "78044",
+      "line_items": [
+        {
+          "amount": 10.77,
+          "description": "Whiteboard markers, pack of 12",
+          "quantity": 1,
+          "unit_price": 10.77
+        }
+      ],
+      "subtotal": 10.77,
+      "tax": 2.05,
+      "total": 12.82,
+      "vendor_name": "Tidewater Software GmbH"
+    },
+    "input_tokens": 584,
+    "latency_s": 2.174,
+    "output_tokens": 192,
+    "problem": "",
+    "raw": "{\n  \"invoice_number\": \"78044\",\n  \"invoice_date\": \"2026-01-12\",\n  \"due_date\": \"2026-01-26\",\n  \"vendor_name\": \"Tidewater Software GmbH\",\n  \"customer_name\": \"Oakridge Consulting GmbH\",\n  \"currency\": \"EUR\",\n  \"subtotal\": 10.77,\n  \"tax\": 2.05,\n  \"total\": 12.82,\n  \"line_items\": [\n    {\n      \"description\": \"Whiteboard markers, pack of 12\",\n      \"quantity\": 1,\n      \"unit_price\": 10.77,\n      \"amount\": 10.77\n    }\n  ]\n}",
+    "stop_reason": "STOP"
+  },
+  "structured": true
+}

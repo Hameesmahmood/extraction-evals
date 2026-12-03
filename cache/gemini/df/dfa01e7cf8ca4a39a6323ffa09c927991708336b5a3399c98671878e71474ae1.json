@@ -1,0 +1,39 @@
+{
+  "document": "0102",
+  "mode": "pdf",
+  "model": "gemini-3.5-flash-lite",
+  "response": {
+    "data": {
+      "currency": "CAD",
+      "customer_name": "Pinecrest Trading Inc.",
+      "due_date": "2026-03-20",
+      "invoice_date": "2026-02-18",
+      "invoice_number": "K060370",
+      "line_items": [
+        {
+          "amount": 185.04,
+          "description": "Shipping cartons, bundle of 25",
+          "quantity": 6.0,
+          "unit_price": 30.84
+        },
+        {
+          "amount": 33.4,
+          "description": "Whiteboard markers, pack of 12",
+          "quantity": 4.0,
+          "unit_price": 8.35
+        }
+      ],
+      "subtotal": 218.44,
+      "tax": 25.56,
+      "total": 222.16,
+      "vendor_name": "Kestrel Print Works Ltd."
+    },
+    "input_tokens": 584,
+    "latency_s": 2.436,
+    "output_tokens": 255,
+    "problem": "",
+    "raw": "{\n  \"invoice_number\": \"K060370\",\n  \"invoice_date\": \"2026-02-18\",\n  \"due_date\": \"2026-03-20\",\n  \"vendor_name\": \"Kestrel Print Works Ltd.\",\n  \"customer_name\": \"Pinecrest Trading Inc.\",\n  \"currency\": \"CAD\",\n  \"subtotal\": 218.44,\n  \"tax\": 25.56,\n  \"total\": 222.16,\n  \"line_items\": [\n    {\n      \"description\": \"Shipping cartons, bundle of 25\",\n      \"quantity\": 6.0,\n      \"unit_price\": 30.84,\n      \"amount\": 185.04\n    },\n    {\n      \"description\": \"Whiteboard markers, pack of 12\",\n      \"quantity\": 4.0,\n      \"unit_price\": 8.35,\n      \"amount\": 33.40\n    }\n  ]\n}",
+    "stop_reason": "STOP"
+  },
+  "structured": true
+}

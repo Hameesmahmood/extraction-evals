@@ -1,0 +1,45 @@
+{
+  "document": "0012",
+  "mode": "pdf",
+  "model": "claude-haiku-5-5",
+  "response": {
+    "data": {
+      "currency": "GBP",
+      "customer_name": "Willow Consulting Ltd",
+      "due_date": null,
+      "invoice_date": "2026-05-19",
+      "invoice_number": "INV-2026-02111",
+      "line_items": [
+        {
+          "amount": 683.04,
+          "description": "Translation, per 1,000 words",
+          "quantity": 6,
+          "unit_price": 113.84
+        },
+        {
+          "amount": 253.23,
+          "description": "27-inch monitor",
+          "quantity": 1,
+          "unit_price": 253.23
+        },
+        {
+          "amount": 144.06,
+          "description": "A4 copy paper, box of 5 reams",
+          "quantity": 6,
+          "unit_price": 24.01
+        }
+      ],
+      "subtotal": 1080.33,
+      "tax": 216.07,
+      "total": 1296.4,
+      "vendor_name": "Kestrel Systems Ltd"
+    },
+    "input_tokens": 2706,
+    "latency_s": 1.555,
+    "output_tokens": 243,
+    "problem": "",
+    "raw": "{\"invoice_number\":\"INV-2026-02111\",\"invoice_date\":\"2026-05-19\",\"due_date\":null,\"vendor_name\":\"Kestrel Systems Ltd\",\"customer_name\":\"Willow Consulting Ltd\",\"currency\":\"GBP\",\"subtotal\":1080.33,\"tax\":216.07,\"total\":1296.40,\"line_items\":[{\"description\":\"Translation, per 1,000 words\",\"quantity\":6,\"unit_price\":113.84,\"amount\":683.04},{\"description\":\"27-inch monitor\",\"quantity\":1,\"unit_price\":253.23,\"amount\":253.23},{\"description\":\"A4 copy paper, box of 5 reams\",\"quantity\":6,\"unit_price\":24.01,\"amount\":144.06}]}",
+    "stop_reason": "end_turn"
+  },
+  "structured": true
+}

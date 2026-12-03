@@ -1,0 +1,51 @@
+{
+  "document": "0013",
+  "mode": "pdf",
+  "model": "claude-haiku-5-5",
+  "response": {
+    "data": {
+      "currency": "CAD",
+      "customer_name": "Silverline Systems Ltd.",
+      "due_date": "2026-08-08",
+      "invoice_date": "2026-07-25",
+      "invoice_number": "A007335",
+      "line_items": [
+        {
+          "amount": 1163.3,
+          "description": "USB-C docking station",
+          "quantity": 10,
+          "unit_price": 116.33
+        },
+        {
+          "amount": 409.6,
+          "description": "Data migration (hours)",
+          "quantity": 4,
+          "unit_price": 102.4
+        },
+        {
+          "amount": 297.1,
+          "description": "Website hosting, monthly",
+          "quantity": 10,
+          "unit_price": 29.71
+        },
+        {
+          "amount": 118.77,
+          "description": "Shipping cartons, bundle of 25",
+          "quantity": 3,
+          "unit_price": 39.59
+        }
+      ],
+      "subtotal": 1988.77,
+      "tax": 232.69,
+      "total": 2022.58,
+      "vendor_name": "Tidewater Trading Inc."
+    },
+    "input_tokens": 3005,
+    "latency_s": 3.187,
+    "output_tokens": 280,
+    "problem": "",
+    "raw": "{\"invoice_number\":\"A007335\",\"invoice_date\":\"2026-07-25\",\"due_date\":\"2026-08-08\",\"vendor_name\":\"Tidewater Trading Inc.\",\"customer_name\":\"Silverline Systems Ltd.\",\"currency\":\"CAD\",\"subtotal\":1988.77,\"tax\":232.69,\"total\":2022.58,\"line_items\":[{\"description\":\"USB-C docking station\",\"quantity\":10,\"unit_price\":116.33,\"amount\":1163.30},{\"description\":\"Data migration (hours)\",\"quantity\":4,\"unit_price\":102.40,\"amount\":409.60},{\"description\":\"Website hosting, monthly\",\"quantity\":10,\"unit_price\":29.71,\"amount\":297.10},{\"description\":\"Shipping cartons, bundle of 25\",\"quantity\":3,\"unit_price\":39.59,\"amount\":118.77}]}",
+    "stop_reason": "end_turn"
+  },
+  "structured": true
+}

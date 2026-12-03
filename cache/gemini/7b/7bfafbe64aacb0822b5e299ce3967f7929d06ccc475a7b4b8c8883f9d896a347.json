@@ -1,0 +1,39 @@
+{
+  "document": "0008",
+  "mode": "pdf",
+  "model": "gemini-3.5-flash-lite",
+  "response": {
+    "data": {
+      "currency": "GBP",
+      "customer_name": "Meridian Systems Limited",
+      "due_date": "2026-02-16",
+      "invoice_date": "2026-01-02",
+      "invoice_number": "A076005",
+      "line_items": [
+        {
+          "amount": 383.31,
+          "description": "Translation, per 1,000 words",
+          "quantity": 3,
+          "unit_price": 127.77
+        },
+        {
+          "amount": 717.48,
+          "description": "Wireless keyboard and mouse",
+          "quantity": 9,
+          "unit_price": 79.72
+        }
+      ],
+      "subtotal": 990.71,
+      "tax": 198.14,
+      "total": 1188.85,
+      "vendor_name": "Northwind Studio Limited"
+    },
+    "input_tokens": 584,
+    "latency_s": 1.605,
+    "output_tokens": 252,
+    "problem": "",
+    "raw": "{\n  \"invoice_number\": \"A076005\",\n  \"invoice_date\": \"2026-01-02\",\n  \"due_date\": \"2026-02-16\",\n  \"vendor_name\": \"Northwind Studio Limited\",\n  \"customer_name\": \"Meridian Systems Limited\",\n  \"currency\": \"GBP\",\n  \"subtotal\": 990.71,\n  \"tax\": 198.14,\n  \"total\": 1188.85,\n  \"line_items\": [\n    {\n      \"description\": \"Translation, per 1,000 words\",\n      \"quantity\": 3,\n      \"unit_price\": 127.77,\n      \"amount\": 383.31\n    },\n    {\n      \"description\": \"Wireless keyboard and mouse\",\n      \"quantity\": 9,\n      \"unit_price\": 79.72,\n      \"amount\": 717.48\n    }\n  ]\n}",
+    "stop_reason": "STOP"
+  },
+  "structured": true
+}

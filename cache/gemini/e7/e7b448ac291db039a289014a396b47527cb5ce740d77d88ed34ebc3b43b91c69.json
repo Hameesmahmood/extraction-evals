@@ -1,0 +1,51 @@
+{
+  "document": "0032",
+  "mode": "pdf",
+  "model": "gemini-3.5-flash-lite",
+  "response": {
+    "data": {
+      "currency": "CAD",
+      "customer_name": "Juniper Systems Inc.",
+      "due_date": null,
+      "invoice_date": "2026-01-11",
+      "invoice_number": "2026/70079",
+      "line_items": [
+        {
+          "amount": 621.72,
+          "description": "Laptop stand, aluminium",
+          "quantity": 11,
+          "unit_price": 56.52
+        },
+        {
+          "amount": 280.8,
+          "description": "Data migration (hours)",
+          "quantity": 2.5,
+          "unit_price": 112.32
+        },
+        {
+          "amount": 842.64,
+          "description": "Toner cartridge, black",
+          "quantity": 12,
+          "unit_price": 70.22
+        },
+        {
+          "amount": 16.58,
+          "description": "Cat6 network cable, 3 m",
+          "quantity": 2,
+          "unit_price": 8.29
+        }
+      ],
+      "subtotal": 1761.74,
+      "tax": 229.03,
+      "total": 1990.77,
+      "vendor_name": "Redwood Studio Inc."
+    },
+    "input_tokens": 876,
+    "latency_s": 2.115,
+    "output_tokens": 349,
+    "problem": "",
+    "raw": "{\n  \"invoice_number\": \"2026/70079\",\n  \"invoice_date\": \"2026-01-11\",\n  \"due_date\": null,\n  \"vendor_name\": \"Redwood Studio Inc.\",\n  \"customer_name\": \"Juniper Systems Inc.\",\n  \"currency\": \"CAD\",\n  \"subtotal\": 1761.74,\n  \"tax\": 229.03,\n  \"total\": 1990.77,\n  \"line_items\": [\n    {\n      \"description\": \"Laptop stand, aluminium\",\n      \"quantity\": 11,\n      \"unit_price\": 56.52,\n      \"amount\": 621.72\n    },\n    {\n      \"description\": \"Data migration (hours)\",\n      \"quantity\": 2.5,\n      \"unit_price\": 112.32,\n      \"amount\": 280.80\n    },\n    {\n      \"description\": \"Toner cartridge, black\",\n      \"quantity\": 12,\n      \"unit_price\": 70.22,\n      \"amount\": 842.64\n    },\n    {\n      \"description\": \"Cat6 network cable, 3 m\",\n      \"quantity\": 2,\n      \"unit_price\": 8.29,\n      \"amount\": 16.58\n    }\n  ]\n}",
+    "stop_reason": "STOP"
+  },
+  "structured": true
+}

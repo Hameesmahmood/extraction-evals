@@ -1,0 +1,39 @@
+{
+  "document": "0016",
+  "mode": "pdf",
+  "model": "claude-haiku-5-5",
+  "response": {
+    "data": {
+      "currency": "EUR",
+      "customer_name": "Kestrel Outfitters SARL",
+      "due_date": null,
+      "invoice_date": "2026-05-27",
+      "invoice_number": "INV-2026-15614",
+      "line_items": [
+        {
+          "amount": 31.78,
+          "description": "A4 copy paper, box of 5 reams",
+          "quantity": 1,
+          "unit_price": 31.78
+        },
+        {
+          "amount": 2655.73,
+          "description": "Server rack rental, monthly",
+          "quantity": 7,
+          "unit_price": 379.39
+        }
+      ],
+      "subtotal": 2687.51,
+      "tax": 537.5,
+      "total": 3225.01,
+      "vendor_name": "Willow Software SAS"
+    },
+    "input_tokens": 2340,
+    "latency_s": 1.451,
+    "output_tokens": 204,
+    "problem": "",
+    "raw": "{\"invoice_number\":\"INV-2026-15614\",\"invoice_date\":\"2026-05-27\",\"due_date\":null,\"vendor_name\":\"Willow Software SAS\",\"customer_name\":\"Kestrel Outfitters SARL\",\"currency\":\"EUR\",\"subtotal\":2687.51,\"tax\":537.50,\"total\":3225.01,\"line_items\":[{\"description\":\"A4 copy paper, box of 5 reams\",\"quantity\":1,\"unit_price\":31.78,\"amount\":31.78},{\"description\":\"Server rack rental, monthly\",\"quantity\":7,\"unit_price\":379.39,\"amount\":2655.73}]}",
+    "stop_reason": "end_turn"
+  },
+  "structured": true
+}

@@ -1,0 +1,51 @@
+{
+  "document": "0012",
+  "mode": "pdf",
+  "model": "claude-haiku-5-5",
+  "response": {
+    "data": {
+      "currency": "CAD",
+      "customer_name": "Juniper Analytics Inc.",
+      "due_date": "2026-05-28",
+      "invoice_date": "2026-04-28",
+      "invoice_number": "2026/8162",
+      "line_items": [
+        {
+          "amount": 342.87,
+          "description": "Server rack rental, monthly",
+          "quantity": 1,
+          "unit_price": 342.87
+        },
+        {
+          "amount": 252.72,
+          "description": "Website hosting, monthly",
+          "quantity": 12,
+          "unit_price": 21.06
+        },
+        {
+          "amount": 2275.2,
+          "description": "Office chair, ergonomic",
+          "quantity": 8,
+          "unit_price": 284.4
+        },
+        {
+          "amount": 85.74,
+          "description": "Whiteboard markers, pack of 12",
+          "quantity": 6,
+          "unit_price": 14.29
+        }
+      ],
+      "subtotal": 2956.53,
+      "tax": 384.35,
+      "total": 3340.88,
+      "vendor_name": "Bluebird Analytics Ltd."
+    },
+    "input_tokens": 3077,
+    "latency_s": 2.627,
+    "output_tokens": 289,
+    "problem": "",
+    "raw": "{\"invoice_number\":\"2026/8162\",\"invoice_date\":\"2026-04-28\",\"due_date\":\"2026-05-28\",\"vendor_name\":\"Bluebird Analytics Ltd.\",\"customer_name\":\"Juniper Analytics Inc.\",\"currency\":\"CAD\",\"subtotal\":2956.53,\"tax\":384.35,\"total\":3340.88,\"line_items\":[{\"description\":\"Server rack rental, monthly\",\"quantity\":1,\"unit_price\":342.87,\"amount\":342.87},{\"description\":\"Website hosting, monthly\",\"quantity\":12,\"unit_price\":21.06,\"amount\":252.72},{\"description\":\"Office chair, ergonomic\",\"quantity\":8,\"unit_price\":284.40,\"amount\":2275.20},{\"description\":\"Whiteboard markers, pack of 12\",\"quantity\":6,\"unit_price\":14.29,\"amount\":85.74}]}",
+    "stop_reason": "end_turn"
+  },
+  "structured": true
+}

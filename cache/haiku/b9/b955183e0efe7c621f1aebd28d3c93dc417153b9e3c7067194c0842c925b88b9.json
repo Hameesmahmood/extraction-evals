@@ -1,0 +1,63 @@
+{
+  "document": "0024",
+  "mode": "pdf",
+  "model": "claude-haiku-5-5",
+  "response": {
+    "data": {
+      "currency": "EUR",
+      "customer_name": "Northwind Outfitters GmbH",
+      "due_date": null,
+      "invoice_date": "2026-01-01",
+      "invoice_number": "A062612",
+      "line_items": [
+        {
+          "amount": 2875.29,
+          "description": "Office chair, ergonomic",
+          "quantity": 11,
+          "unit_price": 261.39
+        },
+        {
+          "amount": 67.36,
+          "description": "Cat6 network cable, 3 m",
+          "quantity": 8,
+          "unit_price": 8.42
+        },
+        {
+          "amount": 1711.57,
+          "description": "Software licence, annual seat",
+          "quantity": 7,
+          "unit_price": 244.51
+        },
+        {
+          "amount": 948.0,
+          "description": "27-inch monitor",
+          "quantity": 4,
+          "unit_price": 237.0
+        },
+        {
+          "amount": 237.12,
+          "description": "Delivery and handling",
+          "quantity": 12,
+          "unit_price": 19.76
+        },
+        {
+          "amount": 50.0,
+          "description": "Whiteboard markers, pack of 12",
+          "quantity": 4,
+          "unit_price": 12.5
+        }
+      ],
+      "subtotal": 5889.34,
+      "tax": 1118.97,
+      "total": 7008.31,
+      "vendor_name": "Tidewater Studio GmbH"
+    },
+    "input_tokens": 3127,
+    "latency_s": 1.841,
+    "output_tokens": 360,
+    "problem": "",
+    "raw": "{\"invoice_number\":\"A062612\",\"invoice_date\":\"2026-01-01\",\"due_date\":null,\"vendor_name\":\"Tidewater Studio GmbH\",\"customer_name\":\"Northwind Outfitters GmbH\",\"currency\":\"EUR\",\"subtotal\":5889.34,\"tax\":1118.97,\"total\":7008.31,\"line_items\":[{\"description\":\"Office chair, ergonomic\",\"quantity\":11,\"unit_price\":261.39,\"amount\":2875.29},{\"description\":\"Cat6 network cable, 3 m\",\"quantity\":8,\"unit_price\":8.42,\"amount\":67.36},{\"description\":\"Software licence, annual seat\",\"quantity\":7,\"unit_price\":244.51,\"amount\":1711.57},{\"description\":\"27-inch monitor\",\"quantity\":4,\"unit_price\":237.00,\"amount\":948.00},{\"description\":\"Delivery and handling\",\"quantity\":12,\"unit_price\":19.76,\"amount\":237.12},{\"description\":\"Whiteboard markers, pack of 12\",\"quantity\":4,\"unit_price\":12.50,\"amount\":50.00}]}",
+    "stop_reason": "end_turn"
+  },
+  "structured": true
+}

@@ -1,0 +1,39 @@
+{
+  "document": "0102",
+  "mode": "pdf",
+  "model": "claude-haiku-5-5",
+  "response": {
+    "data": {
+      "currency": "CAD",
+      "customer_name": "Pinecrest Trading Inc.",
+      "due_date": "2026-03-20",
+      "invoice_date": "2026-02-18",
+      "invoice_number": "K060370",
+      "line_items": [
+        {
+          "amount": 185.04,
+          "description": "Shipping cartons, bundle of 25",
+          "quantity": 6,
+          "unit_price": 30.84
+        },
+        {
+          "amount": 33.4,
+          "description": "Whiteboard markers, pack of 12",
+          "quantity": 4,
+          "unit_price": 8.35
+        }
+      ],
+      "subtotal": 218.44,
+      "tax": 25.56,
+      "total": 222.16,
+      "vendor_name": "Kestrel Print Works Ltd."
+    },
+    "input_tokens": 2340,
+    "latency_s": 2.329,
+    "output_tokens": 210,
+    "problem": "",
+    "raw": "{\"invoice_number\":\"K060370\",\"invoice_date\":\"2026-02-18\",\"due_date\":\"2026-03-20\",\"vendor_name\":\"Kestrel Print Works Ltd.\",\"customer_name\":\"Pinecrest Trading Inc.\",\"currency\":\"CAD\",\"subtotal\":218.44,\"tax\":25.56,\"total\":222.16,\"line_items\":[{\"description\":\"Shipping cartons, bundle of 25\",\"quantity\":6,\"unit_price\":30.84,\"amount\":185.04},{\"description\":\"Whiteboard markers, pack of 12\",\"quantity\":4,\"unit_price\":8.35,\"amount\":33.40}]}",
+    "stop_reason": "end_turn"
+  },
+  "structured": true
+}

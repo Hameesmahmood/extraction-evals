@@ -1,0 +1,63 @@
+{
+  "document": "0068",
+  "mode": "pdf",
+  "model": "claude-haiku-5-5",
+  "response": {
+    "data": {
+      "currency": "GBP",
+      "customer_name": "Kestrel Systems Limited",
+      "due_date": "2026-04-24",
+      "invoice_date": "2026-03-25",
+      "invoice_number": "K084336",
+      "line_items": [
+        {
+          "amount": 573.24,
+          "description": "Website hosting, monthly",
+          "quantity": 12,
+          "unit_price": 47.77
+        },
+        {
+          "amount": 238.2,
+          "description": "Data migration (hours)",
+          "quantity": 2.5,
+          "unit_price": 95.28
+        },
+        {
+          "amount": 428.8,
+          "description": "Translation, per 1,000 words",
+          "quantity": 4,
+          "unit_price": 107.2
+        },
+        {
+          "amount": 99.68,
+          "description": "Whiteboard markers, pack of 12",
+          "quantity": 8,
+          "unit_price": 12.46
+        },
+        {
+          "amount": 29.99,
+          "description": "A4 copy paper, box of 5 reams",
+          "quantity": 1,
+          "unit_price": 29.99
+        },
+        {
+          "amount": 2169.12,
+          "description": "Server rack rental, monthly",
+          "quantity": 12,
+          "unit_price": 180.76
+        }
+      ],
+      "subtotal": 3539.03,
+      "tax": 707.81,
+      "total": 4246.84,
+      "vendor_name": "Copperline Studio Limited"
+    },
+    "input_tokens": 2544,
+    "latency_s": 2.093,
+    "output_tokens": 503,
+    "problem": "",
+    "raw": "```json\n{\n  \"invoice_number\": \"K084336\",\n  \"invoice_date\": \"2026-03-25\",\n  \"due_date\": \"2026-04-24\",\n  \"vendor_name\": \"Copperline Studio Limited\",\n  \"customer_name\": \"Kestrel Systems Limited\",\n  \"currency\": \"GBP\",\n  \"subtotal\": 3539.03,\n  \"tax\": 707.81,\n  \"total\": 4246.84,\n  \"line_items\": [\n    {\n      \"description\": \"Website hosting, monthly\",\n      \"quantity\": 12,\n      \"unit_price\": 47.77,\n      \"amount\": 573.24\n    },\n    {\n      \"description\": \"Data migration (hours)\",\n      \"quantity\": 2.5,\n      \"unit_price\": 95.28,\n      \"amount\": 238.20\n    },\n    {\n      \"description\": \"Translation, per 1,000 words\",\n      \"quantity\": 4,\n      \"unit_price\": 107.20,\n      \"amount\": 428.80\n    },\n    {\n      \"description\": \"Whiteboard markers, pack of 12\",\n      \"quantity\": 8,\n      \"unit_price\": 12.46,\n      \"amount\": 99.68\n    },\n    {\n      \"description\": \"A4 copy paper, box of 5 reams\",\n      \"quantity\": 1,\n      \"unit_price\": 29.99,\n      \"amount\": 29.99\n    },\n    {\n      \"description\": \"Server rack rental, monthly\",\n      \"quantity\": 12,\n      \"unit_price\": 180.76,\n      \"amount\": 2169.12\n    }\n  ]\n}\n```",
+    "stop_reason": "end_turn"
+  },
+  "structured": false
+}

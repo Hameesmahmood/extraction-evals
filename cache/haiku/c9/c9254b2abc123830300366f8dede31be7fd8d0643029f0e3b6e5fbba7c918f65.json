@@ -1,0 +1,26 @@
+{
+  "document": "0080",
+  "mode": "text",
+  "model": "claude-haiku-5-5",
+  "response": {
+    "data": {
+      "currency": "",
+      "customer_name": "",
+      "due_date": null,
+      "invoice_date": "1970-01-01",
+      "invoice_number": "",
+      "line_items": [],
+      "subtotal": 0,
+      "tax": null,
+      "total": 0,
+      "vendor_name": ""
+    },
+    "input_tokens": 1139,
+    "latency_s": 2.812,
+    "output_tokens": 78,
+    "problem": "",
+    "raw": "{\"invoice_number\":\"\",\"invoice_date\":\"1970-01-01\",\"due_date\":null,\"vendor_name\":\"\",\"customer_name\":\"\",\"currency\":\"\",\"subtotal\":0,\"tax\":null,\"total\":0,\"line_items\":[]}",
+    "stop_reason": "end_turn"
+  },
+  "structured": true
+}

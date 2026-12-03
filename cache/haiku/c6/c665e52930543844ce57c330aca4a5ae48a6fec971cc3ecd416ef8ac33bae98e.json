@@ -1,0 +1,63 @@
+{
+  "document": "0016",
+  "mode": "pdf",
+  "model": "claude-haiku-5-5",
+  "response": {
+    "data": {
+      "currency": "USD",
+      "customer_name": "Willow Supplies Inc.",
+      "due_date": "2026-08-09",
+      "invoice_date": "2026-06-25",
+      "invoice_number": "INV-2026-64436",
+      "line_items": [
+        {
+          "amount": 179.34,
+          "description": "Translation, per 1,000 words",
+          "quantity": 2,
+          "unit_price": 89.67
+        },
+        {
+          "amount": 1038.56,
+          "description": "Office chair, ergonomic",
+          "quantity": 4,
+          "unit_price": 259.64
+        },
+        {
+          "amount": 5527.55,
+          "description": "Design review workshop",
+          "quantity": 7,
+          "unit_price": 789.65
+        },
+        {
+          "amount": 292.2,
+          "description": "Consulting, senior engineer (hours)",
+          "quantity": 2.5,
+          "unit_price": 116.88
+        },
+        {
+          "amount": 1115.7,
+          "description": "Server rack rental, monthly",
+          "quantity": 3,
+          "unit_price": 371.9
+        },
+        {
+          "amount": 113.26,
+          "description": "Toner cartridge, black",
+          "quantity": 2,
+          "unit_price": 56.63
+        }
+      ],
+      "subtotal": 8266.61,
+      "tax": 613.8,
+      "total": 8053.75,
+      "vendor_name": "Meridian Studio LLC"
+    },
+    "input_tokens": 2731,
+    "latency_s": 3.225,
+    "output_tokens": 367,
+    "problem": "",
+    "raw": "{\"invoice_number\":\"INV-2026-64436\",\"invoice_date\":\"2026-06-25\",\"due_date\":\"2026-08-09\",\"vendor_name\":\"Meridian Studio LLC\",\"customer_name\":\"Willow Supplies Inc.\",\"currency\":\"USD\",\"subtotal\":8266.61,\"tax\":613.80,\"total\":8053.75,\"line_items\":[{\"description\":\"Translation, per 1,000 words\",\"quantity\":2,\"unit_price\":89.67,\"amount\":179.34},{\"description\":\"Office chair, ergonomic\",\"quantity\":4,\"unit_price\":259.64,\"amount\":1038.56},{\"description\":\"Design review workshop\",\"quantity\":7,\"unit_price\":789.65,\"amount\":5527.55},{\"description\":\"Consulting, senior engineer (hours)\",\"quantity\":2.5,\"unit_price\":116.88,\"amount\":292.20},{\"description\":\"Server rack rental, monthly\",\"quantity\":3,\"unit_price\":371.90,\"amount\":1115.70},{\"description\":\"Toner cartridge, black\",\"quantity\":2,\"unit_price\":56.63,\"amount\":113.26}]}",
+    "stop_reason": "end_turn"
+  },
+  "structured": true
+}

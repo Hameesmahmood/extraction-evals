@@ -1,0 +1,33 @@
+{
+  "document": "0118",
+  "mode": "pdf",
+  "model": "gemini-3.5-flash-lite",
+  "response": {
+    "data": {
+      "currency": "EUR",
+      "customer_name": "Harbor Studio GmbH",
+      "due_date": "2026-05-05",
+      "invoice_date": "2026-03-21",
+      "invoice_number": "76821",
+      "line_items": [
+        {
+          "amount": 2543.04,
+          "description": "Software licence, annual seat",
+          "quantity": 12,
+          "unit_price": 211.92
+        }
+      ],
+      "subtotal": 2543.04,
+      "tax": 483.18,
+      "total": 3026.22,
+      "vendor_name": "Northwind Software GmbH"
+    },
+    "input_tokens": 876,
+    "latency_s": 1.738,
+    "output_tokens": 197,
+    "problem": "",
+    "raw": "{\n  \"invoice_number\": \"76821\",\n  \"invoice_date\": \"2026-03-21\",\n  \"due_date\": \"2026-05-05\",\n  \"vendor_name\": \"Northwind Software GmbH\",\n  \"customer_name\": \"Harbor Studio GmbH\",\n  \"currency\": \"EUR\",\n  \"subtotal\": 2543.04,\n  \"tax\": 483.18,\n  \"total\": 3026.22,\n  \"line_items\": [\n    {\n      \"description\": \"Software licence, annual seat\",\n      \"quantity\": 12,\n      \"unit_price\": 211.92,\n      \"amount\": 2543.04\n    }\n  ]\n}",
+    "stop_reason": "STOP"
+  },
+  "structured": true
+}

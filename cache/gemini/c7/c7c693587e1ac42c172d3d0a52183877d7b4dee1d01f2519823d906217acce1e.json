@@ -1,0 +1,63 @@
+{
+  "document": "0002",
+  "mode": "pdf",
+  "model": "gemini-3.5-flash-lite",
+  "response": {
+    "data": {
+      "currency": "GBP",
+      "customer_name": "Bluebird Analytics Ltd",
+      "due_date": "2026-01-16",
+      "invoice_date": "2026-01-02",
+      "invoice_number": "B054462",
+      "line_items": [
+        {
+          "amount": 33.95,
+          "description": "Website hosting, monthly",
+          "quantity": 1.0,
+          "unit_price": 33.95
+        },
+        {
+          "amount": 206.27,
+          "description": "Data migration (hours)",
+          "quantity": 1.5,
+          "unit_price": 137.51
+        },
+        {
+          "amount": 278.39,
+          "description": "Shipping cartons, bundle of 25",
+          "quantity": 7.0,
+          "unit_price": 39.77
+        },
+        {
+          "amount": 8755.2,
+          "description": "Design review workshop",
+          "quantity": 10.0,
+          "unit_price": 875.52
+        },
+        {
+          "amount": 448.88,
+          "description": "Server rack rental, monthly",
+          "quantity": 2.0,
+          "unit_price": 224.44
+        },
+        {
+          "amount": 1029.24,
+          "description": "Project management (hours)",
+          "quantity": 12.0,
+          "unit_price": 85.77
+        }
+      ],
+      "subtotal": 10751.93,
+      "tax": 1827.83,
+      "total": 10966.97,
+      "vendor_name": "Tidewater Systems Ltd"
+    },
+    "input_tokens": 876,
+    "latency_s": 1.517,
+    "output_tokens": 477,
+    "problem": "",
+    "raw": "{\n  \"invoice_number\": \"B054462\",\n  \"invoice_date\": \"2026-01-02\",\n  \"due_date\": \"2026-01-16\",\n  \"vendor_name\": \"Tidewater Systems Ltd\",\n  \"customer_name\": \"Bluebird Analytics Ltd\",\n  \"currency\": \"GBP\",\n  \"subtotal\": 10751.93,\n  \"tax\": 1827.83,\n  \"total\": 10966.97,\n  \"line_items\": [\n    {\n      \"description\": \"Website hosting, monthly\",\n      \"quantity\": 1.0,\n      \"unit_price\": 33.95,\n      \"amount\": 33.95\n    },\n    {\n      \"description\": \"Data migration (hours)\",\n      \"quantity\": 1.5,\n      \"unit_price\": 137.51,\n      \"amount\": 206.27\n    },\n    {\n      \"description\": \"Shipping cartons, bundle of 25\",\n      \"quantity\": 7.0,\n      \"unit_price\": 39.77,\n      \"amount\": 278.39\n    },\n    {\n      \"description\": \"Design review workshop\",\n      \"quantity\": 10.0,\n      \"unit_price\": 875.52,\n      \"amount\": 8755.20\n    },\n    {\n      \"description\": \"Server rack rental, monthly\",\n      \"quantity\": 2.0,\n      \"unit_price\": 224.44,\n      \"amount\": 448.88\n    },\n    {\n      \"description\": \"Project management (hours)\",\n      \"quantity\": 12.0,\n      \"unit_price\": 85.77,\n      \"amount\": 1029.24\n    }\n  ]\n}",
+    "stop_reason": "STOP"
+  },
+  "structured": true
+}

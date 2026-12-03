@@ -1,0 +1,51 @@
+{
+  "document": "0041",
+  "mode": "pdf",
+  "model": "claude-haiku-5-5",
+  "response": {
+    "data": {
+      "currency": "GBP",
+      "customer_name": "Northwind Outfitters Limited",
+      "due_date": "2026-06-17",
+      "invoice_date": "2026-06-03",
+      "invoice_number": "2026/64526",
+      "line_items": [
+        {
+          "amount": 6004.35,
+          "description": "Design review workshop",
+          "quantity": 11,
+          "unit_price": 545.85
+        },
+        {
+          "amount": 53.97,
+          "description": "Cat6 network cable, 3 m",
+          "quantity": 7,
+          "unit_price": 7.71
+        },
+        {
+          "amount": 38.17,
+          "description": "Delivery and handling",
+          "quantity": 1,
+          "unit_price": 38.17
+        },
+        {
+          "amount": 72.3,
+          "description": "Whiteboard markers, pack of 12",
+          "quantity": 6,
+          "unit_price": 12.05
+        }
+      ],
+      "subtotal": 6168.79,
+      "tax": 1172.07,
+      "total": 7032.42,
+      "vendor_name": "Brightwater Print Works Limited"
+    },
+    "input_tokens": 2493,
+    "latency_s": 1.9,
+    "output_tokens": 388,
+    "problem": "",
+    "raw": "```json\n{\n  \"invoice_number\": \"2026/64526\",\n  \"invoice_date\": \"2026-06-03\",\n  \"due_date\": \"2026-06-17\",\n  \"vendor_name\": \"Brightwater Print Works Limited\",\n  \"customer_name\": \"Northwind Outfitters Limited\",\n  \"currency\": \"GBP\",\n  \"subtotal\": 6168.79,\n  \"tax\": 1172.07,\n  \"total\": 7032.42,\n  \"line_items\": [\n    {\n      \"description\": \"Design review workshop\",\n      \"quantity\": 11,\n      \"unit_price\": 545.85,\n      \"amount\": 6004.35\n    },\n    {\n      \"description\": \"Cat6 network cable, 3 m\",\n      \"quantity\": 7,\n      \"unit_price\": 7.71,\n      \"amount\": 53.97\n    },\n    {\n      \"description\": \"Delivery and handling\",\n      \"quantity\": 1,\n      \"unit_price\": 38.17,\n      \"amount\": 38.17\n    },\n    {\n      \"description\": \"Whiteboard markers, pack of 12\",\n      \"quantity\": 6,\n      \"unit_price\": 12.05,\n      \"amount\": 72.30\n    }\n  ]\n}\n```",
+    "stop_reason": "end_turn"
+  },
+  "structured": false
+}

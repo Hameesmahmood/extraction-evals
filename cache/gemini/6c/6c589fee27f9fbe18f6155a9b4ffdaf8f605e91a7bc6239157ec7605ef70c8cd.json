@@ -1,0 +1,33 @@
+{
+  "document": "0017",
+  "mode": "pdf",
+  "model": "gemini-3.5-flash-lite",
+  "response": {
+    "data": {
+      "currency": "GBP",
+      "customer_name": "Oakridge Analytics Ltd",
+      "due_date": "2026-11-01",
+      "invoice_date": "2026-09-02",
+      "invoice_number": "90282",
+      "line_items": [
+        {
+          "amount": 1739.75,
+          "description": "Server rack rental, monthly",
+          "quantity": 5,
+          "unit_price": 347.95
+        }
+      ],
+      "subtotal": 1739.75,
+      "tax": 313.15,
+      "total": 1878.92,
+      "vendor_name": "Harbor Labs Ltd"
+    },
+    "input_tokens": 584,
+    "latency_s": 2.426,
+    "output_tokens": 196,
+    "problem": "",
+    "raw": "{\n  \"invoice_number\": \"90282\",\n  \"invoice_date\": \"2026-09-02\",\n  \"due_date\": \"2026-11-01\",\n  \"vendor_name\": \"Harbor Labs Ltd\",\n  \"customer_name\": \"Oakridge Analytics Ltd\",\n  \"currency\": \"GBP\",\n  \"subtotal\": 1739.75,\n  \"tax\": 313.15,\n  \"total\": 1878.92,\n  \"line_items\": [\n    {\n      \"description\": \"Server rack rental, monthly\",\n      \"quantity\": 5,\n      \"unit_price\": 347.95,\n      \"amount\": 1739.75\n    }\n  ]\n}",
+    "stop_reason": "STOP"
+  },
+  "structured": true
+}

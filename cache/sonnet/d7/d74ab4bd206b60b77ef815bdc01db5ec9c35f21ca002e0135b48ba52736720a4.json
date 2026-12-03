@@ -1,0 +1,51 @@
+{
+  "document": "0048",
+  "mode": "pdf",
+  "model": "claude-sonnet-5-5",
+  "response": {
+    "data": {
+      "currency": "EUR",
+      "customer_name": "Tidewater Engineering GmbH",
+      "due_date": "2026-04-20",
+      "invoice_date": "2026-02-19",
+      "invoice_number": "2026/11419",
+      "line_items": [
+        {
+          "amount": 717.92,
+          "description": "USB-C docking station",
+          "quantity": 4,
+          "unit_price": 179.48
+        },
+        {
+          "amount": 372.02,
+          "description": "Shipping cartons, bundle of 25",
+          "quantity": 11,
+          "unit_price": 33.82
+        },
+        {
+          "amount": 123.1,
+          "description": "Website hosting, monthly",
+          "quantity": 5,
+          "unit_price": 24.62
+        },
+        {
+          "amount": 872.4,
+          "description": "Software licence, annual seat",
+          "quantity": 4,
+          "unit_price": 218.1
+        }
+      ],
+      "subtotal": 2085.44,
+      "tax": 396.23,
+      "total": 2481.67,
+      "vendor_name": "Juniper Labs GmbH"
+    },
+    "input_tokens": 2731,
+    "latency_s": 3.281,
+    "output_tokens": 282,
+    "problem": "",
+    "raw": "{\"invoice_number\":\"2026/11419\",\"invoice_date\":\"2026-02-19\",\"due_date\":\"2026-04-20\",\"vendor_name\":\"Juniper Labs GmbH\",\"customer_name\":\"Tidewater Engineering GmbH\",\"currency\":\"EUR\",\"subtotal\":2085.44,\"tax\":396.23,\"total\":2481.67,\"line_items\":[{\"description\":\"USB-C docking station\",\"quantity\":4,\"unit_price\":179.48,\"amount\":717.92},{\"description\":\"Shipping cartons, bundle of 25\",\"quantity\":11,\"unit_price\":33.82,\"amount\":372.02},{\"description\":\"Website hosting, monthly\",\"quantity\":5,\"unit_price\":24.62,\"amount\":123.10},{\"description\":\"Software licence, annual seat\",\"quantity\":4,\"unit_price\":218.10,\"amount\":872.40}]}",
+    "stop_reason": "end_turn"
+  },
+  "structured": true
+}

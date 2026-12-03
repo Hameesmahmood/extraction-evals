@@ -1,0 +1,57 @@
+{
+  "document": "0115",
+  "mode": "pdf",
+  "model": "claude-sonnet-5-5",
+  "response": {
+    "data": {
+      "currency": "CAD",
+      "customer_name": "Harbor Software Ltd.",
+      "due_date": "2026-11-01",
+      "invoice_date": "2026-10-18",
+      "invoice_number": "66066",
+      "line_items": [
+        {
+          "amount": 9105.36,
+          "description": "Design review workshop",
+          "quantity": 11,
+          "unit_price": 827.76
+        },
+        {
+          "amount": 761.12,
+          "description": "Office chair, ergonomic",
+          "quantity": 2,
+          "unit_price": 380.56
+        },
+        {
+          "amount": 3090.84,
+          "description": "27-inch monitor",
+          "quantity": 12,
+          "unit_price": 257.57
+        },
+        {
+          "amount": 3438.0,
+          "description": "Server rack rental, monthly",
+          "quantity": 10,
+          "unit_price": 343.8
+        },
+        {
+          "amount": 196.56,
+          "description": "A4 copy paper, box of 5 reams",
+          "quantity": 6,
+          "unit_price": 32.76
+        }
+      ],
+      "subtotal": 16591.88,
+      "tax": 2156.94,
+      "total": 18748.82,
+      "vendor_name": "Lakeside Outfitters Inc."
+    },
+    "input_tokens": 3023,
+    "latency_s": 3.295,
+    "output_tokens": 323,
+    "problem": "",
+    "raw": "{\"invoice_number\":\"66066\",\"invoice_date\":\"2026-10-18\",\"due_date\":\"2026-11-01\",\"vendor_name\":\"Lakeside Outfitters Inc.\",\"customer_name\":\"Harbor Software Ltd.\",\"currency\":\"CAD\",\"subtotal\":16591.88,\"tax\":2156.94,\"total\":18748.82,\"line_items\":[{\"description\":\"Design review workshop\",\"quantity\":11,\"unit_price\":827.76,\"amount\":9105.36},{\"description\":\"Office chair, ergonomic\",\"quantity\":2,\"unit_price\":380.56,\"amount\":761.12},{\"description\":\"27-inch monitor\",\"quantity\":12,\"unit_price\":257.57,\"amount\":3090.84},{\"description\":\"Server rack rental, monthly\",\"quantity\":10,\"unit_price\":343.8,\"amount\":3438.0},{\"description\":\"A4 copy paper, box of 5 reams\",\"quantity\":6,\"unit_price\":32.76,\"amount\":196.56}]}",
+    "stop_reason": "end_turn"
+  },
+  "structured": true
+}

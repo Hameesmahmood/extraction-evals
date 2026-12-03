@@ -1,0 +1,33 @@
+{
+  "document": "0099",
+  "mode": "pdf",
+  "model": "claude-sonnet-5-5",
+  "response": {
+    "data": {
+      "currency": "EUR",
+      "customer_name": "Northwind Labs SAS",
+      "due_date": "2026-02-21",
+      "invoice_date": "2026-02-07",
+      "invoice_number": "K047657",
+      "line_items": [
+        {
+          "amount": 405.72,
+          "description": "Wireless keyboard and mouse",
+          "quantity": 6,
+          "unit_price": 67.62
+        }
+      ],
+      "subtotal": 405.72,
+      "tax": 73.03,
+      "total": 438.18,
+      "vendor_name": "Bluebird Print Works SARL"
+    },
+    "input_tokens": 3004,
+    "latency_s": 2.279,
+    "output_tokens": 159,
+    "problem": "",
+    "raw": "{\"invoice_number\":\"K047657\",\"invoice_date\":\"2026-02-07\",\"due_date\":\"2026-02-21\",\"vendor_name\":\"Bluebird Print Works SARL\",\"customer_name\":\"Northwind Labs SAS\",\"currency\":\"EUR\",\"subtotal\":405.72,\"tax\":73.03,\"total\":438.18,\"line_items\":[{\"description\":\"Wireless keyboard and mouse\",\"quantity\":6,\"unit_price\":67.62,\"amount\":405.72}]}",
+    "stop_reason": "end_turn"
+  },
+  "structured": true
+}

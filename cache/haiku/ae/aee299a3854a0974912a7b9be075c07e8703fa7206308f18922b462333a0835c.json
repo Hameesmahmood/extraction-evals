@@ -1,0 +1,57 @@
+{
+  "document": "0049",
+  "mode": "pdf",
+  "model": "claude-haiku-5-5",
+  "response": {
+    "data": {
+      "currency": "GBP",
+      "customer_name": "Kestrel Outfitters Limited",
+      "due_date": "2026-11-19",
+      "invoice_date": "2026-09-20",
+      "invoice_number": "38317",
+      "line_items": [
+        {
+          "amount": 2008.96,
+          "description": "Data migration (hours)",
+          "quantity": 16,
+          "unit_price": 125.56
+        },
+        {
+          "amount": 1767.24,
+          "description": "Training session, half day",
+          "quantity": 4,
+          "unit_price": 441.81
+        },
+        {
+          "amount": 207.15,
+          "description": "Wireless keyboard and mouse",
+          "quantity": 3,
+          "unit_price": 69.05
+        },
+        {
+          "amount": 426.8,
+          "description": "Delivery and handling",
+          "quantity": 11,
+          "unit_price": 38.8
+        },
+        {
+          "amount": 272.22,
+          "description": "Toner cartridge, black",
+          "quantity": 6,
+          "unit_price": 45.37
+        }
+      ],
+      "subtotal": 4682.37,
+      "tax": 936.47,
+      "total": 5618.84,
+      "vendor_name": "Oakridge Trading Limited"
+    },
+    "input_tokens": 2340,
+    "latency_s": 2.536,
+    "output_tokens": 314,
+    "problem": "",
+    "raw": "{\"invoice_number\":\"38317\",\"invoice_date\":\"2026-09-20\",\"due_date\":\"2026-11-19\",\"vendor_name\":\"Oakridge Trading Limited\",\"customer_name\":\"Kestrel Outfitters Limited\",\"currency\":\"GBP\",\"subtotal\":4682.37,\"tax\":936.47,\"total\":5618.84,\"line_items\":[{\"description\":\"Data migration (hours)\",\"quantity\":16,\"unit_price\":125.56,\"amount\":2008.96},{\"description\":\"Training session, half day\",\"quantity\":4,\"unit_price\":441.81,\"amount\":1767.24},{\"description\":\"Wireless keyboard and mouse\",\"quantity\":3,\"unit_price\":69.05,\"amount\":207.15},{\"description\":\"Delivery and handling\",\"quantity\":11,\"unit_price\":38.80,\"amount\":426.80},{\"description\":\"Toner cartridge, black\",\"quantity\":6,\"unit_price\":45.37,\"amount\":272.22}]}",
+    "stop_reason": "end_turn"
+  },
+  "structured": true
+}

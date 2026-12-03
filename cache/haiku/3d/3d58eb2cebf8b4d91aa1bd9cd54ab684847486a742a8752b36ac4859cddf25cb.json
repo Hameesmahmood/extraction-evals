@@ -1,0 +1,39 @@
+{
+  "document": "0008",
+  "mode": "pdf",
+  "model": "claude-haiku-5-5",
+  "response": {
+    "data": {
+      "currency": "GBP",
+      "customer_name": "Meridian Systems Limited",
+      "due_date": "2026-02-16",
+      "invoice_date": "2026-01-02",
+      "invoice_number": "A076005",
+      "line_items": [
+        {
+          "amount": 383.31,
+          "description": "Translation, per 1,000 words",
+          "quantity": 3,
+          "unit_price": 127.77
+        },
+        {
+          "amount": 717.48,
+          "description": "Wireless keyboard and mouse",
+          "quantity": 9,
+          "unit_price": 79.72
+        }
+      ],
+      "subtotal": 1100.79,
+      "tax": 198.14,
+      "total": 1188.85,
+      "vendor_name": "Northwind Studio Limited"
+    },
+    "input_tokens": 3031,
+    "latency_s": 2.253,
+    "output_tokens": 200,
+    "problem": "",
+    "raw": "{\"invoice_number\":\"A076005\",\"invoice_date\":\"2026-01-02\",\"due_date\":\"2026-02-16\",\"vendor_name\":\"Northwind Studio Limited\",\"customer_name\":\"Meridian Systems Limited\",\"currency\":\"GBP\",\"subtotal\":1100.79,\"tax\":198.14,\"total\":1188.85,\"line_items\":[{\"description\":\"Translation, per 1,000 words\",\"quantity\":3,\"unit_price\":127.77,\"amount\":383.31},{\"description\":\"Wireless keyboard and mouse\",\"quantity\":9,\"unit_price\":79.72,\"amount\":717.48}]}",
+    "stop_reason": "end_turn"
+  },
+  "structured": true
+}

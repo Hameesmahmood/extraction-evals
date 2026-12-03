@@ -1,0 +1,45 @@
+{
+  "document": "0015",
+  "mode": "pdf",
+  "model": "gemini-3.5-flash-lite",
+  "response": {
+    "data": {
+      "currency": "USD",
+      "customer_name": "Kestrel Software Inc.",
+      "due_date": "2026-09-24",
+      "invoice_date": "2026-08-10",
+      "invoice_number": "INV-2026-87365",
+      "line_items": [
+        {
+          "amount": 2876.28,
+          "description": "Design review workshop",
+          "quantity": 6,
+          "unit_price": 479.38
+        },
+        {
+          "amount": 628.65,
+          "description": "Software licence, annual seat",
+          "quantity": 5,
+          "unit_price": 125.73
+        },
+        {
+          "amount": 265.1,
+          "description": "Project management (hours)",
+          "quantity": 2.5,
+          "unit_price": 106.04
+        }
+      ],
+      "subtotal": 3770.03,
+      "tax": null,
+      "total": 3581.53,
+      "vendor_name": "Brightwater Studio LLC"
+    },
+    "input_tokens": 876,
+    "latency_s": 1.506,
+    "output_tokens": 302,
+    "problem": "",
+    "raw": "{\n  \"invoice_number\": \"INV-2026-87365\",\n  \"invoice_date\": \"2026-08-10\",\n  \"due_date\": \"2026-09-24\",\n  \"vendor_name\": \"Brightwater Studio LLC\",\n  \"customer_name\": \"Kestrel Software Inc.\",\n  \"currency\": \"USD\",\n  \"subtotal\": 3770.03,\n  \"tax\": null,\n  \"total\": 3581.53,\n  \"line_items\": [\n    {\n      \"description\": \"Design review workshop\",\n      \"quantity\": 6,\n      \"unit_price\": 479.38,\n      \"amount\": 2876.28\n    },\n    {\n      \"description\": \"Software licence, annual seat\",\n      \"quantity\": 5,\n      \"unit_price\": 125.73,\n      \"amount\": 628.65\n    },\n    {\n      \"description\": \"Project management (hours)\",\n      \"quantity\": 2.5,\n      \"unit_price\": 106.04,\n      \"amount\": 265.10\n    }\n  ]\n}",
+    "stop_reason": "STOP"
+  },
+  "structured": true
+}

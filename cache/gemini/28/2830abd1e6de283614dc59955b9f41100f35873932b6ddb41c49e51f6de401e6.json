@@ -1,0 +1,39 @@
+{
+  "document": "0022",
+  "mode": "pdf",
+  "model": "gemini-3.5-flash-lite",
+  "response": {
+    "data": {
+      "currency": "EUR",
+      "customer_name": "Kestrel Supplies SAS",
+      "due_date": null,
+      "invoice_date": "2026-04-17",
+      "invoice_number": "29719",
+      "line_items": [
+        {
+          "amount": 41.42,
+          "description": "Delivery and handling",
+          "quantity": 2.0,
+          "unit_price": 20.71
+        },
+        {
+          "amount": 3528.8,
+          "description": "Training session, half day",
+          "quantity": 8.0,
+          "unit_price": 441.1
+        }
+      ],
+      "subtotal": 3570.22,
+      "tax": 714.04,
+      "total": 4284.26,
+      "vendor_name": "Juniper Software SARL"
+    },
+    "input_tokens": 876,
+    "latency_s": 1.59,
+    "output_tokens": 240,
+    "problem": "",
+    "raw": "{\n  \"invoice_number\": \"29719\",\n  \"invoice_date\": \"2026-04-17\",\n  \"due_date\": null,\n  \"vendor_name\": \"Juniper Software SARL\",\n  \"customer_name\": \"Kestrel Supplies SAS\",\n  \"currency\": \"EUR\",\n  \"subtotal\": 3570.22,\n  \"tax\": 714.04,\n  \"total\": 4284.26,\n  \"line_items\": [\n    {\n      \"description\": \"Delivery and handling\",\n      \"quantity\": 2.0,\n      \"unit_price\": 20.71,\n      \"amount\": 41.42\n    },\n    {\n      \"description\": \"Training session, half day\",\n      \"quantity\": 8.0,\n      \"unit_price\": 441.10,\n      \"amount\": 3528.80\n    }\n  ]\n}",
+    "stop_reason": "STOP"
+  },
+  "structured": true
+}

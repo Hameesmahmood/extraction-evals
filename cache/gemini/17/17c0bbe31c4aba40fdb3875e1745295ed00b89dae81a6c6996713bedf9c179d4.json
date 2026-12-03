@@ -1,0 +1,39 @@
+{
+  "document": "0007",
+  "mode": "pdf",
+  "model": "gemini-3.5-flash-lite",
+  "response": {
+    "data": {
+      "currency": "EUR",
+      "customer_name": "Pinecrest Systems SARL",
+      "due_date": "2026-03-08",
+      "invoice_date": "2026-02-06",
+      "invoice_number": "K034035",
+      "line_items": [
+        {
+          "amount": 433.1,
+          "description": "Delivery and handling",
+          "quantity": 10,
+          "unit_price": 43.31
+        },
+        {
+          "amount": 76.2,
+          "description": "Whiteboard markers, pack of 12",
+          "quantity": 5,
+          "unit_price": 15.24
+        }
+      ],
+      "subtotal": 509.3,
+      "tax": 101.86,
+      "total": 611.16,
+      "vendor_name": "Juniper Labs SARL"
+    },
+    "input_tokens": 584,
+    "latency_s": 1.684,
+    "output_tokens": 250,
+    "problem": "",
+    "raw": "{\n  \"invoice_number\": \"K034035\",\n  \"invoice_date\": \"2026-02-06\",\n  \"due_date\": \"2026-03-08\",\n  \"vendor_name\": \"Juniper Labs SARL\",\n  \"customer_name\": \"Pinecrest Systems SARL\",\n  \"currency\": \"EUR\",\n  \"subtotal\": 509.30,\n  \"tax\": 101.86,\n  \"total\": 611.16,\n  \"line_items\": [\n    {\n      \"description\": \"Delivery and handling\",\n      \"quantity\": 10,\n      \"unit_price\": 43.31,\n      \"amount\": 433.10\n    },\n    {\n      \"description\": \"Whiteboard markers, pack of 12\",\n      \"quantity\": 5,\n      \"unit_price\": 15.24,\n      \"amount\": 76.20\n    }\n  ]\n}",
+    "stop_reason": "STOP"
+  },
+  "structured": true
+}

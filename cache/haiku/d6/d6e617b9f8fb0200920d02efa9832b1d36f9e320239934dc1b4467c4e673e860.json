@@ -1,0 +1,57 @@
+{
+  "document": "0044",
+  "mode": "text",
+  "model": "claude-haiku-5-5",
+  "response": {
+    "data": {
+      "currency": "USD",
+      "customer_name": "Willow Outfitters LLC",
+      "due_date": "2026-05-09",
+      "invoice_date": "2026-03-10",
+      "invoice_number": "86880",
+      "line_items": [
+        {
+          "amount": 887.92,
+          "description": "Training session, half day",
+          "quantity": 2,
+          "unit_price": 443.96
+        },
+        {
+          "amount": 550.35,
+          "description": "Laptop stand, aluminium",
+          "quantity": 9,
+          "unit_price": 61.15
+        },
+        {
+          "amount": 480.69,
+          "description": "Wireless keyboard and mouse",
+          "quantity": 7,
+          "unit_price": 68.67
+        },
+        {
+          "amount": 569.35,
+          "description": "Translation, per 1,000 words",
+          "quantity": 5,
+          "unit_price": 113.87
+        },
+        {
+          "amount": 250.56,
+          "description": "Shipping cartons, bundle of 25",
+          "quantity": 8,
+          "unit_price": 31.32
+        }
+      ],
+      "subtotal": 2738.87,
+      "tax": 203.36,
+      "total": 2668.34,
+      "vendor_name": "Lakeside Consulting LLC"
+    },
+    "input_tokens": 1556,
+    "latency_s": 1.668,
+    "output_tokens": 322,
+    "problem": "",
+    "raw": "{\"invoice_number\":\"86880\",\"invoice_date\":\"2026-03-10\",\"due_date\":\"2026-05-09\",\"vendor_name\":\"Lakeside Consulting LLC\",\"customer_name\":\"Willow Outfitters LLC\",\"currency\":\"USD\",\"subtotal\":2738.87,\"tax\":203.36,\"total\":2668.34,\"line_items\":[{\"description\":\"Training session, half day\",\"quantity\":2,\"unit_price\":443.96,\"amount\":887.92},{\"description\":\"Laptop stand, aluminium\",\"quantity\":9,\"unit_price\":61.15,\"amount\":550.35},{\"description\":\"Wireless keyboard and mouse\",\"quantity\":7,\"unit_price\":68.67,\"amount\":480.69},{\"description\":\"Translation, per 1,000 words\",\"quantity\":5,\"unit_price\":113.87,\"amount\":569.35},{\"description\":\"Shipping cartons, bundle of 25\",\"quantity\":8,\"unit_price\":31.32,\"amount\":250.56}]}",
+    "stop_reason": "end_turn"
+  },
+  "structured": true
+}

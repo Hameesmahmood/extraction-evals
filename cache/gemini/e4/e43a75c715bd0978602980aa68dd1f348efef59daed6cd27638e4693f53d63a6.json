@@ -1,0 +1,57 @@
+{
+  "document": "0054",
+  "mode": "pdf",
+  "model": "gemini-3.5-flash-lite",
+  "response": {
+    "data": {
+      "currency": "CAD",
+      "customer_name": "Copperline Software Inc.",
+      "due_date": "2026-06-10",
+      "invoice_date": "2026-05-11",
+      "invoice_number": "INV-2026-58767",
+      "line_items": [
+        {
+          "amount": 3865.6,
+          "description": "Office chair, ergonomic",
+          "quantity": 10,
+          "unit_price": 386.56
+        },
+        {
+          "amount": 331.04,
+          "description": "Toner cartridge, black",
+          "quantity": 4,
+          "unit_price": 82.76
+        },
+        {
+          "amount": 836.22,
+          "description": "Translation, per 1,000 words",
+          "quantity": 7,
+          "unit_price": 119.46
+        },
+        {
+          "amount": 158.55,
+          "description": "A4 copy paper, box of 5 reams",
+          "quantity": 7,
+          "unit_price": 22.65
+        },
+        {
+          "amount": 91.14,
+          "description": "Whiteboard markers, pack of 12",
+          "quantity": 6,
+          "unit_price": 15.19
+        }
+      ],
+      "subtotal": 5282.55,
+      "tax": 618.06,
+      "total": 5372.35,
+      "vendor_name": "Brightwater Studio Inc."
+    },
+    "input_tokens": 584,
+    "latency_s": 2.282,
+    "output_tokens": 427,
+    "problem": "",
+    "raw": "{\n  \"invoice_number\": \"INV-2026-58767\",\n  \"invoice_date\": \"2026-05-11\",\n  \"due_date\": \"2026-06-10\",\n  \"vendor_name\": \"Brightwater Studio Inc.\",\n  \"customer_name\": \"Copperline Software Inc.\",\n  \"currency\": \"CAD\",\n  \"subtotal\": 5282.55,\n  \"tax\": 618.06,\n  \"total\": 5372.35,\n  \"line_items\": [\n    {\n      \"description\": \"Office chair, ergonomic\",\n      \"quantity\": 10,\n      \"unit_price\": 386.56,\n      \"amount\": 3865.60\n    },\n    {\n      \"description\": \"Toner cartridge, black\",\n      \"quantity\": 4,\n      \"unit_price\": 82.76,\n      \"amount\": 331.04\n    },\n    {\n      \"description\": \"Translation, per 1,000 words\",\n      \"quantity\": 7,\n      \"unit_price\": 119.46,\n      \"amount\": 836.22\n    },\n    {\n      \"description\": \"A4 copy paper, box of 5 reams\",\n      \"quantity\": 7,\n      \"unit_price\": 22.65,\n      \"amount\": 158.55\n    },\n    {\n      \"description\": \"Whiteboard markers, pack of 12\",\n      \"quantity\": 6,\n      \"unit_price\": 15.19,\n      \"amount\": 91.14\n    }\n  ]\n}",
+    "stop_reason": "STOP"
+  },
+  "structured": true
+}

@@ -1,0 +1,39 @@
+{
+  "document": "0017",
+  "mode": "pdf",
+  "model": "claude-haiku-5-5",
+  "response": {
+    "data": {
+      "currency": "CAD",
+      "customer_name": "Redwood Software Ltd.",
+      "due_date": "2026-07-09",
+      "invoice_date": "2026-06-25",
+      "invoice_number": "A021119",
+      "line_items": [
+        {
+          "amount": 2854.08,
+          "description": "Software licence, annual seat",
+          "quantity": 12,
+          "unit_price": 237.84
+        },
+        {
+          "amount": 300.51,
+          "description": "Shipping cartons, bundle of 25",
+          "quantity": 9,
+          "unit_price": 33.39
+        }
+      ],
+      "subtotal": 3154.59,
+      "tax": 410.1,
+      "total": 3564.69,
+      "vendor_name": "Pinecrest Outfitters Inc."
+    },
+    "input_tokens": 2340,
+    "latency_s": 1.532,
+    "output_tokens": 207,
+    "problem": "",
+    "raw": "{\"invoice_number\":\"A021119\",\"invoice_date\":\"2026-06-25\",\"due_date\":\"2026-07-09\",\"vendor_name\":\"Pinecrest Outfitters Inc.\",\"customer_name\":\"Redwood Software Ltd.\",\"currency\":\"CAD\",\"subtotal\":3154.59,\"tax\":410.10,\"total\":3564.69,\"line_items\":[{\"description\":\"Software licence, annual seat\",\"quantity\":12,\"unit_price\":237.84,\"amount\":2854.08},{\"description\":\"Shipping cartons, bundle of 25\",\"quantity\":9,\"unit_price\":33.39,\"amount\":300.51}]}",
+    "stop_reason": "end_turn"
+  },
+  "structured": true
+}

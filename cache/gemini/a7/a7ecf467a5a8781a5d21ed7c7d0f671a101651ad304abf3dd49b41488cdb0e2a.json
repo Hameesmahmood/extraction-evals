@@ -1,0 +1,63 @@
+{
+  "document": "0026",
+  "mode": "pdf",
+  "model": "gemini-3.5-flash-lite",
+  "response": {
+    "data": {
+      "currency": "CHF",
+      "customer_name": "Summit Trading AG",
+      "due_date": "2026-07-30",
+      "invoice_date": "2026-07-16",
+      "invoice_number": "K085847",
+      "line_items": [
+        {
+          "amount": 699.66,
+          "description": "Software licence, annual seat",
+          "quantity": 2.0,
+          "unit_price": 349.83
+        },
+        {
+          "amount": 399.04,
+          "description": "Consulting, senior engineer (hours)",
+          "quantity": 4.0,
+          "unit_price": 99.76
+        },
+        {
+          "amount": 168.15,
+          "description": "Shipping cartons, bundle of 25",
+          "quantity": 5.0,
+          "unit_price": 33.63
+        },
+        {
+          "amount": 671.04,
+          "description": "Toner cartridge, black",
+          "quantity": 9.0,
+          "unit_price": 74.56
+        },
+        {
+          "amount": 127.12,
+          "description": "Delivery and handling",
+          "quantity": 7.0,
+          "unit_price": 18.16
+        },
+        {
+          "amount": 4966.56,
+          "description": "Training session, half day",
+          "quantity": 8.0,
+          "unit_price": 620.82
+        }
+      ],
+      "subtotal": 7031.57,
+      "tax": 484.12,
+      "total": 6460.95,
+      "vendor_name": "Juniper Trading AG"
+    },
+    "input_tokens": 876,
+    "latency_s": 2.22,
+    "output_tokens": 473,
+    "problem": "",
+    "raw": "{\n  \"invoice_number\": \"K085847\",\n  \"invoice_date\": \"2026-07-16\",\n  \"due_date\": \"2026-07-30\",\n  \"vendor_name\": \"Juniper Trading AG\",\n  \"customer_name\": \"Summit Trading AG\",\n  \"currency\": \"CHF\",\n  \"subtotal\": 7031.57,\n  \"tax\": 484.12,\n  \"total\": 6460.95,\n  \"line_items\": [\n    {\n      \"description\": \"Software licence, annual seat\",\n      \"quantity\": 2.0,\n      \"unit_price\": 349.83,\n      \"amount\": 699.66\n    },\n    {\n      \"description\": \"Consulting, senior engineer (hours)\",\n      \"quantity\": 4.0,\n      \"unit_price\": 99.76,\n      \"amount\": 399.04\n    },\n    {\n      \"description\": \"Shipping cartons, bundle of 25\",\n      \"quantity\": 5.0,\n      \"unit_price\": 33.63,\n      \"amount\": 168.15\n    },\n    {\n      \"description\": \"Toner cartridge, black\",\n      \"quantity\": 9.0,\n      \"unit_price\": 74.56,\n      \"amount\": 671.04\n    },\n    {\n      \"description\": \"Delivery and handling\",\n      \"quantity\": 7.0,\n      \"unit_price\": 18.16,\n      \"amount\": 127.12\n    },\n    {\n      \"description\": \"Training session, half day\",\n      \"quantity\": 8.0,\n      \"unit_price\": 620.82,\n      \"amount\": 4966.56\n    }\n  ]\n}",
+    "stop_reason": "STOP"
+  },
+  "structured": true
+}

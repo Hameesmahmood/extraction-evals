@@ -1,0 +1,33 @@
+{
+  "document": "0111",
+  "mode": "text",
+  "model": "claude-haiku-5-5",
+  "response": {
+    "data": {
+      "currency": "EUR",
+      "customer_name": "Silverline Systems SAS",
+      "due_date": "2026-07-09",
+      "invoice_date": "2026-06-25",
+      "invoice_number": "2026/49869",
+      "line_items": [
+        {
+          "amount": 213.12,
+          "description": "Delivery and handling",
+          "quantity": 12,
+          "unit_price": 17.76
+        }
+      ],
+      "subtotal": 213.12,
+      "tax": 42.62,
+      "total": 255.74,
+      "vendor_name": "Juniper Labs SARL"
+    },
+    "input_tokens": 1351,
+    "latency_s": 1.37,
+    "output_tokens": 154,
+    "problem": "",
+    "raw": "{\"invoice_number\":\"2026/49869\",\"invoice_date\":\"2026-06-25\",\"due_date\":\"2026-07-09\",\"vendor_name\":\"Juniper Labs SARL\",\"customer_name\":\"Silverline Systems SAS\",\"currency\":\"EUR\",\"subtotal\":213.12,\"tax\":42.62,\"total\":255.74,\"line_items\":[{\"description\":\"Delivery and handling\",\"quantity\":12,\"unit_price\":17.76,\"amount\":213.12}]}",
+    "stop_reason": "end_turn"
+  },
+  "structured": true
+}

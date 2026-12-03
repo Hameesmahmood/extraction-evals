@@ -1,0 +1,51 @@
+{
+  "document": "0042",
+  "mode": "pdf",
+  "model": "claude-haiku-5-5",
+  "response": {
+    "data": {
+      "currency": "EUR",
+      "customer_name": "Kestrel Print Works GmbH",
+      "due_date": "2026-05-27",
+      "invoice_date": "2026-03-28",
+      "invoice_number": "INV-2026-10326",
+      "line_items": [
+        {
+          "amount": 3382.04,
+          "description": "Design review workshop",
+          "quantity": 4,
+          "unit_price": 845.51
+        },
+        {
+          "amount": 86.13,
+          "description": "A4 copy paper, box of 5 reams",
+          "quantity": 3,
+          "unit_price": 28.71
+        },
+        {
+          "amount": 479.67,
+          "description": "Software licence, annual seat",
+          "quantity": 1,
+          "unit_price": 479.67
+        },
+        {
+          "amount": 264.88,
+          "description": "Shipping cartons, bundle of 25",
+          "quantity": 8,
+          "unit_price": 33.11
+        }
+      ],
+      "subtotal": 4212.72,
+      "tax": 800.42,
+      "total": 5013.14,
+      "vendor_name": "Foxglove Engineering GmbH"
+    },
+    "input_tokens": 2497,
+    "latency_s": 1.713,
+    "output_tokens": 396,
+    "problem": "",
+    "raw": "```json\n{\n  \"invoice_number\": \"INV-2026-10326\",\n  \"invoice_date\": \"2026-03-28\",\n  \"due_date\": \"2026-05-27\",\n  \"vendor_name\": \"Foxglove Engineering GmbH\",\n  \"customer_name\": \"Kestrel Print Works GmbH\",\n  \"currency\": \"EUR\",\n  \"subtotal\": 4212.72,\n  \"tax\": 800.42,\n  \"total\": 5013.14,\n  \"line_items\": [\n    {\n      \"description\": \"Design review workshop\",\n      \"quantity\": 4,\n      \"unit_price\": 845.51,\n      \"amount\": 3382.04\n    },\n    {\n      \"description\": \"A4 copy paper, box of 5 reams\",\n      \"quantity\": 3,\n      \"unit_price\": 28.71,\n      \"amount\": 86.13\n    },\n    {\n      \"description\": \"Software licence, annual seat\",\n      \"quantity\": 1,\n      \"unit_price\": 479.67,\n      \"amount\": 479.67\n    },\n    {\n      \"description\": \"Shipping cartons, bundle of 25\",\n      \"quantity\": 8,\n      \"unit_price\": 33.11,\n      \"amount\": 264.88\n    }\n  ]\n}\n```",
+    "stop_reason": "end_turn"
+  },
+  "structured": false
+}

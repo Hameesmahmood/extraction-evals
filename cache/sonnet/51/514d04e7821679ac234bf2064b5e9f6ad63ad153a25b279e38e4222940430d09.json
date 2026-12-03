@@ -1,0 +1,57 @@
+{
+  "document": "0004",
+  "mode": "pdf",
+  "model": "claude-sonnet-5-5",
+  "response": {
+    "data": {
+      "currency": "EUR",
+      "customer_name": "Juniper Labs GmbH",
+      "due_date": null,
+      "invoice_date": "2026-09-09",
+      "invoice_number": "2026/98795",
+      "line_items": [
+        {
+          "amount": 73.63,
+          "description": "Toner cartridge, black",
+          "quantity": 1,
+          "unit_price": 73.63
+        },
+        {
+          "amount": 293.38,
+          "description": "27-inch monitor",
+          "quantity": 1,
+          "unit_price": 293.38
+        },
+        {
+          "amount": 656.9,
+          "description": "Server rack rental, monthly",
+          "quantity": 2,
+          "unit_price": 328.45
+        },
+        {
+          "amount": 1682.72,
+          "description": "Consulting, senior engineer (hours)",
+          "quantity": 16,
+          "unit_price": 105.17
+        },
+        {
+          "amount": 745.08,
+          "description": "USB-C docking station",
+          "quantity": 4,
+          "unit_price": 186.27
+        }
+      ],
+      "subtotal": 3451.71,
+      "tax": 590.24,
+      "total": 3696.78,
+      "vendor_name": "Kestrel Logistics GmbH"
+    },
+    "input_tokens": 3023,
+    "latency_s": 3.101,
+    "output_tokens": 316,
+    "problem": "",
+    "raw": "{\"invoice_number\":\"2026/98795\",\"invoice_date\":\"2026-09-09\",\"due_date\":null,\"vendor_name\":\"Kestrel Logistics GmbH\",\"customer_name\":\"Juniper Labs GmbH\",\"currency\":\"EUR\",\"subtotal\":3451.71,\"tax\":590.24,\"total\":3696.78,\"line_items\":[{\"description\":\"Toner cartridge, black\",\"quantity\":1,\"unit_price\":73.63,\"amount\":73.63},{\"description\":\"27-inch monitor\",\"quantity\":1,\"unit_price\":293.38,\"amount\":293.38},{\"description\":\"Server rack rental, monthly\",\"quantity\":2,\"unit_price\":328.45,\"amount\":656.9},{\"description\":\"Consulting, senior engineer (hours)\",\"quantity\":16,\"unit_price\":105.17,\"amount\":1682.72},{\"description\":\"USB-C docking station\",\"quantity\":4,\"unit_price\":186.27,\"amount\":745.08}]}",
+    "stop_reason": "end_turn"
+  },
+  "structured": true
+}

@@ -1,0 +1,63 @@
+{
+  "document": "0005",
+  "mode": "pdf",
+  "model": "claude-opus-5-5",
+  "response": {
+    "data": {
+      "currency": "EUR",
+      "customer_name": "Tidewater Analytics SARL",
+      "due_date": "2026-11-28",
+      "invoice_date": "2026-09-29",
+      "invoice_number": "M090615",
+      "line_items": [
+        {
+          "amount": 147.07,
+          "description": "Website hosting, monthly",
+          "quantity": 7,
+          "unit_price": 21.01
+        },
+        {
+          "amount": 27.82,
+          "description": "Whiteboard markers, pack of 12",
+          "quantity": 2,
+          "unit_price": 13.91
+        },
+        {
+          "amount": 2701.5,
+          "description": "Training session, half day",
+          "quantity": 5,
+          "unit_price": 540.3
+        },
+        {
+          "amount": 41.35,
+          "description": "Cat6 network cable, 3 m",
+          "quantity": 5,
+          "unit_price": 8.27
+        },
+        {
+          "amount": 1253.94,
+          "description": "USB-C docking station",
+          "quantity": 6,
+          "unit_price": 208.99
+        },
+        {
+          "amount": 7852.92,
+          "description": "Design review workshop",
+          "quantity": 12,
+          "unit_price": 654.41
+        }
+      ],
+      "subtotal": 12024.6,
+      "tax": 2404.92,
+      "total": 14429.52,
+      "vendor_name": "Brightwater Outfitters SAS"
+    },
+    "input_tokens": 3064,
+    "latency_s": 3.922,
+    "output_tokens": 362,
+    "problem": "",
+    "raw": "{\"invoice_number\":\"M090615\",\"invoice_date\":\"2026-09-29\",\"due_date\":\"2026-11-28\",\"vendor_name\":\"Brightwater Outfitters SAS\",\"customer_name\":\"Tidewater Analytics SARL\",\"currency\":\"EUR\",\"subtotal\":12024.60,\"tax\":2404.92,\"total\":14429.52,\"line_items\":[{\"description\":\"Website hosting, monthly\",\"quantity\":7,\"unit_price\":21.01,\"amount\":147.07},{\"description\":\"Whiteboard markers, pack of 12\",\"quantity\":2,\"unit_price\":13.91,\"amount\":27.82},{\"description\":\"Training session, half day\",\"quantity\":5,\"unit_price\":540.30,\"amount\":2701.50},{\"description\":\"Cat6 network cable, 3 m\",\"quantity\":5,\"unit_price\":8.27,\"amount\":41.35},{\"description\":\"USB-C docking station\",\"quantity\":6,\"unit_price\":208.99,\"amount\":1253.94},{\"description\":\"Design review workshop\",\"quantity\":12,\"unit_price\":654.41,\"amount\":7852.92}]}",
+    "stop_reason": "end_turn"
+  },
+  "structured": true
+}

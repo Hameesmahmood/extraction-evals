@@ -1,0 +1,51 @@
+{
+  "document": "0070",
+  "mode": "pdf",
+  "model": "gemini-3.5-flash-lite",
+  "response": {
+    "data": {
+      "currency": "EUR",
+      "customer_name": "Granite Logistics SAS",
+      "due_date": "2026-02-08",
+      "invoice_date": "2026-01-25",
+      "invoice_number": "INV-2026-49304",
+      "line_items": [
+        {
+          "amount": 706.68,
+          "description": "Laptop stand, aluminium",
+          "quantity": 12.0,
+          "unit_price": 58.89
+        },
+        {
+          "amount": 791.25,
+          "description": "Data migration (hours)",
+          "quantity": 7.5,
+          "unit_price": 105.5
+        },
+        {
+          "amount": 894.69,
+          "description": "Translation, per 1,000 words",
+          "quantity": 9.0,
+          "unit_price": 99.41
+        },
+        {
+          "amount": 42.36,
+          "description": "Delivery and handling",
+          "quantity": 1.0,
+          "unit_price": 42.36
+        }
+      ],
+      "subtotal": 2434.98,
+      "tax": 487.0,
+      "total": 2921.98,
+      "vendor_name": "Pinecrest Print Works SAS"
+    },
+    "input_tokens": 584,
+    "latency_s": 2.267,
+    "output_tokens": 368,
+    "problem": "",
+    "raw": "{\n  \"invoice_number\": \"INV-2026-49304\",\n  \"invoice_date\": \"2026-01-25\",\n  \"due_date\": \"2026-02-08\",\n  \"vendor_name\": \"Pinecrest Print Works SAS\",\n  \"customer_name\": \"Granite Logistics SAS\",\n  \"currency\": \"EUR\",\n  \"subtotal\": 2434.98,\n  \"tax\": 487.00,\n  \"total\": 2921.98,\n  \"line_items\": [\n    {\n      \"description\": \"Laptop stand, aluminium\",\n      \"quantity\": 12.0,\n      \"unit_price\": 58.89,\n      \"amount\": 706.68\n    },\n    {\n      \"description\": \"Data migration (hours)\",\n      \"quantity\": 7.5,\n      \"unit_price\": 105.50,\n      \"amount\": 791.25\n    },\n    {\n      \"description\": \"Translation, per 1,000 words\",\n      \"quantity\": 9.0,\n      \"unit_price\": 99.41,\n      \"amount\": 894.69\n    },\n    {\n      \"description\": \"Delivery and handling\",\n      \"quantity\": 1.0,\n      \"unit_price\": 42.36,\n      \"amount\": 42.36\n    }\n  ]\n}",
+    "stop_reason": "STOP"
+  },
+  "structured": true
+}

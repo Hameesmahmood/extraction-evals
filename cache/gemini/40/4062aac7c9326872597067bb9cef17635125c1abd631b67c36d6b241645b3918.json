@@ -1,0 +1,45 @@
+{
+  "document": "0009",
+  "mode": "pdf",
+  "model": "gemini-3.5-flash-lite",
+  "response": {
+    "data": {
+      "currency": "GBP",
+      "customer_name": "Summit Systems Limited",
+      "due_date": "2026-10-10",
+      "invoice_date": "2026-08-11",
+      "invoice_number": "65086",
+      "line_items": [
+        {
+          "amount": 1220.64,
+          "description": "Consulting, senior engineer (hours)",
+          "quantity": 12,
+          "unit_price": 101.72
+        },
+        {
+          "amount": 499.6,
+          "description": "Wireless keyboard and mouse",
+          "quantity": 10,
+          "unit_price": 49.96
+        },
+        {
+          "amount": 179.92,
+          "description": "A4 copy paper, box of 5 reams",
+          "quantity": 8,
+          "unit_price": 22.49
+        }
+      ],
+      "subtotal": 1900.16,
+      "tax": 361.03,
+      "total": 2166.18,
+      "vendor_name": "Brightwater Systems Ltd"
+    },
+    "input_tokens": 876,
+    "latency_s": 1.448,
+    "output_tokens": 308,
+    "problem": "",
+    "raw": "{\n  \"invoice_number\": \"65086\",\n  \"invoice_date\": \"2026-08-11\",\n  \"due_date\": \"2026-10-10\",\n  \"vendor_name\": \"Brightwater Systems Ltd\",\n  \"customer_name\": \"Summit Systems Limited\",\n  \"currency\": \"GBP\",\n  \"subtotal\": 1900.16,\n  \"tax\": 361.03,\n  \"total\": 2166.18,\n  \"line_items\": [\n    {\n      \"description\": \"Consulting, senior engineer (hours)\",\n      \"quantity\": 12,\n      \"unit_price\": 101.72,\n      \"amount\": 1220.64\n    },\n    {\n      \"description\": \"Wireless keyboard and mouse\",\n      \"quantity\": 10,\n      \"unit_price\": 49.96,\n      \"amount\": 499.60\n    },\n    {\n      \"description\": \"A4 copy paper, box of 5 reams\",\n      \"quantity\": 8,\n      \"unit_price\": 22.49,\n      \"amount\": 179.92\n    }\n  ]\n}",
+    "stop_reason": "STOP"
+  },
+  "structured": true
+}

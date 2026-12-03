@@ -1,0 +1,51 @@
+{
+  "document": "0059",
+  "mode": "pdf",
+  "model": "claude-haiku-5-5",
+  "response": {
+    "data": {
+      "currency": "USD",
+      "customer_name": "Copperline Engineering LLC",
+      "due_date": null,
+      "invoice_date": "2026-08-29",
+      "invoice_number": "A014406",
+      "line_items": [
+        {
+          "amount": 1332.08,
+          "description": "Office chair, ergonomic",
+          "quantity": 4,
+          "unit_price": 333.02
+        },
+        {
+          "amount": 105.8,
+          "description": "A4 copy paper, box of 5 reams",
+          "quantity": 4,
+          "unit_price": 26.45
+        },
+        {
+          "amount": 30.28,
+          "description": "Cat6 network cable, 3 m",
+          "quantity": 4,
+          "unit_price": 7.57
+        },
+        {
+          "amount": 260.7,
+          "description": "Wireless keyboard and mouse",
+          "quantity": 5,
+          "unit_price": 52.14
+        }
+      ],
+      "subtotal": 1728.86,
+      "tax": 142.63,
+      "total": 1871.49,
+      "vendor_name": "Granite Logistics LLC"
+    },
+    "input_tokens": 2154,
+    "latency_s": 1.657,
+    "output_tokens": 316,
+    "problem": "",
+    "raw": "```json\n{\"invoice_number\": \"A014406\", \"invoice_date\": \"2026-08-29\", \"due_date\": null, \"vendor_name\": \"Granite Logistics LLC\", \"customer_name\": \"Copperline Engineering LLC\", \"currency\": \"USD\", \"subtotal\": 1728.86, \"tax\": 142.63, \"total\": 1871.49, \"line_items\": [{\"description\": \"Office chair, ergonomic\", \"quantity\": 4, \"unit_price\": 333.02, \"amount\": 1332.08}, {\"description\": \"A4 copy paper, box of 5 reams\", \"quantity\": 4, \"unit_price\": 26.45, \"amount\": 105.80}, {\"description\": \"Cat6 network cable, 3 m\", \"quantity\": 4, \"unit_price\": 7.57, \"amount\": 30.28}, {\"description\": \"Wireless keyboard and mouse\", \"quantity\": 5, \"unit_price\": 52.14, \"amount\": 260.70}]}\n```",
+    "stop_reason": "end_turn"
+  },
+  "structured": false
+}

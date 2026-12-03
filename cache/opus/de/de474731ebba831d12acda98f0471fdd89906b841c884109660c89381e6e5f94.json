@@ -1,0 +1,39 @@
+{
+  "document": "0022",
+  "mode": "pdf",
+  "model": "claude-opus-5-5",
+  "response": {
+    "data": {
+      "currency": "CAD",
+      "customer_name": "Copperline Studio Ltd.",
+      "due_date": "2026-10-01",
+      "invoice_date": "2026-08-02",
+      "invoice_number": "K081325",
+      "line_items": [
+        {
+          "amount": 445.8,
+          "description": "Software licence, annual seat",
+          "quantity": 2,
+          "unit_price": 222.9
+        },
+        {
+          "amount": 34.2,
+          "description": "Cat6 network cable, 3 m",
+          "quantity": 6,
+          "unit_price": 5.7
+        }
+      ],
+      "subtotal": 480.0,
+      "tax": 62.4,
+      "total": 542.4,
+      "vendor_name": "Pinecrest Software Ltd."
+    },
+    "input_tokens": 2983,
+    "latency_s": 3.097,
+    "output_tokens": 203,
+    "problem": "",
+    "raw": "{\"invoice_number\":\"K081325\",\"invoice_date\":\"2026-08-02\",\"due_date\":\"2026-10-01\",\"vendor_name\":\"Pinecrest Software Ltd.\",\"customer_name\":\"Copperline Studio Ltd.\",\"currency\":\"CAD\",\"subtotal\":480.00,\"tax\":62.40,\"total\":542.40,\"line_items\":[{\"description\":\"Software licence, annual seat\",\"quantity\":2,\"unit_price\":222.90,\"amount\":445.80},{\"description\":\"Cat6 network cable, 3 m\",\"quantity\":6,\"unit_price\":5.70,\"amount\":34.20}]}",
+    "stop_reason": "end_turn"
+  },
+  "structured": true
+}

@@ -1,0 +1,57 @@
+{
+  "document": "0003",
+  "mode": "pdf",
+  "model": "gemini-3.5-flash-lite",
+  "response": {
+    "data": {
+      "currency": "GBP",
+      "customer_name": "Harbor Analytics Ltd",
+      "due_date": "2026-10-21",
+      "invoice_date": "2026-09-21",
+      "invoice_number": "INV-2026-08074",
+      "line_items": [
+        {
+          "amount": 103.25,
+          "description": "Website hosting, monthly",
+          "quantity": 5,
+          "unit_price": 20.65
+        },
+        {
+          "amount": 2934.0,
+          "description": "Software licence, annual seat",
+          "quantity": 9,
+          "unit_price": 326.0
+        },
+        {
+          "amount": 122.73,
+          "description": "Project management (hours)",
+          "quantity": 1.5,
+          "unit_price": 81.82
+        },
+        {
+          "amount": 285.67,
+          "description": "A4 copy paper, box of 5 reams",
+          "quantity": 11,
+          "unit_price": 25.97
+        },
+        {
+          "amount": 361.36,
+          "description": "Laptop stand, aluminium",
+          "quantity": 8,
+          "unit_price": 45.17
+        }
+      ],
+      "subtotal": 3807.01,
+      "tax": 761.4,
+      "total": 4568.41,
+      "vendor_name": "Oakridge Systems Ltd"
+    },
+    "input_tokens": 876,
+    "latency_s": 1.646,
+    "output_tokens": 417,
+    "problem": "",
+    "raw": "{\n  \"invoice_number\": \"INV-2026-08074\",\n  \"invoice_date\": \"2026-09-21\",\n  \"due_date\": \"2026-10-21\",\n  \"vendor_name\": \"Oakridge Systems Ltd\",\n  \"customer_name\": \"Harbor Analytics Ltd\",\n  \"currency\": \"GBP\",\n  \"subtotal\": 3807.01,\n  \"tax\": 761.40,\n  \"total\": 4568.41,\n  \"line_items\": [\n    {\n      \"description\": \"Website hosting, monthly\",\n      \"quantity\": 5,\n      \"unit_price\": 20.65,\n      \"amount\": 103.25\n    },\n    {\n      \"description\": \"Software licence, annual seat\",\n      \"quantity\": 9,\n      \"unit_price\": 326.00,\n      \"amount\": 2934.00\n    },\n    {\n      \"description\": \"Project management (hours)\",\n      \"quantity\": 1.5,\n      \"unit_price\": 81.82,\n      \"amount\": 122.73\n    },\n    {\n      \"description\": \"A4 copy paper, box of 5 reams\",\n      \"quantity\": 11,\n      \"unit_price\": 25.97,\n      \"amount\": 285.67\n    },\n    {\n      \"description\": \"Laptop stand, aluminium\",\n      \"quantity\": 8,\n      \"unit_price\": 45.17,\n      \"amount\": 361.36\n    }\n  ]\n}",
+    "stop_reason": "STOP"
+  },
+  "structured": true
+}

@@ -1,0 +1,51 @@
+{
+  "document": "0018",
+  "mode": "pdf",
+  "model": "claude-haiku-5-5",
+  "response": {
+    "data": {
+      "currency": "GBP",
+      "customer_name": "Lakeside Labs Limited",
+      "due_date": "2026-03-18",
+      "invoice_date": "2026-02-16",
+      "invoice_number": "75399",
+      "line_items": [
+        {
+          "amount": 653.2,
+          "description": "Translation, per 1,000 words",
+          "quantity": 5,
+          "unit_price": 130.64
+        },
+        {
+          "amount": 399.45,
+          "description": "Toner cartridge, black",
+          "quantity": 5,
+          "unit_price": 79.89
+        },
+        {
+          "amount": 230.16,
+          "description": "Laptop stand, aluminium",
+          "quantity": 4,
+          "unit_price": 57.54
+        },
+        {
+          "amount": 1817.44,
+          "description": "Project management (hours)",
+          "quantity": 16,
+          "unit_price": 113.59
+        }
+      ],
+      "subtotal": 3100.25,
+      "tax": 620.05,
+      "total": 3720.3,
+      "vendor_name": "Silverline Print Works Limited"
+    },
+    "input_tokens": 2964,
+    "latency_s": 1.667,
+    "output_tokens": 277,
+    "problem": "",
+    "raw": "{\"invoice_number\":\"75399\",\"invoice_date\":\"2026-02-16\",\"due_date\":\"2026-03-18\",\"vendor_name\":\"Silverline Print Works Limited\",\"customer_name\":\"Lakeside Labs Limited\",\"currency\":\"GBP\",\"subtotal\":3100.25,\"tax\":620.05,\"total\":3720.30,\"line_items\":[{\"description\":\"Translation, per 1,000 words\",\"quantity\":5,\"unit_price\":130.64,\"amount\":653.20},{\"description\":\"Toner cartridge, black\",\"quantity\":5,\"unit_price\":79.89,\"amount\":399.45},{\"description\":\"Laptop stand, aluminium\",\"quantity\":4,\"unit_price\":57.54,\"amount\":230.16},{\"description\":\"Project management (hours)\",\"quantity\":16,\"unit_price\":113.59,\"amount\":1817.44}]}",
+    "stop_reason": "end_turn"
+  },
+  "structured": true
+}

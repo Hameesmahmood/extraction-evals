@@ -1,0 +1,57 @@
+{
+  "document": "0027",
+  "mode": "pdf",
+  "model": "claude-haiku-5-5",
+  "response": {
+    "data": {
+      "currency": "EUR",
+      "customer_name": "Tidewater Systems GmbH",
+      "due_date": null,
+      "invoice_date": "2026-01-16",
+      "invoice_number": "58104",
+      "line_items": [
+        {
+          "amount": 3612.45,
+          "description": "Design review workshop",
+          "quantity": 5,
+          "unit_price": 722.49
+        },
+        {
+          "amount": 1458.99,
+          "description": "USB-C docking station",
+          "quantity": 9,
+          "unit_price": 162.11
+        },
+        {
+          "amount": 1732.48,
+          "description": "Project management (hours)",
+          "quantity": 16,
+          "unit_price": 108.28
+        },
+        {
+          "amount": 513.1,
+          "description": "Toner cartridge, black",
+          "quantity": 10,
+          "unit_price": 51.31
+        },
+        {
+          "amount": 2592.36,
+          "description": "27-inch monitor",
+          "quantity": 9,
+          "unit_price": 288.04
+        }
+      ],
+      "subtotal": 9909.38,
+      "tax": 1882.78,
+      "total": 11792.16,
+      "vendor_name": "Granite Analytics GmbH"
+    },
+    "input_tokens": 3038,
+    "latency_s": 2.426,
+    "output_tokens": 305,
+    "problem": "",
+    "raw": "{\"invoice_number\":\"58104\",\"invoice_date\":\"2026-01-16\",\"due_date\":null,\"vendor_name\":\"Granite Analytics GmbH\",\"customer_name\":\"Tidewater Systems GmbH\",\"currency\":\"EUR\",\"subtotal\":9909.38,\"tax\":1882.78,\"total\":11792.16,\"line_items\":[{\"description\":\"Design review workshop\",\"quantity\":5,\"unit_price\":722.49,\"amount\":3612.45},{\"description\":\"USB-C docking station\",\"quantity\":9,\"unit_price\":162.11,\"amount\":1458.99},{\"description\":\"Project management (hours)\",\"quantity\":16,\"unit_price\":108.28,\"amount\":1732.48},{\"description\":\"Toner cartridge, black\",\"quantity\":10,\"unit_price\":51.31,\"amount\":513.10},{\"description\":\"27-inch monitor\",\"quantity\":9,\"unit_price\":288.04,\"amount\":2592.36}]}",
+    "stop_reason": "end_turn"
+  },
+  "structured": true
+}

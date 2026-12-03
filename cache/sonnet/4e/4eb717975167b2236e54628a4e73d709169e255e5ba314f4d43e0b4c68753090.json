@@ -1,0 +1,63 @@
+{
+  "document": "0120",
+  "mode": "pdf",
+  "model": "claude-sonnet-5-5",
+  "response": {
+    "data": {
+      "currency": "USD",
+      "customer_name": "Granite Trading Inc.",
+      "due_date": "2026-05-08",
+      "invoice_date": "2026-04-24",
+      "invoice_number": "2026/62096",
+      "line_items": [
+        {
+          "amount": 408.66,
+          "description": "Software licence, annual seat",
+          "quantity": 1,
+          "unit_price": 408.66
+        },
+        {
+          "amount": 274.47,
+          "description": "Shipping cartons, bundle of 25",
+          "quantity": 7,
+          "unit_price": 39.21
+        },
+        {
+          "amount": 7866.96,
+          "description": "Design review workshop",
+          "quantity": 12,
+          "unit_price": 655.58
+        },
+        {
+          "amount": 230.46,
+          "description": "Translation, per 1,000 words",
+          "quantity": 2,
+          "unit_price": 115.23
+        },
+        {
+          "amount": 477.84,
+          "description": "Toner cartridge, black",
+          "quantity": 6,
+          "unit_price": 79.64
+        },
+        {
+          "amount": 148.2,
+          "description": "Website hosting, monthly",
+          "quantity": 5,
+          "unit_price": 29.64
+        }
+      ],
+      "subtotal": 9406.59,
+      "tax": null,
+      "total": 9406.59,
+      "vendor_name": "Copperline Analytics Inc."
+    },
+    "input_tokens": 3133,
+    "latency_s": 3.432,
+    "output_tokens": 357,
+    "problem": "",
+    "raw": "{\"invoice_number\":\"2026/62096\",\"invoice_date\":\"2026-04-24\",\"due_date\":\"2026-05-08\",\"vendor_name\":\"Copperline Analytics Inc.\",\"customer_name\":\"Granite Trading Inc.\",\"currency\":\"USD\",\"subtotal\":9406.59,\"tax\":null,\"total\":9406.59,\"line_items\":[{\"description\":\"Software licence, annual seat\",\"quantity\":1,\"unit_price\":408.66,\"amount\":408.66},{\"description\":\"Shipping cartons, bundle of 25\",\"quantity\":7,\"unit_price\":39.21,\"amount\":274.47},{\"description\":\"Design review workshop\",\"quantity\":12,\"unit_price\":655.58,\"amount\":7866.96},{\"description\":\"Translation, per 1,000 words\",\"quantity\":2,\"unit_price\":115.23,\"amount\":230.46},{\"description\":\"Toner cartridge, black\",\"quantity\":6,\"unit_price\":79.64,\"amount\":477.84},{\"description\":\"Website hosting, monthly\",\"quantity\":5,\"unit_price\":29.64,\"amount\":148.2}]}",
+    "stop_reason": "end_turn"
+  },
+  "structured": true
+}

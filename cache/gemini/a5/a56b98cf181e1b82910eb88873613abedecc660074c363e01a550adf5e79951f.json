@@ -1,0 +1,33 @@
+{
+  "document": "0007",
+  "mode": "pdf",
+  "model": "gemini-3.5-flash-lite",
+  "response": {
+    "data": {
+      "currency": "USD",
+      "customer_name": "Silverline Studio Inc.",
+      "due_date": null,
+      "invoice_date": "2026-06-25",
+      "invoice_number": "K049517",
+      "line_items": [
+        {
+          "amount": 498.85,
+          "description": "USB-C docking station",
+          "quantity": 5,
+          "unit_price": 99.77
+        }
+      ],
+      "subtotal": 498.85,
+      "tax": 41.16,
+      "total": 540.01,
+      "vendor_name": "Copperline Labs Inc."
+    },
+    "input_tokens": 584,
+    "latency_s": 1.528,
+    "output_tokens": 183,
+    "problem": "",
+    "raw": "{\n  \"invoice_number\": \"K049517\",\n  \"invoice_date\": \"2026-06-25\",\n  \"due_date\": null,\n  \"vendor_name\": \"Copperline Labs Inc.\",\n  \"customer_name\": \"Silverline Studio Inc.\",\n  \"currency\": \"USD\",\n  \"subtotal\": 498.85,\n  \"tax\": 41.16,\n  \"total\": 540.01,\n  \"line_items\": [\n    {\n      \"description\": \"USB-C docking station\",\n      \"quantity\": 5,\n      \"unit_price\": 99.77,\n      \"amount\": 498.85\n    }\n  ]\n}",
+    "stop_reason": "STOP"
+  },
+  "structured": true
+}

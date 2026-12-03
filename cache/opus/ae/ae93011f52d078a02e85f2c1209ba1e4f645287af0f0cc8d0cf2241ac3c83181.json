@@ -1,0 +1,39 @@
+{
+  "document": "0006",
+  "mode": "pdf",
+  "model": "claude-opus-5-5",
+  "response": {
+    "data": {
+      "currency": "GBP",
+      "customer_name": "Granite Software Limited",
+      "due_date": "2026-07-28",
+      "invoice_date": "2026-07-14",
+      "invoice_number": "M096264",
+      "line_items": [
+        {
+          "amount": 178.56,
+          "description": "Delivery and handling",
+          "quantity": 6,
+          "unit_price": 29.76
+        },
+        {
+          "amount": 387.3,
+          "description": "Website hosting, monthly",
+          "quantity": 10,
+          "unit_price": 38.73
+        }
+      ],
+      "subtotal": 565.86,
+      "tax": null,
+      "total": 537.57,
+      "vendor_name": "Pinecrest Logistics Limited"
+    },
+    "input_tokens": 2986,
+    "latency_s": 2.92,
+    "output_tokens": 191,
+    "problem": "",
+    "raw": "{\"invoice_number\":\"M096264\",\"invoice_date\":\"2026-07-14\",\"due_date\":\"2026-07-28\",\"vendor_name\":\"Pinecrest Logistics Limited\",\"customer_name\":\"Granite Software Limited\",\"currency\":\"GBP\",\"subtotal\":565.86,\"tax\":null,\"total\":537.57,\"line_items\":[{\"description\":\"Delivery and handling\",\"quantity\":6,\"unit_price\":29.76,\"amount\":178.56},{\"description\":\"Website hosting, monthly\",\"quantity\":10,\"unit_price\":38.73,\"amount\":387.3}]}",
+    "stop_reason": "end_turn"
+  },
+  "structured": true
+}

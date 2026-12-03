@@ -1,0 +1,33 @@
+{
+  "document": "0075",
+  "mode": "pdf",
+  "model": "gemini-3.5-flash-lite",
+  "response": {
+    "data": {
+      "currency": "USD",
+      "customer_name": "Copperline Supplies Inc.",
+      "due_date": "2026-06-22",
+      "invoice_date": "2026-04-23",
+      "invoice_number": "2026/34924",
+      "line_items": [
+        {
+          "amount": 894.41,
+          "description": "Toner cartridge, black",
+          "quantity": 11.0,
+          "unit_price": 81.31
+        }
+      ],
+      "subtotal": 894.41,
+      "tax": 73.79,
+      "total": 968.2,
+      "vendor_name": "Summit Systems Inc."
+    },
+    "input_tokens": 584,
+    "latency_s": 1.972,
+    "output_tokens": 158,
+    "problem": "",
+    "raw": "{\"invoice_number\": \"2026/34924\", \"invoice_date\": \"2026-04-23\", \"due_date\": \"2026-06-22\", \"vendor_name\": \"Summit Systems Inc.\", \"customer_name\": \"Copperline Supplies Inc.\", \"currency\": \"USD\", \"subtotal\": 894.41, \"tax\": 73.79, \"total\": 968.20, \"line_items\": [{\"description\": \"Toner cartridge, black\", \"quantity\": 11.0, \"unit_price\": 81.31, \"amount\": 894.41}]}",
+    "stop_reason": "STOP"
+  },
+  "structured": true
+}

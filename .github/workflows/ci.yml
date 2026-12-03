@@ -37,6 +37,8 @@ jobs:
           cp -r data "$RUNNER_TEMP/first"
           python -m extraction_evals generate
           diff -r "$RUNNER_TEMP/first" data
+      - name: Every result rebuilds from the committed cache, with no API key
+        run: python -m extraction_evals report --offline --check
       - name: Baseline on the test and unseen sets
         run: |
           python -m extraction_evals baseline --set test

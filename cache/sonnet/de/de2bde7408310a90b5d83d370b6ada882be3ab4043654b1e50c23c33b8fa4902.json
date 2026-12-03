@@ -1,0 +1,51 @@
+{
+  "document": "0106",
+  "mode": "pdf",
+  "model": "claude-sonnet-5-5",
+  "response": {
+    "data": {
+      "currency": "USD",
+      "customer_name": "Juniper Supplies LLC",
+      "due_date": "2026-08-05",
+      "invoice_date": "2026-07-06",
+      "invoice_number": "B082780",
+      "line_items": [
+        {
+          "amount": 970.56,
+          "description": "27-inch monitor",
+          "quantity": 4,
+          "unit_price": 242.64
+        },
+        {
+          "amount": 1093.56,
+          "description": "Project management (hours)",
+          "quantity": 12,
+          "unit_price": 91.13
+        },
+        {
+          "amount": 2822.4,
+          "description": "Training session, half day",
+          "quantity": 8,
+          "unit_price": 352.8
+        },
+        {
+          "amount": 1597.2,
+          "description": "USB-C docking station",
+          "quantity": 8,
+          "unit_price": 199.65
+        }
+      ],
+      "subtotal": 6483.72,
+      "tax": null,
+      "total": 6483.72,
+      "vendor_name": "Copperline Print Works LLC"
+    },
+    "input_tokens": 2991,
+    "latency_s": 3.059,
+    "output_tokens": 266,
+    "problem": "",
+    "raw": "{\"invoice_number\":\"B082780\",\"invoice_date\":\"2026-07-06\",\"due_date\":\"2026-08-05\",\"vendor_name\":\"Copperline Print Works LLC\",\"customer_name\":\"Juniper Supplies LLC\",\"currency\":\"USD\",\"subtotal\":6483.72,\"tax\":null,\"total\":6483.72,\"line_items\":[{\"description\":\"27-inch monitor\",\"quantity\":4,\"unit_price\":242.64,\"amount\":970.56},{\"description\":\"Project management (hours)\",\"quantity\":12,\"unit_price\":91.13,\"amount\":1093.56},{\"description\":\"Training session, half day\",\"quantity\":8,\"unit_price\":352.8,\"amount\":2822.4},{\"description\":\"USB-C docking station\",\"quantity\":8,\"unit_price\":199.65,\"amount\":1597.2}]}",
+    "stop_reason": "end_turn"
+  },
+  "structured": true
+}

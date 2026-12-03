@@ -1,0 +1,45 @@
+{
+  "document": "0030",
+  "mode": "pdf",
+  "model": "claude-sonnet-5-5",
+  "response": {
+    "data": {
+      "currency": "EUR",
+      "customer_name": "Brightwater Software GmbH",
+      "due_date": "2026-11-11",
+      "invoice_date": "2026-10-12",
+      "invoice_number": "48457",
+      "line_items": [
+        {
+          "amount": 95.91,
+          "description": "Laptop stand, aluminium",
+          "quantity": 3,
+          "unit_price": 31.97
+        },
+        {
+          "amount": 63.95,
+          "description": "Whiteboard markers, pack of 12",
+          "quantity": 5,
+          "unit_price": 12.79
+        },
+        {
+          "amount": 274.8,
+          "description": "27-inch monitor",
+          "quantity": 1,
+          "unit_price": 274.8
+        }
+      ],
+      "subtotal": 434.66,
+      "tax": 74.33,
+      "total": 465.52,
+      "vendor_name": "Oakridge Outfitters GmbH"
+    },
+    "input_tokens": 2970,
+    "latency_s": 2.822,
+    "output_tokens": 241,
+    "problem": "",
+    "raw": "{\"invoice_number\":\"48457\",\"invoice_date\":\"2026-10-12\",\"due_date\":\"2026-11-11\",\"vendor_name\":\"Oakridge Outfitters GmbH\",\"customer_name\":\"Brightwater Software GmbH\",\"currency\":\"EUR\",\"subtotal\":434.66,\"tax\":74.33,\"total\":465.52,\"line_items\":[{\"description\":\"Laptop stand, aluminium\",\"quantity\":3,\"unit_price\":31.97,\"amount\":95.91},{\"description\":\"Whiteboard markers, pack of 12\",\"quantity\":5,\"unit_price\":12.79,\"amount\":63.95},{\"description\":\"27-inch monitor\",\"quantity\":1,\"unit_price\":274.8,\"amount\":274.8}]}",
+    "stop_reason": "end_turn"
+  },
+  "structured": true
+}

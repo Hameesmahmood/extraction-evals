@@ -1,0 +1,39 @@
+{
+  "document": "0063",
+  "mode": "text",
+  "model": "claude-haiku-5-5",
+  "response": {
+    "data": {
+      "currency": "CAD",
+      "customer_name": "Pinecrest Systems Inc.",
+      "due_date": "2026-09-10",
+      "invoice_date": "2026-07-27",
+      "invoice_number": "M076011",
+      "line_items": [
+        {
+          "amount": 4959.43,
+          "description": "Training session, half day",
+          "quantity": 7,
+          "unit_price": 708.49
+        },
+        {
+          "amount": 262.08,
+          "description": "Delivery and handling",
+          "quantity": 7,
+          "unit_price": 37.44
+        }
+      ],
+      "subtotal": 5221.51,
+      "tax": 678.8,
+      "total": 5900.31,
+      "vendor_name": "Copperline Outfitters Ltd."
+    },
+    "input_tokens": 1390,
+    "latency_s": 1.379,
+    "output_tokens": 198,
+    "problem": "",
+    "raw": "{\"invoice_number\":\"M076011\",\"invoice_date\":\"2026-07-27\",\"due_date\":\"2026-09-10\",\"vendor_name\":\"Copperline Outfitters Ltd.\",\"customer_name\":\"Pinecrest Systems Inc.\",\"currency\":\"CAD\",\"subtotal\":5221.51,\"tax\":678.80,\"total\":5900.31,\"line_items\":[{\"description\":\"Training session, half day\",\"quantity\":7,\"unit_price\":708.49,\"amount\":4959.43},{\"description\":\"Delivery and handling\",\"quantity\":7,\"unit_price\":37.44,\"amount\":262.08}]}",
+    "stop_reason": "end_turn"
+  },
+  "structured": true
+}

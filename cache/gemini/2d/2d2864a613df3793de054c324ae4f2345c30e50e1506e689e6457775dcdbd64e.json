@@ -1,0 +1,57 @@
+{
+  "document": "0064",
+  "mode": "pdf",
+  "model": "gemini-3.5-flash-lite",
+  "response": {
+    "data": {
+      "currency": "EUR",
+      "customer_name": "Meridian Consulting GmbH",
+      "due_date": null,
+      "invoice_date": "2026-10-20",
+      "invoice_number": "M053578",
+      "line_items": [
+        {
+          "amount": 1626.78,
+          "description": "Server rack rental, monthly",
+          "quantity": 6,
+          "unit_price": 271.13
+        },
+        {
+          "amount": 623.25,
+          "description": "Project management (hours)",
+          "quantity": 7.5,
+          "unit_price": 83.1
+        },
+        {
+          "amount": 79.08,
+          "description": "Cat6 network cable, 3 m",
+          "quantity": 12,
+          "unit_price": 6.59
+        },
+        {
+          "amount": 1668.12,
+          "description": "Training session, half day",
+          "quantity": 4,
+          "unit_price": 417.03
+        },
+        {
+          "amount": 131.48,
+          "description": "Data migration (hours)",
+          "quantity": 1.5,
+          "unit_price": 87.65
+        }
+      ],
+      "subtotal": 4128.71,
+      "tax": null,
+      "total": 4128.71,
+      "vendor_name": "Copperline Outfitters GmbH"
+    },
+    "input_tokens": 876,
+    "latency_s": 2.048,
+    "output_tokens": 396,
+    "problem": "",
+    "raw": "{\n  \"invoice_number\": \"M053578\",\n  \"invoice_date\": \"2026-10-20\",\n  \"due_date\": null,\n  \"vendor_name\": \"Copperline Outfitters GmbH\",\n  \"customer_name\": \"Meridian Consulting GmbH\",\n  \"currency\": \"EUR\",\n  \"subtotal\": 4128.71,\n  \"tax\": null,\n  \"total\": 4128.71,\n  \"line_items\": [\n    {\n      \"description\": \"Server rack rental, monthly\",\n      \"quantity\": 6,\n      \"unit_price\": 271.13,\n      \"amount\": 1626.78\n    },\n    {\n      \"description\": \"Project management (hours)\",\n      \"quantity\": 7.5,\n      \"unit_price\": 83.10,\n      \"amount\": 623.25\n    },\n    {\n      \"description\": \"Cat6 network cable, 3 m\",\n      \"quantity\": 12,\n      \"unit_price\": 6.59,\n      \"amount\": 79.08\n    },\n    {\n      \"description\": \"Training session, half day\",\n      \"quantity\": 4,\n      \"unit_price\": 417.03,\n      \"amount\": 1668.12\n    },\n    {\n      \"description\": \"Data migration (hours)\",\n      \"quantity\": 1.5,\n      \"unit_price\": 87.65,\n      \"amount\": 131.48\n    }\n  ]\n}",
+    "stop_reason": "STOP"
+  },
+  "structured": true
+}

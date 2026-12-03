@@ -1,0 +1,45 @@
+{
+  "document": "0051",
+  "mode": "text",
+  "model": "claude-haiku-5-5",
+  "response": {
+    "data": {
+      "currency": "USD",
+      "customer_name": "Granite Studio LLC",
+      "due_date": "2026-07-06",
+      "invoice_date": "2026-05-07",
+      "invoice_number": "69238",
+      "line_items": [
+        {
+          "amount": 1852.4,
+          "description": "27-inch monitor",
+          "quantity": 8,
+          "unit_price": 231.55
+        },
+        {
+          "amount": 22.14,
+          "description": "Shipping cartons, bundle of 25",
+          "quantity": 1,
+          "unit_price": 22.14
+        },
+        {
+          "amount": 28.14,
+          "description": "A4 copy paper, box of 5 reams",
+          "quantity": 1,
+          "unit_price": 28.14
+        }
+      ],
+      "subtotal": 1902.68,
+      "tax": 156.97,
+      "total": 2059.65,
+      "vendor_name": "Summit Analytics Inc."
+    },
+    "input_tokens": 1456,
+    "latency_s": 1.657,
+    "output_tokens": 265,
+    "problem": "",
+    "raw": "{\"invoice_number\": \"69238\", \"invoice_date\": \"2026-05-07\", \"due_date\": \"2026-07-06\", \"vendor_name\": \"Summit Analytics Inc.\", \"customer_name\": \"Granite Studio LLC\", \"currency\": \"USD\", \"subtotal\": 1902.68, \"tax\": 156.97, \"total\": 2059.65, \"line_items\": [{\"description\": \"27-inch monitor\", \"quantity\": 8, \"unit_price\": 231.55, \"amount\": 1852.40}, {\"description\": \"Shipping cartons, bundle of 25\", \"quantity\": 1, \"unit_price\": 22.14, \"amount\": 22.14}, {\"description\": \"A4 copy paper, box of 5 reams\", \"quantity\": 1, \"unit_price\": 28.14, \"amount\": 28.14}]}",
+    "stop_reason": "end_turn"
+  },
+  "structured": true
+}

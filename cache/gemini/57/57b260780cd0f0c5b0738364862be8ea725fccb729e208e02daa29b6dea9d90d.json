@@ -1,0 +1,45 @@
+{
+  "document": "0019",
+  "mode": "pdf",
+  "model": "gemini-3.5-flash-lite",
+  "response": {
+    "data": {
+      "currency": "GBP",
+      "customer_name": "Juniper Consulting Ltd",
+      "due_date": "2026-02-23",
+      "invoice_date": "2026-01-09",
+      "invoice_number": "2026/64208",
+      "line_items": [
+        {
+          "amount": 1615.5,
+          "description": "Server rack rental, monthly",
+          "quantity": 5,
+          "unit_price": 323.1
+        },
+        {
+          "amount": 14.63,
+          "description": "Delivery and handling",
+          "quantity": 1,
+          "unit_price": 14.63
+        },
+        {
+          "amount": 534.6,
+          "description": "Laptop stand, aluminium",
+          "quantity": 9,
+          "unit_price": 59.4
+        }
+      ],
+      "subtotal": 2164.73,
+      "tax": 432.95,
+      "total": 2597.68,
+      "vendor_name": "Silverline Trading Limited"
+    },
+    "input_tokens": 584,
+    "latency_s": 2.356,
+    "output_tokens": 301,
+    "problem": "",
+    "raw": "{\n  \"invoice_number\": \"2026/64208\",\n  \"invoice_date\": \"2026-01-09\",\n  \"due_date\": \"2026-02-23\",\n  \"vendor_name\": \"Silverline Trading Limited\",\n  \"customer_name\": \"Juniper Consulting Ltd\",\n  \"currency\": \"GBP\",\n  \"subtotal\": 2164.73,\n  \"tax\": 432.95,\n  \"total\": 2597.68,\n  \"line_items\": [\n    {\n      \"description\": \"Server rack rental, monthly\",\n      \"quantity\": 5,\n      \"unit_price\": 323.10,\n      \"amount\": 1615.50\n    },\n    {\n      \"description\": \"Delivery and handling\",\n      \"quantity\": 1,\n      \"unit_price\": 14.63,\n      \"amount\": 14.63\n    },\n    {\n      \"description\": \"Laptop stand, aluminium\",\n      \"quantity\": 9,\n      \"unit_price\": 59.40,\n      \"amount\": 534.60\n    }\n  ]\n}",
+    "stop_reason": "STOP"
+  },
+  "structured": true
+}

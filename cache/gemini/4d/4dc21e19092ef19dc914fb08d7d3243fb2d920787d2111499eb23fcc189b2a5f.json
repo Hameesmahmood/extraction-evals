@@ -1,0 +1,33 @@
+{
+  "document": "0119",
+  "mode": "pdf",
+  "model": "gemini-3.5-flash-lite",
+  "response": {
+    "data": {
+      "currency": "EUR",
+      "customer_name": "Harbor Labs GmbH",
+      "due_date": null,
+      "invoice_date": "2026-08-06",
+      "invoice_number": "72480",
+      "line_items": [
+        {
+          "amount": 2454.65,
+          "description": "Office chair, ergonomic",
+          "quantity": 11.0,
+          "unit_price": 223.15
+        }
+      ],
+      "subtotal": 2454.65,
+      "tax": 466.38,
+      "total": 2921.03,
+      "vendor_name": "Brightwater Outfitters GmbH"
+    },
+    "input_tokens": 584,
+    "latency_s": 1.744,
+    "output_tokens": 188,
+    "problem": "",
+    "raw": "{\n  \"invoice_number\": \"72480\",\n  \"invoice_date\": \"2026-08-06\",\n  \"due_date\": null,\n  \"vendor_name\": \"Brightwater Outfitters GmbH\",\n  \"customer_name\": \"Harbor Labs GmbH\",\n  \"currency\": \"EUR\",\n  \"subtotal\": 2454.65,\n  \"tax\": 466.38,\n  \"total\": 2921.03,\n  \"line_items\": [\n    {\n      \"description\": \"Office chair, ergonomic\",\n      \"quantity\": 11.0,\n      \"unit_price\": 223.15,\n      \"amount\": 2454.65\n    }\n  ]\n}",
+    "stop_reason": "STOP"
+  },
+  "structured": true
+}

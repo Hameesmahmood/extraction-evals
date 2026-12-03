@@ -1,0 +1,39 @@
+{
+  "document": "0038",
+  "mode": "pdf",
+  "model": "gemini-3.5-flash-lite",
+  "response": {
+    "data": {
+      "currency": "EUR",
+      "customer_name": "Meridian Labs GmbH",
+      "due_date": null,
+      "invoice_date": "2026-05-28",
+      "invoice_number": "A025854",
+      "line_items": [
+        {
+          "amount": 92.4,
+          "description": "Cat6 network cable, 3 m",
+          "quantity": 12.0,
+          "unit_price": 7.7
+        },
+        {
+          "amount": 206.01,
+          "description": "A4 copy paper, box of 5 reams",
+          "quantity": 9.0,
+          "unit_price": 22.89
+        }
+      ],
+      "subtotal": 298.41,
+      "tax": 51.03,
+      "total": 319.6,
+      "vendor_name": "Kestrel Studio GmbH"
+    },
+    "input_tokens": 584,
+    "latency_s": 2.044,
+    "output_tokens": 247,
+    "problem": "",
+    "raw": "{\n  \"invoice_number\": \"A025854\",\n  \"invoice_date\": \"2026-05-28\",\n  \"due_date\": null,\n  \"vendor_name\": \"Kestrel Studio GmbH\",\n  \"customer_name\": \"Meridian Labs GmbH\",\n  \"currency\": \"EUR\",\n  \"subtotal\": 298.41,\n  \"tax\": 51.03,\n  \"total\": 319.60,\n  \"line_items\": [\n    {\n      \"description\": \"Cat6 network cable, 3 m\",\n      \"quantity\": 12.0,\n      \"unit_price\": 7.70,\n      \"amount\": 92.40\n    },\n    {\n      \"description\": \"A4 copy paper, box of 5 reams\",\n      \"quantity\": 9.0,\n      \"unit_price\": 22.89,\n      \"amount\": 206.01\n    }\n  ]\n}",
+    "stop_reason": "STOP"
+  },
+  "structured": true
+}

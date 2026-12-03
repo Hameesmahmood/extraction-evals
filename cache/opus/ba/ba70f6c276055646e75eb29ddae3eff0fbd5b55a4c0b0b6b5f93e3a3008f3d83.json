@@ -1,0 +1,51 @@
+{
+  "document": "0012",
+  "mode": "pdf",
+  "model": "claude-opus-5-5",
+  "response": {
+    "data": {
+      "currency": "CAD",
+      "customer_name": "Juniper Labs Ltd.",
+      "due_date": "2026-07-16",
+      "invoice_date": "2026-06-16",
+      "invoice_number": "INV-2026-79358",
+      "line_items": [
+        {
+          "amount": 31.37,
+          "description": "A4 copy paper, box of 5 reams",
+          "quantity": 1,
+          "unit_price": 31.37
+        },
+        {
+          "amount": 204.87,
+          "description": "Data migration (hours)",
+          "quantity": 1.5,
+          "unit_price": 136.58
+        },
+        {
+          "amount": 4733.41,
+          "description": "Design review workshop",
+          "quantity": 11,
+          "unit_price": 430.31
+        },
+        {
+          "amount": 158.7,
+          "description": "Delivery and handling",
+          "quantity": 10,
+          "unit_price": 15.87
+        }
+      ],
+      "subtotal": 5128.35,
+      "tax": null,
+      "total": 5128.35,
+      "vendor_name": "Pinecrest Labs Inc."
+    },
+    "input_tokens": 3015,
+    "latency_s": 3.333,
+    "output_tokens": 285,
+    "problem": "",
+    "raw": "{\"invoice_number\":\"INV-2026-79358\",\"invoice_date\":\"2026-06-16\",\"due_date\":\"2026-07-16\",\"vendor_name\":\"Pinecrest Labs Inc.\",\"customer_name\":\"Juniper Labs Ltd.\",\"currency\":\"CAD\",\"subtotal\":5128.35,\"tax\":null,\"total\":5128.35,\"line_items\":[{\"description\":\"A4 copy paper, box of 5 reams\",\"quantity\":1,\"unit_price\":31.37,\"amount\":31.37},{\"description\":\"Data migration (hours)\",\"quantity\":1.5,\"unit_price\":136.58,\"amount\":204.87},{\"description\":\"Design review workshop\",\"quantity\":11,\"unit_price\":430.31,\"amount\":4733.41},{\"description\":\"Delivery and handling\",\"quantity\":10,\"unit_price\":15.87,\"amount\":158.7}]}",
+    "stop_reason": "end_turn"
+  },
+  "structured": true
+}

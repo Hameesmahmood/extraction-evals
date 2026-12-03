@@ -1,0 +1,63 @@
+{
+  "document": "0030",
+  "mode": "pdf",
+  "model": "claude-haiku-5-5",
+  "response": {
+    "data": {
+      "currency": "GBP",
+      "customer_name": "Willow Systems Ltd",
+      "due_date": "2026-03-03",
+      "invoice_date": "2026-02-01",
+      "invoice_number": "2026/54328",
+      "line_items": [
+        {
+          "amount": 1020.0,
+          "description": "Consulting, senior engineer (hours)",
+          "quantity": 7.5,
+          "unit_price": 136.0
+        },
+        {
+          "amount": 3748.95,
+          "description": "Design review workshop",
+          "quantity": 5,
+          "unit_price": 749.79
+        },
+        {
+          "amount": 178.2,
+          "description": "Shipping cartons, bundle of 25",
+          "quantity": 5,
+          "unit_price": 35.64
+        },
+        {
+          "amount": 271.32,
+          "description": "A4 copy paper, box of 5 reams",
+          "quantity": 12,
+          "unit_price": 22.61
+        },
+        {
+          "amount": 1537.9,
+          "description": "USB-C docking station",
+          "quantity": 10,
+          "unit_price": 153.79
+        },
+        {
+          "amount": 3549.9,
+          "description": "27-inch monitor",
+          "quantity": 10,
+          "unit_price": 354.99
+        }
+      ],
+      "subtotal": 10306.27,
+      "tax": 2061.25,
+      "total": 12367.52,
+      "vendor_name": "Granite Trading Ltd"
+    },
+    "input_tokens": 3148,
+    "latency_s": 1.888,
+    "output_tokens": 369,
+    "problem": "",
+    "raw": "{\"invoice_number\":\"2026/54328\",\"invoice_date\":\"2026-02-01\",\"due_date\":\"2026-03-03\",\"vendor_name\":\"Granite Trading Ltd\",\"customer_name\":\"Willow Systems Ltd\",\"currency\":\"GBP\",\"subtotal\":10306.27,\"tax\":2061.25,\"total\":12367.52,\"line_items\":[{\"description\":\"Consulting, senior engineer (hours)\",\"quantity\":7.5,\"unit_price\":136.00,\"amount\":1020.00},{\"description\":\"Design review workshop\",\"quantity\":5,\"unit_price\":749.79,\"amount\":3748.95},{\"description\":\"Shipping cartons, bundle of 25\",\"quantity\":5,\"unit_price\":35.64,\"amount\":178.20},{\"description\":\"A4 copy paper, box of 5 reams\",\"quantity\":12,\"unit_price\":22.61,\"amount\":271.32},{\"description\":\"USB-C docking station\",\"quantity\":10,\"unit_price\":153.79,\"amount\":1537.90},{\"description\":\"27-inch monitor\",\"quantity\":10,\"unit_price\":354.99,\"amount\":3549.90}]}",
+    "stop_reason": "end_turn"
+  },
+  "structured": true
+}

@@ -1,0 +1,63 @@
+{
+  "document": "0058",
+  "mode": "pdf",
+  "model": "gemini-3.5-flash-lite",
+  "response": {
+    "data": {
+      "currency": "CAD",
+      "customer_name": "Tidewater Consulting Inc.",
+      "due_date": "2026-07-26",
+      "invoice_date": "2026-07-12",
+      "invoice_number": "2026/87917",
+      "line_items": [
+        {
+          "amount": 56.58,
+          "description": "Wireless keyboard and mouse",
+          "quantity": 1,
+          "unit_price": 56.58
+        },
+        {
+          "amount": 4610.28,
+          "description": "Software licence, annual seat",
+          "quantity": 12,
+          "unit_price": 384.19
+        },
+        {
+          "amount": 51.21,
+          "description": "Cat6 network cable, 3 m",
+          "quantity": 9,
+          "unit_price": 5.69
+        },
+        {
+          "amount": 758.76,
+          "description": "Translation, per 1,000 words",
+          "quantity": 12,
+          "unit_price": 63.23
+        },
+        {
+          "amount": 4364.04,
+          "description": "Office chair, ergonomic",
+          "quantity": 12,
+          "unit_price": 363.67
+        },
+        {
+          "amount": 1281.35,
+          "description": "27-inch monitor",
+          "quantity": 5,
+          "unit_price": 256.27
+        }
+      ],
+      "subtotal": 11122.22,
+      "tax": 1445.89,
+      "total": 12568.11,
+      "vendor_name": "Brightwater Analytics Inc."
+    },
+    "input_tokens": 876,
+    "latency_s": 1.704,
+    "output_tokens": 475,
+    "problem": "",
+    "raw": "{\n  \"invoice_number\": \"2026/87917\",\n  \"invoice_date\": \"2026-07-12\",\n  \"due_date\": \"2026-07-26\",\n  \"vendor_name\": \"Brightwater Analytics Inc.\",\n  \"customer_name\": \"Tidewater Consulting Inc.\",\n  \"currency\": \"CAD\",\n  \"subtotal\": 11122.22,\n  \"tax\": 1445.89,\n  \"total\": 12568.11,\n  \"line_items\": [\n    {\n      \"description\": \"Wireless keyboard and mouse\",\n      \"quantity\": 1,\n      \"unit_price\": 56.58,\n      \"amount\": 56.58\n    },\n    {\n      \"description\": \"Software licence, annual seat\",\n      \"quantity\": 12,\n      \"unit_price\": 384.19,\n      \"amount\": 4610.28\n    },\n    {\n      \"description\": \"Cat6 network cable, 3 m\",\n      \"quantity\": 9,\n      \"unit_price\": 5.69,\n      \"amount\": 51.21\n    },\n    {\n      \"description\": \"Translation, per 1,000 words\",\n      \"quantity\": 12,\n      \"unit_price\": 63.23,\n      \"amount\": 758.76\n    },\n    {\n      \"description\": \"Office chair, ergonomic\",\n      \"quantity\": 12,\n      \"unit_price\": 363.67,\n      \"amount\": 4364.04\n    },\n    {\n      \"description\": \"27-inch monitor\",\n      \"quantity\": 5,\n      \"unit_price\": 256.27,\n      \"amount\": 1281.35\n    }\n  ]\n}",
+    "stop_reason": "STOP"
+  },
+  "structured": true
+}

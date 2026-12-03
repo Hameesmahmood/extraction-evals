@@ -1,0 +1,45 @@
+{
+  "document": "0001",
+  "mode": "pdf",
+  "model": "claude-sonnet-5-5",
+  "response": {
+    "data": {
+      "currency": "USD",
+      "customer_name": "Kestrel Supplies LLC",
+      "due_date": null,
+      "invoice_date": "2026-10-16",
+      "invoice_number": "93788",
+      "line_items": [
+        {
+          "amount": 1889.75,
+          "description": "27-inch monitor",
+          "quantity": 5,
+          "unit_price": 377.95
+        },
+        {
+          "amount": 404.84,
+          "description": "Consulting, senior engineer (hours)",
+          "quantity": 4,
+          "unit_price": 101.21
+        },
+        {
+          "amount": 28.98,
+          "description": "A4 copy paper, box of 5 reams",
+          "quantity": 1,
+          "unit_price": 28.98
+        }
+      ],
+      "subtotal": 2323.57,
+      "tax": 191.69,
+      "total": 2515.26,
+      "vendor_name": "Willow Engineering LLC"
+    },
+    "input_tokens": 2731,
+    "latency_s": 2.792,
+    "output_tokens": 239,
+    "problem": "",
+    "raw": "{\"invoice_number\":\"93788\",\"invoice_date\":\"2026-10-16\",\"due_date\":null,\"vendor_name\":\"Willow Engineering LLC\",\"customer_name\":\"Kestrel Supplies LLC\",\"currency\":\"USD\",\"subtotal\":2323.57,\"tax\":191.69,\"total\":2515.26,\"line_items\":[{\"description\":\"27-inch monitor\",\"quantity\":5,\"unit_price\":377.95,\"amount\":1889.75},{\"description\":\"Consulting, senior engineer (hours)\",\"quantity\":4,\"unit_price\":101.21,\"amount\":404.84},{\"description\":\"A4 copy paper, box of 5 reams\",\"quantity\":1,\"unit_price\":28.98,\"amount\":28.98}]}",
+    "stop_reason": "end_turn"
+  },
+  "structured": true
+}

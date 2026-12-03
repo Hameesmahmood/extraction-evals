@@ -1,0 +1,45 @@
+{
+  "document": "0019",
+  "mode": "pdf",
+  "model": "claude-haiku-5-5",
+  "response": {
+    "data": {
+      "currency": "GBP",
+      "customer_name": "Juniper Consulting Ltd",
+      "due_date": "2026-02-23",
+      "invoice_date": "2026-01-09",
+      "invoice_number": "2026/64208",
+      "line_items": [
+        {
+          "amount": 1615.5,
+          "description": "Server rack rental, monthly",
+          "quantity": 5,
+          "unit_price": 323.1
+        },
+        {
+          "amount": 14.63,
+          "description": "Delivery and handling",
+          "quantity": 1,
+          "unit_price": 14.63
+        },
+        {
+          "amount": 534.6,
+          "description": "Laptop stand, aluminium",
+          "quantity": 9,
+          "unit_price": 59.4
+        }
+      ],
+      "subtotal": 2164.73,
+      "tax": 432.95,
+      "total": 2597.68,
+      "vendor_name": "Silverline Trading Limited"
+    },
+    "input_tokens": 2650,
+    "latency_s": 1.53,
+    "output_tokens": 240,
+    "problem": "",
+    "raw": "{\"invoice_number\":\"2026/64208\",\"invoice_date\":\"2026-01-09\",\"due_date\":\"2026-02-23\",\"vendor_name\":\"Silverline Trading Limited\",\"customer_name\":\"Juniper Consulting Ltd\",\"currency\":\"GBP\",\"subtotal\":2164.73,\"tax\":432.95,\"total\":2597.68,\"line_items\":[{\"description\":\"Server rack rental, monthly\",\"quantity\":5,\"unit_price\":323.10,\"amount\":1615.50},{\"description\":\"Delivery and handling\",\"quantity\":1,\"unit_price\":14.63,\"amount\":14.63},{\"description\":\"Laptop stand, aluminium\",\"quantity\":9,\"unit_price\":59.40,\"amount\":534.60}]}",
+    "stop_reason": "end_turn"
+  },
+  "structured": true
+}

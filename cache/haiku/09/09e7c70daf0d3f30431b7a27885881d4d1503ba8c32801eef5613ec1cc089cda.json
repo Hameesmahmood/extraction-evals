@@ -1,0 +1,39 @@
+{
+  "document": "0065",
+  "mode": "pdf",
+  "model": "claude-haiku-5-5",
+  "response": {
+    "data": {
+      "currency": "EUR",
+      "customer_name": "Redwood Outfitters SAS",
+      "due_date": "2026-04-23",
+      "invoice_date": "2026-03-24",
+      "invoice_number": "K058768",
+      "line_items": [
+        {
+          "amount": 4575.6,
+          "description": "Software licence, annual seat",
+          "quantity": 10,
+          "unit_price": 457.56
+        },
+        {
+          "amount": 271.5,
+          "description": "Wireless keyboard and mouse",
+          "quantity": 6,
+          "unit_price": 45.25
+        }
+      ],
+      "subtotal": 4847.1,
+      "tax": 872.48,
+      "total": 5234.87,
+      "vendor_name": "Foxglove Software SAS"
+    },
+    "input_tokens": 2731,
+    "latency_s": 2.102,
+    "output_tokens": 201,
+    "problem": "",
+    "raw": "{\"invoice_number\":\"K058768\",\"invoice_date\":\"2026-03-24\",\"due_date\":\"2026-04-23\",\"vendor_name\":\"Foxglove Software SAS\",\"customer_name\":\"Redwood Outfitters SAS\",\"currency\":\"EUR\",\"subtotal\":4847.10,\"tax\":872.48,\"total\":5234.87,\"line_items\":[{\"description\":\"Software licence, annual seat\",\"quantity\":10,\"unit_price\":457.56,\"amount\":4575.60},{\"description\":\"Wireless keyboard and mouse\",\"quantity\":6,\"unit_price\":45.25,\"amount\":271.50}]}",
+    "stop_reason": "end_turn"
+  },
+  "structured": true
+}

@@ -1,0 +1,39 @@
+{
+  "document": "0021",
+  "mode": "pdf",
+  "model": "gemini-3.5-flash-lite",
+  "response": {
+    "data": {
+      "currency": "EUR",
+      "customer_name": "Bluebird Supplies SARL",
+      "due_date": "2026-02-06",
+      "invoice_date": "2026-01-07",
+      "invoice_number": "INV-2026-07045",
+      "line_items": [
+        {
+          "amount": 748.2,
+          "description": "27-inch monitor",
+          "quantity": 3,
+          "unit_price": 249.4
+        },
+        {
+          "amount": 2216.8,
+          "description": "Software licence, annual seat",
+          "quantity": 8,
+          "unit_price": 277.1
+        }
+      ],
+      "subtotal": 2965.0,
+      "tax": 533.7,
+      "total": 3202.2,
+      "vendor_name": "Copperline Logistics SARL"
+    },
+    "input_tokens": 876,
+    "latency_s": 1.426,
+    "output_tokens": 258,
+    "problem": "",
+    "raw": "{\n  \"invoice_number\": \"INV-2026-07045\",\n  \"invoice_date\": \"2026-01-07\",\n  \"due_date\": \"2026-02-06\",\n  \"vendor_name\": \"Copperline Logistics SARL\",\n  \"customer_name\": \"Bluebird Supplies SARL\",\n  \"currency\": \"EUR\",\n  \"subtotal\": 2965.00,\n  \"tax\": 533.70,\n  \"total\": 3202.20,\n  \"line_items\": [\n    {\n      \"description\": \"27-inch monitor\",\n      \"quantity\": 3,\n      \"unit_price\": 249.40,\n      \"amount\": 748.20\n    },\n    {\n      \"description\": \"Software licence, annual seat\",\n      \"quantity\": 8,\n      \"unit_price\": 277.10,\n      \"amount\": 2216.80\n    }\n  ]\n}",
+    "stop_reason": "STOP"
+  },
+  "structured": true
+}

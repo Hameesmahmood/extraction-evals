@@ -1,0 +1,57 @@
+{
+  "document": "0006",
+  "mode": "pdf",
+  "model": "claude-haiku-5-5",
+  "response": {
+    "data": {
+      "currency": "GBP",
+      "customer_name": "Granite Analytics Limited",
+      "due_date": "2026-11-08",
+      "invoice_date": "2026-10-09",
+      "invoice_number": "2026/51682",
+      "line_items": [
+        {
+          "amount": 365.7,
+          "description": "Shipping cartons, bundle of 25",
+          "quantity": 10,
+          "unit_price": 36.57
+        },
+        {
+          "amount": 510.32,
+          "description": "Translation, per 1,000 words",
+          "quantity": 4,
+          "unit_price": 127.58
+        },
+        {
+          "amount": 179.8,
+          "description": "Laptop stand, aluminium",
+          "quantity": 5,
+          "unit_price": 35.96
+        },
+        {
+          "amount": 2103.1,
+          "description": "USB-C docking station",
+          "quantity": 10,
+          "unit_price": 210.31
+        },
+        {
+          "amount": 152.9,
+          "description": "Consulting, senior engineer (hours)",
+          "quantity": 1.5,
+          "unit_price": 101.93
+        }
+      ],
+      "subtotal": 3311.82,
+      "tax": 662.36,
+      "total": 3974.18,
+      "vendor_name": "Copperline Consulting Limited"
+    },
+    "input_tokens": 2731,
+    "latency_s": 3.308,
+    "output_tokens": 330,
+    "problem": "",
+    "raw": "{\"invoice_number\":\"2026/51682\",\"invoice_date\":\"2026-10-09\",\"due_date\":\"2026-11-08\",\"vendor_name\":\"Copperline Consulting Limited\",\"customer_name\":\"Granite Analytics Limited\",\"currency\":\"GBP\",\"subtotal\":3311.82,\"tax\":662.36,\"total\":3974.18,\"line_items\":[{\"description\":\"Shipping cartons, bundle of 25\",\"quantity\":10,\"unit_price\":36.57,\"amount\":365.70},{\"description\":\"Translation, per 1,000 words\",\"quantity\":4,\"unit_price\":127.58,\"amount\":510.32},{\"description\":\"Laptop stand, aluminium\",\"quantity\":5,\"unit_price\":35.96,\"amount\":179.80},{\"description\":\"USB-C docking station\",\"quantity\":10,\"unit_price\":210.31,\"amount\":2103.10},{\"description\":\"Consulting, senior engineer (hours)\",\"quantity\":1.5,\"unit_price\":101.93,\"amount\":152.90}]}",
+    "stop_reason": "end_turn"
+  },
+  "structured": true
+}

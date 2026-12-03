@@ -1,0 +1,327 @@
+{
+  "document": "0113",
+  "mode": "pdf",
+  "model": "gemini-3.5-flash-lite",
+  "response": {
+    "data": {
+      "currency": "CAD",
+      "customer_name": "Copperine Studio Ltd.",
+      "due_date": "2026-09-17",
+      "invoice_date": "2026-07-19",
+      "invoice_number": "K026642",
+      "line_items": [
+        {
+          "amount": 48.34,
+          "description": "Website hosting, monthly",
+          "quantity": 1,
+          "unit_price": 48.34
+        },
+        {
+          "amount": 227.82,
+          "description": "Consulting, senior engineer (hours)",
+          "quantity": 1.5,
+          "unit_price": 151.88
+        },
+        {
+          "amount": 1630.68,
+          "description": "Data migration (hours)",
+          "quantity": 12,
+          "unit_price": 135.89
+        },
+        {
+          "amount": 316.6,
+          "description": "Shipping cartons, bundle of 25",
+          "quantity": 10,
+          "unit_price": 31.66
+        },
+        {
+          "amount": 7390.46,
+          "description": "Design review workshop",
+          "quantity": 11,
+          "unit_price": 671.86
+        },
+        {
+          "amount": 60.22,
+          "description": "Laptop stand, aluminium",
+          "quantity": 1,
+          "unit_price": 60.22
+        },
+        {
+          "amount": 586.1,
+          "description": "USB-C docking station",
+          "quantity": 5,
+          "unit_price": 117.22
+        },
+        {
+          "amount": 1418.04,
+          "description": "27-inch monitor",
+          "quantity": 6,
+          "unit_price": 236.34
+        },
+        {
+          "amount": 182.04,
+          "description": "Whiteboard markers, pack of 12",
+          "quantity": 12,
+          "unit_price": 15.17
+        },
+        {
+          "amount": 304.65,
+          "description": "Website hosting, monthly",
+          "quantity": 9,
+          "unit_price": 33.85
+        },
+        {
+          "amount": 258.93,
+          "description": "Toner cartridge, black",
+          "quantity": 3,
+          "unit_price": 86.31
+        },
+        {
+          "amount": 885.83,
+          "description": "Data migration (hours)",
+          "quantity": 7.5,
+          "unit_price": 118.11
+        },
+        {
+          "amount": 36.18,
+          "description": "Whiteboard markers, pack of 12",
+          "quantity": 3,
+          "unit_price": 12.06
+        },
+        {
+          "amount": 3204.72,
+          "description": "27-inch monitor",
+          "quantity": 9,
+          "unit_price": 356.08
+        },
+        {
+          "amount": 134.24,
+          "description": "Delivery and handling",
+          "quantity": 4,
+          "unit_price": 33.56
+        },
+        {
+          "amount": 649.41,
+          "description": "Server rack rental, monthly",
+          "quantity": 3,
+          "unit_price": 216.47
+        },
+        {
+          "amount": 208.39,
+          "description": "Delivery and handling",
+          "quantity": 7,
+          "unit_price": 29.77
+        },
+        {
+          "amount": 7219.2,
+          "description": "Training session, half day",
+          "quantity": 10,
+          "unit_price": 721.92
+        },
+        {
+          "amount": 2420.52,
+          "description": "Office chair, ergonomic",
+          "quantity": 6,
+          "unit_price": 403.42
+        },
+        {
+          "amount": 797.4,
+          "description": "Wireless keyboard and mouse",
+          "quantity": 10,
+          "unit_price": 79.74
+        },
+        {
+          "amount": 210.25,
+          "description": "Wireless keyboard and mouse",
+          "quantity": 5,
+          "unit_price": 42.05
+        },
+        {
+          "amount": 424.71,
+          "description": "Wireless keyboard and mouse",
+          "quantity": 9,
+          "unit_price": 47.19
+        },
+        {
+          "amount": 52.35,
+          "description": "Toner cartridge, black",
+          "quantity": 1,
+          "unit_price": 52.35
+        },
+        {
+          "amount": 548.7,
+          "description": "Project management (hours)",
+          "quantity": 7.5,
+          "unit_price": 73.16
+        },
+        {
+          "amount": 296.28,
+          "description": "A4 copy paper, box of 5 reams",
+          "quantity": 9,
+          "unit_price": 32.92
+        },
+        {
+          "amount": 3350.7,
+          "description": "27-inch monitor",
+          "quantity": 10,
+          "unit_price": 335.07
+        },
+        {
+          "amount": 1199.82,
+          "description": "Software licence, annual seat",
+          "quantity": 6,
+          "unit_price": 199.97
+        },
+        {
+          "amount": 408.57,
+          "description": "Design review workshop",
+          "quantity": 1,
+          "unit_price": 408.57
+        },
+        {
+          "amount": 738.4,
+          "description": "USB-C docking station",
+          "quantity": 5,
+          "unit_price": 147.68
+        },
+        {
+          "amount": 44.68,
+          "description": "Shipping cartons, bundle of 25",
+          "quantity": 2,
+          "unit_price": 22.34
+        },
+        {
+          "amount": 673.31,
+          "description": "Toner cartridge, black",
+          "quantity": 11,
+          "unit_price": 61.21
+        },
+        {
+          "amount": 207.96,
+          "description": "Delivery and handling",
+          "quantity": 6,
+          "unit_price": 34.66
+        },
+        {
+          "amount": 1033.05,
+          "description": "Consulting, senior engineer (hours)",
+          "quantity": 7.5,
+          "unit_price": 137.74
+        },
+        {
+          "amount": 898.68,
+          "description": "Server rack rental, monthly",
+          "quantity": 3,
+          "unit_price": 299.56
+        },
+        {
+          "amount": 857.7,
+          "description": "Server rack rental, monthly",
+          "quantity": 5,
+          "unit_price": 171.54
+        },
+        {
+          "amount": 580.24,
+          "description": "Translation, per 1.000 words",
+          "quantity": 8,
+          "unit_price": 72.53
+        },
+        {
+          "amount": 1623.12,
+          "description": "Software licence, annual seat",
+          "quantity": 12,
+          "unit_price": 135.26
+        },
+        {
+          "amount": 16.65,
+          "description": "Cat6 network cable, 3 m",
+          "quantity": 3,
+          "unit_price": 5.55
+        },
+        {
+          "amount": 988.58,
+          "description": "Consulting, senior engineer (hours)",
+          "quantity": 7.5,
+          "unit_price": 131.81
+        },
+        {
+          "amount": 302.06,
+          "description": "A4 copy paper, box of 5 reams",
+          "quantity": 11,
+          "unit_price": 27.46
+        },
+        {
+          "amount": 261.65,
+          "description": "Laptop stand, aluminium",
+          "quantity": 5,
+          "unit_price": 52.33
+        },
+        {
+          "amount": 1685.61,
+          "description": "Training session, half day",
+          "quantity": 3,
+          "unit_price": 561.87
+        },
+        {
+          "amount": 4107.69,
+          "description": "Software licence, annual seat",
+          "quantity": 9,
+          "unit_price": 456.41
+        },
+        {
+          "amount": 4328.32,
+          "description": "Design review workshop",
+          "quantity": 8,
+          "unit_price": 541.04
+        },
+        {
+          "amount": 854.85,
+          "description": "Data migration (hours)",
+          "quantity": 7.5,
+          "unit_price": 113.98
+        },
+        {
+          "amount": 39.81,
+          "description": "Whiteboard markers, pack of 12",
+          "quantity": 3,
+          "unit_price": 13.27
+        },
+        {
+          "amount": 270.18,
+          "description": "Website hosting, monthly",
+          "quantity": 6,
+          "unit_price": 45.03
+        },
+        {
+          "amount": 3942.54,
+          "description": "Training session, half day",
+          "quantity": 7,
+          "unit_price": 563.22
+        },
+        {
+          "amount": 116.61,
+          "description": "Project management (hours)",
+          "quantity": 1.5,
+          "unit_price": 77.74
+        },
+        {
+          "amount": 149.43,
+          "description": "Project management (hours)",
+          "quantity": 1.5,
+          "unit_price": 99.62
+        }
+      ],
+      "subtotal": 58192.27,
+      "tax": 7565.0,
+      "total": 65757.27,
+      "vendor_name": "Pinecrest Print Works Ltd."
+    },
+    "input_tokens": 1116,
+    "latency_s": 7.714,
+    "output_tokens": 2821,
+    "problem": "",
+    "raw": "{\n  \"invoice_number\": \"K026642\",\n  \"invoice_date\": \"2026-07-19\",\n  \"due_date\": \"2026-09-17\",\n  \"vendor_name\": \"Pinecrest Print Works Ltd.\",\n  \"customer_name\": \"Copperine Studio Ltd.\",\n  \"currency\": \"CAD\",\n  \"subtotal\": 58192.27,\n  \"tax\": 7565.00,\n  \"total\": 65757.27,\n  \"line_items\": [\n    {\n      \"description\": \"Website hosting, monthly\",\n      \"quantity\": 1,\n      \"unit_price\": 48.34,\n      \"amount\": 48.34\n    },\n    {\n      \"description\": \"Consulting, senior engineer (hours)\",\n      \"quantity\": 1.5,\n      \"unit_price\": 151.88,\n      \"amount\": 227.82\n    },\n    {\n      \"description\": \"Data migration (hours)\",\n      \"quantity\": 12,\n      \"unit_price\": 135.89,\n      \"amount\": 1630.68\n    },\n    {\n      \"description\": \"Shipping cartons, bundle of 25\",\n      \"quantity\": 10,\n      \"unit_price\": 31.66,\n      \"amount\": 316.60\n    },\n    {\n      \"description\": \"Design review workshop\",\n      \"quantity\": 11,\n      \"unit_price\": 671.86,\n      \"amount\": 7390.46\n    },\n    {\n      \"description\": \"Laptop stand, aluminium\",\n      \"quantity\": 1,\n      \"unit_price\": 60.22,\n      \"amount\": 60.22\n    },\n    {\n      \"description\": \"USB-C docking station\",\n      \"quantity\": 5,\n      \"unit_price\": 117.22,\n      \"amount\": 586.10\n    },\n    {\n      \"description\": \"27-inch monitor\",\n      \"quantity\": 6,\n      \"unit_price\": 236.34,\n      \"amount\": 1418.04\n    },\n    {\n      \"description\": \"Whiteboard markers, pack of 12\",\n      \"quantity\": 12,\n      \"unit_price\": 15.17,\n      \"amount\": 182.04\n    },\n    {\n      \"description\": \"Website hosting, monthly\",\n      \"quantity\": 9,\n      \"unit_price\": 33.85,\n      \"amount\": 304.65\n    },\n    {\n      \"description\": \"Toner cartridge, black\",\n      \"quantity\": 3,\n      \"unit_price\": 86.31,\n      \"amount\": 258.93\n    },\n    {\n      \"description\": \"Data migration (hours)\",\n      \"quantity\": 7.5,\n      \"unit_price\": 118.11,\n      \"amount\": 885.83\n    },\n    {\n      \"description\": \"Whiteboard markers, pack of 12\",\n      \"quantity\": 3,\n      \"unit_price\": 12.06,\n      \"amount\": 36.18\n    },\n    {\n      \"description\": \"27-inch monitor\",\n      \"quantity\": 9,\n      \"unit_price\": 356.08,\n      \"amount\": 3204.72\n    },\n    {\n      \"description\": \"Delivery and handling\",\n      \"quantity\": 4,\n      \"unit_price\": 33.56,\n      \"amount\": 134.24\n    },\n    {\n      \"description\": \"Server rack rental, monthly\",\n      \"quantity\": 3,\n      \"unit_price\": 216.47,\n      \"amount\": 649.41\n    },\n    {\n      \"description\": \"Delivery and handling\",\n      \"quantity\": 7,\n      \"unit_price\": 29.77,\n      \"amount\": 208.39\n    },\n    {\n      \"description\": \"Training session, half day\",\n      \"quantity\": 10,\n      \"unit_price\": 721.92,\n      \"amount\": 7219.20\n    },\n    {\n      \"description\": \"Office chair, ergonomic\",\n      \"quantity\": 6,\n      \"unit_price\": 403.42,\n      \"amount\": 2420.52\n    },\n    {\n      \"description\": \"Wireless keyboard and mouse\",\n      \"quantity\": 10,\n      \"unit_price\": 79.74,\n      \"amount\": 797.40\n    },\n    {\n      \"description\": \"Wireless keyboard and mouse\",\n      \"quantity\": 5,\n      \"unit_price\": 42.05,\n      \"amount\": 210.25\n    },\n    {\n      \"description\": \"Wireless keyboard and mouse\",\n      \"quantity\": 9,\n      \"unit_price\": 47.19,\n      \"amount\": 424.71\n    },\n    {\n      \"description\": \"Toner cartridge, black\",\n      \"quantity\": 1,\n      \"unit_price\": 52.35,\n      \"amount\": 52.35\n    },\n    {\n      \"description\": \"Project management (hours)\",\n      \"quantity\": 7.5,\n      \"unit_price\": 73.16,\n      \"amount\": 548.70\n    },\n    {\n      \"description\": \"A4 copy paper, box of 5 reams\",\n      \"quantity\": 9,\n      \"unit_price\": 32.92,\n      \"amount\": 296.28\n    },\n    {\n      \"description\": \"27-inch monitor\",\n      \"quantity\": 10,\n      \"unit_price\": 335.07,\n      \"amount\": 3350.70\n    },\n    {\n      \"description\": \"Software licence, annual seat\",\n      \"quantity\": 6,\n      \"unit_price\": 199.97,\n      \"amount\": 1199.82\n    },\n    {\n      \"description\": \"Design review workshop\",\n      \"quantity\": 1,\n      \"unit_price\": 408.57,\n      \"amount\": 408.57\n    },\n    {\n      \"description\": \"USB-C docking station\",\n      \"quantity\": 5,\n      \"unit_price\": 147.68,\n      \"amount\": 738.40\n    },\n    {\n      \"description\": \"Shipping cartons, bundle of 25\",\n      \"quantity\": 2,\n      \"unit_price\": 22.34,\n      \"amount\": 44.68\n    },\n    {\n      \"description\": \"Toner cartridge, black\",\n      \"quantity\": 11,\n      \"unit_price\": 61.21,\n      \"amount\": 673.31\n    },\n    {\n      \"description\": \"Delivery and handling\",\n      \"quantity\": 6,\n      \"unit_price\": 34.66,\n      \"amount\": 207.96\n    },\n    {\n      \"description\": \"Consulting, senior engineer (hours)\",\n      \"quantity\": 7.5,\n      \"unit_price\": 137.74,\n      \"amount\": 1033.05\n    },\n    {\n      \"description\": \"Server rack rental, monthly\",\n      \"quantity\": 3,\n      \"unit_price\": 299.56,\n      \"amount\": 898.68\n    },\n    {\n      \"description\": \"Server rack rental, monthly\",\n      \"quantity\": 5,\n      \"unit_price\": 171.54,\n      \"amount\": 857.70\n    },\n    {\n      \"description\": \"Translation, per 1.000 words\",\n      \"quantity\": 8,\n      \"unit_price\": 72.53,\n      \"amount\": 580.24\n    },\n    {\n      \"description\": \"Software licence, annual seat\",\n      \"quantity\": 12,\n      \"unit_price\": 135.26,\n      \"amount\": 1623.12\n    },\n    {\n      \"description\": \"Cat6 network cable, 3 m\",\n      \"quantity\": 3,\n      \"unit_price\": 5.55,\n      \"amount\": 16.65\n    },\n    {\n      \"description\": \"Consulting, senior engineer (hours)\",\n      \"quantity\": 7.5,\n      \"unit_price\": 131.81,\n      \"amount\": 988.58\n    },\n    {\n      \"description\": \"A4 copy paper, box of 5 reams\",\n      \"quantity\": 11,\n      \"unit_price\": 27.46,\n      \"amount\": 302.06\n    },\n    {\n      \"description\": \"Laptop stand, aluminium\",\n      \"quantity\": 5,\n      \"unit_price\": 52.33,\n      \"amount\": 261.65\n    },\n    {\n      \"description\": \"Training session, half day\",\n      \"quantity\": 3,\n      \"unit_price\": 561.87,\n      \"amount\": 1685.61\n    },\n    {\n      \"description\": \"Software licence, annual seat\",\n      \"quantity\": 9,\n      \"unit_price\": 456.41,\n      \"amount\": 4107.69\n    },\n    {\n      \"description\": \"Design review workshop\",\n      \"quantity\": 8,\n      \"unit_price\": 541.04,\n      \"amount\": 4328.32\n    },\n    {\n      \"description\": \"Data migration (hours)\",\n      \"quantity\": 7.5,\n      \"unit_price\": 113.98,\n      \"amount\": 854.85\n    },\n    {\n      \"description\": \"Whiteboard markers, pack of 12\",\n      \"quantity\": 3,\n      \"unit_price\": 13.27,\n      \"amount\": 39.81\n    },\n    {\n      \"description\": \"Website hosting, monthly\",\n      \"quantity\": 6,\n      \"unit_price\": 45.03,\n      \"amount\": 270.18\n    },\n    {\n      \"description\": \"Training session, half day\",\n      \"quantity\": 7,\n      \"unit_price\": 563.22,\n      \"amount\": 3942.54\n    },\n    {\n      \"description\": \"Project management (hours)\",\n      \"quantity\": 1.5,\n      \"unit_price\": 77.74,\n      \"amount\": 116.61\n    },\n    {\n      \"description\": \"Project management (hours)\",\n      \"quantity\": 1.5,\n      \"unit_price\": 99.62,\n      \"amount\": 149.43\n    }\n  ]\n}",
+    "stop_reason": "STOP"
+  },
+  "structured": true
+}

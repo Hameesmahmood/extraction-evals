@@ -1,0 +1,51 @@
+{
+  "document": "0013",
+  "mode": "pdf",
+  "model": "gemini-3.5-flash-lite",
+  "response": {
+    "data": {
+      "currency": "CAD",
+      "customer_name": "Silverline Systems Ltd.",
+      "due_date": "2026-08-08",
+      "invoice_date": "2026-07-25",
+      "invoice_number": "A007335",
+      "line_items": [
+        {
+          "amount": 1163.3,
+          "description": "USB-C docking station",
+          "quantity": 10,
+          "unit_price": 116.33
+        },
+        {
+          "amount": 409.6,
+          "description": "Data migration (hours)",
+          "quantity": 4,
+          "unit_price": 102.4
+        },
+        {
+          "amount": 297.1,
+          "description": "Website hosting, monthly",
+          "quantity": 10,
+          "unit_price": 29.71
+        },
+        {
+          "amount": 118.77,
+          "description": "Shipping cartons, bundle of 25",
+          "quantity": 3,
+          "unit_price": 39.59
+        }
+      ],
+      "subtotal": 1988.77,
+      "tax": 232.69,
+      "total": 2022.58,
+      "vendor_name": "Tidewater Trading Inc."
+    },
+    "input_tokens": 584,
+    "latency_s": 2.075,
+    "output_tokens": 359,
+    "problem": "",
+    "raw": "{\n  \"invoice_number\": \"A007335\",\n  \"invoice_date\": \"2026-07-25\",\n  \"due_date\": \"2026-08-08\",\n  \"vendor_name\": \"Tidewater Trading Inc.\",\n  \"customer_name\": \"Silverline Systems Ltd.\",\n  \"currency\": \"CAD\",\n  \"subtotal\": 1988.77,\n  \"tax\": 232.69,\n  \"total\": 2022.58,\n  \"line_items\": [\n    {\n      \"description\": \"USB-C docking station\",\n      \"quantity\": 10,\n      \"unit_price\": 116.33,\n      \"amount\": 1163.30\n    },\n    {\n      \"description\": \"Data migration (hours)\",\n      \"quantity\": 4,\n      \"unit_price\": 102.40,\n      \"amount\": 409.60\n    },\n    {\n      \"description\": \"Website hosting, monthly\",\n      \"quantity\": 10,\n      \"unit_price\": 29.71,\n      \"amount\": 297.10\n    },\n    {\n      \"description\": \"Shipping cartons, bundle of 25\",\n      \"quantity\": 3,\n      \"unit_price\": 39.59,\n      \"amount\": 118.77\n    }\n  ]\n}",
+    "stop_reason": "STOP"
+  },
+  "structured": true
+}

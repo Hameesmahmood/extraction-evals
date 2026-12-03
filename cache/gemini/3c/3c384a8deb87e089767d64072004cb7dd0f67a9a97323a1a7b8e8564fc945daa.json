@@ -1,0 +1,51 @@
+{
+  "document": "0085",
+  "mode": "pdf",
+  "model": "gemini-3.5-flash-lite",
+  "response": {
+    "data": {
+      "currency": "USD",
+      "customer_name": "Summit Trading Inc.",
+      "due_date": "2026-05-21",
+      "invoice_date": "2026-03-22",
+      "invoice_number": "A034227",
+      "line_items": [
+        {
+          "amount": 67.11,
+          "description": "Wireless keyboard and mouse",
+          "quantity": 1,
+          "unit_price": 67.11
+        },
+        {
+          "amount": 125.08,
+          "description": "Delivery and handling",
+          "quantity": 4,
+          "unit_price": 31.27
+        },
+        {
+          "amount": 345.48,
+          "description": "A4 copy paper, box of 5 reams",
+          "quantity": 12,
+          "unit_price": 28.79
+        },
+        {
+          "amount": 331.04,
+          "description": "USB-C docking station",
+          "quantity": 2,
+          "unit_price": 165.52
+        }
+      ],
+      "subtotal": 868.71,
+      "tax": 71.67,
+      "total": 940.38,
+      "vendor_name": "Harbor Consulting LLC"
+    },
+    "input_tokens": 876,
+    "latency_s": 1.329,
+    "output_tokens": 352,
+    "problem": "",
+    "raw": "{\n  \"invoice_number\": \"A034227\",\n  \"invoice_date\": \"2026-03-22\",\n  \"due_date\": \"2026-05-21\",\n  \"vendor_name\": \"Harbor Consulting LLC\",\n  \"customer_name\": \"Summit Trading Inc.\",\n  \"currency\": \"USD\",\n  \"subtotal\": 868.71,\n  \"tax\": 71.67,\n  \"total\": 940.38,\n  \"line_items\": [\n    {\n      \"description\": \"Wireless keyboard and mouse\",\n      \"quantity\": 1,\n      \"unit_price\": 67.11,\n      \"amount\": 67.11\n    },\n    {\n      \"description\": \"Delivery and handling\",\n      \"quantity\": 4,\n      \"unit_price\": 31.27,\n      \"amount\": 125.08\n    },\n    {\n      \"description\": \"A4 copy paper, box of 5 reams\",\n      \"quantity\": 12,\n      \"unit_price\": 28.79,\n      \"amount\": 345.48\n    },\n    {\n      \"description\": \"USB-C docking station\",\n      \"quantity\": 2,\n      \"unit_price\": 165.52,\n      \"amount\": 331.04\n    }\n  ]\n}",
+    "stop_reason": "STOP"
+  },
+  "structured": true
+}

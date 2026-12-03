@@ -1,0 +1,51 @@
+{
+  "document": "0033",
+  "mode": "pdf",
+  "model": "claude-haiku-5-5",
+  "response": {
+    "data": {
+      "currency": "USD",
+      "customer_name": "Bluebird Studio Inc.",
+      "due_date": "2026-03-14",
+      "invoice_date": "2026-02-12",
+      "invoice_number": "INV-2026-27493",
+      "line_items": [
+        {
+          "amount": 360.58,
+          "description": "A4 copy paper, box of 5 reams",
+          "quantity": 11,
+          "unit_price": 32.78
+        },
+        {
+          "amount": 99.8,
+          "description": "Whiteboard markers, pack of 12",
+          "quantity": 10,
+          "unit_price": 9.98
+        },
+        {
+          "amount": 1515.36,
+          "description": "Translation, per 1,000 words",
+          "quantity": 12,
+          "unit_price": 126.28
+        },
+        {
+          "amount": 2330.8,
+          "description": "Server rack rental, monthly",
+          "quantity": 10,
+          "unit_price": 233.08
+        }
+      ],
+      "subtotal": 4306.54,
+      "tax": 355.29,
+      "total": 4661.83,
+      "vendor_name": "Silverline Supplies Inc."
+    },
+    "input_tokens": 2340,
+    "latency_s": 2.555,
+    "output_tokens": 297,
+    "problem": "",
+    "raw": "{\"invoice_number\":\"INV-2026-27493\",\"invoice_date\":\"2026-02-12\",\"due_date\":\"2026-03-14\",\"vendor_name\":\"Silverline Supplies Inc.\",\"customer_name\":\"Bluebird Studio Inc.\",\"currency\":\"USD\",\"subtotal\":4306.54,\"tax\":355.29,\"total\":4661.83,\"line_items\":[{\"description\":\"A4 copy paper, box of 5 reams\",\"quantity\":11,\"unit_price\":32.78,\"amount\":360.58},{\"description\":\"Whiteboard markers, pack of 12\",\"quantity\":10,\"unit_price\":9.98,\"amount\":99.8},{\"description\":\"Translation, per 1,000 words\",\"quantity\":12,\"unit_price\":126.28,\"amount\":1515.36},{\"description\":\"Server rack rental, monthly\",\"quantity\":10,\"unit_price\":233.08,\"amount\":2330.8}]}",
+    "stop_reason": "end_turn"
+  },
+  "structured": true
+}

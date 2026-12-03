@@ -1,0 +1,63 @@
+{
+  "document": "0023",
+  "mode": "pdf",
+  "model": "gemini-3.5-flash-lite",
+  "response": {
+    "data": {
+      "currency": "CAD",
+      "customer_name": "Granite Software Inc.",
+      "due_date": null,
+      "invoice_date": "2026-04-12",
+      "invoice_number": "32316",
+      "line_items": [
+        {
+          "amount": 129.12,
+          "description": "Whiteboard markers, pack of 12",
+          "quantity": 12.0,
+          "unit_price": 10.76
+        },
+        {
+          "amount": 420.07,
+          "description": "Software licence, annual seat",
+          "quantity": 1.0,
+          "unit_price": 420.07
+        },
+        {
+          "amount": 128.16,
+          "description": "Website hosting, monthly",
+          "quantity": 6.0,
+          "unit_price": 21.36
+        },
+        {
+          "amount": 227.44,
+          "description": "A4 copy paper, box of 5 reams",
+          "quantity": 8.0,
+          "unit_price": 28.43
+        },
+        {
+          "amount": 3717.45,
+          "description": "Training session, half day",
+          "quantity": 9.0,
+          "unit_price": 413.05
+        },
+        {
+          "amount": 9291.48,
+          "description": "Design review workshop",
+          "quantity": 12.0,
+          "unit_price": 774.29
+        }
+      ],
+      "subtotal": 13913.72,
+      "tax": 1627.91,
+      "total": 14150.26,
+      "vendor_name": "Pinecrest Analytics Inc."
+    },
+    "input_tokens": 876,
+    "latency_s": 1.787,
+    "output_tokens": 473,
+    "problem": "",
+    "raw": "{\n  \"invoice_number\": \"32316\",\n  \"invoice_date\": \"2026-04-12\",\n  \"due_date\": null,\n  \"vendor_name\": \"Pinecrest Analytics Inc.\",\n  \"customer_name\": \"Granite Software Inc.\",\n  \"currency\": \"CAD\",\n  \"subtotal\": 13913.72,\n  \"tax\": 1627.91,\n  \"total\": 14150.26,\n  \"line_items\": [\n    {\n      \"description\": \"Whiteboard markers, pack of 12\",\n      \"quantity\": 12.0,\n      \"unit_price\": 10.76,\n      \"amount\": 129.12\n    },\n    {\n      \"description\": \"Software licence, annual seat\",\n      \"quantity\": 1.0,\n      \"unit_price\": 420.07,\n      \"amount\": 420.07\n    },\n    {\n      \"description\": \"Website hosting, monthly\",\n      \"quantity\": 6.0,\n      \"unit_price\": 21.36,\n      \"amount\": 128.16\n    },\n    {\n      \"description\": \"A4 copy paper, box of 5 reams\",\n      \"quantity\": 8.0,\n      \"unit_price\": 28.43,\n      \"amount\": 227.44\n    },\n    {\n      \"description\": \"Training session, half day\",\n      \"quantity\": 9.0,\n      \"unit_price\": 413.05,\n      \"amount\": 3717.45\n    },\n    {\n      \"description\": \"Design review workshop\",\n      \"quantity\": 12.0,\n      \"unit_price\": 774.29,\n      \"amount\": 9291.48\n    }\n  ]\n}",
+    "stop_reason": "STOP"
+  },
+  "structured": true
+}

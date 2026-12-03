@@ -1,0 +1,51 @@
+{
+  "document": "0018",
+  "mode": "pdf",
+  "model": "gemini-3.5-flash-lite",
+  "response": {
+    "data": {
+      "currency": "GBP",
+      "customer_name": "Lakeside Labs Limited",
+      "due_date": "2026-03-18",
+      "invoice_date": "2026-02-16",
+      "invoice_number": "75399",
+      "line_items": [
+        {
+          "amount": 653.2,
+          "description": "Translation, per 1,000 words",
+          "quantity": 5.0,
+          "unit_price": 130.64
+        },
+        {
+          "amount": 399.45,
+          "description": "Toner cartridge, black",
+          "quantity": 5.0,
+          "unit_price": 79.89
+        },
+        {
+          "amount": 230.16,
+          "description": "Laptop stand, aluminium",
+          "quantity": 4.0,
+          "unit_price": 57.54
+        },
+        {
+          "amount": 1817.44,
+          "description": "Project management (hours)",
+          "quantity": 16.0,
+          "unit_price": 113.59
+        }
+      ],
+      "subtotal": 3100.25,
+      "tax": 620.05,
+      "total": 3720.3,
+      "vendor_name": "Silverline Print Works Limited"
+    },
+    "input_tokens": 876,
+    "latency_s": 1.568,
+    "output_tokens": 367,
+    "problem": "",
+    "raw": "{\n  \"invoice_number\": \"75399\",\n  \"invoice_date\": \"2026-02-16\",\n  \"due_date\": \"2026-03-18\",\n  \"vendor_name\": \"Silverline Print Works Limited\",\n  \"customer_name\": \"Lakeside Labs Limited\",\n  \"currency\": \"GBP\",\n  \"subtotal\": 3100.25,\n  \"tax\": 620.05,\n  \"total\": 3720.30,\n  \"line_items\": [\n    {\n      \"description\": \"Translation, per 1,000 words\",\n      \"quantity\": 5.0,\n      \"unit_price\": 130.64,\n      \"amount\": 653.20\n    },\n    {\n      \"description\": \"Toner cartridge, black\",\n      \"quantity\": 5.0,\n      \"unit_price\": 79.89,\n      \"amount\": 399.45\n    },\n    {\n      \"description\": \"Laptop stand, aluminium\",\n      \"quantity\": 4.0,\n      \"unit_price\": 57.54,\n      \"amount\": 230.16\n    },\n    {\n      \"description\": \"Project management (hours)\",\n      \"quantity\": 16.0,\n      \"unit_price\": 113.59,\n      \"amount\": 1817.44\n    }\n  ]\n}",
+    "stop_reason": "STOP"
+  },
+  "structured": true
+}

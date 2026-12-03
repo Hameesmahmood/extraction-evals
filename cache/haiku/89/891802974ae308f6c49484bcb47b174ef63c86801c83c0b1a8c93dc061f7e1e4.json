@@ -1,0 +1,39 @@
+{
+  "document": "0011",
+  "mode": "pdf",
+  "model": "claude-haiku-5-5",
+  "response": {
+    "data": {
+      "currency": "EUR",
+      "customer_name": "Northwind Outfitters GmbH",
+      "due_date": "2026-10-08",
+      "invoice_date": "2026-08-24",
+      "invoice_number": "2026/24975",
+      "line_items": [
+        {
+          "amount": 88.08,
+          "description": "A4 copy paper, box of 5 reams",
+          "quantity": 4,
+          "unit_price": 22.02
+        },
+        {
+          "amount": 57.6,
+          "description": "Toner cartridge, black",
+          "quantity": 1,
+          "unit_price": 57.6
+        }
+      ],
+      "subtotal": 145.68,
+      "tax": null,
+      "total": 145.68,
+      "vendor_name": "Willow Systems GmbH"
+    },
+    "input_tokens": 2731,
+    "latency_s": 1.654,
+    "output_tokens": 202,
+    "problem": "",
+    "raw": "{\"invoice_number\":\"2026/24975\",\"invoice_date\":\"2026-08-24\",\"due_date\":\"2026-10-08\",\"vendor_name\":\"Willow Systems GmbH\",\"customer_name\":\"Northwind Outfitters GmbH\",\"currency\":\"EUR\",\"subtotal\":145.68,\"tax\":null,\"total\":145.68,\"line_items\":[{\"description\":\"A4 copy paper, box of 5 reams\",\"quantity\":4,\"unit_price\":22.02,\"amount\":88.08},{\"description\":\"Toner cartridge, black\",\"quantity\":1,\"unit_price\":57.60,\"amount\":57.60}]}",
+    "stop_reason": "end_turn"
+  },
+  "structured": true
+}

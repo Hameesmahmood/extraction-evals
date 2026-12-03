@@ -1,0 +1,57 @@
+{
+  "document": "0014",
+  "mode": "pdf",
+  "model": "gemini-3.5-flash-lite",
+  "response": {
+    "data": {
+      "currency": "EUR",
+      "customer_name": "Brightwater Trading SAS",
+      "due_date": "2026-07-27",
+      "invoice_date": "2026-07-13",
+      "invoice_number": "K012315",
+      "line_items": [
+        {
+          "amount": 2312.6,
+          "description": "Server rack rental, monthly",
+          "quantity": 10,
+          "unit_price": 231.26
+        },
+        {
+          "amount": 750.6,
+          "description": "USB-C docking station",
+          "quantity": 6,
+          "unit_price": 125.1
+        },
+        {
+          "amount": 74.35,
+          "description": "Whiteboard markers, pack of 12",
+          "quantity": 5,
+          "unit_price": 14.87
+        },
+        {
+          "amount": 201.04,
+          "description": "A4 copy paper, box of 5 reams",
+          "quantity": 8,
+          "unit_price": 25.13
+        },
+        {
+          "amount": 105.68,
+          "description": "Toner cartridge, black",
+          "quantity": 2,
+          "unit_price": 52.84
+        }
+      ],
+      "subtotal": 3444.27,
+      "tax": null,
+      "total": 3444.27,
+      "vendor_name": "Copperline Trading SAS"
+    },
+    "input_tokens": 584,
+    "latency_s": 1.735,
+    "output_tokens": 411,
+    "problem": "",
+    "raw": "{\n  \"invoice_number\": \"K012315\",\n  \"invoice_date\": \"2026-07-13\",\n  \"due_date\": \"2026-07-27\",\n  \"vendor_name\": \"Copperline Trading SAS\",\n  \"customer_name\": \"Brightwater Trading SAS\",\n  \"currency\": \"EUR\",\n  \"subtotal\": 3444.27,\n  \"tax\": null,\n  \"total\": 3444.27,\n  \"line_items\": [\n    {\n      \"description\": \"Server rack rental, monthly\",\n      \"quantity\": 10,\n      \"unit_price\": 231.26,\n      \"amount\": 2312.60\n    },\n    {\n      \"description\": \"USB-C docking station\",\n      \"quantity\": 6,\n      \"unit_price\": 125.10,\n      \"amount\": 750.60\n    },\n    {\n      \"description\": \"Whiteboard markers, pack of 12\",\n      \"quantity\": 5,\n      \"unit_price\": 14.87,\n      \"amount\": 74.35\n    },\n    {\n      \"description\": \"A4 copy paper, box of 5 reams\",\n      \"quantity\": 8,\n      \"unit_price\": 25.13,\n      \"amount\": 201.04\n    },\n    {\n      \"description\": \"Toner cartridge, black\",\n      \"quantity\": 2,\n      \"unit_price\": 52.84,\n      \"amount\": 105.68\n    }\n  ]\n}",
+    "stop_reason": "STOP"
+  },
+  "structured": true
+}

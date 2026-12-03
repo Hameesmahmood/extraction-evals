@@ -1,0 +1,33 @@
+{
+  "document": "0075",
+  "mode": "pdf",
+  "model": "claude-sonnet-5-5",
+  "response": {
+    "data": {
+      "currency": "USD",
+      "customer_name": "Copperline Supplies Inc.",
+      "due_date": "2026-06-22",
+      "invoice_date": "2026-04-23",
+      "invoice_number": "2026/34924",
+      "line_items": [
+        {
+          "amount": 894.41,
+          "description": "Toner cartridge, black",
+          "quantity": 11,
+          "unit_price": 81.31
+        }
+      ],
+      "subtotal": 894.41,
+      "tax": 73.79,
+      "total": 968.2,
+      "vendor_name": "Summit Systems Inc."
+    },
+    "input_tokens": 2731,
+    "latency_s": 2.745,
+    "output_tokens": 157,
+    "problem": "",
+    "raw": "{\"invoice_number\":\"2026/34924\",\"invoice_date\":\"2026-04-23\",\"due_date\":\"2026-06-22\",\"vendor_name\":\"Summit Systems Inc.\",\"customer_name\":\"Copperline Supplies Inc.\",\"currency\":\"USD\",\"subtotal\":894.41,\"tax\":73.79,\"total\":968.2,\"line_items\":[{\"description\":\"Toner cartridge, black\",\"quantity\":11,\"unit_price\":81.31,\"amount\":894.41}]}",
+    "stop_reason": "end_turn"
+  },
+  "structured": true
+}

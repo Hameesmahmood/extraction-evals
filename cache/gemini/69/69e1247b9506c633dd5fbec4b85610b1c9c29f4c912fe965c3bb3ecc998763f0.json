@@ -1,0 +1,51 @@
+{
+  "document": "0018",
+  "mode": "pdf",
+  "model": "gemini-3.5-flash-lite",
+  "response": {
+    "data": {
+      "currency": "EUR",
+      "customer_name": "Kestrel Outfitters GmbH",
+      "due_date": null,
+      "invoice_date": "2026-06-03",
+      "invoice_number": "65776",
+      "line_items": [
+        {
+          "amount": 2645.84,
+          "description": "Server rack rental, monthly",
+          "quantity": 8,
+          "unit_price": 330.73
+        },
+        {
+          "amount": 190.17,
+          "description": "Data migration (hours)",
+          "quantity": 1.5,
+          "unit_price": 126.78
+        },
+        {
+          "amount": 5866.02,
+          "description": "Training session, half day",
+          "quantity": 9,
+          "unit_price": 651.78
+        },
+        {
+          "amount": 116.46,
+          "description": "Whiteboard markers, pack of 12",
+          "quantity": 9,
+          "unit_price": 12.94
+        }
+      ],
+      "subtotal": 8818.49,
+      "tax": 1675.51,
+      "total": 10494.0,
+      "vendor_name": "Pinecrest Print Works GmbH"
+    },
+    "input_tokens": 876,
+    "latency_s": 1.968,
+    "output_tokens": 353,
+    "problem": "",
+    "raw": "{\n  \"invoice_number\": \"65776\",\n  \"invoice_date\": \"2026-06-03\",\n  \"due_date\": null,\n  \"vendor_name\": \"Pinecrest Print Works GmbH\",\n  \"customer_name\": \"Kestrel Outfitters GmbH\",\n  \"currency\": \"EUR\",\n  \"subtotal\": 8818.49,\n  \"tax\": 1675.51,\n  \"total\": 10494.00,\n  \"line_items\": [\n    {\n      \"description\": \"Server rack rental, monthly\",\n      \"quantity\": 8,\n      \"unit_price\": 330.73,\n      \"amount\": 2645.84\n    },\n    {\n      \"description\": \"Data migration (hours)\",\n      \"quantity\": 1.5,\n      \"unit_price\": 126.78,\n      \"amount\": 190.17\n    },\n    {\n      \"description\": \"Training session, half day\",\n      \"quantity\": 9,\n      \"unit_price\": 651.78,\n      \"amount\": 5866.02\n    },\n    {\n      \"description\": \"Whiteboard markers, pack of 12\",\n      \"quantity\": 9,\n      \"unit_price\": 12.94,\n      \"amount\": 116.46\n    }\n  ]\n}",
+    "stop_reason": "STOP"
+  },
+  "structured": true
+}

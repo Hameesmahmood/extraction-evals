@@ -1,0 +1,57 @@
+{
+  "document": "0026",
+  "mode": "pdf",
+  "model": "claude-haiku-5-5",
+  "response": {
+    "data": {
+      "currency": "EUR",
+      "customer_name": "Kestrel Supplies SARL",
+      "due_date": "2026-08-18",
+      "invoice_date": "2026-07-19",
+      "invoice_number": "52732",
+      "line_items": [
+        {
+          "amount": 2110.56,
+          "description": "Consulting, senior engineer (hours)",
+          "quantity": 16,
+          "unit_price": 131.91
+        },
+        {
+          "amount": 1358.72,
+          "description": "Project management (hours)",
+          "quantity": 16,
+          "unit_price": 84.92
+        },
+        {
+          "amount": 203.05,
+          "description": "Laptop stand, aluminium",
+          "quantity": 5,
+          "unit_price": 40.61
+        },
+        {
+          "amount": 234.08,
+          "description": "Shipping cartons, bundle of 25",
+          "quantity": 8,
+          "unit_price": 29.26
+        },
+        {
+          "amount": 1211.76,
+          "description": "Office chair, ergonomic",
+          "quantity": 4,
+          "unit_price": 302.94
+        }
+      ],
+      "subtotal": 5118.17,
+      "tax": null,
+      "total": 5118.17,
+      "vendor_name": "Summit Supplies SARL"
+    },
+    "input_tokens": 3006,
+    "latency_s": 2.616,
+    "output_tokens": 325,
+    "problem": "",
+    "raw": "{\"invoice_number\":\"52732\",\"invoice_date\":\"2026-07-19\",\"due_date\":\"2026-08-18\",\"vendor_name\":\"Summit Supplies SARL\",\"customer_name\":\"Kestrel Supplies SARL\",\"currency\":\"EUR\",\"subtotal\":5118.17,\"tax\":null,\"total\":5118.17,\"line_items\":[{\"description\":\"Consulting, senior engineer (hours)\",\"quantity\":16,\"unit_price\":131.91,\"amount\":2110.56},{\"description\":\"Project management (hours)\",\"quantity\":16,\"unit_price\":84.92,\"amount\":1358.72},{\"description\":\"Laptop stand, aluminium\",\"quantity\":5,\"unit_price\":40.61,\"amount\":203.05},{\"description\":\"Shipping cartons, bundle of 25\",\"quantity\":8,\"unit_price\":29.26,\"amount\":234.08},{\"description\":\"Office chair, ergonomic\",\"quantity\":4,\"unit_price\":302.94,\"amount\":1211.76}]}",
+    "stop_reason": "end_turn"
+  },
+  "structured": true
+}

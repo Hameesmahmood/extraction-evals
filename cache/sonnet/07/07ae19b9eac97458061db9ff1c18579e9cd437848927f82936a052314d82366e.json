@@ -1,0 +1,45 @@
+{
+  "document": "0015",
+  "mode": "pdf",
+  "model": "claude-sonnet-5-5",
+  "response": {
+    "data": {
+      "currency": "USD",
+      "customer_name": "Kestrel Software Inc.",
+      "due_date": "2026-09-24",
+      "invoice_date": "2026-08-10",
+      "invoice_number": "INV-2026-87365",
+      "line_items": [
+        {
+          "amount": 2876.28,
+          "description": "Design review workshop",
+          "quantity": 6,
+          "unit_price": 479.38
+        },
+        {
+          "amount": 628.65,
+          "description": "Software licence, annual seat",
+          "quantity": 5,
+          "unit_price": 125.73
+        },
+        {
+          "amount": 265.1,
+          "description": "Project management (hours)",
+          "quantity": 2.5,
+          "unit_price": 106.04
+        }
+      ],
+      "subtotal": 3770.03,
+      "tax": null,
+      "total": 3581.53,
+      "vendor_name": "Brightwater Studio LLC"
+    },
+    "input_tokens": 3010,
+    "latency_s": 2.938,
+    "output_tokens": 236,
+    "problem": "",
+    "raw": "{\"invoice_number\":\"INV-2026-87365\",\"invoice_date\":\"2026-08-10\",\"due_date\":\"2026-09-24\",\"vendor_name\":\"Brightwater Studio LLC\",\"customer_name\":\"Kestrel Software Inc.\",\"currency\":\"USD\",\"subtotal\":3770.03,\"tax\":null,\"total\":3581.53,\"line_items\":[{\"description\":\"Design review workshop\",\"quantity\":6,\"unit_price\":479.38,\"amount\":2876.28},{\"description\":\"Software licence, annual seat\",\"quantity\":5,\"unit_price\":125.73,\"amount\":628.65},{\"description\":\"Project management (hours)\",\"quantity\":2.5,\"unit_price\":106.04,\"amount\":265.1}]}",
+    "stop_reason": "end_turn"
+  },
+  "structured": true
+}

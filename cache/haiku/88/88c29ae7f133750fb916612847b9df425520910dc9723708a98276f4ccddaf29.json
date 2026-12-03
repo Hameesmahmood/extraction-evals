@@ -1,0 +1,51 @@
+{
+  "document": "0011",
+  "mode": "pdf",
+  "model": "claude-haiku-5-5",
+  "response": {
+    "data": {
+      "currency": "EUR",
+      "customer_name": "Silverline Supplies GmbH",
+      "due_date": "2026-07-22",
+      "invoice_date": "2026-06-22",
+      "invoice_number": "2026/77994",
+      "line_items": [
+        {
+          "amount": 163.96,
+          "description": "Delivery and handling",
+          "quantity": 4,
+          "unit_price": 40.99
+        },
+        {
+          "amount": 1340.32,
+          "description": "Data migration (hours)",
+          "quantity": 16,
+          "unit_price": 83.77
+        },
+        {
+          "amount": 1455.04,
+          "description": "Project management (hours)",
+          "quantity": 16,
+          "unit_price": 90.94
+        },
+        {
+          "amount": 1323.1,
+          "description": "Office chair, ergonomic",
+          "quantity": 5,
+          "unit_price": 264.62
+        }
+      ],
+      "subtotal": 4282.42,
+      "tax": null,
+      "total": 4282.42,
+      "vendor_name": "Juniper Print Works GmbH"
+    },
+    "input_tokens": 2731,
+    "latency_s": 1.657,
+    "output_tokens": 276,
+    "problem": "",
+    "raw": "{\"invoice_number\":\"2026/77994\",\"invoice_date\":\"2026-06-22\",\"due_date\":\"2026-07-22\",\"vendor_name\":\"Juniper Print Works GmbH\",\"customer_name\":\"Silverline Supplies GmbH\",\"currency\":\"EUR\",\"subtotal\":4282.42,\"tax\":null,\"total\":4282.42,\"line_items\":[{\"description\":\"Delivery and handling\",\"quantity\":4,\"unit_price\":40.99,\"amount\":163.96},{\"description\":\"Data migration (hours)\",\"quantity\":16,\"unit_price\":83.77,\"amount\":1340.32},{\"description\":\"Project management (hours)\",\"quantity\":16,\"unit_price\":90.94,\"amount\":1455.04},{\"description\":\"Office chair, ergonomic\",\"quantity\":5,\"unit_price\":264.62,\"amount\":1323.10}]}",
+    "stop_reason": "end_turn"
+  },
+  "structured": true
+}

@@ -1,0 +1,51 @@
+{
+  "document": "0018",
+  "mode": "pdf",
+  "model": "gemini-3.5-flash-lite",
+  "response": {
+    "data": {
+      "currency": "USD",
+      "customer_name": "Kestrel Supplies LLC",
+      "due_date": "2026-03-28",
+      "invoice_date": "2026-01-27",
+      "invoice_number": "2026/25119",
+      "line_items": [
+        {
+          "amount": 774.3,
+          "description": "Data migration (hours)",
+          "quantity": 7.5,
+          "unit_price": 103.24
+        },
+        {
+          "amount": 48.78,
+          "description": "A4 copy paper, box of 5 reams",
+          "quantity": 2.0,
+          "unit_price": 24.39
+        },
+        {
+          "amount": 540.45,
+          "description": "Translation, per 1,000 words",
+          "quantity": 5.0,
+          "unit_price": 108.09
+        },
+        {
+          "amount": 485.64,
+          "description": "Website hosting, monthly",
+          "quantity": 9.0,
+          "unit_price": 53.96
+        }
+      ],
+      "subtotal": 1849.17,
+      "tax": 144.93,
+      "total": 1901.64,
+      "vendor_name": "Redwood Trading LLC"
+    },
+    "input_tokens": 876,
+    "latency_s": 1.697,
+    "output_tokens": 373,
+    "problem": "",
+    "raw": "{\n  \"invoice_number\": \"2026/25119\",\n  \"invoice_date\": \"2026-01-27\",\n  \"due_date\": \"2026-03-28\",\n  \"vendor_name\": \"Redwood Trading LLC\",\n  \"customer_name\": \"Kestrel Supplies LLC\",\n  \"currency\": \"USD\",\n  \"subtotal\": 1849.17,\n  \"tax\": 144.93,\n  \"total\": 1901.64,\n  \"line_items\": [\n    {\n      \"description\": \"Data migration (hours)\",\n      \"quantity\": 7.5,\n      \"unit_price\": 103.24,\n      \"amount\": 774.30\n    },\n    {\n      \"description\": \"A4 copy paper, box of 5 reams\",\n      \"quantity\": 2.0,\n      \"unit_price\": 24.39,\n      \"amount\": 48.78\n    },\n    {\n      \"description\": \"Translation, per 1,000 words\",\n      \"quantity\": 5.0,\n      \"unit_price\": 108.09,\n      \"amount\": 540.45\n    },\n    {\n      \"description\": \"Website hosting, monthly\",\n      \"quantity\": 9.0,\n      \"unit_price\": 53.96,\n      \"amount\": 485.64\n    }\n  ]\n}",
+    "stop_reason": "STOP"
+  },
+  "structured": true
+}

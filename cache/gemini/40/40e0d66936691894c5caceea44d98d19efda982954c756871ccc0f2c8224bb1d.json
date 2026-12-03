@@ -1,0 +1,45 @@
+{
+  "document": "0019",
+  "mode": "pdf",
+  "model": "gemini-3.5-flash-lite",
+  "response": {
+    "data": {
+      "currency": "EUR",
+      "customer_name": "Summit Supplies GmbH",
+      "due_date": "2026-07-24",
+      "invoice_date": "2026-06-09",
+      "invoice_number": "58218",
+      "line_items": [
+        {
+          "amount": 54.2,
+          "description": "A4 copy paper, box of 5 reams",
+          "quantity": 2,
+          "unit_price": 27.1
+        },
+        {
+          "amount": 3218.7,
+          "description": "Design review workshop",
+          "quantity": 5,
+          "unit_price": 643.74
+        },
+        {
+          "amount": 681.6,
+          "description": "Toner cartridge, black",
+          "quantity": 8,
+          "unit_price": 85.2
+        }
+      ],
+      "subtotal": 3954.5,
+      "tax": null,
+      "total": 3954.5,
+      "vendor_name": "Bluebird Trading GmbH"
+    },
+    "input_tokens": 876,
+    "latency_s": 1.55,
+    "output_tokens": 296,
+    "problem": "",
+    "raw": "{\n  \"invoice_number\": \"58218\",\n  \"invoice_date\": \"2026-06-09\",\n  \"due_date\": \"2026-07-24\",\n  \"vendor_name\": \"Bluebird Trading GmbH\",\n  \"customer_name\": \"Summit Supplies GmbH\",\n  \"currency\": \"EUR\",\n  \"subtotal\": 3954.50,\n  \"tax\": null,\n  \"total\": 3954.50,\n  \"line_items\": [\n    {\n      \"description\": \"A4 copy paper, box of 5 reams\",\n      \"quantity\": 2,\n      \"unit_price\": 27.10,\n      \"amount\": 54.20\n    },\n    {\n      \"description\": \"Design review workshop\",\n      \"quantity\": 5,\n      \"unit_price\": 643.74,\n      \"amount\": 3218.70\n    },\n    {\n      \"description\": \"Toner cartridge, black\",\n      \"quantity\": 8,\n      \"unit_price\": 85.20,\n      \"amount\": 681.60\n    }\n  ]\n}",
+    "stop_reason": "STOP"
+  },
+  "structured": true
+}

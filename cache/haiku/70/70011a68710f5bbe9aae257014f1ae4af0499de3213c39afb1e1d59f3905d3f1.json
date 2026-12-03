@@ -1,0 +1,57 @@
+{
+  "document": "0080",
+  "mode": "pdf",
+  "model": "claude-haiku-5-5",
+  "response": {
+    "data": {
+      "currency": "EUR",
+      "customer_name": "Harbor Software GmbH",
+      "due_date": "2026-09-12",
+      "invoice_date": "2026-08-13",
+      "invoice_number": "M069469",
+      "line_items": [
+        {
+          "amount": 309.33,
+          "description": "Data migration (hours)",
+          "quantity": 2.5,
+          "unit_price": 123.73
+        },
+        {
+          "amount": 345.28,
+          "description": "Project management (hours)",
+          "quantity": 4,
+          "unit_price": 86.32
+        },
+        {
+          "amount": 27.26,
+          "description": "Shipping cartons, bundle of 25",
+          "quantity": 1,
+          "unit_price": 27.26
+        },
+        {
+          "amount": 29.46,
+          "description": "Cat6 network cable, 3 m",
+          "quantity": 6,
+          "unit_price": 4.91
+        },
+        {
+          "amount": 65.02,
+          "description": "Toner cartridge, black",
+          "quantity": 1,
+          "unit_price": 65.02
+        }
+      ],
+      "subtotal": 776.35,
+      "tax": 147.51,
+      "total": 923.86,
+      "vendor_name": "Lakeside Outfitters GmbH"
+    },
+    "input_tokens": 2154,
+    "latency_s": 1.872,
+    "output_tokens": 441,
+    "problem": "",
+    "raw": "```json\n{\n  \"invoice_number\": \"M069469\",\n  \"invoice_date\": \"2026-08-13\",\n  \"due_date\": \"2026-09-12\",\n  \"vendor_name\": \"Lakeside Outfitters GmbH\",\n  \"customer_name\": \"Harbor Software GmbH\",\n  \"currency\": \"EUR\",\n  \"subtotal\": 776.35,\n  \"tax\": 147.51,\n  \"total\": 923.86,\n  \"line_items\": [\n    {\n      \"description\": \"Data migration (hours)\",\n      \"quantity\": 2.5,\n      \"unit_price\": 123.73,\n      \"amount\": 309.33\n    },\n    {\n      \"description\": \"Project management (hours)\",\n      \"quantity\": 4,\n      \"unit_price\": 86.32,\n      \"amount\": 345.28\n    },\n    {\n      \"description\": \"Shipping cartons, bundle of 25\",\n      \"quantity\": 1,\n      \"unit_price\": 27.26,\n      \"amount\": 27.26\n    },\n    {\n      \"description\": \"Cat6 network cable, 3 m\",\n      \"quantity\": 6,\n      \"unit_price\": 4.91,\n      \"amount\": 29.46\n    },\n    {\n      \"description\": \"Toner cartridge, black\",\n      \"quantity\": 1,\n      \"unit_price\": 65.02,\n      \"amount\": 65.02\n    }\n  ]\n}\n```",
+    "stop_reason": "end_turn"
+  },
+  "structured": false
+}

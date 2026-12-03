@@ -1,0 +1,45 @@
+{
+  "document": "0002",
+  "mode": "pdf",
+  "model": "claude-haiku-5-5",
+  "response": {
+    "data": {
+      "currency": "EUR",
+      "customer_name": "Kestrel Studio SARL",
+      "due_date": "2026-09-29",
+      "invoice_date": "2026-09-15",
+      "invoice_number": "INV-2026-73905",
+      "line_items": [
+        {
+          "amount": 866.52,
+          "description": "Translation, per 1,000 words",
+          "quantity": 9,
+          "unit_price": 96.28
+        },
+        {
+          "amount": 339.9,
+          "description": "Shipping cartons, bundle of 25",
+          "quantity": 10,
+          "unit_price": 33.99
+        },
+        {
+          "amount": 749.25,
+          "description": "Consulting, senior engineer (hours)",
+          "quantity": 7.5,
+          "unit_price": 99.9
+        }
+      ],
+      "subtotal": 1955.67,
+      "tax": 391.13,
+      "total": 2346.8,
+      "vendor_name": "Silverline Supplies SARL"
+    },
+    "input_tokens": 3004,
+    "latency_s": 1.6,
+    "output_tokens": 255,
+    "problem": "",
+    "raw": "{\"invoice_number\":\"INV-2026-73905\",\"invoice_date\":\"2026-09-15\",\"due_date\":\"2026-09-29\",\"vendor_name\":\"Silverline Supplies SARL\",\"customer_name\":\"Kestrel Studio SARL\",\"currency\":\"EUR\",\"subtotal\":1955.67,\"tax\":391.13,\"total\":2346.80,\"line_items\":[{\"description\":\"Translation, per 1,000 words\",\"quantity\":9,\"unit_price\":96.28,\"amount\":866.52},{\"description\":\"Shipping cartons, bundle of 25\",\"quantity\":10,\"unit_price\":33.99,\"amount\":339.90},{\"description\":\"Consulting, senior engineer (hours)\",\"quantity\":7.5,\"unit_price\":99.90,\"amount\":749.25}]}",
+    "stop_reason": "end_turn"
+  },
+  "structured": true
+}

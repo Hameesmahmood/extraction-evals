@@ -1,0 +1,45 @@
+{
+  "document": "0061",
+  "mode": "pdf",
+  "model": "gemini-3.5-flash-lite",
+  "response": {
+    "data": {
+      "currency": "GBP",
+      "customer_name": "Harbor Studio Limited",
+      "due_date": "2026-08-07",
+      "invoice_date": "2026-07-24",
+      "invoice_number": "2026/25879",
+      "line_items": [
+        {
+          "amount": 804.6,
+          "description": "Server rack rental, monthly",
+          "quantity": 4,
+          "unit_price": 201.15
+        },
+        {
+          "amount": 86.4,
+          "description": "Cat6 network cable, 3 m",
+          "quantity": 10,
+          "unit_price": 8.64
+        },
+        {
+          "amount": 4633.04,
+          "description": "Training session, half day",
+          "quantity": 8,
+          "unit_price": 579.13
+        }
+      ],
+      "subtotal": 5524.04,
+      "tax": 1104.81,
+      "total": 6628.85,
+      "vendor_name": "Summit Analytics Ltd"
+    },
+    "input_tokens": 584,
+    "latency_s": 1.809,
+    "output_tokens": 308,
+    "problem": "",
+    "raw": "{\n  \"invoice_number\": \"2026/25879\",\n  \"invoice_date\": \"2026-07-24\",\n  \"due_date\": \"2026-08-07\",\n  \"vendor_name\": \"Summit Analytics Ltd\",\n  \"customer_name\": \"Harbor Studio Limited\",\n  \"currency\": \"GBP\",\n  \"subtotal\": 5524.04,\n  \"tax\": 1104.81,\n  \"total\": 6628.85,\n  \"line_items\": [\n    {\n      \"description\": \"Server rack rental, monthly\",\n      \"quantity\": 4,\n      \"unit_price\": 201.15,\n      \"amount\": 804.60\n    },\n    {\n      \"description\": \"Cat6 network cable, 3 m\",\n      \"quantity\": 10,\n      \"unit_price\": 8.64,\n      \"amount\": 86.40\n    },\n    {\n      \"description\": \"Training session, half day\",\n      \"quantity\": 8,\n      \"unit_price\": 579.13,\n      \"amount\": 4633.04\n    }\n  ]\n}",
+    "stop_reason": "STOP"
+  },
+  "structured": true
+}

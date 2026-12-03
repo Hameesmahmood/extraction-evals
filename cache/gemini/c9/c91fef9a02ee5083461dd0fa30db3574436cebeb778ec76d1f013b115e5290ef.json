@@ -1,0 +1,57 @@
+{
+  "document": "0020",
+  "mode": "pdf",
+  "model": "gemini-3.5-flash-lite",
+  "response": {
+    "data": {
+      "currency": "EUR",
+      "customer_name": "Oakridge Consulting SAS",
+      "due_date": "2026-08-24",
+      "invoice_date": "2026-07-10",
+      "invoice_number": "INV-2026-47798",
+      "line_items": [
+        {
+          "amount": 878.5,
+          "description": "Translation, per 1,000 words",
+          "quantity": 10.0,
+          "unit_price": 87.85
+        },
+        {
+          "amount": 4.4,
+          "description": "Cat6 network cable, 3 m",
+          "quantity": 1.0,
+          "unit_price": 4.4
+        },
+        {
+          "amount": 133.98,
+          "description": "Whiteboard markers, pack of 12",
+          "quantity": 11.0,
+          "unit_price": 12.18
+        },
+        {
+          "amount": 3427.13,
+          "description": "Design review workshop",
+          "quantity": 7.0,
+          "unit_price": 489.59
+        },
+        {
+          "amount": 313.49,
+          "description": "27-inch monitor",
+          "quantity": 1.0,
+          "unit_price": 313.49
+        }
+      ],
+      "subtotal": 4757.5,
+      "tax": 951.5,
+      "total": 5709.0,
+      "vendor_name": "Lakeside Analytics SAS"
+    },
+    "input_tokens": 584,
+    "latency_s": 2.624,
+    "output_tokens": 432,
+    "problem": "",
+    "raw": "{\n  \"invoice_number\": \"INV-2026-47798\",\n  \"invoice_date\": \"2026-07-10\",\n  \"due_date\": \"2026-08-24\",\n  \"vendor_name\": \"Lakeside Analytics SAS\",\n  \"customer_name\": \"Oakridge Consulting SAS\",\n  \"currency\": \"EUR\",\n  \"subtotal\": 4757.50,\n  \"tax\": 951.50,\n  \"total\": 5709.00,\n  \"line_items\": [\n    {\n      \"description\": \"Translation, per 1,000 words\",\n      \"quantity\": 10.0,\n      \"unit_price\": 87.85,\n      \"amount\": 878.50\n    },\n    {\n      \"description\": \"Cat6 network cable, 3 m\",\n      \"quantity\": 1.0,\n      \"unit_price\": 4.40,\n      \"amount\": 4.40\n    },\n    {\n      \"description\": \"Whiteboard markers, pack of 12\",\n      \"quantity\": 11.0,\n      \"unit_price\": 12.18,\n      \"amount\": 133.98\n    },\n    {\n      \"description\": \"Design review workshop\",\n      \"quantity\": 7.0,\n      \"unit_price\": 489.59,\n      \"amount\": 3427.13\n    },\n    {\n      \"description\": \"27-inch monitor\",\n      \"quantity\": 1.0,\n      \"unit_price\": 313.49,\n      \"amount\": 313.49\n    }\n  ]\n}",
+    "stop_reason": "STOP"
+  },
+  "structured": true
+}

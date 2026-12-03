@@ -1,0 +1,63 @@
+{
+  "document": "0066",
+  "mode": "pdf",
+  "model": "gemini-3.5-flash-lite",
+  "response": {
+    "data": {
+      "currency": "CAD",
+      "customer_name": "Tidewater Analytics Inc.",
+      "due_date": "2026-11-16",
+      "invoice_date": "2026-10-02",
+      "invoice_number": "2026/57771",
+      "line_items": [
+        {
+          "amount": 589.97,
+          "description": "Training session, half day",
+          "quantity": 1,
+          "unit_price": 589.97
+        },
+        {
+          "amount": 75.32,
+          "description": "Delivery and handling",
+          "quantity": 2,
+          "unit_price": 37.66
+        },
+        {
+          "amount": 284.22,
+          "description": "Server rack rental, monthly",
+          "quantity": 1,
+          "unit_price": 284.22
+        },
+        {
+          "amount": 433.5,
+          "description": "Toner cartridge, black",
+          "quantity": 6,
+          "unit_price": 72.25
+        },
+        {
+          "amount": 2113.65,
+          "description": "27-inch monitor",
+          "quantity": 9,
+          "unit_price": 234.85
+        },
+        {
+          "amount": 648.33,
+          "description": "Office chair, ergonomic",
+          "quantity": 3,
+          "unit_price": 216.11
+        }
+      ],
+      "subtotal": 4144.99,
+      "tax": 511.91,
+      "total": 4449.65,
+      "vendor_name": "Brightwater Software Ltd."
+    },
+    "input_tokens": 584,
+    "latency_s": 2.336,
+    "output_tokens": 461,
+    "problem": "",
+    "raw": "{\n  \"invoice_number\": \"2026/57771\",\n  \"invoice_date\": \"2026-10-02\",\n  \"due_date\": \"2026-11-16\",\n  \"vendor_name\": \"Brightwater Software Ltd.\",\n  \"customer_name\": \"Tidewater Analytics Inc.\",\n  \"currency\": \"CAD\",\n  \"subtotal\": 4144.99,\n  \"tax\": 511.91,\n  \"total\": 4449.65,\n  \"line_items\": [\n    {\n      \"description\": \"Training session, half day\",\n      \"quantity\": 1,\n      \"unit_price\": 589.97,\n      \"amount\": 589.97\n    },\n    {\n      \"description\": \"Delivery and handling\",\n      \"quantity\": 2,\n      \"unit_price\": 37.66,\n      \"amount\": 75.32\n    },\n    {\n      \"description\": \"Server rack rental, monthly\",\n      \"quantity\": 1,\n      \"unit_price\": 284.22,\n      \"amount\": 284.22\n    },\n    {\n      \"description\": \"Toner cartridge, black\",\n      \"quantity\": 6,\n      \"unit_price\": 72.25,\n      \"amount\": 433.50\n    },\n    {\n      \"description\": \"27-inch monitor\",\n      \"quantity\": 9,\n      \"unit_price\": 234.85,\n      \"amount\": 2113.65\n    },\n    {\n      \"description\": \"Office chair, ergonomic\",\n      \"quantity\": 3,\n      \"unit_price\": 216.11,\n      \"amount\": 648.33\n    }\n  ]\n}",
+    "stop_reason": "STOP"
+  },
+  "structured": true
+}

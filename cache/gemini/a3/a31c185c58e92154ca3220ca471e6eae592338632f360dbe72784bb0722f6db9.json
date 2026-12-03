@@ -1,0 +1,57 @@
+{
+  "document": "0115",
+  "mode": "pdf",
+  "model": "gemini-3.5-flash-lite",
+  "response": {
+    "data": {
+      "currency": "CAD",
+      "customer_name": "Harbor Software Ltd.",
+      "due_date": "2026-11-01",
+      "invoice_date": "2026-10-18",
+      "invoice_number": "66066",
+      "line_items": [
+        {
+          "amount": 9105.36,
+          "description": "Design review workshop",
+          "quantity": 11,
+          "unit_price": 827.76
+        },
+        {
+          "amount": 761.12,
+          "description": "Office chair, ergonomic",
+          "quantity": 2,
+          "unit_price": 380.56
+        },
+        {
+          "amount": 3090.84,
+          "description": "27-inch monitor",
+          "quantity": 12,
+          "unit_price": 257.57
+        },
+        {
+          "amount": 3438.0,
+          "description": "Server rack rental, monthly",
+          "quantity": 10,
+          "unit_price": 343.8
+        },
+        {
+          "amount": 196.56,
+          "description": "A4 copy paper, box of 5 reams",
+          "quantity": 6,
+          "unit_price": 32.76
+        }
+      ],
+      "subtotal": 16591.88,
+      "tax": 2156.94,
+      "total": 18748.82,
+      "vendor_name": "Lakeside Outfitters Inc."
+    },
+    "input_tokens": 876,
+    "latency_s": 1.618,
+    "output_tokens": 419,
+    "problem": "",
+    "raw": "{\n  \"invoice_number\": \"66066\",\n  \"invoice_date\": \"2026-10-18\",\n  \"due_date\": \"2026-11-01\",\n  \"vendor_name\": \"Lakeside Outfitters Inc.\",\n  \"customer_name\": \"Harbor Software Ltd.\",\n  \"currency\": \"CAD\",\n  \"subtotal\": 16591.88,\n  \"tax\": 2156.94,\n  \"total\": 18748.82,\n  \"line_items\": [\n    {\n      \"description\": \"Design review workshop\",\n      \"quantity\": 11,\n      \"unit_price\": 827.76,\n      \"amount\": 9105.36\n    },\n    {\n      \"description\": \"Office chair, ergonomic\",\n      \"quantity\": 2,\n      \"unit_price\": 380.56,\n      \"amount\": 761.12\n    },\n    {\n      \"description\": \"27-inch monitor\",\n      \"quantity\": 12,\n      \"unit_price\": 257.57,\n      \"amount\": 3090.84\n    },\n    {\n      \"description\": \"Server rack rental, monthly\",\n      \"quantity\": 10,\n      \"unit_price\": 343.80,\n      \"amount\": 3438.00\n    },\n    {\n      \"description\": \"A4 copy paper, box of 5 reams\",\n      \"quantity\": 6,\n      \"unit_price\": 32.76,\n      \"amount\": 196.56\n    }\n  ]\n}",
+    "stop_reason": "STOP"
+  },
+  "structured": true
+}

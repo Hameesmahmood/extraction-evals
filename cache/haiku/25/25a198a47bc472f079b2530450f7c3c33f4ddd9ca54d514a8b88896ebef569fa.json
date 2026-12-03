@@ -1,0 +1,51 @@
+{
+  "document": "0003",
+  "mode": "pdf",
+  "model": "claude-haiku-5-5",
+  "response": {
+    "data": {
+      "currency": "EUR",
+      "customer_name": "Summit Systems SARL",
+      "due_date": "2026-07-18",
+      "invoice_date": "2026-07-04",
+      "invoice_number": "2026/83559",
+      "line_items": [
+        {
+          "amount": 3791.7,
+          "description": "Office chair, ergonomic",
+          "quantity": 10,
+          "unit_price": 379.17
+        },
+        {
+          "amount": 2777.31,
+          "description": "Server rack rental, monthly",
+          "quantity": 9,
+          "unit_price": 308.59
+        },
+        {
+          "amount": 108.64,
+          "description": "Delivery and handling",
+          "quantity": 4,
+          "unit_price": 27.16
+        },
+        {
+          "amount": 867.12,
+          "description": "Toner cartridge, black",
+          "quantity": 12,
+          "unit_price": 72.26
+        }
+      ],
+      "subtotal": 7544.77,
+      "tax": 1508.95,
+      "total": 9053.72,
+      "vendor_name": "Meridian Systems SARL"
+    },
+    "input_tokens": 3088,
+    "latency_s": 2.622,
+    "output_tokens": 277,
+    "problem": "",
+    "raw": "{\"invoice_number\":\"2026/83559\",\"invoice_date\":\"2026-07-04\",\"due_date\":\"2026-07-18\",\"vendor_name\":\"Meridian Systems SARL\",\"customer_name\":\"Summit Systems SARL\",\"currency\":\"EUR\",\"subtotal\":7544.77,\"tax\":1508.95,\"total\":9053.72,\"line_items\":[{\"description\":\"Office chair, ergonomic\",\"quantity\":10,\"unit_price\":379.17,\"amount\":3791.70},{\"description\":\"Server rack rental, monthly\",\"quantity\":9,\"unit_price\":308.59,\"amount\":2777.31},{\"description\":\"Delivery and handling\",\"quantity\":4,\"unit_price\":27.16,\"amount\":108.64},{\"description\":\"Toner cartridge, black\",\"quantity\":12,\"unit_price\":72.26,\"amount\":867.12}]}",
+    "stop_reason": "end_turn"
+  },
+  "structured": true
+}

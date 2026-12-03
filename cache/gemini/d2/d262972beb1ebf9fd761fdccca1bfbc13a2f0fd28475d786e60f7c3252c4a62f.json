@@ -1,0 +1,57 @@
+{
+  "document": "0044",
+  "mode": "pdf",
+  "model": "gemini-3.5-flash-lite",
+  "response": {
+    "data": {
+      "currency": "USD",
+      "customer_name": "Willow Outfitters LLC",
+      "due_date": "2026-05-09",
+      "invoice_date": "2026-03-10",
+      "invoice_number": "86880",
+      "line_items": [
+        {
+          "amount": 887.92,
+          "description": "Training session, half day",
+          "quantity": 2.0,
+          "unit_price": 443.96
+        },
+        {
+          "amount": 550.35,
+          "description": "Laptop stand, aluminium",
+          "quantity": 9.0,
+          "unit_price": 61.15
+        },
+        {
+          "amount": 480.69,
+          "description": "Wireless keyboard and mouse",
+          "quantity": 7.0,
+          "unit_price": 68.67
+        },
+        {
+          "amount": 569.35,
+          "description": "Translation, per 1,000 words",
+          "quantity": 5.0,
+          "unit_price": 113.87
+        },
+        {
+          "amount": 250.56,
+          "description": "Shipping cartons, bundle of 25",
+          "quantity": 8.0,
+          "unit_price": 31.32
+        }
+      ],
+      "subtotal": 2464.98,
+      "tax": 203.36,
+      "total": 2668.34,
+      "vendor_name": "Lakeside Consulting LLC"
+    },
+    "input_tokens": 584,
+    "latency_s": 1.706,
+    "output_tokens": 420,
+    "problem": "",
+    "raw": "{\n  \"invoice_number\": \"86880\",\n  \"invoice_date\": \"2026-03-10\",\n  \"due_date\": \"2026-05-09\",\n  \"vendor_name\": \"Lakeside Consulting LLC\",\n  \"customer_name\": \"Willow Outfitters LLC\",\n  \"currency\": \"USD\",\n  \"subtotal\": 2464.98,\n  \"tax\": 203.36,\n  \"total\": 2668.34,\n  \"line_items\": [\n    {\n      \"description\": \"Training session, half day\",\n      \"quantity\": 2.0,\n      \"unit_price\": 443.96,\n      \"amount\": 887.92\n    },\n    {\n      \"description\": \"Laptop stand, aluminium\",\n      \"quantity\": 9.0,\n      \"unit_price\": 61.15,\n      \"amount\": 550.35\n    },\n    {\n      \"description\": \"Wireless keyboard and mouse\",\n      \"quantity\": 7.0,\n      \"unit_price\": 68.67,\n      \"amount\": 480.69\n    },\n    {\n      \"description\": \"Translation, per 1,000 words\",\n      \"quantity\": 5.0,\n      \"unit_price\": 113.87,\n      \"amount\": 569.35\n    },\n    {\n      \"description\": \"Shipping cartons, bundle of 25\",\n      \"quantity\": 8.0,\n      \"unit_price\": 31.32,\n      \"amount\": 250.56\n    }\n  ]\n}",
+    "stop_reason": "STOP"
+  },
+  "structured": true
+}

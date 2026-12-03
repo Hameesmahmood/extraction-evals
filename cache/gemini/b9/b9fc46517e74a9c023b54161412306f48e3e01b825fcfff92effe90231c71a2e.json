@@ -1,0 +1,51 @@
+{
+  "document": "0088",
+  "mode": "pdf",
+  "model": "gemini-3.5-flash-lite",
+  "response": {
+    "data": {
+      "currency": "GBP",
+      "customer_name": "Oakridge Supplies Limited",
+      "due_date": "2026-08-04",
+      "invoice_date": "2026-07-21",
+      "invoice_number": "80128",
+      "line_items": [
+        {
+          "amount": 287.37,
+          "description": "A4 copy paper, box of 5 reams",
+          "quantity": 9,
+          "unit_price": 31.93
+        },
+        {
+          "amount": 4431.06,
+          "description": "Training session, half day",
+          "quantity": 6,
+          "unit_price": 738.51
+        },
+        {
+          "amount": 262.75,
+          "description": "Wireless keyboard and mouse",
+          "quantity": 5,
+          "unit_price": 52.55
+        },
+        {
+          "amount": 751.56,
+          "description": "Toner cartridge, black",
+          "quantity": 12,
+          "unit_price": 62.63
+        }
+      ],
+      "subtotal": 5446.1,
+      "tax": 1089.22,
+      "total": 6535.32,
+      "vendor_name": "Copperline Analytics Limited"
+    },
+    "input_tokens": 584,
+    "latency_s": 2.677,
+    "output_tokens": 359,
+    "problem": "",
+    "raw": "{\n  \"invoice_number\": \"80128\",\n  \"invoice_date\": \"2026-07-21\",\n  \"due_date\": \"2026-08-04\",\n  \"vendor_name\": \"Copperline Analytics Limited\",\n  \"customer_name\": \"Oakridge Supplies Limited\",\n  \"currency\": \"GBP\",\n  \"subtotal\": 5446.10,\n  \"tax\": 1089.22,\n  \"total\": 6535.32,\n  \"line_items\": [\n    {\n      \"description\": \"A4 copy paper, box of 5 reams\",\n      \"quantity\": 9,\n      \"unit_price\": 31.93,\n      \"amount\": 287.37\n    },\n    {\n      \"description\": \"Training session, half day\",\n      \"quantity\": 6,\n      \"unit_price\": 738.51,\n      \"amount\": 4431.06\n    },\n    {\n      \"description\": \"Wireless keyboard and mouse\",\n      \"quantity\": 5,\n      \"unit_price\": 52.55,\n      \"amount\": 262.75\n    },\n    {\n      \"description\": \"Toner cartridge, black\",\n      \"quantity\": 12,\n      \"unit_price\": 62.63,\n      \"amount\": 751.56\n    }\n  ]\n}",
+    "stop_reason": "STOP"
+  },
+  "structured": true
+}

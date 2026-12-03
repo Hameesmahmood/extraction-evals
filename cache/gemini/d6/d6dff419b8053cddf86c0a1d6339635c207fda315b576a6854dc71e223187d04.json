@@ -1,0 +1,45 @@
+{
+  "document": "0055",
+  "mode": "pdf",
+  "model": "gemini-3.5-flash-lite",
+  "response": {
+    "data": {
+      "currency": "USD",
+      "customer_name": "Granite Labs LLC",
+      "due_date": "2026-10-24",
+      "invoice_date": "2026-10-10",
+      "invoice_number": "INV-2026-55929",
+      "line_items": [
+        {
+          "amount": 705.69,
+          "description": "Wireless keyboard and mouse",
+          "quantity": 9,
+          "unit_price": 78.41
+        },
+        {
+          "amount": 577.5,
+          "description": "Laptop stand, aluminium",
+          "quantity": 11,
+          "unit_price": 52.5
+        },
+        {
+          "amount": 766.3,
+          "description": "Office chair, ergonomic",
+          "quantity": 2,
+          "unit_price": 383.15
+        }
+      ],
+      "subtotal": 2049.49,
+      "tax": 169.08,
+      "total": 2218.57,
+      "vendor_name": "Redwood Labs Inc."
+    },
+    "input_tokens": 584,
+    "latency_s": 2.356,
+    "output_tokens": 304,
+    "problem": "",
+    "raw": "{\n  \"invoice_number\": \"INV-2026-55929\",\n  \"invoice_date\": \"2026-10-10\",\n  \"due_date\": \"2026-10-24\",\n  \"vendor_name\": \"Redwood Labs Inc.\",\n  \"customer_name\": \"Granite Labs LLC\",\n  \"currency\": \"USD\",\n  \"subtotal\": 2049.49,\n  \"tax\": 169.08,\n  \"total\": 2218.57,\n  \"line_items\": [\n    {\n      \"description\": \"Wireless keyboard and mouse\",\n      \"quantity\": 9,\n      \"unit_price\": 78.41,\n      \"amount\": 705.69\n    },\n    {\n      \"description\": \"Laptop stand, aluminium\",\n      \"quantity\": 11,\n      \"unit_price\": 52.50,\n      \"amount\": 577.50\n    },\n    {\n      \"description\": \"Office chair, ergonomic\",\n      \"quantity\": 2,\n      \"unit_price\": 383.15,\n      \"amount\": 766.30\n    }\n  ]\n}",
+    "stop_reason": "STOP"
+  },
+  "structured": true
+}

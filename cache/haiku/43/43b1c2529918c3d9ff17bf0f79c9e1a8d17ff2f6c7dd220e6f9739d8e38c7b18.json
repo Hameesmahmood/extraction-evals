@@ -1,0 +1,45 @@
+{
+  "document": "0031",
+  "mode": "pdf",
+  "model": "claude-haiku-5-5",
+  "response": {
+    "data": {
+      "currency": "GBP",
+      "customer_name": "Lakeside Systems Limited",
+      "due_date": "2026-06-16",
+      "invoice_date": "2026-06-02",
+      "invoice_number": "INV-2026-39691",
+      "line_items": [
+        {
+          "amount": 113.92,
+          "description": "A4 copy paper, box of 5 reams",
+          "quantity": 4,
+          "unit_price": 28.48
+        },
+        {
+          "amount": 371.07,
+          "description": "Laptop stand, aluminium",
+          "quantity": 7,
+          "unit_price": 53.01
+        },
+        {
+          "amount": 564.52,
+          "description": "Toner cartridge, black",
+          "quantity": 11,
+          "unit_price": 51.32
+        }
+      ],
+      "subtotal": 1049.51,
+      "tax": 209.9,
+      "total": 1259.41,
+      "vendor_name": "Brightwater Print Works Limited"
+    },
+    "input_tokens": 2441,
+    "latency_s": 1.671,
+    "output_tokens": 337,
+    "problem": "",
+    "raw": "```json\n{\n  \"invoice_number\": \"INV-2026-39691\",\n  \"invoice_date\": \"2026-06-02\",\n  \"due_date\": \"2026-06-16\",\n  \"vendor_name\": \"Brightwater Print Works Limited\",\n  \"customer_name\": \"Lakeside Systems Limited\",\n  \"currency\": \"GBP\",\n  \"subtotal\": 1049.51,\n  \"tax\": 209.90,\n  \"total\": 1259.41,\n  \"line_items\": [\n    {\n      \"description\": \"A4 copy paper, box of 5 reams\",\n      \"quantity\": 4,\n      \"unit_price\": 28.48,\n      \"amount\": 113.92\n    },\n    {\n      \"description\": \"Laptop stand, aluminium\",\n      \"quantity\": 7,\n      \"unit_price\": 53.01,\n      \"amount\": 371.07\n    },\n    {\n      \"description\": \"Toner cartridge, black\",\n      \"quantity\": 11,\n      \"unit_price\": 51.32,\n      \"amount\": 564.52\n    }\n  ]\n}\n```",
+    "stop_reason": "end_turn"
+  },
+  "structured": false
+}

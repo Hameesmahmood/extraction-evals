@@ -1,0 +1,33 @@
+{
+  "document": "0004",
+  "mode": "pdf",
+  "model": "gemini-3.5-flash-lite",
+  "response": {
+    "data": {
+      "currency": "CAD",
+      "customer_name": "Willow Print Works Ltd.",
+      "due_date": "2026-11-05",
+      "invoice_date": "2026-10-22",
+      "invoice_number": "M053192",
+      "line_items": [
+        {
+          "amount": 254.88,
+          "description": "Data migration (hours)",
+          "quantity": 2.5,
+          "unit_price": 101.95
+        }
+      ],
+      "subtotal": 254.88,
+      "tax": 31.48,
+      "total": 273.62,
+      "vendor_name": "Northwind Print Works Inc."
+    },
+    "input_tokens": 876,
+    "latency_s": 1.194,
+    "output_tokens": 196,
+    "problem": "",
+    "raw": "{\n  \"invoice_number\": \"M053192\",\n  \"invoice_date\": \"2026-10-22\",\n  \"due_date\": \"2026-11-05\",\n  \"vendor_name\": \"Northwind Print Works Inc.\",\n  \"customer_name\": \"Willow Print Works Ltd.\",\n  \"currency\": \"CAD\",\n  \"subtotal\": 254.88,\n  \"tax\": 31.48,\n  \"total\": 273.62,\n  \"line_items\": [\n    {\n      \"description\": \"Data migration (hours)\",\n      \"quantity\": 2.5,\n      \"unit_price\": 101.95,\n      \"amount\": 254.88\n    }\n  ]\n}",
+    "stop_reason": "STOP"
+  },
+  "structured": true
+}

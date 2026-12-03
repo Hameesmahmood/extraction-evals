@@ -1,0 +1,63 @@
+{
+  "document": "0094",
+  "mode": "pdf",
+  "model": "claude-haiku-5-5",
+  "response": {
+    "data": {
+      "currency": "CAD",
+      "customer_name": "Juniper Software Inc.",
+      "due_date": "2026-06-10",
+      "invoice_date": "2026-04-11",
+      "invoice_number": "A052726",
+      "line_items": [
+        {
+          "amount": 521.5,
+          "description": "Toner cartridge, black",
+          "quantity": 10,
+          "unit_price": 52.15
+        },
+        {
+          "amount": 47.32,
+          "description": "Website hosting, monthly",
+          "quantity": 2,
+          "unit_price": 23.66
+        },
+        {
+          "amount": 1113.68,
+          "description": "Consulting, senior engineer (hours)",
+          "quantity": 7.5,
+          "unit_price": 148.49
+        },
+        {
+          "amount": 307.97,
+          "description": "Server rack rental, monthly",
+          "quantity": 1,
+          "unit_price": 307.97
+        },
+        {
+          "amount": 1819.7,
+          "description": "Office chair, ergonomic",
+          "quantity": 5,
+          "unit_price": 363.94
+        },
+        {
+          "amount": 2124.63,
+          "description": "Software licence, annual seat",
+          "quantity": 9,
+          "unit_price": 236.07
+        }
+      ],
+      "subtotal": 5934.8,
+      "tax": 771.52,
+      "total": 6706.32,
+      "vendor_name": "Summit Engineering Inc."
+    },
+    "input_tokens": 2461,
+    "latency_s": 1.843,
+    "output_tokens": 403,
+    "problem": "",
+    "raw": "{\"invoice_number\": \"A052726\", \"invoice_date\": \"2026-04-11\", \"due_date\": \"2026-06-10\", \"vendor_name\": \"Summit Engineering Inc.\", \"customer_name\": \"Juniper Software Inc.\", \"currency\": \"CAD\", \"subtotal\": 5934.80, \"tax\": 771.52, \"total\": 6706.32, \"line_items\": [{\"description\": \"Toner cartridge, black\", \"quantity\": 10, \"unit_price\": 52.15, \"amount\": 521.50}, {\"description\": \"Website hosting, monthly\", \"quantity\": 2, \"unit_price\": 23.66, \"amount\": 47.32}, {\"description\": \"Consulting, senior engineer (hours)\", \"quantity\": 7.5, \"unit_price\": 148.49, \"amount\": 1113.68}, {\"description\": \"Server rack rental, monthly\", \"quantity\": 1, \"unit_price\": 307.97, \"amount\": 307.97}, {\"description\": \"Office chair, ergonomic\", \"quantity\": 5, \"unit_price\": 363.94, \"amount\": 1819.70}, {\"description\": \"Software licence, annual seat\", \"quantity\": 9, \"unit_price\": 236.07, \"amount\": 2124.63}]}",
+    "stop_reason": "end_turn"
+  },
+  "structured": false
+}

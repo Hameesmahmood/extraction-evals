@@ -1,0 +1,39 @@
+{
+  "document": "0116",
+  "mode": "pdf",
+  "model": "gemini-3.5-flash-lite",
+  "response": {
+    "data": {
+      "currency": "EUR",
+      "customer_name": "Brightwater Software GmbH",
+      "due_date": "2026-06-14",
+      "invoice_date": "2026-05-15",
+      "invoice_number": "INV-2026-78620",
+      "line_items": [
+        {
+          "amount": 385.94,
+          "description": "Software licence, annual seat",
+          "quantity": 1.0,
+          "unit_price": 385.94
+        },
+        {
+          "amount": 695.75,
+          "description": "Translation, per 1,000 words",
+          "quantity": 5.0,
+          "unit_price": 139.15
+        }
+      ],
+      "subtotal": 1081.69,
+      "tax": null,
+      "total": 1081.69,
+      "vendor_name": "Silverline Studio GmbH"
+    },
+    "input_tokens": 876,
+    "latency_s": 1.506,
+    "output_tokens": 258,
+    "problem": "",
+    "raw": "{\n  \"invoice_number\": \"INV-2026-78620\",\n  \"invoice_date\": \"2026-05-15\",\n  \"due_date\": \"2026-06-14\",\n  \"vendor_name\": \"Silverline Studio GmbH\",\n  \"customer_name\": \"Brightwater Software GmbH\",\n  \"currency\": \"EUR\",\n  \"subtotal\": 1081.69,\n  \"tax\": null,\n  \"total\": 1081.69,\n  \"line_items\": [\n    {\n      \"description\": \"Software licence, annual seat\",\n      \"quantity\": 1.0,\n      \"unit_price\": 385.94,\n      \"amount\": 385.94\n    },\n    {\n      \"description\": \"Translation, per 1,000 words\",\n      \"quantity\": 5.0,\n      \"unit_price\": 139.15,\n      \"amount\": 695.75\n    }\n  ]\n}",
+    "stop_reason": "STOP"
+  },
+  "structured": true
+}

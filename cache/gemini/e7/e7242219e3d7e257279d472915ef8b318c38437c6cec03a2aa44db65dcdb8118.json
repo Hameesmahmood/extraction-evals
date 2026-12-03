@@ -1,0 +1,39 @@
+{
+  "document": "0065",
+  "mode": "pdf",
+  "model": "gemini-3.5-flash-lite",
+  "response": {
+    "data": {
+      "currency": "EUR",
+      "customer_name": "Redwood Outfitters SAS",
+      "due_date": "2026-04-23",
+      "invoice_date": "2026-03-24",
+      "invoice_number": "K058768",
+      "line_items": [
+        {
+          "amount": 4575.6,
+          "description": "Software licence, annual seat",
+          "quantity": 10,
+          "unit_price": 457.56
+        },
+        {
+          "amount": 271.5,
+          "description": "Wireless keyboard and mouse",
+          "quantity": 6,
+          "unit_price": 45.25
+        }
+      ],
+      "subtotal": 4847.1,
+      "tax": 872.48,
+      "total": 5234.87,
+      "vendor_name": "Foxglove Software SAS"
+    },
+    "input_tokens": 876,
+    "latency_s": 1.922,
+    "output_tokens": 252,
+    "problem": "",
+    "raw": "{\n  \"invoice_number\": \"K058768\",\n  \"invoice_date\": \"2026-03-24\",\n  \"due_date\": \"2026-04-23\",\n  \"vendor_name\": \"Foxglove Software SAS\",\n  \"customer_name\": \"Redwood Outfitters SAS\",\n  \"currency\": \"EUR\",\n  \"subtotal\": 4847.10,\n  \"tax\": 872.48,\n  \"total\": 5234.87,\n  \"line_items\": [\n    {\n      \"description\": \"Software licence, annual seat\",\n      \"quantity\": 10,\n      \"unit_price\": 457.56,\n      \"amount\": 4575.60\n    },\n    {\n      \"description\": \"Wireless keyboard and mouse\",\n      \"quantity\": 6,\n      \"unit_price\": 45.25,\n      \"amount\": 271.50\n    }\n  ]\n}",
+    "stop_reason": "STOP"
+  },
+  "structured": true
+}

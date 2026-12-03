@@ -1,0 +1,57 @@
+{
+  "document": "0013",
+  "mode": "text",
+  "model": "claude-haiku-5-5",
+  "response": {
+    "data": {
+      "currency": "EUR",
+      "customer_name": "Kestrel Studio SAS",
+      "due_date": "2026-06-21",
+      "invoice_date": "2026-04-22",
+      "invoice_number": "K059517",
+      "line_items": [
+        {
+          "amount": 1843.68,
+          "description": "Consulting, senior engineer (hours)",
+          "quantity": 12,
+          "unit_price": 153.64
+        },
+        {
+          "amount": 3639.4,
+          "description": "Server rack rental, monthly",
+          "quantity": 10,
+          "unit_price": 363.94
+        },
+        {
+          "amount": 139.28,
+          "description": "Translation, per 1,000 words",
+          "quantity": 1,
+          "unit_price": 139.28
+        },
+        {
+          "amount": 183.8,
+          "description": "Delivery and handling",
+          "quantity": 10,
+          "unit_price": 18.38
+        },
+        {
+          "amount": 60.09,
+          "description": "Website hosting, monthly",
+          "quantity": 3,
+          "unit_price": 20.03
+        }
+      ],
+      "subtotal": 5866.25,
+      "tax": 1173.25,
+      "total": 7039.5,
+      "vendor_name": "Willow Analytics SARL"
+    },
+    "input_tokens": 1555,
+    "latency_s": 2.679,
+    "output_tokens": 322,
+    "problem": "",
+    "raw": "{\"invoice_number\":\"K059517\",\"invoice_date\":\"2026-04-22\",\"due_date\":\"2026-06-21\",\"vendor_name\":\"Willow Analytics SARL\",\"customer_name\":\"Kestrel Studio SAS\",\"currency\":\"EUR\",\"subtotal\":5866.25,\"tax\":1173.25,\"total\":7039.50,\"line_items\":[{\"description\":\"Consulting, senior engineer (hours)\",\"quantity\":12,\"unit_price\":153.64,\"amount\":1843.68},{\"description\":\"Server rack rental, monthly\",\"quantity\":10,\"unit_price\":363.94,\"amount\":3639.40},{\"description\":\"Translation, per 1,000 words\",\"quantity\":1,\"unit_price\":139.28,\"amount\":139.28},{\"description\":\"Delivery and handling\",\"quantity\":10,\"unit_price\":18.38,\"amount\":183.80},{\"description\":\"Website hosting, monthly\",\"quantity\":3,\"unit_price\":20.03,\"amount\":60.09}]}",
+    "stop_reason": "end_turn"
+  },
+  "structured": true
+}

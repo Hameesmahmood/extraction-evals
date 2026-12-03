@@ -1,0 +1,39 @@
+{
+  "document": "0010",
+  "mode": "pdf",
+  "model": "claude-sonnet-5-5",
+  "response": {
+    "data": {
+      "currency": "USD",
+      "customer_name": "Harbor Trading LLC",
+      "due_date": null,
+      "invoice_date": "2026-05-01",
+      "invoice_number": "2026/96166",
+      "line_items": [
+        {
+          "amount": 3251.64,
+          "description": "Software licence, annual seat",
+          "quantity": 12,
+          "unit_price": 270.97
+        },
+        {
+          "amount": 230.56,
+          "description": "Website hosting, monthly",
+          "quantity": 4,
+          "unit_price": 57.64
+        }
+      ],
+      "subtotal": 3482.2,
+      "tax": null,
+      "total": 2959.87,
+      "vendor_name": "Bluebird Studio LLC"
+    },
+    "input_tokens": 2954,
+    "latency_s": 2.797,
+    "output_tokens": 191,
+    "problem": "",
+    "raw": "{\"invoice_number\":\"2026/96166\",\"invoice_date\":\"2026-05-01\",\"due_date\":null,\"vendor_name\":\"Bluebird Studio LLC\",\"customer_name\":\"Harbor Trading LLC\",\"currency\":\"USD\",\"subtotal\":3482.2,\"tax\":null,\"total\":2959.87,\"line_items\":[{\"description\":\"Software licence, annual seat\",\"quantity\":12,\"unit_price\":270.97,\"amount\":3251.64},{\"description\":\"Website hosting, monthly\",\"quantity\":4,\"unit_price\":57.64,\"amount\":230.56}]}",
+    "stop_reason": "end_turn"
+  },
+  "structured": true
+}

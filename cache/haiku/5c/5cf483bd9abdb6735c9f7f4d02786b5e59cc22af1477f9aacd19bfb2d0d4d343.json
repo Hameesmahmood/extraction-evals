@@ -1,0 +1,57 @@
+{
+  "document": "0014",
+  "mode": "text",
+  "model": "claude-haiku-5-5",
+  "response": {
+    "data": {
+      "currency": "EUR",
+      "customer_name": "Brightwater Trading SAS",
+      "due_date": "2026-07-27",
+      "invoice_date": "2026-07-13",
+      "invoice_number": "K012315",
+      "line_items": [
+        {
+          "amount": 2312.6,
+          "description": "Server rack rental, monthly",
+          "quantity": 10,
+          "unit_price": 231.26
+        },
+        {
+          "amount": 750.6,
+          "description": "USB-C docking station",
+          "quantity": 6,
+          "unit_price": 125.1
+        },
+        {
+          "amount": 74.35,
+          "description": "Whiteboard markers, pack of 12",
+          "quantity": 5,
+          "unit_price": 14.87
+        },
+        {
+          "amount": 201.04,
+          "description": "A4 copy paper, box of 5 reams",
+          "quantity": 8,
+          "unit_price": 25.13
+        },
+        {
+          "amount": 105.68,
+          "description": "Toner cartridge, black",
+          "quantity": 2,
+          "unit_price": 52.84
+        }
+      ],
+      "subtotal": 3444.27,
+      "tax": null,
+      "total": 3444.27,
+      "vendor_name": "Copperline Trading SAS"
+    },
+    "input_tokens": 1501,
+    "latency_s": 1.7,
+    "output_tokens": 322,
+    "problem": "",
+    "raw": "{\"invoice_number\":\"K012315\",\"invoice_date\":\"2026-07-13\",\"due_date\":\"2026-07-27\",\"vendor_name\":\"Copperline Trading SAS\",\"customer_name\":\"Brightwater Trading SAS\",\"currency\":\"EUR\",\"subtotal\":3444.27,\"tax\":null,\"total\":3444.27,\"line_items\":[{\"description\":\"Server rack rental, monthly\",\"quantity\":10,\"unit_price\":231.26,\"amount\":2312.6},{\"description\":\"USB-C docking station\",\"quantity\":6,\"unit_price\":125.1,\"amount\":750.6},{\"description\":\"Whiteboard markers, pack of 12\",\"quantity\":5,\"unit_price\":14.87,\"amount\":74.35},{\"description\":\"A4 copy paper, box of 5 reams\",\"quantity\":8,\"unit_price\":25.13,\"amount\":201.04},{\"description\":\"Toner cartridge, black\",\"quantity\":2,\"unit_price\":52.84,\"amount\":105.68}]}",
+    "stop_reason": "end_turn"
+  },
+  "structured": true
+}

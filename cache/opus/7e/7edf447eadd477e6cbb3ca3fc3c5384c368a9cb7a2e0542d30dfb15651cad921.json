@@ -1,0 +1,39 @@
+{
+  "document": "0003",
+  "mode": "pdf",
+  "model": "claude-opus-5-5",
+  "response": {
+    "data": {
+      "currency": "GBP",
+      "customer_name": "Redwood Analytics Limited",
+      "due_date": null,
+      "invoice_date": "2026-05-06",
+      "invoice_number": "INV-2026-12194",
+      "line_items": [
+        {
+          "amount": 261.04,
+          "description": "Wireless keyboard and mouse",
+          "quantity": 4,
+          "unit_price": 65.26
+        },
+        {
+          "amount": 25.1,
+          "description": "Whiteboard markers, pack of 12",
+          "quantity": 2,
+          "unit_price": 12.55
+        }
+      ],
+      "subtotal": 286.14,
+      "tax": 57.23,
+      "total": 343.37,
+      "vendor_name": "Juniper Analytics Ltd"
+    },
+    "input_tokens": 2986,
+    "latency_s": 4.27,
+    "output_tokens": 205,
+    "problem": "",
+    "raw": "{\"invoice_number\":\"INV-2026-12194\",\"invoice_date\":\"2026-05-06\",\"due_date\":null,\"vendor_name\":\"Juniper Analytics Ltd\",\"customer_name\":\"Redwood Analytics Limited\",\"currency\":\"GBP\",\"subtotal\":286.14,\"tax\":57.23,\"total\":343.37,\"line_items\":[{\"description\":\"Wireless keyboard and mouse\",\"quantity\":4,\"unit_price\":65.26,\"amount\":261.04},{\"description\":\"Whiteboard markers, pack of 12\",\"quantity\":2,\"unit_price\":12.55,\"amount\":25.1}]}",
+    "stop_reason": "end_turn"
+  },
+  "structured": true
+}

@@ -1,0 +1,63 @@
+{
+  "document": "0079",
+  "mode": "pdf",
+  "model": "claude-sonnet-5-5",
+  "response": {
+    "data": {
+      "currency": "USD",
+      "customer_name": "Oakridge Trading LLC",
+      "due_date": null,
+      "invoice_date": "2026-10-03",
+      "invoice_number": "INV-2026-05520",
+      "line_items": [
+        {
+          "amount": 3592.44,
+          "description": "Server rack rental, monthly",
+          "quantity": 9,
+          "unit_price": 399.16
+        },
+        {
+          "amount": 247.34,
+          "description": "USB-C docking station",
+          "quantity": 2,
+          "unit_price": 123.67
+        },
+        {
+          "amount": 400.48,
+          "description": "Wireless keyboard and mouse",
+          "quantity": 8,
+          "unit_price": 50.06
+        },
+        {
+          "amount": 255.78,
+          "description": "Delivery and handling",
+          "quantity": 6,
+          "unit_price": 42.63
+        },
+        {
+          "amount": 363.36,
+          "description": "Toner cartridge, black",
+          "quantity": 6,
+          "unit_price": 60.56
+        },
+        {
+          "amount": 3901.04,
+          "description": "Training session, half day",
+          "quantity": 8,
+          "unit_price": 487.63
+        }
+      ],
+      "subtotal": 8760.44,
+      "tax": 722.74,
+      "total": 9483.18,
+      "vendor_name": "Kestrel Trading Inc."
+    },
+    "input_tokens": 3058,
+    "latency_s": 3.408,
+    "output_tokens": 352,
+    "problem": "",
+    "raw": "{\"invoice_number\":\"INV-2026-05520\",\"invoice_date\":\"2026-10-03\",\"due_date\":null,\"vendor_name\":\"Kestrel Trading Inc.\",\"customer_name\":\"Oakridge Trading LLC\",\"currency\":\"USD\",\"subtotal\":8760.44,\"tax\":722.74,\"total\":9483.18,\"line_items\":[{\"description\":\"Server rack rental, monthly\",\"quantity\":9,\"unit_price\":399.16,\"amount\":3592.44},{\"description\":\"USB-C docking station\",\"quantity\":2,\"unit_price\":123.67,\"amount\":247.34},{\"description\":\"Wireless keyboard and mouse\",\"quantity\":8,\"unit_price\":50.06,\"amount\":400.48},{\"description\":\"Delivery and handling\",\"quantity\":6,\"unit_price\":42.63,\"amount\":255.78},{\"description\":\"Toner cartridge, black\",\"quantity\":6,\"unit_price\":60.56,\"amount\":363.36},{\"description\":\"Training session, half day\",\"quantity\":8,\"unit_price\":487.63,\"amount\":3901.04}]}",
+    "stop_reason": "end_turn"
+  },
+  "structured": true
+}

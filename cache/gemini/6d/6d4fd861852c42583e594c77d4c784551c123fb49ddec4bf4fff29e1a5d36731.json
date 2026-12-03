@@ -1,0 +1,57 @@
+{
+  "document": "0028",
+  "mode": "pdf",
+  "model": "gemini-3.5-flash-lite",
+  "response": {
+    "data": {
+      "currency": "GBP",
+      "customer_name": "Northwind Outfitters Limited",
+      "due_date": "2026-07-31",
+      "invoice_date": "2026-06-16",
+      "invoice_number": "84082",
+      "line_items": [
+        {
+          "amount": 12.21,
+          "description": "Whiteboard markers, pack of 12",
+          "quantity": 1,
+          "unit_price": 12.21
+        },
+        {
+          "amount": 321.81,
+          "description": "27-inch monitor",
+          "quantity": 1,
+          "unit_price": 321.81
+        },
+        {
+          "amount": 255.2,
+          "description": "Delivery and handling",
+          "quantity": 8,
+          "unit_price": 31.9
+        },
+        {
+          "amount": 285.8,
+          "description": "Website hosting, monthly",
+          "quantity": 5,
+          "unit_price": 57.16
+        },
+        {
+          "amount": 1875.54,
+          "description": "Server rack rental, monthly",
+          "quantity": 6,
+          "unit_price": 312.59
+        }
+      ],
+      "subtotal": 2750.56,
+      "tax": 550.11,
+      "total": 3300.67,
+      "vendor_name": "Summit Consulting Ltd"
+    },
+    "input_tokens": 876,
+    "latency_s": 2.131,
+    "output_tokens": 309,
+    "problem": "",
+    "raw": "{\"invoice_number\": \"84082\", \"invoice_date\": \"2026-06-16\", \"due_date\": \"2026-07-31\", \"vendor_name\": \"Summit Consulting Ltd\", \"customer_name\": \"Northwind Outfitters Limited\", \"currency\": \"GBP\", \"subtotal\": 2750.56, \"tax\": 550.11, \"total\": 3300.67, \"line_items\": [{\"description\": \"Whiteboard markers, pack of 12\", \"quantity\": 1, \"unit_price\": 12.21, \"amount\": 12.21}, {\"description\": \"27-inch monitor\", \"quantity\": 1, \"unit_price\": 321.81, \"amount\": 321.81}, {\"description\": \"Delivery and handling\", \"quantity\": 8, \"unit_price\": 31.9, \"amount\": 255.2}, {\"description\": \"Website hosting, monthly\", \"quantity\": 5, \"unit_price\": 57.16, \"amount\": 285.8}, {\"description\": \"Server rack rental, monthly\", \"quantity\": 6, \"unit_price\": 312.59, \"amount\": 1875.54}]}",
+    "stop_reason": "STOP"
+  },
+  "structured": true
+}

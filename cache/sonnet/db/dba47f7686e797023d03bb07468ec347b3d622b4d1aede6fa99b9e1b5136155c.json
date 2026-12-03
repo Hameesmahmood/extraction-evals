@@ -1,0 +1,33 @@
+{
+  "document": "0091",
+  "mode": "pdf",
+  "model": "claude-sonnet-5-5",
+  "response": {
+    "data": {
+      "currency": "EUR",
+      "customer_name": "Kestrel Software SAS",
+      "due_date": "2026-10-15",
+      "invoice_date": "2026-09-15",
+      "invoice_number": "2026/53688",
+      "line_items": [
+        {
+          "amount": 97.89,
+          "description": "Delivery and handling",
+          "quantity": 3,
+          "unit_price": 32.63
+        }
+      ],
+      "subtotal": 97.89,
+      "tax": 16.64,
+      "total": 99.85,
+      "vendor_name": "Silverline Supplies SAS"
+    },
+    "input_tokens": 2731,
+    "latency_s": 2.326,
+    "output_tokens": 155,
+    "problem": "",
+    "raw": "{\"invoice_number\":\"2026/53688\",\"invoice_date\":\"2026-09-15\",\"due_date\":\"2026-10-15\",\"vendor_name\":\"Silverline Supplies SAS\",\"customer_name\":\"Kestrel Software SAS\",\"currency\":\"EUR\",\"subtotal\":97.89,\"tax\":16.64,\"total\":99.85,\"line_items\":[{\"description\":\"Delivery and handling\",\"quantity\":3,\"unit_price\":32.63,\"amount\":97.89}]}",
+    "stop_reason": "end_turn"
+  },
+  "structured": true
+}

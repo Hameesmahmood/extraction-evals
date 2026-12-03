@@ -1,0 +1,1457 @@
+{
+  "comparisons": [
+    {
+      "a": "test-haiku-v1-pdf",
+      "b": "test-haiku-v2-pdf",
+      "ci_high": 0.0093,
+      "ci_low": 0.0009,
+      "clear": true,
+      "difference": 0.0046
+    },
+    {
+      "a": "test-gemini-v1-pdf",
+      "b": "test-gemini-v2-pdf",
+      "ci_high": 0.0176,
+      "ci_low": 0.0046,
+      "clear": true,
+      "difference": 0.0111
+    },
+    {
+      "a": "test-baseline",
+      "b": "test-haiku-v2-pdf",
+      "ci_high": 0.3185,
+      "ci_low": 0.1694,
+      "clear": true,
+      "difference": 0.2398
+    },
+    {
+      "a": "unseen-baseline",
+      "b": "unseen-haiku-v2-pdf",
+      "ci_high": 0.6562,
+      "ci_low": 0.5486,
+      "clear": true,
+      "difference": 0.6007
+    },
+    {
+      "a": "test-baseline",
+      "b": "test-gemini-v2-pdf",
+      "ci_high": 0.3204,
+      "ci_low": 0.1694,
+      "clear": true,
+      "difference": 0.2407
+    },
+    {
+      "a": "unseen-baseline",
+      "b": "unseen-gemini-v2-pdf",
+      "ci_high": 0.6562,
+      "ci_low": 0.5486,
+      "clear": true,
+      "difference": 0.6007
+    },
+    {
+      "a": "test-baseline",
+      "b": "test-sonnet-v2-pdf",
+      "ci_high": 0.3204,
+      "ci_low": 0.1694,
+      "clear": true,
+      "difference": 0.2407
+    },
+    {
+      "a": "unseen-baseline",
+      "b": "unseen-sonnet-v2-pdf",
+      "ci_high": 0.6562,
+      "ci_low": 0.5486,
+      "clear": true,
+      "difference": 0.6007
+    },
+    {
+      "a": "unseen-baseline",
+      "b": "unseen-opus-v2-pdf",
+      "ci_high": 0.6562,
+      "ci_low": 0.5486,
+      "clear": true,
+      "difference": 0.6007
+    },
+    {
+      "a": "test-haiku-v2-pdf",
+      "b": "test-sonnet-v2-pdf",
+      "ci_high": 0.0037,
+      "ci_low": 0.0,
+      "clear": false,
+      "difference": 0.0009
+    },
+    {
+      "a": "unseen-haiku-v2-pdf",
+      "b": "unseen-sonnet-v2-pdf",
+      "ci_high": 0.0,
+      "ci_low": 0.0,
+      "clear": false,
+      "difference": 0.0
+    },
+    {
+      "a": "test-haiku-v2-pdf",
+      "b": "test-gemini-v2-pdf",
+      "ci_high": 0.0037,
+      "ci_low": 0.0,
+      "clear": false,
+      "difference": 0.0009
+    },
+    {
+      "a": "unseen-haiku-v2-pdf",
+      "b": "unseen-gemini-v2-pdf",
+      "ci_high": 0.0,
+      "ci_low": 0.0,
+      "clear": false,
+      "difference": 0.0
+    },
+    {
+      "a": "unseen-haiku-v2-pdf",
+      "b": "unseen-opus-v2-pdf",
+      "ci_high": 0.0,
+      "ci_low": 0.0,
+      "clear": false,
+      "difference": 0.0
+    },
+    {
+      "a": "unseen-sonnet-v2-pdf",
+      "b": "unseen-opus-v2-pdf",
+      "ci_high": 0.0,
+      "ci_low": 0.0,
+      "clear": false,
+      "difference": 0.0
+    }
+  ],
+  "experiments": {
+    "absent_fields": {
+      "honest_scored": 0.9991,
+      "honest_skipped": 0.999,
+      "inventing_scored": 0.9657,
+      "inventing_skipped": 0.999
+    },
+    "cache_off": {
+      "documents": 24,
+      "pairs": [
+        {
+          "fields_differing": 0,
+          "replies_differing": 2,
+          "runs": [
+            1,
+            2
+          ]
+        },
+        {
+          "fields_differing": 0,
+          "replies_differing": 1,
+          "runs": [
+            1,
+            3
+          ]
+        },
+        {
+          "fields_differing": 0,
+          "replies_differing": 1,
+          "runs": [
+            2,
+            3
+          ]
+        }
+      ],
+      "runs": 3
+    },
+    "normalisation_off": {
+      "with": 0.9991,
+      "without": 0.9722
+    },
+    "structured_output_off": {
+      "accuracy_with": 0.9991,
+      "accuracy_without": 0.9991,
+      "problems": [],
+      "unusable_with": 0,
+      "unusable_without": 0
+    }
+  },
+  "runs": {
+    "dev-gemini-v1-pdf": {
+      "by_tag": {
+        "ambiguous_date": {
+          "False": 0.9894,
+          "True": 1.0
+        },
+        "deposit": {
+          "False": 0.9926,
+          "True": 0.9877
+        },
+        "discount": {
+          "False": 0.9938,
+          "True": 0.9815
+        },
+        "layout": {
+          "label_value": 1.0,
+          "letter": 0.9815,
+          "table": 0.9815,
+          "two_column": 1.0
+        },
+        "multipage": {
+          "False": 0.9907
+        },
+        "scan_quality": {
+          "clean": 1.0,
+          "fax": 1.0,
+          "none": 0.9877,
+          "photo": 1.0
+        },
+        "ship_to": {
+          "False": 0.9829,
+          "True": 1.0
+        }
+      },
+      "ci_high": 1.0,
+      "ci_low": 0.9769,
+      "cost_per_1000": 0.0,
+      "documents": 24,
+      "documents_exact": 0.9167,
+      "field_accuracy": 0.9907,
+      "items_f1": 1.0,
+      "items_precision": 1.0,
+      "items_recall": 1.0,
+      "latency_p50_s": 1.93,
+      "latency_p95_s": 2.67,
+      "mode": "pdf",
+      "model": "gemini",
+      "model_id": "gemini-3.5-flash-lite",
+      "per_field": {
+        "currency": 1.0,
+        "customer_name": 1.0,
+        "due_date": 0.9583,
+        "invoice_date": 1.0,
+        "invoice_number": 1.0,
+        "subtotal": 0.9583,
+        "tax": 1.0,
+        "total": 1.0,
+        "vendor_name": 1.0
+      },
+      "prompt": "v1",
+      "run": "dev-gemini-v1-pdf",
+      "set": "dev",
+      "structured": true,
+      "unusable": 0
+    },
+    "dev-gemini-v2-pdf": {
+      "by_tag": {
+        "ambiguous_date": {
+          "False": 1.0,
+          "True": 1.0
+        },
+        "deposit": {
+          "False": 1.0,
+          "True": 1.0
+        },
+        "discount": {
+          "False": 1.0,
+          "True": 1.0
+        },
+        "layout": {
+          "label_value": 1.0,
+          "letter": 1.0,
+          "table": 1.0,
+          "two_column": 1.0
+        },
+        "multipage": {
+          "False": 1.0
+        },
+        "scan_quality": {
+          "clean": 1.0,
+          "fax": 1.0,
+          "none": 1.0,
+          "photo": 1.0
+        },
+        "ship_to": {
+          "False": 1.0,
+          "True": 1.0
+        }
+      },
+      "ci_high": 1.0,
+      "ci_low": 1.0,
+      "cost_per_1000": 0.0,
+      "documents": 24,
+      "documents_exact": 1.0,
+      "field_accuracy": 1.0,
+      "items_f1": 1.0,
+      "items_precision": 1.0,
+      "items_recall": 1.0,
+      "latency_p50_s": 1.59,
+      "latency_p95_s": 2.05,
+      "mode": "pdf",
+      "model": "gemini",
+      "model_id": "gemini-3.5-flash-lite",
+      "per_field": {
+        "currency": 1.0,
+        "customer_name": 1.0,
+        "due_date": 1.0,
+        "invoice_date": 1.0,
+        "invoice_number": 1.0,
+        "subtotal": 1.0,
+        "tax": 1.0,
+        "total": 1.0,
+        "vendor_name": 1.0
+      },
+      "prompt": "v2",
+      "run": "dev-gemini-v2-pdf",
+      "set": "dev",
+      "structured": true,
+      "unusable": 0
+    },
+    "dev-haiku-v1-pdf": {
+      "by_tag": {
+        "ambiguous_date": {
+          "False": 1.0,
+          "True": 1.0
+        },
+        "deposit": {
+          "False": 1.0,
+          "True": 1.0
+        },
+        "discount": {
+          "False": 1.0,
+          "True": 1.0
+        },
+        "layout": {
+          "label_value": 1.0,
+          "letter": 1.0,
+          "table": 1.0,
+          "two_column": 1.0
+        },
+        "multipage": {
+          "False": 1.0
+        },
+        "scan_quality": {
+          "clean": 1.0,
+          "fax": 1.0,
+          "none": 1.0,
+          "photo": 1.0
+        },
+        "ship_to": {
+          "False": 1.0,
+          "True": 1.0
+        }
+      },
+      "ci_high": 1.0,
+      "ci_low": 1.0,
+      "cost_per_1000": 0.386,
+      "documents": 24,
+      "documents_exact": 1.0,
+      "field_accuracy": 1.0,
+      "items_f1": 1.0,
+      "items_precision": 1.0,
+      "items_recall": 1.0,
+      "latency_p50_s": 1.81,
+      "latency_p95_s": 2.53,
+      "mode": "pdf",
+      "model": "haiku",
+      "model_id": "claude-haiku-5-5",
+      "per_field": {
+        "currency": 1.0,
+        "customer_name": 1.0,
+        "due_date": 1.0,
+        "invoice_date": 1.0,
+        "invoice_number": 1.0,
+        "subtotal": 1.0,
+        "tax": 1.0,
+        "total": 1.0,
+        "vendor_name": 1.0
+      },
+      "prompt": "v1",
+      "run": "dev-haiku-v1-pdf",
+      "set": "dev",
+      "structured": true,
+      "unusable": 0
+    },
+    "dev-haiku-v2-pdf": {
+      "by_tag": {
+        "ambiguous_date": {
+          "False": 1.0,
+          "True": 1.0
+        },
+        "deposit": {
+          "False": 1.0,
+          "True": 1.0
+        },
+        "discount": {
+          "False": 1.0,
+          "True": 1.0
+        },
+        "layout": {
+          "label_value": 1.0,
+          "letter": 1.0,
+          "table": 1.0,
+          "two_column": 1.0
+        },
+        "multipage": {
+          "False": 1.0
+        },
+        "scan_quality": {
+          "clean": 1.0,
+          "fax": 1.0,
+          "none": 1.0,
+          "photo": 1.0
+        },
+        "ship_to": {
+          "False": 1.0,
+          "True": 1.0
+        }
+      },
+      "ci_high": 1.0,
+      "ci_low": 1.0,
+      "cost_per_1000": 0.424,
+      "documents": 24,
+      "documents_exact": 1.0,
+      "field_accuracy": 1.0,
+      "items_f1": 1.0,
+      "items_precision": 1.0,
+      "items_recall": 1.0,
+      "latency_p50_s": 2.29,
+      "latency_p95_s": 2.63,
+      "mode": "pdf",
+      "model": "haiku",
+      "model_id": "claude-haiku-5-5",
+      "per_field": {
+        "currency": 1.0,
+        "customer_name": 1.0,
+        "due_date": 1.0,
+        "invoice_date": 1.0,
+        "invoice_number": 1.0,
+        "subtotal": 1.0,
+        "tax": 1.0,
+        "total": 1.0,
+        "vendor_name": 1.0
+      },
+      "prompt": "v2",
+      "run": "dev-haiku-v2-pdf",
+      "set": "dev",
+      "structured": true,
+      "unusable": 0
+    },
+    "dev-haiku-v2-pdf-repeat1": {
+      "by_tag": {
+        "ambiguous_date": {
+          "False": 1.0,
+          "True": 1.0
+        },
+        "deposit": {
+          "False": 1.0,
+          "True": 1.0
+        },
+        "discount": {
+          "False": 1.0,
+          "True": 1.0
+        },
+        "layout": {
+          "label_value": 1.0,
+          "letter": 1.0,
+          "table": 1.0,
+          "two_column": 1.0
+        },
+        "multipage": {
+          "False": 1.0
+        },
+        "scan_quality": {
+          "clean": 1.0,
+          "fax": 1.0,
+          "none": 1.0,
+          "photo": 1.0
+        },
+        "ship_to": {
+          "False": 1.0,
+          "True": 1.0
+        }
+      },
+      "ci_high": 1.0,
+      "ci_low": 1.0,
+      "cost_per_1000": 0.424,
+      "documents": 24,
+      "documents_exact": 1.0,
+      "field_accuracy": 1.0,
+      "items_f1": 1.0,
+      "items_precision": 1.0,
+      "items_recall": 1.0,
+      "latency_p50_s": 2.29,
+      "latency_p95_s": 2.61,
+      "mode": "pdf",
+      "model": "haiku",
+      "model_id": "claude-haiku-5-5",
+      "per_field": {
+        "currency": 1.0,
+        "customer_name": 1.0,
+        "due_date": 1.0,
+        "invoice_date": 1.0,
+        "invoice_number": 1.0,
+        "subtotal": 1.0,
+        "tax": 1.0,
+        "total": 1.0,
+        "vendor_name": 1.0
+      },
+      "prompt": "v2",
+      "run": "dev-haiku-v2-pdf-repeat1",
+      "set": "dev",
+      "structured": true,
+      "unusable": 0
+    },
+    "dev-haiku-v2-pdf-repeat2": {
+      "by_tag": {
+        "ambiguous_date": {
+          "False": 1.0,
+          "True": 1.0
+        },
+        "deposit": {
+          "False": 1.0,
+          "True": 1.0
+        },
+        "discount": {
+          "False": 1.0,
+          "True": 1.0
+        },
+        "layout": {
+          "label_value": 1.0,
+          "letter": 1.0,
+          "table": 1.0,
+          "two_column": 1.0
+        },
+        "multipage": {
+          "False": 1.0
+        },
+        "scan_quality": {
+          "clean": 1.0,
+          "fax": 1.0,
+          "none": 1.0,
+          "photo": 1.0
+        },
+        "ship_to": {
+          "False": 1.0,
+          "True": 1.0
+        }
+      },
+      "ci_high": 1.0,
+      "ci_low": 1.0,
+      "cost_per_1000": 0.424,
+      "documents": 24,
+      "documents_exact": 1.0,
+      "field_accuracy": 1.0,
+      "items_f1": 1.0,
+      "items_precision": 1.0,
+      "items_recall": 1.0,
+      "latency_p50_s": 2.2,
+      "latency_p95_s": 3.06,
+      "mode": "pdf",
+      "model": "haiku",
+      "model_id": "claude-haiku-5-5",
+      "per_field": {
+        "currency": 1.0,
+        "customer_name": 1.0,
+        "due_date": 1.0,
+        "invoice_date": 1.0,
+        "invoice_number": 1.0,
+        "subtotal": 1.0,
+        "tax": 1.0,
+        "total": 1.0,
+        "vendor_name": 1.0
+      },
+      "prompt": "v2",
+      "run": "dev-haiku-v2-pdf-repeat2",
+      "set": "dev",
+      "structured": true,
+      "unusable": 0
+    },
+    "dev-haiku-v2-pdf-repeat3": {
+      "by_tag": {
+        "ambiguous_date": {
+          "False": 1.0,
+          "True": 1.0
+        },
+        "deposit": {
+          "False": 1.0,
+          "True": 1.0
+        },
+        "discount": {
+          "False": 1.0,
+          "True": 1.0
+        },
+        "layout": {
+          "label_value": 1.0,
+          "letter": 1.0,
+          "table": 1.0,
+          "two_column": 1.0
+        },
+        "multipage": {
+          "False": 1.0
+        },
+        "scan_quality": {
+          "clean": 1.0,
+          "fax": 1.0,
+          "none": 1.0,
+          "photo": 1.0
+        },
+        "ship_to": {
+          "False": 1.0,
+          "True": 1.0
+        }
+      },
+      "ci_high": 1.0,
+      "ci_low": 1.0,
+      "cost_per_1000": 0.424,
+      "documents": 24,
+      "documents_exact": 1.0,
+      "field_accuracy": 1.0,
+      "items_f1": 1.0,
+      "items_precision": 1.0,
+      "items_recall": 1.0,
+      "latency_p50_s": 2.32,
+      "latency_p95_s": 2.96,
+      "mode": "pdf",
+      "model": "haiku",
+      "model_id": "claude-haiku-5-5",
+      "per_field": {
+        "currency": 1.0,
+        "customer_name": 1.0,
+        "due_date": 1.0,
+        "invoice_date": 1.0,
+        "invoice_number": 1.0,
+        "subtotal": 1.0,
+        "tax": 1.0,
+        "total": 1.0,
+        "vendor_name": 1.0
+      },
+      "prompt": "v2",
+      "run": "dev-haiku-v2-pdf-repeat3",
+      "set": "dev",
+      "structured": true,
+      "unusable": 0
+    },
+    "test-baseline": {
+      "by_tag": {
+        "ambiguous_date": {
+          "False": 0.7429,
+          "True": 0.8741
+        },
+        "deposit": {
+          "False": 0.7764,
+          "True": 0.7222
+        },
+        "discount": {
+          "False": 0.7907,
+          "True": 0.6797
+        },
+        "layout": {
+          "label_value": 0.7778,
+          "letter": 0.7778,
+          "table": 0.7407,
+          "two_column": 0.7407
+        },
+        "multipage": {
+          "False": 0.738,
+          "True": 0.84
+        },
+        "scan_quality": {
+          "clean": 0.037,
+          "fax": 0.0333,
+          "none": 1.0,
+          "photo": 0.0417
+        },
+        "ship_to": {
+          "False": 0.7255,
+          "True": 0.8413
+        }
+      },
+      "ci_high": 0.8306,
+      "ci_low": 0.6796,
+      "cost_per_1000": 0.0,
+      "documents": 120,
+      "documents_exact": 0.75,
+      "field_accuracy": 0.7593,
+      "items_f1": 0.8949,
+      "items_precision": 1.0,
+      "items_recall": 0.8098,
+      "mode": "text",
+      "model": "baseline",
+      "model_id": "rules",
+      "per_field": {
+        "currency": 0.75,
+        "customer_name": 0.75,
+        "due_date": 0.8,
+        "invoice_date": 0.75,
+        "invoice_number": 0.75,
+        "subtotal": 0.75,
+        "tax": 0.7833,
+        "total": 0.75,
+        "vendor_name": 0.75
+      },
+      "prompt": "-",
+      "run": "test-baseline",
+      "set": "test",
+      "structured": true
+    },
+    "test-gemini-v1-pdf": {
+      "by_tag": {
+        "ambiguous_date": {
+          "False": 0.9873,
+          "True": 1.0
+        },
+        "deposit": {
+          "False": 0.9864,
+          "True": 0.9942
+        },
+        "discount": {
+          "False": 0.9935,
+          "True": 0.9771
+        },
+        "layout": {
+          "label_value": 1.0,
+          "letter": 0.9667,
+          "table": 0.9926,
+          "two_column": 0.9963
+        },
+        "multipage": {
+          "False": 0.9918,
+          "True": 0.9778
+        },
+        "scan_quality": {
+          "clean": 0.9815,
+          "fax": 0.9889,
+          "none": 0.9889,
+          "photo": 1.0
+        },
+        "ship_to": {
+          "False": 0.9935,
+          "True": 0.9778
+        }
+      },
+      "ci_high": 0.9954,
+      "ci_low": 0.9824,
+      "cost_per_1000": 0.0,
+      "documents": 120,
+      "documents_exact": 0.9,
+      "field_accuracy": 0.9889,
+      "items_f1": 0.9941,
+      "items_precision": 0.9938,
+      "items_recall": 0.9945,
+      "latency_p50_s": 2.23,
+      "latency_p95_s": 6.41,
+      "mode": "pdf",
+      "model": "gemini",
+      "model_id": "gemini-3.5-flash-lite",
+      "per_field": {
+        "currency": 1.0,
+        "customer_name": 0.9917,
+        "due_date": 0.9917,
+        "invoice_date": 1.0,
+        "invoice_number": 1.0,
+        "subtotal": 0.95,
+        "tax": 0.9667,
+        "total": 1.0,
+        "vendor_name": 1.0
+      },
+      "prompt": "v1",
+      "run": "test-gemini-v1-pdf",
+      "set": "test",
+      "structured": true,
+      "unusable": 0
+    },
+    "test-gemini-v2-pdf": {
+      "by_tag": {
+        "ambiguous_date": {
+          "False": 1.0,
+          "True": 1.0
+        },
+        "deposit": {
+          "False": 1.0,
+          "True": 1.0
+        },
+        "discount": {
+          "False": 1.0,
+          "True": 1.0
+        },
+        "layout": {
+          "label_value": 1.0,
+          "letter": 1.0,
+          "table": 1.0,
+          "two_column": 1.0
+        },
+        "multipage": {
+          "False": 1.0,
+          "True": 1.0
+        },
+        "scan_quality": {
+          "clean": 1.0,
+          "fax": 1.0,
+          "none": 1.0,
+          "photo": 1.0
+        },
+        "ship_to": {
+          "False": 1.0,
+          "True": 1.0
+        }
+      },
+      "ci_high": 1.0,
+      "ci_low": 1.0,
+      "cost_per_1000": 0.0,
+      "documents": 120,
+      "documents_exact": 0.9833,
+      "field_accuracy": 1.0,
+      "items_f1": 0.9986,
+      "items_precision": 0.9986,
+      "items_recall": 0.9986,
+      "latency_p50_s": 1.7,
+      "latency_p95_s": 5.54,
+      "mode": "pdf",
+      "model": "gemini",
+      "model_id": "gemini-3.5-flash-lite",
+      "per_field": {
+        "currency": 1.0,
+        "customer_name": 1.0,
+        "due_date": 1.0,
+        "invoice_date": 1.0,
+        "invoice_number": 1.0,
+        "subtotal": 1.0,
+        "tax": 1.0,
+        "total": 1.0,
+        "vendor_name": 1.0
+      },
+      "prompt": "v2",
+      "run": "test-gemini-v2-pdf",
+      "set": "test",
+      "structured": true,
+      "unusable": 0
+    },
+    "test-haiku-v1-pdf": {
+      "by_tag": {
+        "ambiguous_date": {
+          "False": 0.9937,
+          "True": 1.0
+        },
+        "deposit": {
+          "False": 0.9973,
+          "True": 0.9883
+        },
+        "discount": {
+          "False": 0.9987,
+          "True": 0.9837
+        },
+        "layout": {
+          "label_value": 0.9963,
+          "letter": 0.9852,
+          "table": 1.0,
+          "two_column": 0.9963
+        },
+        "multipage": {
+          "False": 0.9942,
+          "True": 0.9956
+        },
+        "scan_quality": {
+          "clean": 1.0,
+          "fax": 0.9889,
+          "none": 0.9938,
+          "photo": 1.0
+        },
+        "ship_to": {
+          "False": 0.9935,
+          "True": 0.9968
+        }
+      },
+      "ci_high": 0.9981,
+      "ci_low": 0.9898,
+      "cost_per_1000": 0.611,
+      "documents": 120,
+      "documents_exact": 0.9417,
+      "field_accuracy": 0.9944,
+      "items_f1": 0.9948,
+      "items_precision": 0.9945,
+      "items_recall": 0.9952,
+      "latency_p50_s": 2.3,
+      "latency_p95_s": 6.88,
+      "mode": "pdf",
+      "model": "haiku",
+      "model_id": "claude-haiku-5-5",
+      "per_field": {
+        "currency": 1.0,
+        "customer_name": 0.9917,
+        "due_date": 1.0,
+        "invoice_date": 1.0,
+        "invoice_number": 1.0,
+        "subtotal": 0.9917,
+        "tax": 0.9917,
+        "total": 0.975,
+        "vendor_name": 1.0
+      },
+      "prompt": "v1",
+      "run": "test-haiku-v1-pdf",
+      "set": "test",
+      "structured": true,
+      "unusable": 0
+    },
+    "test-haiku-v2-pdf": {
+      "by_tag": {
+        "ambiguous_date": {
+          "False": 0.9989,
+          "True": 1.0
+        },
+        "deposit": {
+          "False": 0.9986,
+          "True": 1.0
+        },
+        "discount": {
+          "False": 1.0,
+          "True": 0.9967
+        },
+        "layout": {
+          "label_value": 1.0,
+          "letter": 1.0,
+          "table": 1.0,
+          "two_column": 0.9963
+        },
+        "multipage": {
+          "False": 0.9988,
+          "True": 1.0
+        },
+        "scan_quality": {
+          "clean": 1.0,
+          "fax": 0.9889,
+          "none": 1.0,
+          "photo": 1.0
+        },
+        "ship_to": {
+          "False": 0.9987,
+          "True": 1.0
+        }
+      },
+      "ci_high": 1.0,
+      "ci_low": 0.9963,
+      "cost_per_1000": 0.649,
+      "documents": 120,
+      "documents_exact": 0.9917,
+      "field_accuracy": 0.9991,
+      "items_f1": 1.0,
+      "items_precision": 1.0,
+      "items_recall": 1.0,
+      "latency_p50_s": 2.36,
+      "latency_p95_s": 6.94,
+      "mode": "pdf",
+      "model": "haiku",
+      "model_id": "claude-haiku-5-5",
+      "per_field": {
+        "currency": 1.0,
+        "customer_name": 0.9917,
+        "due_date": 1.0,
+        "invoice_date": 1.0,
+        "invoice_number": 1.0,
+        "subtotal": 1.0,
+        "tax": 1.0,
+        "total": 1.0,
+        "vendor_name": 1.0
+      },
+      "prompt": "v2",
+      "run": "test-haiku-v2-pdf",
+      "set": "test",
+      "structured": true,
+      "unusable": 0
+    },
+    "test-haiku-v2-pdf-unstructured": {
+      "by_tag": {
+        "ambiguous_date": {
+          "False": 0.9989,
+          "True": 1.0
+        },
+        "deposit": {
+          "False": 0.9986,
+          "True": 1.0
+        },
+        "discount": {
+          "False": 1.0,
+          "True": 0.9967
+        },
+        "layout": {
+          "label_value": 1.0,
+          "letter": 1.0,
+          "table": 1.0,
+          "two_column": 0.9963
+        },
+        "multipage": {
+          "False": 0.9988,
+          "True": 1.0
+        },
+        "scan_quality": {
+          "clean": 1.0,
+          "fax": 0.9889,
+          "none": 1.0,
+          "photo": 1.0
+        },
+        "ship_to": {
+          "False": 0.9987,
+          "True": 1.0
+        }
+      },
+      "ci_high": 1.0,
+      "ci_low": 0.9963,
+      "cost_per_1000": 0.643,
+      "documents": 120,
+      "documents_exact": 0.9833,
+      "field_accuracy": 0.9991,
+      "items_f1": 0.9941,
+      "items_precision": 0.9938,
+      "items_recall": 0.9945,
+      "latency_p50_s": 1.89,
+      "latency_p95_s": 7.35,
+      "mode": "pdf",
+      "model": "haiku",
+      "model_id": "claude-haiku-5-5",
+      "per_field": {
+        "currency": 1.0,
+        "customer_name": 0.9917,
+        "due_date": 1.0,
+        "invoice_date": 1.0,
+        "invoice_number": 1.0,
+        "subtotal": 1.0,
+        "tax": 1.0,
+        "total": 1.0,
+        "vendor_name": 1.0
+      },
+      "prompt": "v2",
+      "run": "test-haiku-v2-pdf-unstructured",
+      "set": "test",
+      "structured": false,
+      "unusable": 0
+    },
+    "test-haiku-v2-text": {
+      "by_tag": {
+        "ambiguous_date": {
+          "False": 0.7429,
+          "True": 0.8741
+        },
+        "deposit": {
+          "False": 0.7764,
+          "True": 0.7222
+        },
+        "discount": {
+          "False": 0.7907,
+          "True": 0.6797
+        },
+        "layout": {
+          "label_value": 0.7778,
+          "letter": 0.7778,
+          "table": 0.7407,
+          "two_column": 0.7407
+        },
+        "multipage": {
+          "False": 0.738,
+          "True": 0.84
+        },
+        "scan_quality": {
+          "clean": 0.037,
+          "fax": 0.0333,
+          "none": 1.0,
+          "photo": 0.0417
+        },
+        "ship_to": {
+          "False": 0.7255,
+          "True": 0.8413
+        }
+      },
+      "ci_high": 0.8306,
+      "ci_low": 0.6796,
+      "cost_per_1000": 0.411,
+      "documents": 120,
+      "documents_exact": 0.75,
+      "field_accuracy": 0.7593,
+      "items_f1": 0.8949,
+      "items_precision": 1.0,
+      "items_recall": 0.8098,
+      "latency_p50_s": 2.05,
+      "latency_p95_s": 6.4,
+      "mode": "text",
+      "model": "haiku",
+      "model_id": "claude-haiku-5-5",
+      "per_field": {
+        "currency": 0.75,
+        "customer_name": 0.75,
+        "due_date": 0.8,
+        "invoice_date": 0.75,
+        "invoice_number": 0.75,
+        "subtotal": 0.75,
+        "tax": 0.7833,
+        "total": 0.75,
+        "vendor_name": 0.75
+      },
+      "prompt": "v2",
+      "run": "test-haiku-v2-text",
+      "set": "test",
+      "structured": true,
+      "unusable": 0
+    },
+    "test-sonnet-v2-pdf": {
+      "by_tag": {
+        "ambiguous_date": {
+          "False": 1.0,
+          "True": 1.0
+        },
+        "deposit": {
+          "False": 1.0,
+          "True": 1.0
+        },
+        "discount": {
+          "False": 1.0,
+          "True": 1.0
+        },
+        "layout": {
+          "label_value": 1.0,
+          "letter": 1.0,
+          "table": 1.0,
+          "two_column": 1.0
+        },
+        "multipage": {
+          "False": 1.0,
+          "True": 1.0
+        },
+        "scan_quality": {
+          "clean": 1.0,
+          "fax": 1.0,
+          "none": 1.0,
+          "photo": 1.0
+        },
+        "ship_to": {
+          "False": 1.0,
+          "True": 1.0
+        }
+      },
+      "ci_high": 1.0,
+      "ci_low": 1.0,
+      "cost_per_1000": 12.976,
+      "documents": 120,
+      "documents_exact": 1.0,
+      "field_accuracy": 1.0,
+      "items_f1": 1.0,
+      "items_precision": 1.0,
+      "items_recall": 1.0,
+      "latency_p50_s": 3.11,
+      "latency_p95_s": 11.07,
+      "mode": "pdf",
+      "model": "sonnet",
+      "model_id": "claude-sonnet-5-5",
+      "per_field": {
+        "currency": 1.0,
+        "customer_name": 1.0,
+        "due_date": 1.0,
+        "invoice_date": 1.0,
+        "invoice_number": 1.0,
+        "subtotal": 1.0,
+        "tax": 1.0,
+        "total": 1.0,
+        "vendor_name": 1.0
+      },
+      "prompt": "v2",
+      "run": "test-sonnet-v2-pdf",
+      "set": "test",
+      "structured": true,
+      "unusable": 0
+    },
+    "unseen-baseline": {
+      "by_tag": {
+        "ambiguous_date": {
+          "False": 0.4008,
+          "True": 0.3889
+        },
+        "deposit": {
+          "False": 0.3687,
+          "True": 0.4667
+        },
+        "discount": {
+          "False": 0.4155,
+          "True": 0.358
+        },
+        "layout": {
+          "boxed": 0.3958,
+          "receipt": 0.4028
+        },
+        "multipage": {
+          "False": 0.4155,
+          "True": 0.358
+        },
+        "scan_quality": {
+          "none": 0.3993
+        },
+        "ship_to": {
+          "False": 0.3889,
+          "True": 0.4222
+        }
+      },
+      "ci_high": 0.4514,
+      "ci_low": 0.3438,
+      "cost_per_1000": 0.0,
+      "documents": 32,
+      "documents_exact": 0.0,
+      "field_accuracy": 0.3993,
+      "items_f1": 0.0,
+      "items_precision": 0.0,
+      "items_recall": 0.0,
+      "mode": "text",
+      "model": "baseline",
+      "model_id": "rules",
+      "per_field": {
+        "currency": 0.8125,
+        "customer_name": 0.0,
+        "due_date": 0.375,
+        "invoice_date": 0.8125,
+        "invoice_number": 0.0,
+        "subtotal": 0.0,
+        "tax": 0.8125,
+        "total": 0.2812,
+        "vendor_name": 0.5
+      },
+      "prompt": "-",
+      "run": "unseen-baseline",
+      "set": "unseen",
+      "structured": true
+    },
+    "unseen-gemini-v2-pdf": {
+      "by_tag": {
+        "ambiguous_date": {
+          "False": 1.0,
+          "True": 1.0
+        },
+        "deposit": {
+          "False": 1.0,
+          "True": 1.0
+        },
+        "discount": {
+          "False": 1.0,
+          "True": 1.0
+        },
+        "layout": {
+          "boxed": 1.0,
+          "receipt": 1.0
+        },
+        "multipage": {
+          "False": 1.0,
+          "True": 1.0
+        },
+        "scan_quality": {
+          "none": 1.0
+        },
+        "ship_to": {
+          "False": 1.0,
+          "True": 1.0
+        }
+      },
+      "ci_high": 1.0,
+      "ci_low": 1.0,
+      "cost_per_1000": 0.0,
+      "documents": 32,
+      "documents_exact": 1.0,
+      "field_accuracy": 1.0,
+      "items_f1": 1.0,
+      "items_precision": 1.0,
+      "items_recall": 1.0,
+      "latency_p50_s": 2.06,
+      "latency_p95_s": 6.03,
+      "mode": "pdf",
+      "model": "gemini",
+      "model_id": "gemini-3.5-flash-lite",
+      "per_field": {
+        "currency": 1.0,
+        "customer_name": 1.0,
+        "due_date": 1.0,
+        "invoice_date": 1.0,
+        "invoice_number": 1.0,
+        "subtotal": 1.0,
+        "tax": 1.0,
+        "total": 1.0,
+        "vendor_name": 1.0
+      },
+      "prompt": "v2",
+      "run": "unseen-gemini-v2-pdf",
+      "set": "unseen",
+      "structured": true,
+      "unusable": 0
+    },
+    "unseen-haiku-v2-pdf": {
+      "by_tag": {
+        "ambiguous_date": {
+          "False": 1.0,
+          "True": 1.0
+        },
+        "deposit": {
+          "False": 1.0,
+          "True": 1.0
+        },
+        "discount": {
+          "False": 1.0,
+          "True": 1.0
+        },
+        "layout": {
+          "boxed": 1.0,
+          "receipt": 1.0
+        },
+        "multipage": {
+          "False": 1.0,
+          "True": 1.0
+        },
+        "scan_quality": {
+          "none": 1.0
+        },
+        "ship_to": {
+          "False": 1.0,
+          "True": 1.0
+        }
+      },
+      "ci_high": 1.0,
+      "ci_low": 1.0,
+      "cost_per_1000": 0.767,
+      "documents": 32,
+      "documents_exact": 1.0,
+      "field_accuracy": 1.0,
+      "items_f1": 1.0,
+      "items_precision": 1.0,
+      "items_recall": 1.0,
+      "latency_p50_s": 2.43,
+      "latency_p95_s": 7.83,
+      "mode": "pdf",
+      "model": "haiku",
+      "model_id": "claude-haiku-5-5",
+      "per_field": {
+        "currency": 1.0,
+        "customer_name": 1.0,
+        "due_date": 1.0,
+        "invoice_date": 1.0,
+        "invoice_number": 1.0,
+        "subtotal": 1.0,
+        "tax": 1.0,
+        "total": 1.0,
+        "vendor_name": 1.0
+      },
+      "prompt": "v2",
+      "run": "unseen-haiku-v2-pdf",
+      "set": "unseen",
+      "structured": true,
+      "unusable": 0
+    },
+    "unseen-opus-v2-pdf": {
+      "by_tag": {
+        "ambiguous_date": {
+          "False": 1.0,
+          "True": 1.0
+        },
+        "deposit": {
+          "False": 1.0,
+          "True": 1.0
+        },
+        "discount": {
+          "False": 1.0,
+          "True": 1.0
+        },
+        "layout": {
+          "boxed": 1.0,
+          "receipt": 1.0
+        },
+        "multipage": {
+          "False": 1.0,
+          "True": 1.0
+        },
+        "scan_quality": {
+          "none": 1.0
+        },
+        "ship_to": {
+          "False": 1.0,
+          "True": 1.0
+        }
+      },
+      "ci_high": 1.0,
+      "ci_low": 1.0,
+      "cost_per_1000": 30.726,
+      "documents": 32,
+      "documents_exact": 1.0,
+      "field_accuracy": 1.0,
+      "items_f1": 1.0,
+      "items_precision": 1.0,
+      "items_recall": 1.0,
+      "latency_p50_s": 3.71,
+      "latency_p95_s": 14.67,
+      "mode": "pdf",
+      "model": "opus",
+      "model_id": "claude-opus-5-5",
+      "per_field": {
+        "currency": 1.0,
+        "customer_name": 1.0,
+        "due_date": 1.0,
+        "invoice_date": 1.0,
+        "invoice_number": 1.0,
+        "subtotal": 1.0,
+        "tax": 1.0,
+        "total": 1.0,
+        "vendor_name": 1.0
+      },
+      "prompt": "v2",
+      "run": "unseen-opus-v2-pdf",
+      "set": "unseen",
+      "structured": true,
+      "unusable": 0
+    },
+    "unseen-sonnet-v2-pdf": {
+      "by_tag": {
+        "ambiguous_date": {
+          "False": 1.0,
+          "True": 1.0
+        },
+        "deposit": {
+          "False": 1.0,
+          "True": 1.0
+        },
+        "discount": {
+          "False": 1.0,
+          "True": 1.0
+        },
+        "layout": {
+          "boxed": 1.0,
+          "receipt": 1.0
+        },
+        "multipage": {
+          "False": 1.0,
+          "True": 1.0
+        },
+        "scan_quality": {
+          "none": 1.0
+        },
+        "ship_to": {
+          "False": 1.0,
+          "True": 1.0
+        }
+      },
+      "ci_high": 1.0,
+      "ci_low": 1.0,
+      "cost_per_1000": 15.351,
+      "documents": 32,
+      "documents_exact": 1.0,
+      "field_accuracy": 1.0,
+      "items_f1": 1.0,
+      "items_precision": 1.0,
+      "items_recall": 1.0,
+      "latency_p50_s": 3.1,
+      "latency_p95_s": 10.97,
+      "mode": "pdf",
+      "model": "sonnet",
+      "model_id": "claude-sonnet-5-5",
+      "per_field": {
+        "currency": 1.0,
+        "customer_name": 1.0,
+        "due_date": 1.0,
+        "invoice_date": 1.0,
+        "invoice_number": 1.0,
+        "subtotal": 1.0,
+        "tax": 1.0,
+        "total": 1.0,
+        "vendor_name": 1.0
+      },
+      "prompt": "v2",
+      "run": "unseen-sonnet-v2-pdf",
+      "set": "unseen",
+      "structured": true,
+      "unusable": 0
+    }
+  }
+}

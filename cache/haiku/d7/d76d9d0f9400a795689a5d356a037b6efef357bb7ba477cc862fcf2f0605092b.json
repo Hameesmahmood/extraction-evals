@@ -1,0 +1,33 @@
+{
+  "document": "0098",
+  "mode": "pdf",
+  "model": "claude-haiku-5-5",
+  "response": {
+    "data": {
+      "currency": "GBP",
+      "customer_name": "Northwind Labs Ltd",
+      "due_date": "2026-07-26",
+      "invoice_date": "2026-06-26",
+      "invoice_number": "93485",
+      "line_items": [
+        {
+          "amount": 366.2,
+          "description": "Project management (hours)",
+          "quantity": 4,
+          "unit_price": 91.55
+        }
+      ],
+      "subtotal": 366.2,
+      "tax": 73.24,
+      "total": 439.44,
+      "vendor_name": "Bluebird Analytics Ltd"
+    },
+    "input_tokens": 2332,
+    "latency_s": 1.512,
+    "output_tokens": 210,
+    "problem": "",
+    "raw": "```json\n{\n  \"invoice_number\": \"93485\",\n  \"invoice_date\": \"2026-06-26\",\n  \"due_date\": \"2026-07-26\",\n  \"vendor_name\": \"Bluebird Analytics Ltd\",\n  \"customer_name\": \"Northwind Labs Ltd\",\n  \"currency\": \"GBP\",\n  \"subtotal\": 366.20,\n  \"tax\": 73.24,\n  \"total\": 439.44,\n  \"line_items\": [\n    {\n      \"description\": \"Project management (hours)\",\n      \"quantity\": 4,\n      \"unit_price\": 91.55,\n      \"amount\": 366.20\n    }\n  ]\n}\n```",
+    "stop_reason": "end_turn"
+  },
+  "structured": false
+}

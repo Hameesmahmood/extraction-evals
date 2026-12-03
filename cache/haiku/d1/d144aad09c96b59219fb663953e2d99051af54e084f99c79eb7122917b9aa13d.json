@@ -1,0 +1,51 @@
+{
+  "document": "0041",
+  "mode": "pdf",
+  "model": "claude-haiku-5-5",
+  "response": {
+    "data": {
+      "currency": "GBP",
+      "customer_name": "Northwind Outfitters Limited",
+      "due_date": "2026-06-17",
+      "invoice_date": "2026-06-03",
+      "invoice_number": "2026/64526",
+      "line_items": [
+        {
+          "amount": 6004.35,
+          "description": "Design review workshop",
+          "quantity": 11,
+          "unit_price": 545.85
+        },
+        {
+          "amount": 53.97,
+          "description": "Cat6 network cable, 3 m",
+          "quantity": 7,
+          "unit_price": 7.71
+        },
+        {
+          "amount": 38.17,
+          "description": "Delivery and handling",
+          "quantity": 1,
+          "unit_price": 38.17
+        },
+        {
+          "amount": 72.3,
+          "description": "Whiteboard markers, pack of 12",
+          "quantity": 6,
+          "unit_price": 12.05
+        }
+      ],
+      "subtotal": 6168.79,
+      "tax": 1172.07,
+      "total": 7032.42,
+      "vendor_name": "Brightwater Print Works Limited"
+    },
+    "input_tokens": 3070,
+    "latency_s": 2.361,
+    "output_tokens": 285,
+    "problem": "",
+    "raw": "{\"invoice_number\":\"2026/64526\",\"invoice_date\":\"2026-06-03\",\"due_date\":\"2026-06-17\",\"vendor_name\":\"Brightwater Print Works Limited\",\"customer_name\":\"Northwind Outfitters Limited\",\"currency\":\"GBP\",\"subtotal\":6168.79,\"tax\":1172.07,\"total\":7032.42,\"line_items\":[{\"description\":\"Design review workshop\",\"quantity\":11,\"unit_price\":545.85,\"amount\":6004.35},{\"description\":\"Cat6 network cable, 3 m\",\"quantity\":7,\"unit_price\":7.71,\"amount\":53.97},{\"description\":\"Delivery and handling\",\"quantity\":1,\"unit_price\":38.17,\"amount\":38.17},{\"description\":\"Whiteboard markers, pack of 12\",\"quantity\":6,\"unit_price\":12.05,\"amount\":72.30}]}",
+    "stop_reason": "end_turn"
+  },
+  "structured": true
+}

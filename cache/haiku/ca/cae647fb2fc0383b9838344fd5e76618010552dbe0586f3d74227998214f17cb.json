@@ -1,0 +1,39 @@
+{
+  "document": "0089",
+  "mode": "pdf",
+  "model": "claude-haiku-5-5",
+  "response": {
+    "data": {
+      "currency": "GBP",
+      "customer_name": "Juniper Systems Ltd",
+      "due_date": "2026-09-08",
+      "invoice_date": "2026-07-10",
+      "invoice_number": "INV-2026-21071",
+      "line_items": [
+        {
+          "amount": 3046.92,
+          "description": "27-inch monitor",
+          "quantity": 12,
+          "unit_price": 253.91
+        },
+        {
+          "amount": 347.5,
+          "description": "Toner cartridge, black",
+          "quantity": 5,
+          "unit_price": 69.5
+        }
+      ],
+      "subtotal": 3394.42,
+      "tax": 678.88,
+      "total": 4073.3,
+      "vendor_name": "Brightwater Studio Ltd"
+    },
+    "input_tokens": 2377,
+    "latency_s": 1.412,
+    "output_tokens": 273,
+    "problem": "",
+    "raw": "```json\n{\n  \"invoice_number\": \"INV-2026-21071\",\n  \"invoice_date\": \"2026-07-10\",\n  \"due_date\": \"2026-09-08\",\n  \"vendor_name\": \"Brightwater Studio Ltd\",\n  \"customer_name\": \"Juniper Systems Ltd\",\n  \"currency\": \"GBP\",\n  \"subtotal\": 3394.42,\n  \"tax\": 678.88,\n  \"total\": 4073.30,\n  \"line_items\": [\n    {\n      \"description\": \"27-inch monitor\",\n      \"quantity\": 12,\n      \"unit_price\": 253.91,\n      \"amount\": 3046.92\n    },\n    {\n      \"description\": \"Toner cartridge, black\",\n      \"quantity\": 5,\n      \"unit_price\": 69.50,\n      \"amount\": 347.50\n    }\n  ]\n}\n```",
+    "stop_reason": "end_turn"
+  },
+  "structured": false
+}

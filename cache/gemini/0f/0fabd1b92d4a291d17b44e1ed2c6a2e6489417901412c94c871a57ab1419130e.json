@@ -1,0 +1,57 @@
+{
+  "document": "0013",
+  "mode": "pdf",
+  "model": "gemini-3.5-flash-lite",
+  "response": {
+    "data": {
+      "currency": "CAD",
+      "customer_name": "Granite Labs Inc.",
+      "due_date": "2026-07-30",
+      "invoice_date": "2026-06-30",
+      "invoice_number": "30497",
+      "line_items": [
+        {
+          "amount": 671.46,
+          "description": "Server rack rental, monthly",
+          "quantity": 3,
+          "unit_price": 223.82
+        },
+        {
+          "amount": 3013.2,
+          "description": "Office chair, ergonomic",
+          "quantity": 10,
+          "unit_price": 301.32
+        },
+        {
+          "amount": 558.25,
+          "description": "Website hosting, monthly",
+          "quantity": 11,
+          "unit_price": 50.75
+        },
+        {
+          "amount": 330.24,
+          "description": "Wireless keyboard and mouse",
+          "quantity": 6,
+          "unit_price": 55.04
+        },
+        {
+          "amount": 903.2,
+          "description": "Training session, half day",
+          "quantity": 2,
+          "unit_price": 451.6
+        }
+      ],
+      "subtotal": 5476.35,
+      "tax": 711.93,
+      "total": 6188.28,
+      "vendor_name": "Pinecrest Systems Ltd."
+    },
+    "input_tokens": 876,
+    "latency_s": 2.807,
+    "output_tokens": 405,
+    "problem": "",
+    "raw": "{\n  \"invoice_number\": \"30497\",\n  \"invoice_date\": \"2026-06-30\",\n  \"due_date\": \"2026-07-30\",\n  \"vendor_name\": \"Pinecrest Systems Ltd.\",\n  \"customer_name\": \"Granite Labs Inc.\",\n  \"currency\": \"CAD\",\n  \"subtotal\": 5476.35,\n  \"tax\": 711.93,\n  \"total\": 6188.28,\n  \"line_items\": [\n    {\n      \"description\": \"Server rack rental, monthly\",\n      \"quantity\": 3,\n      \"unit_price\": 223.82,\n      \"amount\": 671.46\n    },\n    {\n      \"description\": \"Office chair, ergonomic\",\n      \"quantity\": 10,\n      \"unit_price\": 301.32,\n      \"amount\": 3013.20\n    },\n    {\n      \"description\": \"Website hosting, monthly\",\n      \"quantity\": 11,\n      \"unit_price\": 50.75,\n      \"amount\": 558.25\n    },\n    {\n      \"description\": \"Wireless keyboard and mouse\",\n      \"quantity\": 6,\n      \"unit_price\": 55.04,\n      \"amount\": 330.24\n    },\n    {\n      \"description\": \"Training session, half day\",\n      \"quantity\": 2,\n      \"unit_price\": 451.60,\n      \"amount\": 903.20\n    }\n  ]\n}",
+    "stop_reason": "STOP"
+  },
+  "structured": true
+}

@@ -1,0 +1,63 @@
+{
+  "document": "0022",
+  "mode": "pdf",
+  "model": "claude-haiku-5-5",
+  "response": {
+    "data": {
+      "currency": "CAD",
+      "customer_name": "Juniper Logistics Inc.",
+      "due_date": "2026-04-02",
+      "invoice_date": "2026-03-19",
+      "invoice_number": "K019507",
+      "line_items": [
+        {
+          "amount": 1218.24,
+          "description": "Consulting, senior engineer (hours)",
+          "quantity": 12,
+          "unit_price": 101.52
+        },
+        {
+          "amount": 307.93,
+          "description": "Wireless keyboard and mouse",
+          "quantity": 7,
+          "unit_price": 43.99
+        },
+        {
+          "amount": 74.7,
+          "description": "Whiteboard markers, pack of 12",
+          "quantity": 9,
+          "unit_price": 8.3
+        },
+        {
+          "amount": 70.84,
+          "description": "Shipping cartons, bundle of 25",
+          "quantity": 2,
+          "unit_price": 35.42
+        },
+        {
+          "amount": 328.2,
+          "description": "A4 copy paper, box of 5 reams",
+          "quantity": 10,
+          "unit_price": 32.82
+        },
+        {
+          "amount": 83.88,
+          "description": "Delivery and handling",
+          "quantity": 2,
+          "unit_price": 41.94
+        }
+      ],
+      "subtotal": 2083.79,
+      "tax": null,
+      "total": 2083.79,
+      "vendor_name": "Redwood Trading Ltd."
+    },
+    "input_tokens": 2340,
+    "latency_s": 2.439,
+    "output_tokens": 376,
+    "problem": "",
+    "raw": "{\"invoice_number\":\"K019507\",\"invoice_date\":\"2026-03-19\",\"due_date\":\"2026-04-02\",\"vendor_name\":\"Redwood Trading Ltd.\",\"customer_name\":\"Juniper Logistics Inc.\",\"currency\":\"CAD\",\"subtotal\":2083.79,\"tax\":null,\"total\":2083.79,\"line_items\":[{\"description\":\"Consulting, senior engineer (hours)\",\"quantity\":12,\"unit_price\":101.52,\"amount\":1218.24},{\"description\":\"Wireless keyboard and mouse\",\"quantity\":7,\"unit_price\":43.99,\"amount\":307.93},{\"description\":\"Whiteboard markers, pack of 12\",\"quantity\":9,\"unit_price\":8.30,\"amount\":74.70},{\"description\":\"Shipping cartons, bundle of 25\",\"quantity\":2,\"unit_price\":35.42,\"amount\":70.84},{\"description\":\"A4 copy paper, box of 5 reams\",\"quantity\":10,\"unit_price\":32.82,\"amount\":328.20},{\"description\":\"Delivery and handling\",\"quantity\":2,\"unit_price\":41.94,\"amount\":83.88}]}",
+    "stop_reason": "end_turn"
+  },
+  "structured": true
+}

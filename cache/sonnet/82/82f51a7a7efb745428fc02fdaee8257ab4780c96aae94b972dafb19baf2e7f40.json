@@ -1,0 +1,33 @@
+{
+  "document": "0050",
+  "mode": "pdf",
+  "model": "claude-sonnet-5-5",
+  "response": {
+    "data": {
+      "currency": "GBP",
+      "customer_name": "Kestrel Labs Limited",
+      "due_date": "2026-05-27",
+      "invoice_date": "2026-05-13",
+      "invoice_number": "INV-2026-97137",
+      "line_items": [
+        {
+          "amount": 1384.08,
+          "description": "Project management (hours)",
+          "quantity": 12,
+          "unit_price": 115.34
+        }
+      ],
+      "subtotal": 1384.08,
+      "tax": 276.82,
+      "total": 1660.9,
+      "vendor_name": "Brightwater Consulting Ltd"
+    },
+    "input_tokens": 2910,
+    "latency_s": 2.313,
+    "output_tokens": 164,
+    "problem": "",
+    "raw": "{\"invoice_number\":\"INV-2026-97137\",\"invoice_date\":\"2026-05-13\",\"due_date\":\"2026-05-27\",\"vendor_name\":\"Brightwater Consulting Ltd\",\"customer_name\":\"Kestrel Labs Limited\",\"currency\":\"GBP\",\"subtotal\":1384.08,\"tax\":276.82,\"total\":1660.9,\"line_items\":[{\"description\":\"Project management (hours)\",\"quantity\":12,\"unit_price\":115.34,\"amount\":1384.08}]}",
+    "stop_reason": "end_turn"
+  },
+  "structured": true
+}

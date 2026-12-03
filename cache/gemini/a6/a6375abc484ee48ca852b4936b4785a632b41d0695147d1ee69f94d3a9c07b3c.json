@@ -1,0 +1,39 @@
+{
+  "document": "0003",
+  "mode": "pdf",
+  "model": "gemini-3.5-flash-lite",
+  "response": {
+    "data": {
+      "currency": "GBP",
+      "customer_name": "Redwood Analytics Limited",
+      "due_date": null,
+      "invoice_date": "2026-05-06",
+      "invoice_number": "INV-2026-12194",
+      "line_items": [
+        {
+          "amount": 261.04,
+          "description": "Wireless keyboard and mouse",
+          "quantity": 4.0,
+          "unit_price": 65.26
+        },
+        {
+          "amount": 25.1,
+          "description": "Whiteboard markers, pack of 12",
+          "quantity": 2.0,
+          "unit_price": 12.55
+        }
+      ],
+      "subtotal": 286.14,
+      "tax": 57.23,
+      "total": 343.37,
+      "vendor_name": "Juniper Analytics Ltd"
+    },
+    "input_tokens": 876,
+    "latency_s": 1.555,
+    "output_tokens": 246,
+    "problem": "",
+    "raw": "{\n  \"invoice_number\": \"INV-2026-12194\",\n  \"invoice_date\": \"2026-05-06\",\n  \"due_date\": null,\n  \"vendor_name\": \"Juniper Analytics Ltd\",\n  \"customer_name\": \"Redwood Analytics Limited\",\n  \"currency\": \"GBP\",\n  \"subtotal\": 286.14,\n  \"tax\": 57.23,\n  \"total\": 343.37,\n  \"line_items\": [\n    {\n      \"description\": \"Wireless keyboard and mouse\",\n      \"quantity\": 4.0,\n      \"unit_price\": 65.26,\n      \"amount\": 261.04\n    },\n    {\n      \"description\": \"Whiteboard markers, pack of 12\",\n      \"quantity\": 2.0,\n      \"unit_price\": 12.55,\n      \"amount\": 25.10\n    }\n  ]\n}",
+    "stop_reason": "STOP"
+  },
+  "structured": true
+}

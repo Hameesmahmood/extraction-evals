@@ -1,0 +1,57 @@
+{
+  "document": "0045",
+  "mode": "pdf",
+  "model": "claude-haiku-5-5",
+  "response": {
+    "data": {
+      "currency": "GBP",
+      "customer_name": "Northwind Analytics Ltd",
+      "due_date": null,
+      "invoice_date": "2026-10-24",
+      "invoice_number": "INV-2026-92525",
+      "line_items": [
+        {
+          "amount": 282.33,
+          "description": "Data migration (hours)",
+          "quantity": 2.5,
+          "unit_price": 112.93
+        },
+        {
+          "amount": 162.08,
+          "description": "Wireless keyboard and mouse",
+          "quantity": 2,
+          "unit_price": 81.04
+        },
+        {
+          "amount": 115.83,
+          "description": "Website hosting, monthly",
+          "quantity": 3,
+          "unit_price": 38.61
+        },
+        {
+          "amount": 1919.12,
+          "description": "Office chair, ergonomic",
+          "quantity": 8,
+          "unit_price": 239.89
+        },
+        {
+          "amount": 149.31,
+          "description": "Delivery and handling",
+          "quantity": 7,
+          "unit_price": 21.33
+        }
+      ],
+      "subtotal": 2628.67,
+      "tax": 499.45,
+      "total": 2996.69,
+      "vendor_name": "Willow Labs Ltd"
+    },
+    "input_tokens": 2450,
+    "latency_s": 1.951,
+    "output_tokens": 436,
+    "problem": "",
+    "raw": "```json\n{\n  \"invoice_number\": \"INV-2026-92525\",\n  \"invoice_date\": \"2026-10-24\",\n  \"due_date\": null,\n  \"vendor_name\": \"Willow Labs Ltd\",\n  \"customer_name\": \"Northwind Analytics Ltd\",\n  \"currency\": \"GBP\",\n  \"subtotal\": 2628.67,\n  \"tax\": 499.45,\n  \"total\": 2996.69,\n  \"line_items\": [\n    {\n      \"description\": \"Data migration (hours)\",\n      \"quantity\": 2.5,\n      \"unit_price\": 112.93,\n      \"amount\": 282.33\n    },\n    {\n      \"description\": \"Wireless keyboard and mouse\",\n      \"quantity\": 2,\n      \"unit_price\": 81.04,\n      \"amount\": 162.08\n    },\n    {\n      \"description\": \"Website hosting, monthly\",\n      \"quantity\": 3,\n      \"unit_price\": 38.61,\n      \"amount\": 115.83\n    },\n    {\n      \"description\": \"Office chair, ergonomic\",\n      \"quantity\": 8,\n      \"unit_price\": 239.89,\n      \"amount\": 1919.12\n    },\n    {\n      \"description\": \"Delivery and handling\",\n      \"quantity\": 7,\n      \"unit_price\": 21.33,\n      \"amount\": 149.31\n    }\n  ]\n}\n```",
+    "stop_reason": "end_turn"
+  },
+  "structured": false
+}

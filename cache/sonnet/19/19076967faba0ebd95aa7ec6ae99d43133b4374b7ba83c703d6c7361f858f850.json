@@ -1,0 +1,45 @@
+{
+  "document": "0037",
+  "mode": "pdf",
+  "model": "claude-sonnet-5-5",
+  "response": {
+    "data": {
+      "currency": "USD",
+      "customer_name": "Oakridge Labs Inc.",
+      "due_date": "2026-05-15",
+      "invoice_date": "2026-03-16",
+      "invoice_number": "M095961",
+      "line_items": [
+        {
+          "amount": 234.12,
+          "description": "Consulting, senior engineer (hours)",
+          "quantity": 1.5,
+          "unit_price": 156.08
+        },
+        {
+          "amount": 1655.76,
+          "description": "Software licence, annual seat",
+          "quantity": 4,
+          "unit_price": 413.94
+        },
+        {
+          "amount": 1551.86,
+          "description": "Design review workshop",
+          "quantity": 2,
+          "unit_price": 775.93
+        }
+      ],
+      "subtotal": 3441.74,
+      "tax": 255.55,
+      "total": 3353.12,
+      "vendor_name": "Pinecrest Supplies Inc."
+    },
+    "input_tokens": 3006,
+    "latency_s": 2.824,
+    "output_tokens": 245,
+    "problem": "",
+    "raw": "{\"invoice_number\":\"M095961\",\"invoice_date\":\"2026-03-16\",\"due_date\":\"2026-05-15\",\"vendor_name\":\"Pinecrest Supplies Inc.\",\"customer_name\":\"Oakridge Labs Inc.\",\"currency\":\"USD\",\"subtotal\":3441.74,\"tax\":255.55,\"total\":3353.12,\"line_items\":[{\"description\":\"Consulting, senior engineer (hours)\",\"quantity\":1.5,\"unit_price\":156.08,\"amount\":234.12},{\"description\":\"Software licence, annual seat\",\"quantity\":4,\"unit_price\":413.94,\"amount\":1655.76},{\"description\":\"Design review workshop\",\"quantity\":2,\"unit_price\":775.93,\"amount\":1551.86}]}",
+    "stop_reason": "end_turn"
+  },
+  "structured": true
+}

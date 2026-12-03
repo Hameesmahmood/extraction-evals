@@ -1,0 +1,63 @@
+{
+  "document": "0021",
+  "mode": "pdf",
+  "model": "claude-haiku-5-5",
+  "response": {
+    "data": {
+      "currency": "GBP",
+      "customer_name": "Granite Outfitters Limited",
+      "due_date": "2026-05-28",
+      "invoice_date": "2026-05-14",
+      "invoice_number": "2026/39451",
+      "line_items": [
+        {
+          "amount": 6802.2,
+          "description": "Training session, half day",
+          "quantity": 10,
+          "unit_price": 680.22
+        },
+        {
+          "amount": 132.66,
+          "description": "A4 copy paper, box of 5 reams",
+          "quantity": 6,
+          "unit_price": 22.11
+        },
+        {
+          "amount": 2140.25,
+          "description": "27-inch monitor",
+          "quantity": 7,
+          "unit_price": 305.75
+        },
+        {
+          "amount": 479.33,
+          "description": "Design review workshop",
+          "quantity": 1,
+          "unit_price": 479.33
+        },
+        {
+          "amount": 242.36,
+          "description": "Toner cartridge, black",
+          "quantity": 4,
+          "unit_price": 60.59
+        },
+        {
+          "amount": 332.18,
+          "description": "Consulting, senior engineer (hours)",
+          "quantity": 2.5,
+          "unit_price": 132.87
+        }
+      ],
+      "subtotal": 10128.98,
+      "tax": 2025.8,
+      "total": 12154.78,
+      "vendor_name": "Lakeside Outfitters Limited"
+    },
+    "input_tokens": 3107,
+    "latency_s": 1.88,
+    "output_tokens": 365,
+    "problem": "",
+    "raw": "{\"invoice_number\":\"2026/39451\",\"invoice_date\":\"2026-05-14\",\"due_date\":\"2026-05-28\",\"vendor_name\":\"Lakeside Outfitters Limited\",\"customer_name\":\"Granite Outfitters Limited\",\"currency\":\"GBP\",\"subtotal\":10128.98,\"tax\":2025.80,\"total\":12154.78,\"line_items\":[{\"description\":\"Training session, half day\",\"quantity\":10,\"unit_price\":680.22,\"amount\":6802.20},{\"description\":\"A4 copy paper, box of 5 reams\",\"quantity\":6,\"unit_price\":22.11,\"amount\":132.66},{\"description\":\"27-inch monitor\",\"quantity\":7,\"unit_price\":305.75,\"amount\":2140.25},{\"description\":\"Design review workshop\",\"quantity\":1,\"unit_price\":479.33,\"amount\":479.33},{\"description\":\"Toner cartridge, black\",\"quantity\":4,\"unit_price\":60.59,\"amount\":242.36},{\"description\":\"Consulting, senior engineer (hours)\",\"quantity\":2.5,\"unit_price\":132.87,\"amount\":332.18}]}",
+    "stop_reason": "end_turn"
+  },
+  "structured": true
+}

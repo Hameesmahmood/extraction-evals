@@ -1,0 +1,39 @@
+{
+  "document": "0011",
+  "mode": "pdf",
+  "model": "claude-sonnet-5-5",
+  "response": {
+    "data": {
+      "currency": "CAD",
+      "customer_name": "Silverline Consulting Ltd.",
+      "due_date": "2026-09-25",
+      "invoice_date": "2026-09-11",
+      "invoice_number": "2026/65640",
+      "line_items": [
+        {
+          "amount": 38.48,
+          "description": "Delivery and handling",
+          "quantity": 2,
+          "unit_price": 19.24
+        },
+        {
+          "amount": 532.84,
+          "description": "Website hosting, monthly",
+          "quantity": 11,
+          "unit_price": 48.44
+        }
+      ],
+      "subtotal": 571.32,
+      "tax": 66.84,
+      "total": 581.03,
+      "vendor_name": "Brightwater Systems Inc."
+    },
+    "input_tokens": 2952,
+    "latency_s": 2.775,
+    "output_tokens": 198,
+    "problem": "",
+    "raw": "{\"invoice_number\":\"2026/65640\",\"invoice_date\":\"2026-09-11\",\"due_date\":\"2026-09-25\",\"vendor_name\":\"Brightwater Systems Inc.\",\"customer_name\":\"Silverline Consulting Ltd.\",\"currency\":\"CAD\",\"subtotal\":571.32,\"tax\":66.84,\"total\":581.03,\"line_items\":[{\"description\":\"Delivery and handling\",\"quantity\":2,\"unit_price\":19.24,\"amount\":38.48},{\"description\":\"Website hosting, monthly\",\"quantity\":11,\"unit_price\":48.44,\"amount\":532.84}]}",
+    "stop_reason": "end_turn"
+  },
+  "structured": true
+}

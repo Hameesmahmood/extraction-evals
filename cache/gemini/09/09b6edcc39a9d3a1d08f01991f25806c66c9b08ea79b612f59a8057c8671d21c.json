@@ -1,0 +1,33 @@
+{
+  "document": "0002",
+  "mode": "pdf",
+  "model": "gemini-3.5-flash-lite",
+  "response": {
+    "data": {
+      "currency": "EUR",
+      "customer_name": "Juniper Supplies SARL",
+      "due_date": null,
+      "invoice_date": "2026-03-15",
+      "invoice_number": "INV-2026-49350",
+      "line_items": [
+        {
+          "amount": 146.89,
+          "description": "USB-C docking station",
+          "quantity": 1.0,
+          "unit_price": 146.89
+        }
+      ],
+      "subtotal": 146.89,
+      "tax": null,
+      "total": 146.89,
+      "vendor_name": "Brightwater Consulting SARL"
+    },
+    "input_tokens": 876,
+    "latency_s": 1.029,
+    "output_tokens": 188,
+    "problem": "",
+    "raw": "{\n  \"invoice_number\": \"INV-2026-49350\",\n  \"invoice_date\": \"2026-03-15\",\n  \"due_date\": null,\n  \"vendor_name\": \"Brightwater Consulting SARL\",\n  \"customer_name\": \"Juniper Supplies SARL\",\n  \"currency\": \"EUR\",\n  \"subtotal\": 146.89,\n  \"tax\": null,\n  \"total\": 146.89,\n  \"line_items\": [\n    {\n      \"description\": \"USB-C docking station\",\n      \"quantity\": 1.0,\n      \"unit_price\": 146.89,\n      \"amount\": 146.89\n    }\n  ]\n}",
+    "stop_reason": "STOP"
+  },
+  "structured": true
+}

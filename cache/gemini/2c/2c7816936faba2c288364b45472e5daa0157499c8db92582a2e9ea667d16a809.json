@@ -1,0 +1,39 @@
+{
+  "document": "0090",
+  "mode": "pdf",
+  "model": "gemini-3.5-flash-lite",
+  "response": {
+    "data": {
+      "currency": "USD",
+      "customer_name": "Willow Logistics LLC",
+      "due_date": "2026-07-05",
+      "invoice_date": "2026-05-21",
+      "invoice_number": "17170",
+      "line_items": [
+        {
+          "amount": 254.16,
+          "description": "Toner cartridge, black",
+          "quantity": 4,
+          "unit_price": 63.54
+        },
+        {
+          "amount": 1845.28,
+          "description": "Data migration (hours)",
+          "quantity": 16,
+          "unit_price": 115.33
+        }
+      ],
+      "subtotal": 2099.44,
+      "tax": 173.2,
+      "total": 2272.64,
+      "vendor_name": "Granite Trading Inc."
+    },
+    "input_tokens": 876,
+    "latency_s": 1.338,
+    "output_tokens": 247,
+    "problem": "",
+    "raw": "{\n  \"invoice_number\": \"17170\",\n  \"invoice_date\": \"2026-05-21\",\n  \"due_date\": \"2026-07-05\",\n  \"vendor_name\": \"Granite Trading Inc.\",\n  \"customer_name\": \"Willow Logistics LLC\",\n  \"currency\": \"USD\",\n  \"subtotal\": 2099.44,\n  \"tax\": 173.20,\n  \"total\": 2272.64,\n  \"line_items\": [\n    {\n      \"description\": \"Toner cartridge, black\",\n      \"quantity\": 4,\n      \"unit_price\": 63.54,\n      \"amount\": 254.16\n    },\n    {\n      \"description\": \"Data migration (hours)\",\n      \"quantity\": 16,\n      \"unit_price\": 115.33,\n      \"amount\": 1845.28\n    }\n  ]\n}",
+    "stop_reason": "STOP"
+  },
+  "structured": true
+}

@@ -1,0 +1,39 @@
+{
+  "document": "0011",
+  "mode": "pdf",
+  "model": "gemini-3.5-flash-lite",
+  "response": {
+    "data": {
+      "currency": "CAD",
+      "customer_name": "Silverline Consulting Ltd.",
+      "due_date": "2026-09-25",
+      "invoice_date": "2026-09-11",
+      "invoice_number": "2026/65640",
+      "line_items": [
+        {
+          "amount": 38.48,
+          "description": "Delivery and handling",
+          "quantity": 2.0,
+          "unit_price": 19.24
+        },
+        {
+          "amount": 532.84,
+          "description": "Website hosting, monthly",
+          "quantity": 11.0,
+          "unit_price": 48.44
+        }
+      ],
+      "subtotal": 571.32,
+      "tax": 66.84,
+      "total": 581.03,
+      "vendor_name": "Brightwater Systems Inc."
+    },
+    "input_tokens": 876,
+    "latency_s": 1.831,
+    "output_tokens": 249,
+    "problem": "",
+    "raw": "{\n  \"invoice_number\": \"2026/65640\",\n  \"invoice_date\": \"2026-09-11\",\n  \"due_date\": \"2026-09-25\",\n  \"vendor_name\": \"Brightwater Systems Inc.\",\n  \"customer_name\": \"Silverline Consulting Ltd.\",\n  \"currency\": \"CAD\",\n  \"subtotal\": 571.32,\n  \"tax\": 66.84,\n  \"total\": 581.03,\n  \"line_items\": [\n    {\n      \"description\": \"Delivery and handling\",\n      \"quantity\": 2.0,\n      \"unit_price\": 19.24,\n      \"amount\": 38.48\n    },\n    {\n      \"description\": \"Website hosting, monthly\",\n      \"quantity\": 11.0,\n      \"unit_price\": 48.44,\n      \"amount\": 532.84\n    }\n  ]\n}",
+    "stop_reason": "STOP"
+  },
+  "structured": true
+}

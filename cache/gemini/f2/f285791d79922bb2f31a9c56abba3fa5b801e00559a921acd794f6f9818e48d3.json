@@ -1,0 +1,39 @@
+{
+  "document": "0020",
+  "mode": "pdf",
+  "model": "gemini-3.5-flash-lite",
+  "response": {
+    "data": {
+      "currency": "EUR",
+      "customer_name": "Foxglove Logistics SAS",
+      "due_date": null,
+      "invoice_date": "2026-07-24",
+      "invoice_number": "INV-2026-47066",
+      "line_items": [
+        {
+          "amount": 109.04,
+          "description": "Project management (hours)",
+          "quantity": 1.5,
+          "unit_price": 72.69
+        },
+        {
+          "amount": 2966.64,
+          "description": "Software licence, annual seat",
+          "quantity": 12,
+          "unit_price": 247.22
+        }
+      ],
+      "subtotal": 3075.68,
+      "tax": 615.14,
+      "total": 3690.82,
+      "vendor_name": "Pinecrest Labs SAS"
+    },
+    "input_tokens": 876,
+    "latency_s": 1.335,
+    "output_tokens": 248,
+    "problem": "",
+    "raw": "{\n  \"invoice_number\": \"INV-2026-47066\",\n  \"invoice_date\": \"2026-07-24\",\n  \"due_date\": null,\n  \"vendor_name\": \"Pinecrest Labs SAS\",\n  \"customer_name\": \"Foxglove Logistics SAS\",\n  \"currency\": \"EUR\",\n  \"subtotal\": 3075.68,\n  \"tax\": 615.14,\n  \"total\": 3690.82,\n  \"line_items\": [\n    {\n      \"description\": \"Project management (hours)\",\n      \"quantity\": 1.5,\n      \"unit_price\": 72.69,\n      \"amount\": 109.04\n    },\n    {\n      \"description\": \"Software licence, annual seat\",\n      \"quantity\": 12,\n      \"unit_price\": 247.22,\n      \"amount\": 2966.64\n    }\n  ]\n}",
+    "stop_reason": "STOP"
+  },
+  "structured": true
+}

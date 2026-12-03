@@ -1,0 +1,33 @@
+{
+  "document": "0111",
+  "mode": "pdf",
+  "model": "gemini-3.5-flash-lite",
+  "response": {
+    "data": {
+      "currency": "EUR",
+      "customer_name": "Silverline Systems SAS",
+      "due_date": "2026-07-09",
+      "invoice_date": "2026-06-25",
+      "invoice_number": "2026/49869",
+      "line_items": [
+        {
+          "amount": 213.12,
+          "description": "Delivery and handling",
+          "quantity": 12,
+          "unit_price": 17.76
+        }
+      ],
+      "subtotal": 213.12,
+      "tax": 42.62,
+      "total": 255.74,
+      "vendor_name": "Juniper Labs SARL"
+    },
+    "input_tokens": 584,
+    "latency_s": 1.992,
+    "output_tokens": 196,
+    "problem": "",
+    "raw": "{\n  \"invoice_number\": \"2026/49869\",\n  \"invoice_date\": \"2026-06-25\",\n  \"due_date\": \"2026-07-09\",\n  \"vendor_name\": \"Juniper Labs SARL\",\n  \"customer_name\": \"Silverline Systems SAS\",\n  \"currency\": \"EUR\",\n  \"subtotal\": 213.12,\n  \"tax\": 42.62,\n  \"total\": 255.74,\n  \"line_items\": [\n    {\n      \"description\": \"Delivery and handling\",\n      \"quantity\": 12,\n      \"unit_price\": 17.76,\n      \"amount\": 213.12\n    }\n  ]\n}",
+    "stop_reason": "STOP"
+  },
+  "structured": true
+}

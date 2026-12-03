@@ -1,0 +1,57 @@
+{
+  "document": "0013",
+  "mode": "pdf",
+  "model": "claude-haiku-5-5",
+  "response": {
+    "data": {
+      "currency": "CAD",
+      "customer_name": "Granite Labs Inc.",
+      "due_date": "2026-07-30",
+      "invoice_date": "2026-06-30",
+      "invoice_number": "30497",
+      "line_items": [
+        {
+          "amount": 671.46,
+          "description": "Server rack rental, monthly",
+          "quantity": 3,
+          "unit_price": 223.82
+        },
+        {
+          "amount": 3013.2,
+          "description": "Office chair, ergonomic",
+          "quantity": 10,
+          "unit_price": 301.32
+        },
+        {
+          "amount": 558.25,
+          "description": "Website hosting, monthly",
+          "quantity": 11,
+          "unit_price": 50.75
+        },
+        {
+          "amount": 330.24,
+          "description": "Wireless keyboard and mouse",
+          "quantity": 6,
+          "unit_price": 55.04
+        },
+        {
+          "amount": 903.2,
+          "description": "Training session, half day",
+          "quantity": 2,
+          "unit_price": 451.6
+        }
+      ],
+      "subtotal": 5476.35,
+      "tax": 711.93,
+      "total": 6188.28,
+      "vendor_name": "Pinecrest Systems Ltd."
+    },
+    "input_tokens": 3067,
+    "latency_s": 1.756,
+    "output_tokens": 318,
+    "problem": "",
+    "raw": "{\"invoice_number\":\"30497\",\"invoice_date\":\"2026-06-30\",\"due_date\":\"2026-07-30\",\"vendor_name\":\"Pinecrest Systems Ltd.\",\"customer_name\":\"Granite Labs Inc.\",\"currency\":\"CAD\",\"subtotal\":5476.35,\"tax\":711.93,\"total\":6188.28,\"line_items\":[{\"description\":\"Server rack rental, monthly\",\"quantity\":3,\"unit_price\":223.82,\"amount\":671.46},{\"description\":\"Office chair, ergonomic\",\"quantity\":10,\"unit_price\":301.32,\"amount\":3013.2},{\"description\":\"Website hosting, monthly\",\"quantity\":11,\"unit_price\":50.75,\"amount\":558.25},{\"description\":\"Wireless keyboard and mouse\",\"quantity\":6,\"unit_price\":55.04,\"amount\":330.24},{\"description\":\"Training session, half day\",\"quantity\":2,\"unit_price\":451.6,\"amount\":903.2}]}",
+    "stop_reason": "end_turn"
+  },
+  "structured": true
+}

@@ -1,0 +1,51 @@
+{
+  "document": "0097",
+  "mode": "pdf",
+  "model": "claude-sonnet-5-5",
+  "response": {
+    "data": {
+      "currency": "CAD",
+      "customer_name": "Tidewater Supplies Ltd.",
+      "due_date": "2026-08-26",
+      "invoice_date": "2026-07-12",
+      "invoice_number": "B006899",
+      "line_items": [
+        {
+          "amount": 31.68,
+          "description": "Cat6 network cable, 3 m",
+          "quantity": 6,
+          "unit_price": 5.28
+        },
+        {
+          "amount": 26.68,
+          "description": "Whiteboard markers, pack of 12",
+          "quantity": 2,
+          "unit_price": 13.34
+        },
+        {
+          "amount": 211.24,
+          "description": "Website hosting, monthly",
+          "quantity": 4,
+          "unit_price": 52.81
+        },
+        {
+          "amount": 532.21,
+          "description": "Wireless keyboard and mouse",
+          "quantity": 7,
+          "unit_price": 76.03
+        }
+      ],
+      "subtotal": 801.81,
+      "tax": null,
+      "total": 801.81,
+      "vendor_name": "Pinecrest Consulting Ltd."
+    },
+    "input_tokens": 2731,
+    "latency_s": 2.915,
+    "output_tokens": 290,
+    "problem": "",
+    "raw": "{\"invoice_number\":\"B006899\",\"invoice_date\":\"2026-07-12\",\"due_date\":\"2026-08-26\",\"vendor_name\":\"Pinecrest Consulting Ltd.\",\"customer_name\":\"Tidewater Supplies Ltd.\",\"currency\":\"CAD\",\"subtotal\":801.81,\"tax\":null,\"total\":801.81,\"line_items\":[{\"description\":\"Cat6 network cable, 3 m\",\"quantity\":6,\"unit_price\":5.28,\"amount\":31.68},{\"description\":\"Whiteboard markers, pack of 12\",\"quantity\":2,\"unit_price\":13.34,\"amount\":26.68},{\"description\":\"Website hosting, monthly\",\"quantity\":4,\"unit_price\":52.81,\"amount\":211.24},{\"description\":\"Wireless keyboard and mouse\",\"quantity\":7,\"unit_price\":76.03,\"amount\":532.21}]}",
+    "stop_reason": "end_turn"
+  },
+  "structured": true
+}

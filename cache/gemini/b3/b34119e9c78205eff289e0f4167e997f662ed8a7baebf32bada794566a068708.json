@@ -1,0 +1,63 @@
+{
+  "document": "0016",
+  "mode": "pdf",
+  "model": "gemini-3.5-flash-lite",
+  "response": {
+    "data": {
+      "currency": "USD",
+      "customer_name": "Willow Supplies Inc.",
+      "due_date": "2026-08-09",
+      "invoice_date": "2026-06-25",
+      "invoice_number": "INV-2026-64436",
+      "line_items": [
+        {
+          "amount": 179.34,
+          "description": "Translation, per 1,000 words",
+          "quantity": 2.0,
+          "unit_price": 89.67
+        },
+        {
+          "amount": 1038.56,
+          "description": "Office chair, ergonomic",
+          "quantity": 4.0,
+          "unit_price": 259.64
+        },
+        {
+          "amount": 5527.55,
+          "description": "Design review workshop",
+          "quantity": 7.0,
+          "unit_price": 789.65
+        },
+        {
+          "amount": 292.2,
+          "description": "Consulting, senior engineer (hours)",
+          "quantity": 2.5,
+          "unit_price": 116.88
+        },
+        {
+          "amount": 1115.7,
+          "description": "Server rack rental, monthly",
+          "quantity": 3.0,
+          "unit_price": 371.9
+        },
+        {
+          "amount": 113.26,
+          "description": "Toner cartridge, black",
+          "quantity": 2.0,
+          "unit_price": 56.63
+        }
+      ],
+      "subtotal": 8266.61,
+      "tax": 613.8,
+      "total": 8053.75,
+      "vendor_name": "Meridian Studio LLC"
+    },
+    "input_tokens": 876,
+    "latency_s": 2.399,
+    "output_tokens": 483,
+    "problem": "",
+    "raw": "{\n  \"invoice_number\": \"INV-2026-64436\",\n  \"invoice_date\": \"2026-06-25\",\n  \"due_date\": \"2026-08-09\",\n  \"vendor_name\": \"Meridian Studio LLC\",\n  \"customer_name\": \"Willow Supplies Inc.\",\n  \"currency\": \"USD\",\n  \"subtotal\": 8266.61,\n  \"tax\": 613.80,\n  \"total\": 8053.75,\n  \"line_items\": [\n    {\n      \"description\": \"Translation, per 1,000 words\",\n      \"quantity\": 2.0,\n      \"unit_price\": 89.67,\n      \"amount\": 179.34\n    },\n    {\n      \"description\": \"Office chair, ergonomic\",\n      \"quantity\": 4.0,\n      \"unit_price\": 259.64,\n      \"amount\": 1038.56\n    },\n    {\n      \"description\": \"Design review workshop\",\n      \"quantity\": 7.0,\n      \"unit_price\": 789.65,\n      \"amount\": 5527.55\n    },\n    {\n      \"description\": \"Consulting, senior engineer (hours)\",\n      \"quantity\": 2.5,\n      \"unit_price\": 116.88,\n      \"amount\": 292.20\n    },\n    {\n      \"description\": \"Server rack rental, monthly\",\n      \"quantity\": 3.0,\n      \"unit_price\": 371.90,\n      \"amount\": 1115.70\n    },\n    {\n      \"description\": \"Toner cartridge, black\",\n      \"quantity\": 2.0,\n      \"unit_price\": 56.63,\n      \"amount\": 113.26\n    }\n  ]\n}",
+    "stop_reason": "STOP"
+  },
+  "structured": true
+}

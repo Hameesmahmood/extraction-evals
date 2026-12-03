@@ -1,0 +1,51 @@
+{
+  "document": "0009",
+  "mode": "pdf",
+  "model": "gemini-3.5-flash-lite",
+  "response": {
+    "data": {
+      "currency": "USD",
+      "customer_name": "Redwood Trading Inc.",
+      "due_date": "2026-04-10",
+      "invoice_date": "2026-02-09",
+      "invoice_number": "INV-2026-80563",
+      "line_items": [
+        {
+          "amount": 1455.84,
+          "description": "Consulting, senior engineer (hours)",
+          "quantity": 12,
+          "unit_price": 121.32
+        },
+        {
+          "amount": 1060.52,
+          "description": "Server rack rental, monthly",
+          "quantity": 4,
+          "unit_price": 265.13
+        },
+        {
+          "amount": 531.28,
+          "description": "Laptop stand, aluminium",
+          "quantity": 8,
+          "unit_price": 66.41
+        },
+        {
+          "amount": 3538.92,
+          "description": "27-inch monitor",
+          "quantity": 12,
+          "unit_price": 294.91
+        }
+      ],
+      "subtotal": 6586.56,
+      "tax": 543.39,
+      "total": 7129.95,
+      "vendor_name": "Willow Labs Inc."
+    },
+    "input_tokens": 876,
+    "latency_s": 1.702,
+    "output_tokens": 365,
+    "problem": "",
+    "raw": "{\n  \"invoice_number\": \"INV-2026-80563\",\n  \"invoice_date\": \"2026-02-09\",\n  \"due_date\": \"2026-04-10\",\n  \"vendor_name\": \"Willow Labs Inc.\",\n  \"customer_name\": \"Redwood Trading Inc.\",\n  \"currency\": \"USD\",\n  \"subtotal\": 6586.56,\n  \"tax\": 543.39,\n  \"total\": 7129.95,\n  \"line_items\": [\n    {\n      \"description\": \"Consulting, senior engineer (hours)\",\n      \"quantity\": 12,\n      \"unit_price\": 121.32,\n      \"amount\": 1455.84\n    },\n    {\n      \"description\": \"Server rack rental, monthly\",\n      \"quantity\": 4,\n      \"unit_price\": 265.13,\n      \"amount\": 1060.52\n    },\n    {\n      \"description\": \"Laptop stand, aluminium\",\n      \"quantity\": 8,\n      \"unit_price\": 66.41,\n      \"amount\": 531.28\n    },\n    {\n      \"description\": \"27-inch monitor\",\n      \"quantity\": 12,\n      \"unit_price\": 294.91,\n      \"amount\": 3538.92\n    }\n  ]\n}",
+    "stop_reason": "STOP"
+  },
+  "structured": true
+}

@@ -1,0 +1,63 @@
+{
+  "document": "0094",
+  "mode": "pdf",
+  "model": "gemini-3.5-flash-lite",
+  "response": {
+    "data": {
+      "currency": "CAD",
+      "customer_name": "Juniper Software Inc.",
+      "due_date": "2026-06-10",
+      "invoice_date": "2026-04-11",
+      "invoice_number": "A052726",
+      "line_items": [
+        {
+          "amount": 521.5,
+          "description": "Toner cartridge, black",
+          "quantity": 10.0,
+          "unit_price": 52.15
+        },
+        {
+          "amount": 47.32,
+          "description": "Website hosting, monthly",
+          "quantity": 2.0,
+          "unit_price": 23.66
+        },
+        {
+          "amount": 1113.68,
+          "description": "Consulting, senior engineer (hours)",
+          "quantity": 7.5,
+          "unit_price": 148.49
+        },
+        {
+          "amount": 307.97,
+          "description": "Server rack rental, monthly",
+          "quantity": 1.0,
+          "unit_price": 307.97
+        },
+        {
+          "amount": 1819.7,
+          "description": "Office chair, ergonomic",
+          "quantity": 5.0,
+          "unit_price": 363.94
+        },
+        {
+          "amount": 2124.63,
+          "description": "Software licence, annual seat",
+          "quantity": 9.0,
+          "unit_price": 236.07
+        }
+      ],
+      "subtotal": 5934.8,
+      "tax": 771.52,
+      "total": 6706.32,
+      "vendor_name": "Summit Engineering Inc."
+    },
+    "input_tokens": 876,
+    "latency_s": 1.748,
+    "output_tokens": 474,
+    "problem": "",
+    "raw": "{\n  \"invoice_number\": \"A052726\",\n  \"invoice_date\": \"2026-04-11\",\n  \"due_date\": \"2026-06-10\",\n  \"vendor_name\": \"Summit Engineering Inc.\",\n  \"customer_name\": \"Juniper Software Inc.\",\n  \"currency\": \"CAD\",\n  \"subtotal\": 5934.80,\n  \"tax\": 771.52,\n  \"total\": 6706.32,\n  \"line_items\": [\n    {\n      \"description\": \"Toner cartridge, black\",\n      \"quantity\": 10.0,\n      \"unit_price\": 52.15,\n      \"amount\": 521.50\n    },\n    {\n      \"description\": \"Website hosting, monthly\",\n      \"quantity\": 2.0,\n      \"unit_price\": 23.66,\n      \"amount\": 47.32\n    },\n    {\n      \"description\": \"Consulting, senior engineer (hours)\",\n      \"quantity\": 7.5,\n      \"unit_price\": 148.49,\n      \"amount\": 1113.68\n    },\n    {\n      \"description\": \"Server rack rental, monthly\",\n      \"quantity\": 1.0,\n      \"unit_price\": 307.97,\n      \"amount\": 307.97\n    },\n    {\n      \"description\": \"Office chair, ergonomic\",\n      \"quantity\": 5.0,\n      \"unit_price\": 363.94,\n      \"amount\": 1819.70\n    },\n    {\n      \"description\": \"Software licence, annual seat\",\n      \"quantity\": 9.0,\n      \"unit_price\": 236.07,\n      \"amount\": 2124.63\n    }\n  ]\n}",
+    "stop_reason": "STOP"
+  },
+  "structured": true
+}

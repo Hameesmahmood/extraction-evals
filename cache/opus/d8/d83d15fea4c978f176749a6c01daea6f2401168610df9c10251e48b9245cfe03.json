@@ -1,0 +1,51 @@
+{
+  "document": "0029",
+  "mode": "pdf",
+  "model": "claude-opus-5-5",
+  "response": {
+    "data": {
+      "currency": "USD",
+      "customer_name": "Northwind Consulting Inc.",
+      "due_date": "2026-04-14",
+      "invoice_date": "2026-03-31",
+      "invoice_number": "38753",
+      "line_items": [
+        {
+          "amount": 160.16,
+          "description": "A4 copy paper, box of 5 reams",
+          "quantity": 7,
+          "unit_price": 22.88
+        },
+        {
+          "amount": 511.61,
+          "description": "Website hosting, monthly",
+          "quantity": 11,
+          "unit_price": 46.51
+        },
+        {
+          "amount": 3548.5,
+          "description": "27-inch monitor",
+          "quantity": 10,
+          "unit_price": 354.85
+        },
+        {
+          "amount": 1879.2,
+          "description": "USB-C docking station",
+          "quantity": 9,
+          "unit_price": 208.8
+        }
+      ],
+      "subtotal": 6099.47,
+      "tax": 503.21,
+      "total": 6602.68,
+      "vendor_name": "Copperline Systems Inc."
+    },
+    "input_tokens": 2987,
+    "latency_s": 3.168,
+    "output_tokens": 279,
+    "problem": "",
+    "raw": "{\"invoice_number\":\"38753\",\"invoice_date\":\"2026-03-31\",\"due_date\":\"2026-04-14\",\"vendor_name\":\"Copperline Systems Inc.\",\"customer_name\":\"Northwind Consulting Inc.\",\"currency\":\"USD\",\"subtotal\":6099.47,\"tax\":503.21,\"total\":6602.68,\"line_items\":[{\"description\":\"A4 copy paper, box of 5 reams\",\"quantity\":7,\"unit_price\":22.88,\"amount\":160.16},{\"description\":\"Website hosting, monthly\",\"quantity\":11,\"unit_price\":46.51,\"amount\":511.61},{\"description\":\"27-inch monitor\",\"quantity\":10,\"unit_price\":354.85,\"amount\":3548.5},{\"description\":\"USB-C docking station\",\"quantity\":9,\"unit_price\":208.8,\"amount\":1879.2}]}",
+    "stop_reason": "end_turn"
+  },
+  "structured": true
+}

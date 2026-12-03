@@ -1,0 +1,57 @@
+{
+  "document": "0006",
+  "mode": "pdf",
+  "model": "gemini-3.5-flash-lite",
+  "response": {
+    "data": {
+      "currency": "GBP",
+      "customer_name": "Granite Analytics Limited",
+      "due_date": "2026-11-08",
+      "invoice_date": "2026-10-09",
+      "invoice_number": "2026/51682",
+      "line_items": [
+        {
+          "amount": 365.7,
+          "description": "Shipping cartons, bundle of 25",
+          "quantity": 10,
+          "unit_price": 36.57
+        },
+        {
+          "amount": 510.32,
+          "description": "Translation, per 1,000 words",
+          "quantity": 4,
+          "unit_price": 127.58
+        },
+        {
+          "amount": 179.8,
+          "description": "Laptop stand, aluminium",
+          "quantity": 5,
+          "unit_price": 35.96
+        },
+        {
+          "amount": 2103.1,
+          "description": "USB-C docking station",
+          "quantity": 10,
+          "unit_price": 210.31
+        },
+        {
+          "amount": 152.9,
+          "description": "Consulting, senior engineer (hours)",
+          "quantity": 1.5,
+          "unit_price": 101.93
+        }
+      ],
+      "subtotal": 3311.82,
+      "tax": 662.36,
+      "total": 3974.18,
+      "vendor_name": "Copperline Consulting Limited"
+    },
+    "input_tokens": 584,
+    "latency_s": 2.31,
+    "output_tokens": 424,
+    "problem": "",
+    "raw": "{\n  \"invoice_number\": \"2026/51682\",\n  \"invoice_date\": \"2026-10-09\",\n  \"due_date\": \"2026-11-08\",\n  \"vendor_name\": \"Copperline Consulting Limited\",\n  \"customer_name\": \"Granite Analytics Limited\",\n  \"currency\": \"GBP\",\n  \"subtotal\": 3311.82,\n  \"tax\": 662.36,\n  \"total\": 3974.18,\n  \"line_items\": [\n    {\n      \"description\": \"Shipping cartons, bundle of 25\",\n      \"quantity\": 10,\n      \"unit_price\": 36.57,\n      \"amount\": 365.70\n    },\n    {\n      \"description\": \"Translation, per 1,000 words\",\n      \"quantity\": 4,\n      \"unit_price\": 127.58,\n      \"amount\": 510.32\n    },\n    {\n      \"description\": \"Laptop stand, aluminium\",\n      \"quantity\": 5,\n      \"unit_price\": 35.96,\n      \"amount\": 179.80\n    },\n    {\n      \"description\": \"USB-C docking station\",\n      \"quantity\": 10,\n      \"unit_price\": 210.31,\n      \"amount\": 2103.10\n    },\n    {\n      \"description\": \"Consulting, senior engineer (hours)\",\n      \"quantity\": 1.5,\n      \"unit_price\": 101.93,\n      \"amount\": 152.90\n    }\n  ]\n}",
+    "stop_reason": "STOP"
+  },
+  "structured": true
+}

@@ -1,0 +1,57 @@
+{
+  "document": "0013",
+  "mode": "pdf",
+  "model": "gemini-3.5-flash-lite",
+  "response": {
+    "data": {
+      "currency": "EUR",
+      "customer_name": "Kestrel Studio SAS",
+      "due_date": "2026-06-21",
+      "invoice_date": "2026-04-22",
+      "invoice_number": "K059517",
+      "line_items": [
+        {
+          "amount": 1843.68,
+          "description": "Consulting, senior engineer (hours)",
+          "quantity": 12,
+          "unit_price": 153.64
+        },
+        {
+          "amount": 3639.4,
+          "description": "Server rack rental, monthly",
+          "quantity": 10,
+          "unit_price": 363.94
+        },
+        {
+          "amount": 139.28,
+          "description": "Translation, per 1,000 words",
+          "quantity": 1,
+          "unit_price": 139.28
+        },
+        {
+          "amount": 183.8,
+          "description": "Delivery and handling",
+          "quantity": 10,
+          "unit_price": 18.38
+        },
+        {
+          "amount": 60.09,
+          "description": "Website hosting, monthly",
+          "quantity": 3,
+          "unit_price": 20.03
+        }
+      ],
+      "subtotal": 5866.25,
+      "tax": 1173.25,
+      "total": 7039.5,
+      "vendor_name": "Willow Analytics SARL"
+    },
+    "input_tokens": 584,
+    "latency_s": 2.513,
+    "output_tokens": 416,
+    "problem": "",
+    "raw": "{\n  \"invoice_number\": \"K059517\",\n  \"invoice_date\": \"2026-04-22\",\n  \"due_date\": \"2026-06-21\",\n  \"vendor_name\": \"Willow Analytics SARL\",\n  \"customer_name\": \"Kestrel Studio SAS\",\n  \"currency\": \"EUR\",\n  \"subtotal\": 5866.25,\n  \"tax\": 1173.25,\n  \"total\": 7039.50,\n  \"line_items\": [\n    {\n      \"description\": \"Consulting, senior engineer (hours)\",\n      \"quantity\": 12,\n      \"unit_price\": 153.64,\n      \"amount\": 1843.68\n    },\n    {\n      \"description\": \"Server rack rental, monthly\",\n      \"quantity\": 10,\n      \"unit_price\": 363.94,\n      \"amount\": 3639.40\n    },\n    {\n      \"description\": \"Translation, per 1,000 words\",\n      \"quantity\": 1,\n      \"unit_price\": 139.28,\n      \"amount\": 139.28\n    },\n    {\n      \"description\": \"Delivery and handling\",\n      \"quantity\": 10,\n      \"unit_price\": 18.38,\n      \"amount\": 183.80\n    },\n    {\n      \"description\": \"Website hosting, monthly\",\n      \"quantity\": 3,\n      \"unit_price\": 20.03,\n      \"amount\": 60.09\n    }\n  ]\n}",
+    "stop_reason": "STOP"
+  },
+  "structured": true
+}

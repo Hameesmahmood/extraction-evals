@@ -1,0 +1,63 @@
+{
+  "document": "0026",
+  "mode": "pdf",
+  "model": "claude-opus-5-5",
+  "response": {
+    "data": {
+      "currency": "CHF",
+      "customer_name": "Summit Trading AG",
+      "due_date": "2026-07-30",
+      "invoice_date": "2026-07-16",
+      "invoice_number": "K085847",
+      "line_items": [
+        {
+          "amount": 699.66,
+          "description": "Software licence, annual seat",
+          "quantity": 2,
+          "unit_price": 349.83
+        },
+        {
+          "amount": 399.04,
+          "description": "Consulting, senior engineer (hours)",
+          "quantity": 4,
+          "unit_price": 99.76
+        },
+        {
+          "amount": 168.15,
+          "description": "Shipping cartons, bundle of 25",
+          "quantity": 5,
+          "unit_price": 33.63
+        },
+        {
+          "amount": 671.04,
+          "description": "Toner cartridge, black",
+          "quantity": 9,
+          "unit_price": 74.56
+        },
+        {
+          "amount": 127.12,
+          "description": "Delivery and handling",
+          "quantity": 7,
+          "unit_price": 18.16
+        },
+        {
+          "amount": 4966.56,
+          "description": "Training session, half day",
+          "quantity": 8,
+          "unit_price": 620.82
+        }
+      ],
+      "subtotal": 7031.57,
+      "tax": 484.12,
+      "total": 6460.95,
+      "vendor_name": "Juniper Trading AG"
+    },
+    "input_tokens": 3078,
+    "latency_s": 3.961,
+    "output_tokens": 355,
+    "problem": "",
+    "raw": "{\"invoice_number\":\"K085847\",\"invoice_date\":\"2026-07-16\",\"due_date\":\"2026-07-30\",\"vendor_name\":\"Juniper Trading AG\",\"customer_name\":\"Summit Trading AG\",\"currency\":\"CHF\",\"subtotal\":7031.57,\"tax\":484.12,\"total\":6460.95,\"line_items\":[{\"description\":\"Software licence, annual seat\",\"quantity\":2,\"unit_price\":349.83,\"amount\":699.66},{\"description\":\"Consulting, senior engineer (hours)\",\"quantity\":4,\"unit_price\":99.76,\"amount\":399.04},{\"description\":\"Shipping cartons, bundle of 25\",\"quantity\":5,\"unit_price\":33.63,\"amount\":168.15},{\"description\":\"Toner cartridge, black\",\"quantity\":9,\"unit_price\":74.56,\"amount\":671.04},{\"description\":\"Delivery and handling\",\"quantity\":7,\"unit_price\":18.16,\"amount\":127.12},{\"description\":\"Training session, half day\",\"quantity\":8,\"unit_price\":620.82,\"amount\":4966.56}]}",
+    "stop_reason": "end_turn"
+  },
+  "structured": true
+}

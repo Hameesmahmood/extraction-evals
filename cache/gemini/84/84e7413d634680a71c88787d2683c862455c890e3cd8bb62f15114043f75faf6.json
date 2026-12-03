@@ -1,0 +1,39 @@
+{
+  "document": "0010",
+  "mode": "pdf",
+  "model": "gemini-3.5-flash-lite",
+  "response": {
+    "data": {
+      "currency": "USD",
+      "customer_name": "Harbor Trading LLC",
+      "due_date": null,
+      "invoice_date": "2026-05-01",
+      "invoice_number": "2026/96166",
+      "line_items": [
+        {
+          "amount": 3251.64,
+          "description": "Software licence, annual seat",
+          "quantity": 12.0,
+          "unit_price": 270.97
+        },
+        {
+          "amount": 230.56,
+          "description": "Website hosting, monthly",
+          "quantity": 4.0,
+          "unit_price": 57.64
+        }
+      ],
+      "subtotal": 3482.2,
+      "tax": null,
+      "total": 2959.87,
+      "vendor_name": "Bluebird Studio LLC"
+    },
+    "input_tokens": 876,
+    "latency_s": 1.65,
+    "output_tokens": 241,
+    "problem": "",
+    "raw": "{\n  \"invoice_number\": \"2026/96166\",\n  \"invoice_date\": \"2026-05-01\",\n  \"due_date\": null,\n  \"vendor_name\": \"Bluebird Studio LLC\",\n  \"customer_name\": \"Harbor Trading LLC\",\n  \"currency\": \"USD\",\n  \"subtotal\": 3482.20,\n  \"tax\": null,\n  \"total\": 2959.87,\n  \"line_items\": [\n    {\n      \"description\": \"Software licence, annual seat\",\n      \"quantity\": 12.0,\n      \"unit_price\": 270.97,\n      \"amount\": 3251.64\n    },\n    {\n      \"description\": \"Website hosting, monthly\",\n      \"quantity\": 4.0,\n      \"unit_price\": 57.64,\n      \"amount\": 230.56\n    }\n  ]\n}",
+    "stop_reason": "STOP"
+  },
+  "structured": true
+}

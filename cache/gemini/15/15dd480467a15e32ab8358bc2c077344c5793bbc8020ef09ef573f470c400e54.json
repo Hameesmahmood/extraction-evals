@@ -1,0 +1,51 @@
+{
+  "document": "0003",
+  "mode": "pdf",
+  "model": "gemini-3.5-flash-lite",
+  "response": {
+    "data": {
+      "currency": "EUR",
+      "customer_name": "Summit Systems SARL",
+      "due_date": "2026-07-18",
+      "invoice_date": "2026-07-04",
+      "invoice_number": "2026/83559",
+      "line_items": [
+        {
+          "amount": 3791.7,
+          "description": "Office chair, ergonomic",
+          "quantity": 10,
+          "unit_price": 379.17
+        },
+        {
+          "amount": 2777.31,
+          "description": "Server rack rental, monthly",
+          "quantity": 9,
+          "unit_price": 308.59
+        },
+        {
+          "amount": 108.64,
+          "description": "Delivery and handling",
+          "quantity": 4,
+          "unit_price": 27.16
+        },
+        {
+          "amount": 867.12,
+          "description": "Toner cartridge, black",
+          "quantity": 12,
+          "unit_price": 72.26
+        }
+      ],
+      "subtotal": 7544.77,
+      "tax": 1508.95,
+      "total": 9053.72,
+      "vendor_name": "Meridian Systems SARL"
+    },
+    "input_tokens": 584,
+    "latency_s": 1.829,
+    "output_tokens": 360,
+    "problem": "",
+    "raw": "{\n  \"invoice_number\": \"2026/83559\",\n  \"invoice_date\": \"2026-07-04\",\n  \"due_date\": \"2026-07-18\",\n  \"vendor_name\": \"Meridian Systems SARL\",\n  \"customer_name\": \"Summit Systems SARL\",\n  \"currency\": \"EUR\",\n  \"subtotal\": 7544.77,\n  \"tax\": 1508.95,\n  \"total\": 9053.72,\n  \"line_items\": [\n    {\n      \"description\": \"Office chair, ergonomic\",\n      \"quantity\": 10,\n      \"unit_price\": 379.17,\n      \"amount\": 3791.70\n    },\n    {\n      \"description\": \"Server rack rental, monthly\",\n      \"quantity\": 9,\n      \"unit_price\": 308.59,\n      \"amount\": 2777.31\n    },\n    {\n      \"description\": \"Delivery and handling\",\n      \"quantity\": 4,\n      \"unit_price\": 27.16,\n      \"amount\": 108.64\n    },\n    {\n      \"description\": \"Toner cartridge, black\",\n      \"quantity\": 12,\n      \"unit_price\": 72.26,\n      \"amount\": 867.12\n    }\n  ]\n}",
+    "stop_reason": "STOP"
+  },
+  "structured": true
+}

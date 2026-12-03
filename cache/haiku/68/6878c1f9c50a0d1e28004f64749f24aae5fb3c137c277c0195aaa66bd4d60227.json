@@ -1,0 +1,63 @@
+{
+  "document": "0066",
+  "mode": "pdf",
+  "model": "claude-haiku-5-5",
+  "response": {
+    "data": {
+      "currency": "CAD",
+      "customer_name": "Tidewater Analytics Inc.",
+      "due_date": "2026-11-16",
+      "invoice_date": "2026-10-02",
+      "invoice_number": "2026/57771",
+      "line_items": [
+        {
+          "amount": 589.97,
+          "description": "Training session, half day",
+          "quantity": 1,
+          "unit_price": 589.97
+        },
+        {
+          "amount": 75.32,
+          "description": "Delivery and handling",
+          "quantity": 2,
+          "unit_price": 37.66
+        },
+        {
+          "amount": 284.22,
+          "description": "Server rack rental, monthly",
+          "quantity": 1,
+          "unit_price": 284.22
+        },
+        {
+          "amount": 433.5,
+          "description": "Toner cartridge, black",
+          "quantity": 6,
+          "unit_price": 72.25
+        },
+        {
+          "amount": 2113.65,
+          "description": "27-inch monitor",
+          "quantity": 9,
+          "unit_price": 234.85
+        },
+        {
+          "amount": 648.33,
+          "description": "Office chair, ergonomic",
+          "quantity": 3,
+          "unit_price": 216.11
+        }
+      ],
+      "subtotal": 4144.99,
+      "tax": 511.91,
+      "total": 4449.65,
+      "vendor_name": "Brightwater Software Ltd."
+    },
+    "input_tokens": 3049,
+    "latency_s": 2.079,
+    "output_tokens": 354,
+    "problem": "",
+    "raw": "{\"invoice_number\":\"2026/57771\",\"invoice_date\":\"2026-10-02\",\"due_date\":\"2026-11-16\",\"vendor_name\":\"Brightwater Software Ltd.\",\"customer_name\":\"Tidewater Analytics Inc.\",\"currency\":\"CAD\",\"subtotal\":4144.99,\"tax\":511.91,\"total\":4449.65,\"line_items\":[{\"description\":\"Training session, half day\",\"quantity\":1,\"unit_price\":589.97,\"amount\":589.97},{\"description\":\"Delivery and handling\",\"quantity\":2,\"unit_price\":37.66,\"amount\":75.32},{\"description\":\"Server rack rental, monthly\",\"quantity\":1,\"unit_price\":284.22,\"amount\":284.22},{\"description\":\"Toner cartridge, black\",\"quantity\":6,\"unit_price\":72.25,\"amount\":433.5},{\"description\":\"27-inch monitor\",\"quantity\":9,\"unit_price\":234.85,\"amount\":2113.65},{\"description\":\"Office chair, ergonomic\",\"quantity\":3,\"unit_price\":216.11,\"amount\":648.33}]}",
+    "stop_reason": "end_turn"
+  },
+  "structured": true
+}

@@ -1,0 +1,33 @@
+{
+  "document": "0109",
+  "mode": "pdf",
+  "model": "claude-haiku-5-5",
+  "response": {
+    "data": {
+      "currency": "EUR",
+      "customer_name": "Meridian Labs GmbH",
+      "due_date": null,
+      "invoice_date": "2026-10-11",
+      "invoice_number": "K046018",
+      "line_items": [
+        {
+          "amount": 4189.68,
+          "description": "Office chair, ergonomic",
+          "quantity": 12,
+          "unit_price": 349.14
+        }
+      ],
+      "subtotal": 4189.68,
+      "tax": 716.43,
+      "total": 4487.14,
+      "vendor_name": "Copperline Outfitters GmbH"
+    },
+    "input_tokens": 2382,
+    "latency_s": 1.309,
+    "output_tokens": 211,
+    "problem": "",
+    "raw": "```json\n{\n  \"invoice_number\": \"K046018\",\n  \"invoice_date\": \"2026-10-11\",\n  \"due_date\": null,\n  \"vendor_name\": \"Copperline Outfitters GmbH\",\n  \"customer_name\": \"Meridian Labs GmbH\",\n  \"currency\": \"EUR\",\n  \"subtotal\": 4189.68,\n  \"tax\": 716.43,\n  \"total\": 4487.14,\n  \"line_items\": [\n    {\n      \"description\": \"Office chair, ergonomic\",\n      \"quantity\": 12,\n      \"unit_price\": 349.14,\n      \"amount\": 4189.68\n    }\n  ]\n}\n```",
+    "stop_reason": "end_turn"
+  },
+  "structured": false
+}

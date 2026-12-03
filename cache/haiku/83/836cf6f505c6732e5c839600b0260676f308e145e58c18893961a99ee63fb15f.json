@@ -1,0 +1,51 @@
+{
+  "document": "0032",
+  "mode": "pdf",
+  "model": "claude-haiku-5-5",
+  "response": {
+    "data": {
+      "currency": "CAD",
+      "customer_name": "Juniper Systems Inc.",
+      "due_date": null,
+      "invoice_date": "2026-01-11",
+      "invoice_number": "2026/70079",
+      "line_items": [
+        {
+          "amount": 621.72,
+          "description": "Laptop stand, aluminium",
+          "quantity": 11,
+          "unit_price": 56.52
+        },
+        {
+          "amount": 280.8,
+          "description": "Data migration (hours)",
+          "quantity": 2.5,
+          "unit_price": 112.32
+        },
+        {
+          "amount": 842.64,
+          "description": "Toner cartridge, black",
+          "quantity": 12,
+          "unit_price": 70.22
+        },
+        {
+          "amount": 16.58,
+          "description": "Cat6 network cable, 3 m",
+          "quantity": 2,
+          "unit_price": 8.29
+        }
+      ],
+      "subtotal": 1761.74,
+      "tax": 229.03,
+      "total": 1990.77,
+      "vendor_name": "Redwood Studio Inc."
+    },
+    "input_tokens": 2340,
+    "latency_s": 2.683,
+    "output_tokens": 306,
+    "problem": "",
+    "raw": "{\"invoice_number\": \"2026/70079\", \"invoice_date\": \"2026-01-11\", \"due_date\": null, \"vendor_name\": \"Redwood Studio Inc.\", \"customer_name\": \"Juniper Systems Inc.\", \"currency\": \"CAD\", \"subtotal\": 1761.74, \"tax\": 229.03, \"total\": 1990.77, \"line_items\": [{\"description\": \"Laptop stand, aluminium\", \"quantity\": 11, \"unit_price\": 56.52, \"amount\": 621.72}, {\"description\": \"Data migration (hours)\", \"quantity\": 2.5, \"unit_price\": 112.32, \"amount\": 280.80}, {\"description\": \"Toner cartridge, black\", \"quantity\": 12, \"unit_price\": 70.22, \"amount\": 842.64}, {\"description\": \"Cat6 network cable, 3 m\", \"quantity\": 2, \"unit_price\": 8.29, \"amount\": 16.58}]}",
+    "stop_reason": "end_turn"
+  },
+  "structured": true
+}

@@ -1,0 +1,45 @@
+{
+  "document": "0060",
+  "mode": "pdf",
+  "model": "claude-haiku-5-5",
+  "response": {
+    "data": {
+      "currency": "USD",
+      "customer_name": "Juniper Software Inc.",
+      "due_date": "2026-08-01",
+      "invoice_date": "2026-06-17",
+      "invoice_number": "INV-2026-19077",
+      "line_items": [
+        {
+          "amount": 13.13,
+          "description": "Whiteboard markers, pack of 12",
+          "quantity": 1,
+          "unit_price": 13.13
+        },
+        {
+          "amount": 1141.74,
+          "description": "Server rack rental, monthly",
+          "quantity": 3,
+          "unit_price": 380.58
+        },
+        {
+          "amount": 3413.4,
+          "description": "Training session, half day",
+          "quantity": 6,
+          "unit_price": 568.9
+        }
+      ],
+      "subtotal": 4568.27,
+      "tax": 320.35,
+      "total": 4203.38,
+      "vendor_name": "Granite Studio Inc."
+    },
+    "input_tokens": 2657,
+    "latency_s": 2.464,
+    "output_tokens": 243,
+    "problem": "",
+    "raw": "{\"invoice_number\":\"INV-2026-19077\",\"invoice_date\":\"2026-06-17\",\"due_date\":\"2026-08-01\",\"vendor_name\":\"Granite Studio Inc.\",\"customer_name\":\"Juniper Software Inc.\",\"currency\":\"USD\",\"subtotal\":4568.27,\"tax\":320.35,\"total\":4203.38,\"line_items\":[{\"description\":\"Whiteboard markers, pack of 12\",\"quantity\":1,\"unit_price\":13.13,\"amount\":13.13},{\"description\":\"Server rack rental, monthly\",\"quantity\":3,\"unit_price\":380.58,\"amount\":1141.74},{\"description\":\"Training session, half day\",\"quantity\":6,\"unit_price\":568.9,\"amount\":3413.4}]}",
+    "stop_reason": "end_turn"
+  },
+  "structured": true
+}

@@ -1,0 +1,33 @@
+{
+  "document": "0010",
+  "mode": "pdf",
+  "model": "gemini-3.5-flash-lite",
+  "response": {
+    "data": {
+      "currency": "USD",
+      "customer_name": "Willow Trading Inc.",
+      "due_date": null,
+      "invoice_date": "2026-06-14",
+      "invoice_number": "INV-2026-50719",
+      "line_items": [
+        {
+          "amount": 218.34,
+          "description": "Consulting, senior engineer (hours)",
+          "quantity": 1.5,
+          "unit_price": 145.56
+        }
+      ],
+      "subtotal": 218.34,
+      "tax": 18.01,
+      "total": 236.35,
+      "vendor_name": "Granite Software LLC"
+    },
+    "input_tokens": 584,
+    "latency_s": 1.932,
+    "output_tokens": 192,
+    "problem": "",
+    "raw": "{\n  \"invoice_number\": \"INV-2026-50719\",\n  \"invoice_date\": \"2026-06-14\",\n  \"due_date\": null,\n  \"vendor_name\": \"Granite Software LLC\",\n  \"customer_name\": \"Willow Trading Inc.\",\n  \"currency\": \"USD\",\n  \"subtotal\": 218.34,\n  \"tax\": 18.01,\n  \"total\": 236.35,\n  \"line_items\": [\n    {\n      \"description\": \"Consulting, senior engineer (hours)\",\n      \"quantity\": 1.5,\n      \"unit_price\": 145.56,\n      \"amount\": 218.34\n    }\n  ]\n}",
+    "stop_reason": "STOP"
+  },
+  "structured": true
+}

@@ -1,0 +1,63 @@
+{
+  "document": "0101",
+  "mode": "pdf",
+  "model": "gemini-3.5-flash-lite",
+  "response": {
+    "data": {
+      "currency": "GBP",
+      "customer_name": "Granite Consulting Limited",
+      "due_date": "2026-08-10",
+      "invoice_date": "2026-07-11",
+      "invoice_number": "48962",
+      "line_items": [
+        {
+          "amount": 933.6,
+          "description": "Office chair, ergonomic",
+          "quantity": 4,
+          "unit_price": 233.4
+        },
+        {
+          "amount": 2822.56,
+          "description": "Software licence, annual seat",
+          "quantity": 8,
+          "unit_price": 352.82
+        },
+        {
+          "amount": 94.45,
+          "description": "Shipping cartons, bundle of 25",
+          "quantity": 5,
+          "unit_price": 18.89
+        },
+        {
+          "amount": 920.86,
+          "description": "Training session, half day",
+          "quantity": 2,
+          "unit_price": 460.43
+        },
+        {
+          "amount": 116.52,
+          "description": "A4 copy paper, box of 5 reams",
+          "quantity": 4,
+          "unit_price": 29.13
+        },
+        {
+          "amount": 1660.84,
+          "description": "Design review workshop",
+          "quantity": 2,
+          "unit_price": 830.42
+        }
+      ],
+      "subtotal": 6548.83,
+      "tax": 1309.77,
+      "total": 7858.6,
+      "vendor_name": "Pinecrest Software Ltd"
+    },
+    "input_tokens": 584,
+    "latency_s": 1.948,
+    "output_tokens": 466,
+    "problem": "",
+    "raw": "{\n  \"invoice_number\": \"48962\",\n  \"invoice_date\": \"2026-07-11\",\n  \"due_date\": \"2026-08-10\",\n  \"vendor_name\": \"Pinecrest Software Ltd\",\n  \"customer_name\": \"Granite Consulting Limited\",\n  \"currency\": \"GBP\",\n  \"subtotal\": 6548.83,\n  \"tax\": 1309.77,\n  \"total\": 7858.60,\n  \"line_items\": [\n    {\n      \"description\": \"Office chair, ergonomic\",\n      \"quantity\": 4,\n      \"unit_price\": 233.40,\n      \"amount\": 933.60\n    },\n    {\n      \"description\": \"Software licence, annual seat\",\n      \"quantity\": 8,\n      \"unit_price\": 352.82,\n      \"amount\": 2822.56\n    },\n    {\n      \"description\": \"Shipping cartons, bundle of 25\",\n      \"quantity\": 5,\n      \"unit_price\": 18.89,\n      \"amount\": 94.45\n    },\n    {\n      \"description\": \"Training session, half day\",\n      \"quantity\": 2,\n      \"unit_price\": 460.43,\n      \"amount\": 920.86\n    },\n    {\n      \"description\": \"A4 copy paper, box of 5 reams\",\n      \"quantity\": 4,\n      \"unit_price\": 29.13,\n      \"amount\": 116.52\n    },\n    {\n      \"description\": \"Design review workshop\",\n      \"quantity\": 2,\n      \"unit_price\": 830.42,\n      \"amount\": 1660.84\n    }\n  ]\n}",
+    "stop_reason": "STOP"
+  },
+  "structured": true
+}

@@ -1,0 +1,51 @@
+{
+  "document": "0097",
+  "mode": "pdf",
+  "model": "gemini-3.5-flash-lite",
+  "response": {
+    "data": {
+      "currency": "CAD",
+      "customer_name": "Tidewater Supplies Ltd.",
+      "due_date": "2026-08-26",
+      "invoice_date": "2026-07-12",
+      "invoice_number": "B006899",
+      "line_items": [
+        {
+          "amount": 31.68,
+          "description": "Cat6 network cable, 3 m",
+          "quantity": 6,
+          "unit_price": 5.28
+        },
+        {
+          "amount": 26.68,
+          "description": "Whiteboard markers, pack of 12",
+          "quantity": 2,
+          "unit_price": 13.34
+        },
+        {
+          "amount": 211.24,
+          "description": "Website hosting, monthly",
+          "quantity": 4,
+          "unit_price": 52.81
+        },
+        {
+          "amount": 532.21,
+          "description": "Wireless keyboard and mouse",
+          "quantity": 7,
+          "unit_price": 76.03
+        }
+      ],
+      "subtotal": 801.81,
+      "tax": null,
+      "total": 801.81,
+      "vendor_name": "Pinecrest Consulting Ltd."
+    },
+    "input_tokens": 876,
+    "latency_s": 1.751,
+    "output_tokens": 347,
+    "problem": "",
+    "raw": "{\n  \"invoice_number\": \"B006899\",\n  \"invoice_date\": \"2026-07-12\",\n  \"due_date\": \"2026-08-26\",\n  \"vendor_name\": \"Pinecrest Consulting Ltd.\",\n  \"customer_name\": \"Tidewater Supplies Ltd.\",\n  \"currency\": \"CAD\",\n  \"subtotal\": 801.81,\n  \"tax\": null,\n  \"total\": 801.81,\n  \"line_items\": [\n    {\n      \"description\": \"Cat6 network cable, 3 m\",\n      \"quantity\": 6,\n      \"unit_price\": 5.28,\n      \"amount\": 31.68\n    },\n    {\n      \"description\": \"Whiteboard markers, pack of 12\",\n      \"quantity\": 2,\n      \"unit_price\": 13.34,\n      \"amount\": 26.68\n    },\n    {\n      \"description\": \"Website hosting, monthly\",\n      \"quantity\": 4,\n      \"unit_price\": 52.81,\n      \"amount\": 211.24\n    },\n    {\n      \"description\": \"Wireless keyboard and mouse\",\n      \"quantity\": 7,\n      \"unit_price\": 76.03,\n      \"amount\": 532.21\n    }\n  ]\n}",
+    "stop_reason": "STOP"
+  },
+  "structured": true
+}

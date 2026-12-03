@@ -1,0 +1,63 @@
+{
+  "document": "0002",
+  "mode": "text",
+  "model": "claude-haiku-5-5",
+  "response": {
+    "data": {
+      "currency": "GBP",
+      "customer_name": "Bluebird Analytics Ltd",
+      "due_date": "2026-01-16",
+      "invoice_date": "2026-01-02",
+      "invoice_number": "B054462",
+      "line_items": [
+        {
+          "amount": 33.95,
+          "description": "Website hosting, monthly",
+          "quantity": 1,
+          "unit_price": 33.95
+        },
+        {
+          "amount": 206.27,
+          "description": "Data migration (hours)",
+          "quantity": 1.5,
+          "unit_price": 137.51
+        },
+        {
+          "amount": 278.39,
+          "description": "Shipping cartons, bundle of 25",
+          "quantity": 7,
+          "unit_price": 39.77
+        },
+        {
+          "amount": 8755.2,
+          "description": "Design review workshop",
+          "quantity": 10,
+          "unit_price": 875.52
+        },
+        {
+          "amount": 448.88,
+          "description": "Server rack rental, monthly",
+          "quantity": 2,
+          "unit_price": 224.44
+        },
+        {
+          "amount": 1029.24,
+          "description": "Project management (hours)",
+          "quantity": 12,
+          "unit_price": 85.77
+        }
+      ],
+      "subtotal": 10751.93,
+      "tax": 1827.83,
+      "total": 10966.97,
+      "vendor_name": "Tidewater Systems Ltd"
+    },
+    "input_tokens": 1606,
+    "latency_s": 1.802,
+    "output_tokens": 361,
+    "problem": "",
+    "raw": "{\"invoice_number\":\"B054462\",\"invoice_date\":\"2026-01-02\",\"due_date\":\"2026-01-16\",\"vendor_name\":\"Tidewater Systems Ltd\",\"customer_name\":\"Bluebird Analytics Ltd\",\"currency\":\"GBP\",\"subtotal\":10751.93,\"tax\":1827.83,\"total\":10966.97,\"line_items\":[{\"description\":\"Website hosting, monthly\",\"quantity\":1,\"unit_price\":33.95,\"amount\":33.95},{\"description\":\"Data migration (hours)\",\"quantity\":1.5,\"unit_price\":137.51,\"amount\":206.27},{\"description\":\"Shipping cartons, bundle of 25\",\"quantity\":7,\"unit_price\":39.77,\"amount\":278.39},{\"description\":\"Design review workshop\",\"quantity\":10,\"unit_price\":875.52,\"amount\":8755.20},{\"description\":\"Server rack rental, monthly\",\"quantity\":2,\"unit_price\":224.44,\"amount\":448.88},{\"description\":\"Project management (hours)\",\"quantity\":12,\"unit_price\":85.77,\"amount\":1029.24}]}",
+    "stop_reason": "end_turn"
+  },
+  "structured": true
+}

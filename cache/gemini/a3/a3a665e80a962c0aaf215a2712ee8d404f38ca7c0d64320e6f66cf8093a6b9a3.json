@@ -1,0 +1,63 @@
+{
+  "document": "0022",
+  "mode": "pdf",
+  "model": "gemini-3.5-flash-lite",
+  "response": {
+    "data": {
+      "currency": "CAD",
+      "customer_name": "Juniper Logistics Inc.",
+      "due_date": "2026-04-02",
+      "invoice_date": "2026-03-19",
+      "invoice_number": "K019507",
+      "line_items": [
+        {
+          "amount": 1218.24,
+          "description": "Consulting, senior engineer (hours)",
+          "quantity": 12.0,
+          "unit_price": 101.52
+        },
+        {
+          "amount": 307.93,
+          "description": "Wireless keyboard and mouse",
+          "quantity": 7.0,
+          "unit_price": 43.99
+        },
+        {
+          "amount": 74.7,
+          "description": "Whiteboard markers, pack of 12",
+          "quantity": 9.0,
+          "unit_price": 8.3
+        },
+        {
+          "amount": 70.84,
+          "description": "Shipping cartons, bundle of 25",
+          "quantity": 2.0,
+          "unit_price": 35.42
+        },
+        {
+          "amount": 328.2,
+          "description": "A4 copy paper, box of 5 reams",
+          "quantity": 10.0,
+          "unit_price": 32.82
+        },
+        {
+          "amount": 83.88,
+          "description": "Delivery and handling",
+          "quantity": 2.0,
+          "unit_price": 41.94
+        }
+      ],
+      "subtotal": 2083.79,
+      "tax": null,
+      "total": 2083.79,
+      "vendor_name": "Redwood Trading Ltd."
+    },
+    "input_tokens": 584,
+    "latency_s": 2.041,
+    "output_tokens": 474,
+    "problem": "",
+    "raw": "{\n  \"invoice_number\": \"K019507\",\n  \"invoice_date\": \"2026-03-19\",\n  \"due_date\": \"2026-04-02\",\n  \"vendor_name\": \"Redwood Trading Ltd.\",\n  \"customer_name\": \"Juniper Logistics Inc.\",\n  \"currency\": \"CAD\",\n  \"subtotal\": 2083.79,\n  \"tax\": null,\n  \"total\": 2083.79,\n  \"line_items\": [\n    {\n      \"description\": \"Consulting, senior engineer (hours)\",\n      \"quantity\": 12.0,\n      \"unit_price\": 101.52,\n      \"amount\": 1218.24\n    },\n    {\n      \"description\": \"Wireless keyboard and mouse\",\n      \"quantity\": 7.0,\n      \"unit_price\": 43.99,\n      \"amount\": 307.93\n    },\n    {\n      \"description\": \"Whiteboard markers, pack of 12\",\n      \"quantity\": 9.0,\n      \"unit_price\": 8.30,\n      \"amount\": 74.70\n    },\n    {\n      \"description\": \"Shipping cartons, bundle of 25\",\n      \"quantity\": 2.0,\n      \"unit_price\": 35.42,\n      \"amount\": 70.84\n    },\n    {\n      \"description\": \"A4 copy paper, box of 5 reams\",\n      \"quantity\": 10.0,\n      \"unit_price\": 32.82,\n      \"amount\": 328.20\n    },\n    {\n      \"description\": \"Delivery and handling\",\n      \"quantity\": 2.0,\n      \"unit_price\": 41.94,\n      \"amount\": 83.88\n    }\n  ]\n}",
+    "stop_reason": "STOP"
+  },
+  "structured": true
+}

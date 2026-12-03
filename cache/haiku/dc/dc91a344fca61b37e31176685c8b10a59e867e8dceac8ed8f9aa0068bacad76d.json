@@ -1,0 +1,45 @@
+{
+  "document": "0029",
+  "mode": "pdf",
+  "model": "claude-haiku-5-5",
+  "response": {
+    "data": {
+      "currency": "CAD",
+      "customer_name": "Copperline Studio Ltd.",
+      "due_date": "2026-11-23",
+      "invoice_date": "2026-10-09",
+      "invoice_number": "51135",
+      "line_items": [
+        {
+          "amount": 835.44,
+          "description": "Software licence, annual seat",
+          "quantity": 6,
+          "unit_price": 139.24
+        },
+        {
+          "amount": 96.6,
+          "description": "Delivery and handling",
+          "quantity": 3,
+          "unit_price": 32.2
+        },
+        {
+          "amount": 143.07,
+          "description": "Website hosting, monthly",
+          "quantity": 3,
+          "unit_price": 47.69
+        }
+      ],
+      "subtotal": 1075.11,
+      "tax": 139.76,
+      "total": 1214.87,
+      "vendor_name": "Kestrel Software Ltd."
+    },
+    "input_tokens": 2387,
+    "latency_s": 1.614,
+    "output_tokens": 322,
+    "problem": "",
+    "raw": "```json\n{\n  \"invoice_number\": \"51135\",\n  \"invoice_date\": \"2026-10-09\",\n  \"due_date\": \"2026-11-23\",\n  \"vendor_name\": \"Kestrel Software Ltd.\",\n  \"customer_name\": \"Copperline Studio Ltd.\",\n  \"currency\": \"CAD\",\n  \"subtotal\": 1075.11,\n  \"tax\": 139.76,\n  \"total\": 1214.87,\n  \"line_items\": [\n    {\n      \"description\": \"Software licence, annual seat\",\n      \"quantity\": 6,\n      \"unit_price\": 139.24,\n      \"amount\": 835.44\n    },\n    {\n      \"description\": \"Delivery and handling\",\n      \"quantity\": 3,\n      \"unit_price\": 32.20,\n      \"amount\": 96.60\n    },\n    {\n      \"description\": \"Website hosting, monthly\",\n      \"quantity\": 3,\n      \"unit_price\": 47.69,\n      \"amount\": 143.07\n    }\n  ]\n}\n```",
+    "stop_reason": "end_turn"
+  },
+  "structured": false
+}

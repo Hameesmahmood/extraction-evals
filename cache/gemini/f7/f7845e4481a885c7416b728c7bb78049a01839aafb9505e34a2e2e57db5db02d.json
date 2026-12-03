@@ -1,0 +1,39 @@
+{
+  "document": "0108",
+  "mode": "pdf",
+  "model": "gemini-3.5-flash-lite",
+  "response": {
+    "data": {
+      "currency": "EUR",
+      "customer_name": "Kestrel Engineering SAS",
+      "due_date": "2026-07-24",
+      "invoice_date": "2026-05-25",
+      "invoice_number": "2026/66499",
+      "line_items": [
+        {
+          "amount": 753.96,
+          "description": "Server rack rental, monthly",
+          "quantity": 2.0,
+          "unit_price": 376.98
+        },
+        {
+          "amount": 444.76,
+          "description": "Project management (hours)",
+          "quantity": 4.0,
+          "unit_price": 111.19
+        }
+      ],
+      "subtotal": 1078.85,
+      "tax": 215.77,
+      "total": 1294.62,
+      "vendor_name": "Lakeside Supplies SAS"
+    },
+    "input_tokens": 584,
+    "latency_s": 1.471,
+    "output_tokens": 257,
+    "problem": "",
+    "raw": "{\n  \"invoice_number\": \"2026/66499\",\n  \"invoice_date\": \"2026-05-25\",\n  \"due_date\": \"2026-07-24\",\n  \"vendor_name\": \"Lakeside Supplies SAS\",\n  \"customer_name\": \"Kestrel Engineering SAS\",\n  \"currency\": \"EUR\",\n  \"subtotal\": 1078.85,\n  \"tax\": 215.77,\n  \"total\": 1294.62,\n  \"line_items\": [\n    {\n      \"description\": \"Server rack rental, monthly\",\n      \"quantity\": 2.0,\n      \"unit_price\": 376.98,\n      \"amount\": 753.96\n    },\n    {\n      \"description\": \"Project management (hours)\",\n      \"quantity\": 4.0,\n      \"unit_price\": 111.19,\n      \"amount\": 444.76\n    }\n  ]\n}",
+    "stop_reason": "STOP"
+  },
+  "structured": true
+}

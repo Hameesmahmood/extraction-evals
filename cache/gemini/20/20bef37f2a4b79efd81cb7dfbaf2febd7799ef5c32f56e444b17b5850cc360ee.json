@@ -1,0 +1,51 @@
+{
+  "document": "0012",
+  "mode": "pdf",
+  "model": "gemini-3.5-flash-lite",
+  "response": {
+    "data": {
+      "currency": "CAD",
+      "customer_name": "Juniper Labs Ltd.",
+      "due_date": "2026-07-16",
+      "invoice_date": "2026-06-16",
+      "invoice_number": "INV-2026-79358",
+      "line_items": [
+        {
+          "amount": 31.37,
+          "description": "A4 copy paper, box of 5 reams",
+          "quantity": 1,
+          "unit_price": 31.37
+        },
+        {
+          "amount": 204.87,
+          "description": "Data migration (hours)",
+          "quantity": 1.5,
+          "unit_price": 136.58
+        },
+        {
+          "amount": 4733.41,
+          "description": "Design review workshop",
+          "quantity": 11,
+          "unit_price": 430.31
+        },
+        {
+          "amount": 158.7,
+          "description": "Delivery and handling",
+          "quantity": 10,
+          "unit_price": 15.87
+        }
+      ],
+      "subtotal": 5128.35,
+      "tax": null,
+      "total": 5128.35,
+      "vendor_name": "Pinecrest Labs Inc."
+    },
+    "input_tokens": 876,
+    "latency_s": 1.578,
+    "output_tokens": 358,
+    "problem": "",
+    "raw": "{\n  \"invoice_number\": \"INV-2026-79358\",\n  \"invoice_date\": \"2026-06-16\",\n  \"due_date\": \"2026-07-16\",\n  \"vendor_name\": \"Pinecrest Labs Inc.\",\n  \"customer_name\": \"Juniper Labs Ltd.\",\n  \"currency\": \"CAD\",\n  \"subtotal\": 5128.35,\n  \"tax\": null,\n  \"total\": 5128.35,\n  \"line_items\": [\n    {\n      \"description\": \"A4 copy paper, box of 5 reams\",\n      \"quantity\": 1,\n      \"unit_price\": 31.37,\n      \"amount\": 31.37\n    },\n    {\n      \"description\": \"Data migration (hours)\",\n      \"quantity\": 1.5,\n      \"unit_price\": 136.58,\n      \"amount\": 204.87\n    },\n    {\n      \"description\": \"Design review workshop\",\n      \"quantity\": 11,\n      \"unit_price\": 430.31,\n      \"amount\": 4733.41\n    },\n    {\n      \"description\": \"Delivery and handling\",\n      \"quantity\": 10,\n      \"unit_price\": 15.87,\n      \"amount\": 158.70\n    }\n  ]\n}",
+    "stop_reason": "STOP"
+  },
+  "structured": true
+}

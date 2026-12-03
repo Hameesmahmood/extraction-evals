@@ -1,0 +1,57 @@
+{
+  "document": "0003",
+  "mode": "pdf",
+  "model": "claude-haiku-5-5",
+  "response": {
+    "data": {
+      "currency": "GBP",
+      "customer_name": "Harbor Analytics Ltd",
+      "due_date": "2026-10-21",
+      "invoice_date": "2026-09-21",
+      "invoice_number": "INV-2026-08074",
+      "line_items": [
+        {
+          "amount": 103.25,
+          "description": "Website hosting, monthly",
+          "quantity": 5,
+          "unit_price": 20.65
+        },
+        {
+          "amount": 2934.0,
+          "description": "Software licence, annual seat",
+          "quantity": 9,
+          "unit_price": 326.0
+        },
+        {
+          "amount": 122.73,
+          "description": "Project management (hours)",
+          "quantity": 1.5,
+          "unit_price": 81.82
+        },
+        {
+          "amount": 285.67,
+          "description": "A4 copy paper, box of 5 reams",
+          "quantity": 11,
+          "unit_price": 25.97
+        },
+        {
+          "amount": 361.36,
+          "description": "Laptop stand, aluminium",
+          "quantity": 8,
+          "unit_price": 45.17
+        }
+      ],
+      "subtotal": 3807.01,
+      "tax": 761.4,
+      "total": 4568.41,
+      "vendor_name": "Oakridge Systems Ltd"
+    },
+    "input_tokens": 2670,
+    "latency_s": 2.243,
+    "output_tokens": 330,
+    "problem": "",
+    "raw": "{\"invoice_number\":\"INV-2026-08074\",\"invoice_date\":\"2026-09-21\",\"due_date\":\"2026-10-21\",\"vendor_name\":\"Oakridge Systems Ltd\",\"customer_name\":\"Harbor Analytics Ltd\",\"currency\":\"GBP\",\"subtotal\":3807.01,\"tax\":761.40,\"total\":4568.41,\"line_items\":[{\"description\":\"Website hosting, monthly\",\"quantity\":5,\"unit_price\":20.65,\"amount\":103.25},{\"description\":\"Software licence, annual seat\",\"quantity\":9,\"unit_price\":326.00,\"amount\":2934.00},{\"description\":\"Project management (hours)\",\"quantity\":1.5,\"unit_price\":81.82,\"amount\":122.73},{\"description\":\"A4 copy paper, box of 5 reams\",\"quantity\":11,\"unit_price\":25.97,\"amount\":285.67},{\"description\":\"Laptop stand, aluminium\",\"quantity\":8,\"unit_price\":45.17,\"amount\":361.36}]}",
+    "stop_reason": "end_turn"
+  },
+  "structured": true
+}

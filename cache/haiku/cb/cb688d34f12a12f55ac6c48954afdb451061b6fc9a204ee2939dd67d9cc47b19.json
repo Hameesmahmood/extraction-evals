@@ -1,0 +1,39 @@
+{
+  "document": "0117",
+  "mode": "pdf",
+  "model": "claude-haiku-5-5",
+  "response": {
+    "data": {
+      "currency": "EUR",
+      "customer_name": "Juniper Supplies GmbH",
+      "due_date": "2026-11-20",
+      "invoice_date": "2026-09-21",
+      "invoice_number": "M026790",
+      "line_items": [
+        {
+          "amount": 5840.46,
+          "description": "Training session, half day",
+          "quantity": 9,
+          "unit_price": 648.94
+        },
+        {
+          "amount": 530.76,
+          "description": "Laptop stand, aluminium",
+          "quantity": 12,
+          "unit_price": 44.23
+        }
+      ],
+      "subtotal": 6371.22,
+      "tax": 1089.48,
+      "total": 6823.58,
+      "vendor_name": "Willow Engineering GmbH"
+    },
+    "input_tokens": 2370,
+    "latency_s": 1.469,
+    "output_tokens": 270,
+    "problem": "",
+    "raw": "```json\n{\n  \"invoice_number\": \"M026790\",\n  \"invoice_date\": \"2026-09-21\",\n  \"due_date\": \"2026-11-20\",\n  \"vendor_name\": \"Willow Engineering GmbH\",\n  \"customer_name\": \"Juniper Supplies GmbH\",\n  \"currency\": \"EUR\",\n  \"subtotal\": 6371.22,\n  \"tax\": 1089.48,\n  \"total\": 6823.58,\n  \"line_items\": [\n    {\n      \"description\": \"Training session, half day\",\n      \"quantity\": 9,\n      \"unit_price\": 648.94,\n      \"amount\": 5840.46\n    },\n    {\n      \"description\": \"Laptop stand, aluminium\",\n      \"quantity\": 12,\n      \"unit_price\": 44.23,\n      \"amount\": 530.76\n    }\n  ]\n}\n```",
+    "stop_reason": "end_turn"
+  },
+  "structured": false
+}
