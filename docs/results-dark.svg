@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="400" viewBox="0 0 820 400" font-family='system-ui, -apple-system, "Segoe UI", sans-serif' role="img" aria-labelledby="title desc">
+<title id="title">On invoices it wasn&#x27;t built for, the rules fall to 40%; every model stays near 100%</title><desc id="desc">Rules: 75.9% on test, 39.9% on unseen. Models: from 99.9% to 100.0% on both sets.</desc>
+<rect width="820" height="400" rx="8" fill="#1a1a19"/>
+<text x="32" y="36" font-size="17" font-weight="600" fill="#f0efec">On invoices it wasn&#x27;t built for, the rules fall to 40%; every model stays near 100%</text>
+<text x="32" y="60" font-size="13" fill="#c3c2b7">Share of fields extracted correctly, prompt v2. Test: 120 invoices like the development set. Unseen: 32 with</text>
+<text x="32" y="78" font-size="13" fill="#c3c2b7">layouts, labels and number formats neither other set uses. The cost column is per 1,000 invoices.</text>
+<line x1="190.0" y1="138" x2="190.0" y2="356" stroke="#2c2c2a"/>
+<text x="190.0" y="374" font-size="11" fill="#898781" text-anchor="middle" style="font-variant-numeric: tabular-nums">30%</text>
+<line x1="254.3" y1="138" x2="254.3" y2="356" stroke="#2c2c2a"/>
+<text x="254.3" y="374" font-size="11" fill="#898781" text-anchor="middle" style="font-variant-numeric: tabular-nums">40%</text>
+<line x1="318.6" y1="138" x2="318.6" y2="356" stroke="#2c2c2a"/>
+<text x="318.6" y="374" font-size="11" fill="#898781" text-anchor="middle" style="font-variant-numeric: tabular-nums">50%</text>
+<line x1="382.9" y1="138" x2="382.9" y2="356" stroke="#2c2c2a"/>
+<text x="382.9" y="374" font-size="11" fill="#898781" text-anchor="middle" style="font-variant-numeric: tabular-nums">60%</text>
+<line x1="447.1" y1="138" x2="447.1" y2="356" stroke="#2c2c2a"/>
+<text x="447.1" y="374" font-size="11" fill="#898781" text-anchor="middle" style="font-variant-numeric: tabular-nums">70%</text>
+<line x1="511.4" y1="138" x2="511.4" y2="356" stroke="#2c2c2a"/>
+<text x="511.4" y="374" font-size="11" fill="#898781" text-anchor="middle" style="font-variant-numeric: tabular-nums">80%</text>
+<line x1="575.7" y1="138" x2="575.7" y2="356" stroke="#2c2c2a"/>
+<text x="575.7" y="374" font-size="11" fill="#898781" text-anchor="middle" style="font-variant-numeric: tabular-nums">90%</text>
+<line x1="640.0" y1="138" x2="640.0" y2="356" stroke="#2c2c2a"/>
+<text x="640.0" y="374" font-size="11" fill="#898781" text-anchor="middle" style="font-variant-numeric: tabular-nums">100%</text>
+<text x="670" y="132" font-size="11" fill="#898781">cost / 1,000</text>
+<circle cx="190" cy="116" r="5" fill="#338ced"/>
+<text x="200" y="120" font-size="12" fill="#c3c2b7">test set</text>
+<circle cx="300" cy="116" r="5" fill="#e76624"/>
+<text x="310" y="120" font-size="12" fill="#c3c2b7">unseen set</text>
+<text x="174" y="162.0" font-size="12.5" fill="#f0efec" text-anchor="end">Rules, no LLM</text>
+<circle cx="485.3" cy="152.0" r="5" fill="#338ced" stroke="#1a1a19" stroke-width="2"><title>Rules, no LLM, test: 75.9%</title></circle>
+<text x="495.3" y="156.0" font-size="11" fill="#c3c2b7" style="font-variant-numeric: tabular-nums">75.9%</text>
+<circle cx="253.8" cy="164.0" r="5" fill="#e76624" stroke="#1a1a19" stroke-width="2"><title>Rules, no LLM, unseen: 39.9%</title></circle>
+<text x="263.8" y="168.0" font-size="11" fill="#c3c2b7" style="font-variant-numeric: tabular-nums">39.9%</text>
+<text x="670" y="162.0" font-size="12.5" fill="#f0efec" style="font-variant-numeric: tabular-nums">$0</text>
+<text x="174" y="206.0" font-size="12.5" fill="#f0efec" text-anchor="end">Gemini 3.5 Flash-Lite</text>
+<circle cx="640.0" cy="196.0" r="5" fill="#338ced" stroke="#1a1a19" stroke-width="2"><title>Gemini 3.5 Flash-Lite, test: 100.0%</title></circle>
+<text x="625.4" y="212.0" font-size="11" fill="#c3c2b7" text-anchor="end" style="font-variant-numeric: tabular-nums">every model: 99.9% to 100%</text>
+<circle cx="640.0" cy="208.0" r="5" fill="#e76624" stroke="#1a1a19" stroke-width="2"><title>Gemini 3.5 Flash-Lite, unseen: 100.0%</title></circle>
+<text x="670" y="206.0" font-size="12.5" fill="#f0efec" style="font-variant-numeric: tabular-nums">free tier</text>
+<text x="174" y="250.0" font-size="12.5" fill="#f0efec" text-anchor="end">Claude Haiku 5.5</text>
+<circle cx="639.4" cy="240.0" r="5" fill="#338ced" stroke="#1a1a19" stroke-width="2"><title>Claude Haiku 5.5, test: 99.9%</title></circle>
+<circle cx="640.0" cy="252.0" r="5" fill="#e76624" stroke="#1a1a19" stroke-width="2"><title>Claude Haiku 5.5, unseen: 100.0%</title></circle>
+<text x="670" y="250.0" font-size="12.5" fill="#f0efec" style="font-variant-numeric: tabular-nums">$0.65</text>
+<text x="174" y="294.0" font-size="12.5" fill="#f0efec" text-anchor="end">Claude Sonnet 5.5</text>
+<circle cx="640.0" cy="284.0" r="5" fill="#338ced" stroke="#1a1a19" stroke-width="2"><title>Claude Sonnet 5.5, test: 100.0%</title></circle>
+<circle cx="640.0" cy="296.0" r="5" fill="#e76624" stroke="#1a1a19" stroke-width="2"><title>Claude Sonnet 5.5, unseen: 100.0%</title></circle>
+<text x="670" y="294.0" font-size="12.5" fill="#f0efec" style="font-variant-numeric: tabular-nums">$12.98</text>
+<text x="174" y="338.0" font-size="12.5" fill="#f0efec" text-anchor="end">Claude Opus 5.5</text>
+<text x="630.0" y="332.0" font-size="10.5" fill="#898781" text-anchor="end">not run on test (budget)</text>
+<circle cx="640.0" cy="340.0" r="5" fill="#e76624" stroke="#1a1a19" stroke-width="2"><title>Claude Opus 5.5, unseen: 100.0%</title></circle>
+<text x="670" y="338.0" font-size="12.5" fill="#f0efec" style="font-variant-numeric: tabular-nums">$30.73</text>
+</svg>
