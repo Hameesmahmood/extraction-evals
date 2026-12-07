@@ -63,7 +63,7 @@ def draw(runs: dict, t: dict) -> str:
     title = f"On invoices it wasn't built for, the rules fall to {rules_unseen:.0%}; every model stays near 100%"
     sub = (
         "Share of fields extracted correctly, prompt v2. Test: 120 invoices like the development set. Unseen: 32 with",
-        "layouts, labels and number formats neither other set uses. The cost column is per 1,000 invoices.",
+        "layouts, labels and number formats neither other set uses. Cost per 1,000 unseen invoices.",
     )
     desc = (
         "Rules: " + f"{rules_test:.1%} on test, {rules_unseen:.1%} on unseen. Models: from {min(models):.1%} to "
@@ -85,7 +85,9 @@ def draw(runs: dict, t: dict) -> str:
             f'<text x="{x(v):.1f}" y="{bottom + 8}" font-size="11" fill="{t["muted"]}" text-anchor="middle" '
             f"{TABULAR}>{v:.0%}</text>"
         )
-    out.append(f'<text x="{PLOT_RIGHT + 30}" y="{TOP - 14}" font-size="11" fill="{t["muted"]}">cost / 1,000</text>')
+    out.append(
+        f'<text x="{PLOT_RIGHT + 30}" y="{TOP - 14}" font-size="11" fill="{t["muted"]}">cost / 1,000 unseen</text>'
+    )
     # Legend.
     for j, (key, label) in enumerate((("test", "test set"), ("unseen", "unseen set"))):
         lx = LEFT + j * 110
@@ -98,6 +100,9 @@ def draw(runs: dict, t: dict) -> str:
             f"{escape(label)}</text>"
         )
         cost = cost_label
+        # Costs from the unseen set, where every model ran, so the column compares like with like.
+        if cost is None and f"unseen-{stem}" in runs:
+            cost = f"${runs[f'unseen-{stem}']['cost_per_1000']:.2f}"
         for key, dy in (("test", -6), ("unseen", 6)):
             run = runs.get(f"{key}-{stem}")
             if run is None:

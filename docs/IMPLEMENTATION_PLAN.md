@@ -143,8 +143,9 @@ breaks.
 - **An unseen set was added before any paid run.** The baseline's rules got every field right on all
   90 test invoices with a text layer: four templates are regular enough for rules. That made the
   comparison thin (models could only win on scans and line items), so a third set of 32 invoices
-  with unfamiliar layouts, labels and formats was added, all with text layers. The baseline scores
-  32.6% there, and no line items. Dev and test stayed byte-identical.
+  with unfamiliar layouts, labels and formats was added, all with text layers. The baseline scored
+  32.6% there, and no line items (39.9% after the hard tier regenerated every set). Dev and test
+  stayed byte-identical at the time.
 - **A hard tier comes next, because the first live runs hit the ceiling.** On the 24 practice
   invoices, Claude Haiku 5.5 and Gemini 3.5 Flash-Lite both scored 100% with the plain prompt, scans
   included ($0.0128 for Haiku's 24; Gemini free but slow, with its free tier pushing back). With no

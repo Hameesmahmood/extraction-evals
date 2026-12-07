@@ -3,7 +3,7 @@
 <rect width="820" height="400" rx="8" fill="#1a1a19"/>
 <text x="32" y="36" font-size="17" font-weight="600" fill="#f0efec">On invoices it wasn&#x27;t built for, the rules fall to 40%; every model stays near 100%</text>
 <text x="32" y="60" font-size="13" fill="#c3c2b7">Share of fields extracted correctly, prompt v2. Test: 120 invoices like the development set. Unseen: 32 with</text>
-<text x="32" y="78" font-size="13" fill="#c3c2b7">layouts, labels and number formats neither other set uses. The cost column is per 1,000 invoices.</text>
+<text x="32" y="78" font-size="13" fill="#c3c2b7">layouts, labels and number formats neither other set uses. Cost per 1,000 unseen invoices.</text>
 <line x1="190.0" y1="138" x2="190.0" y2="356" stroke="#2c2c2a"/>
 <text x="190.0" y="374" font-size="11" fill="#898781" text-anchor="middle" style="font-variant-numeric: tabular-nums">30%</text>
 <line x1="254.3" y1="138" x2="254.3" y2="356" stroke="#2c2c2a"/>
@@ -20,7 +20,7 @@
 <text x="575.7" y="374" font-size="11" fill="#898781" text-anchor="middle" style="font-variant-numeric: tabular-nums">90%</text>
 <line x1="640.0" y1="138" x2="640.0" y2="356" stroke="#2c2c2a"/>
 <text x="640.0" y="374" font-size="11" fill="#898781" text-anchor="middle" style="font-variant-numeric: tabular-nums">100%</text>
-<text x="670" y="132" font-size="11" fill="#898781">cost / 1,000</text>
+<text x="670" y="132" font-size="11" fill="#898781">cost / 1,000 unseen</text>
 <circle cx="190" cy="116" r="5" fill="#338ced"/>
 <text x="200" y="120" font-size="12" fill="#c3c2b7">test set</text>
 <circle cx="300" cy="116" r="5" fill="#e76624"/>
@@ -39,11 +39,11 @@
 <text x="174" y="250.0" font-size="12.5" fill="#f0efec" text-anchor="end">Claude Haiku 5.5</text>
 <circle cx="639.4" cy="240.0" r="5" fill="#338ced" stroke="#1a1a19" stroke-width="2"><title>Claude Haiku 5.5, test: 99.9%</title></circle>
 <circle cx="640.0" cy="252.0" r="5" fill="#e76624" stroke="#1a1a19" stroke-width="2"><title>Claude Haiku 5.5, unseen: 100.0%</title></circle>
-<text x="670" y="250.0" font-size="12.5" fill="#f0efec" style="font-variant-numeric: tabular-nums">$0.65</text>
+<text x="670" y="250.0" font-size="12.5" fill="#f0efec" style="font-variant-numeric: tabular-nums">$0.77</text>
 <text x="174" y="294.0" font-size="12.5" fill="#f0efec" text-anchor="end">Claude Sonnet 5.5</text>
 <circle cx="640.0" cy="284.0" r="5" fill="#338ced" stroke="#1a1a19" stroke-width="2"><title>Claude Sonnet 5.5, test: 100.0%</title></circle>
 <circle cx="640.0" cy="296.0" r="5" fill="#e76624" stroke="#1a1a19" stroke-width="2"><title>Claude Sonnet 5.5, unseen: 100.0%</title></circle>
-<text x="670" y="294.0" font-size="12.5" fill="#f0efec" style="font-variant-numeric: tabular-nums">$12.98</text>
+<text x="670" y="294.0" font-size="12.5" fill="#f0efec" style="font-variant-numeric: tabular-nums">$15.35</text>
 <text x="174" y="338.0" font-size="12.5" fill="#f0efec" text-anchor="end">Claude Opus 5.5</text>
 <text x="630.0" y="332.0" font-size="10.5" fill="#898781" text-anchor="end">not run on test (budget)</text>
 <circle cx="640.0" cy="340.0" r="5" fill="#e76624" stroke="#1a1a19" stroke-width="2"><title>Claude Opus 5.5, unseen: 100.0%</title></circle>

@@ -63,9 +63,16 @@ def summarise(
     scores = [score_document(t.document, t.invoice, predictions[t.document], options) for t in truths]
     low, high = bootstrap(scores)
     precision, recall, f1 = item_f1(scores)
+    scored = sum(s.scored for s in scores)
+    errors = scored - sum(s.correct for s in scores)
     row = {
         "run": name,
         "documents": len(scores),
+        "fields_scored": scored,
+        "field_errors": errors,
+        # A bootstrap interval collapses to nothing at 100%. With no errors, the rule of three gives the
+        # 95% upper bound on the error rate instead: 3 / fields scored.
+        "error_rate_upper_95": _r(3 / scored) if errors == 0 and scored else None,
         "field_accuracy": _r(accuracy(scores)),
         "ci_low": _r(low),
         "ci_high": _r(high),
@@ -250,10 +257,17 @@ def tables(summary: dict) -> str:
             "| --- | --- | --- | --- | --- | --- | --- |",
         ]
         for r in chosen:
+            if r["field_errors"] == 0:
+                accuracy_cell = (
+                    f"100.0% (no errors in {r['fields_scored']:,} fields; "
+                    f"error rate under {r['error_rate_upper_95']:.1%} at 95%)"
+                )
+            else:
+                accuracy_cell = f"{r['field_accuracy']:.1%} ({r['ci_low']:.1%} to {r['ci_high']:.1%})"
             latency = f"{r['latency_p50_s']:.2f} s / {r['latency_p95_s']:.2f} s" if "latency_p50_s" in r else "-"
             unusable = r.get("unusable", "-")
             lines.append(
-                f"| {r['run']} | {r['field_accuracy']:.1%} ({r['ci_low']:.1%} to {r['ci_high']:.1%}) | "
+                f"| {r['run']} | {accuracy_cell} | "
                 f"{r['items_f1']:.1%} | {r['documents_exact']:.1%} | {unusable} | "
                 f"${r['cost_per_1000']:.2f} | {latency} |"
             )
@@ -266,6 +280,9 @@ def tables(summary: dict) -> str:
             "| --- | --- | --- | --- | --- |",
         ]
         for c in summary["comparisons"]:
+            if c["difference"] == c["ci_low"] == c["ci_high"] == 0:
+                lines.append(f"| {c['a']} | {c['b']} | 0 | both perfect: nothing to compare | no |")
+                continue
             lines.append(
                 f"| {c['a']} | {c['b']} | {c['difference']:+.1%} | {c['ci_low']:+.1%} to {c['ci_high']:+.1%} | "
                 f"{'yes' if c['clear'] else 'no'} |"
